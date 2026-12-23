@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,111 +147,337 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Connes</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-456 post type-post status-publish format-standard hentry category-featured tag-connes tag-geometry tag-grothendieck tag-noncommutative tag-profinite entry">
+	<div class="post-206 post type-post status-publish format-standard hentry category-stories tag-blogging tag-connes tag-geometry tag-noncommutative tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/">Connes-Consani for undergraduates (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/stalking-the-riemann-hypothesis/">stalking the Riemann hypothesis</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 10, 2008 by lieven	</p>
+		Published March 12, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A quick recap of <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">last time</a>. We are trying to make sense of affine varieties over the elusive field with one element $\mathbb{F}_1 $, which by Grothendieck’s scheme-philosophy should determine a functor</p>
-<p>$\mathbf{nano}(N)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
-<p>from finite Abelian groups to sets, typically giving pretty small sets $N(A) $. Using the F_un mantra that $\mathbb{Z} $ should be an algebra over $\mathbb{F}_1 $ any $\mathbb{F}_1 $-variety determines an integral scheme by extension of scalars, as well as a complex variety (by extending further to $\mathbb{C} $). We have already connected the complex variety with the original functor into a <strong>gadget</strong> that is a couple $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $ where $R $ is the coordinate ring of a complex affine variety $X_R $ having the property that every element of $N(A) $ can be realized as a $\mathbb{C} A $-point of $X_R $. Ringtheoretically this simply means that to every element $x \in N(A) $ there is an algebra map $N_x~:~R \rightarrow \mathbb{C} A $.</p>
-<p>Today we will determine which gadgets determine an integral scheme, and do so uniquely, and call them the sought for affine schemes over $\mathbb{F}_1 $.</p>
-<p>Let’s begin with our example : $\mathbf{nano}(N) = \underline{\mathbb{G}}_m $ being the forgetful functor, that is $N(A)=A $ for every finite Abelian group, then the complex algebra $R= \mathbb{C}[x,x^{-1}] $ partners up to form a gadget because to every element $a \in N(A)=A $ there is a natural algebra map $N_a~:~\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A $ defined by sending $x \mapsto e_a $. Clearly, there is an obvious integral form of this complex algebra, namely $\mathbb{Z}[x,x^{-1}] $ but we have already seen that this algebra represents the mini-functor</p>
-<p>$\mathbf{min}(\mathbb{Z}[x,x^{-1}])~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto (\mathbb{Z} A)^* $</p>
-<p>and that the group of units $(\mathbb{Z} A)^* $ of the integral group ring $\mathbb{Z} A $ usually is a lot bigger than $N(A)=A $. So, perhaps there is another less obvious $\mathbb{Z} $-algebra $S $ doing a much better job at approximating $N $? That is, if we can formulate this more precisely…</p>
-<p>In general, every $\mathbb{Z} $-algebra $S $ defines a gadget $\mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $ with the obvious (that is, extension of scalars) evaluation map</p>
-<p>$\mathbf{mini}(S)(A) = Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \rightarrow Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A) = \mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})(A) $</p>
-<p>Right, so how might one express the fact that the integral affine scheme $X_T $ with integral algebra $T $ is the ‘best’ integral approximation of a gadget $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $. Well, to begin its representing functor should at least contain the information given by $N $, that is, $\mathbf{nano}(N) $ is a <strong>sub-functor</strong> of $\mathbf{mini}(T) $ (meaning that for every finite Abelian group $A $ we have a natural inclusion $N(A) \subset Hom_{\mathbb{Z}-alg}(T, \mathbb{Z} A) $). As to the “best”-part, we must express that all other candidates factor through $T $. That is, suppose we have an integral algebra $S $ and a morphism of gadgets (as defined last time)</p>
-<p>$f~:~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $</p>
-<p>then there ought to be $\mathbb{Z} $-algebra morphism $T \rightarrow S $ such that the above map $f $ factors through an induced gadget-map $\mathbf{gadget}(T) \rightarrow \mathbf{gadget}(S) $.</p>
-<p>Fine, but is this definition good enough in our trivial example? In other words, is the “obvious” integral ring $\mathbb{Z}[x,x^{-1}] $ the best integral choice for approximating the forgetful functor $N=\underline{\mathbb{G}}_m $? Well, take any finitely generated integral algebra $S $, then saying that there is a morphism of gadgets from $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) $ to $\mathbf{gadget}(S) $ means that there is a $\mathbb{C} $-algebra map $\psi~:~S \otimes_{\mathbb{Z}} \mathbb{C} \rightarrow \mathbb{C}[x,x^{-1}] $ such that for every finite Abelian group $A $ we have a commuting diagram</p>
-<p>$\xymatrix{A \ar[rr] \ar[d]_e &amp; &amp; Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \ar[d] \\<br>
-Hom_{\mathbb{C}-alg}(\mathbb{C}[x,x^{-1}],\mathbb{C} A) \ar[rr]^{- \circ \psi} &amp; &amp; Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A)} $</p>
-<p>Here, $e $ is the natural evaluation map defined before sending a group-element $a \in A $ to the algebra map defined by $x \mapsto e_a $ and the vertical map on the right-hand side is extensions by scalars. From this data we must be able to show that the image of the algebra map</p>
-<p>$\xymatrix{S \ar[r]^{i} &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}]} $</p>
-<p>is contained in the integral subalgebra $\mathbb{Z}[x,x^{-1}] $. So, take any generator $z $ of $S $ then its image $\psi(z) \in \mathbb{C}[x,x^{-1}] $ is a Laurent polynomial of degree say $d $ (that is, $\psi(z) = c_{-d} x^{-d} + \ldots c_{-1} x^{-1} + c_0 + c_1 x + \ldots + c_d x^d $ with all coefficients a priori in $\mathbb{C} $ and we need to talk them into $\mathbb{Z} $).</p>
-<p>Now comes the basic <strong>trick</strong> : take a cyclic group $A=C_N $ of order $N &gt; d $, then the above commuting diagram applied to the generator of $C_N $ (the evaluation of which is the natural projection map $\pi~:~\mathbb{C}[x.x^{-1}] \rightarrow \mathbb{C}[x,x^{-1}]/(x^N-1) = \mathbb{C} C_N $) gives us the commuting diagram</p>
-<p>$\xymatrix{S \ar[r] \ar[d] &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}] \ar[d]^{\pi} \\<br>
-\mathbb{Z} C_n = \frac{\mathbb{Z}[x,x^{-1}]}{(x^N-1)} \ar[rr]^j &amp; &amp; \frac{\mathbb{C}[x,x^{-1}]}{(x^N-1)}} $</p>
-<p>where the horizontal map $j $ is the natural inclusion map. Tracing $z \in S $ along the diagram we see that indeed all coefficients of $\psi(z) $ have to be integers! Applying the same argument to the other generators of $S $ (possibly for varying values of N) we see that , indeed, $\psi(S) \subset \mathbb{Z}[x,x^{-1}] $ and hence that $\mathbb{Z}[x,x^{-1}] $ is the best integral approximation for $\underline{\mathbb{G}}_m $.</p>
-<p>That is, we have our first example of an affine variety over the field with one element $\mathbb{F}_1 $ :  $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) \rightarrow \mathbf{gadget}(\mathbb{Z}[x,x^{-1}]) $.</p>
-<p>What makes this example work is that the infinite group $\mathbb{Z} $ (of which the complex group-algebra is the algebra $\mathbb{C}[x,x^{-1}] $) has enough finite Abelian group-quotients. In other words, $\mathbb{F}_1 $ doesn’t see $\mathbb{Z} $ but rather its profinite completion $\hat{\mathbb{Z}} = \underset{\leftarrow} \mathbb{Z}/N\mathbb{Z} $… (to be continued when we’ll consider noncommutative $\mathbb{F}_1 $-schemes)</p>
-<p>In general, an affine $\mathbb{F}_1 $-scheme is a gadget with morphism of gadgets<br>
-$~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided that the integral algebra $S $ is the best integral approximation in the sense made explicit before. This rounds up our first attempt to understand the Connes-Consani approach to define geometry over $\mathbb{F}_1 $ apart from one important omission : we have only considered functors to $\mathbf{sets} $, whereas it is crucial in the Connes-Consani paper to consider more generally functors to <strong>graded</strong> sets. In the final part of this series we’ll explain what that’s all about.</p>
+			<p>There<br>
+seems to be a neverending (sic) stream of books and posts on the<br>
+<a href="http://primes.utm.edu/notes/rh.html">Riemann hypothesis</a>. A while ago I<br>
+wrote about du Sautoy’s <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=178">The music of primes</a> and over a snow-sparse<br>
+skiing holiday I read <a href="http://www.amazon.co.uk/Stalking-Riemann-Hypothesis-Hidden-Numbers/dp/0224062530">Stalking the Riemann Hypothesis</a> by Daniel N. Rockmore.<br>
+Here’s the blurb</p>
+<blockquote><p> Like a hunter who sees ‘a bit of blood’<br>
+on the trail, that’s how Princeton mathematician Peter Sarnak describes<br>
+the feeling of chasing an idea that seems to have a chance of success.<br>
+If this is so, then the jungle of abstractions that is mathematics is<br>
+full of frenzied hunters these days. They are out stalking big game: the<br>
+resolution of ‘The Riemann Hypothesis’, seems to be in their sights. The<br>
+Riemann Hypothesis is about the prime numbers, the fundamental numerical<br>
+elements. Stated in 1859 by Professor Bernhard Riemann, it proposes a<br>
+simple law which Riemann believed a ‘very likely’ explanation for the<br>
+way in which the primes are distributed among the whole numbers,<br>
+indivisible stars scattered without end throughout a boundless numerical<br>
+universe. Just eight years later, at the tender age of thirty-nine<br>
+Riemann would be dead from tuberculosis, cheated of the opportunity to<br>
+settle his conjecture. For over a century, the Riemann Hypothesis has<br>
+stumped the greatest of mathematical minds, but these days frustration<br>
+has begun to give way to excitement. This unassuming comment is<br>
+revealing astounding connections among nuclear physics, chaos and number<br>
+theory, creating a frenzy of intellectual excitement amplified by the<br>
+recent promise of a one million dollar bountry. The story of the quest<br>
+to settle the Riemann Hypothesis is one of scientific exploration. It is<br>
+peopled with solitary hermits and gregarious cheerleaders, cool<br>
+calculators and wild-eyed visionaries, Nobel Prize-winners and Fields<br>
+Medalists. To delve into the Riemann Hypothesis is to gain a window into<br>
+the world of modern mathematics and the nature of mathematics research.<br>
+Stalking the Riemann Hypothesis will open wide this window so that all<br>
+may gaze through it in amazement.  </p></blockquote>
+<p>Personally, I prefer<br>
+this book over du Sautoy’s. Ok, the first few chapters are a bit pompous<br>
+but the latter half gives a (much) better idea of the ‘quantum chaos’<br>
+connection to the RH. At the Arcadian Functor, there was the post<br>
+<a href="http://kea-monad.blogspot.com/2007/02/riemann-rumbling-on.html">Riemann rumbling on</a><br>
+pointing to the book <a href="http://www.amazon.co.uk/Dr-Riemanns-Zeros-Karl-Sabbagh/dp/1843541017">Dr, Riemann’s zeros</a> by Karl Sabbagh.</p>
+<p>From<br>
+what Kea wrote I understand it also involves quantum chaos. Im not sure<br>
+whether I’ll bother to buy this one though, as one reviewer wrote</p>
+<blockquote><p> I stopped reading this rather fast: it had errors in it,<br>
+and while a lovely story for the non-mathematician, for anyone who knows<br>
+and loves mathematics (and who else really does buy these books?) it’s<br>
+really rather frustrating that, after a few chapters, you’re still not<br>
+much clearer on what Reimann’s Hypothesis really is.<br> Not worth the<br>
+money: try The Music of the Primes (utterly brilliant) instead. This<br>
+book simply cannot begin to compete. </p></blockquote>
+<p>The last line did it<br>
+for me, but then “Des gouts et des couleurs, on ne dispute pas”.<br>
+Speaking of which, over at <a href="http://noncommutativegeometry.blogspot.com/">Noncommutative geometry</a> there was a post<br>
+by Alain Connes on his approach to the Riemann Hypothesis <a href="http://noncommutativegeometry.blogspot.com/2007/03/le-rve-mathmatique.html">Le reve mathematique</a> which<br>
+<a href="http://www.maths.manchester.ac.uk/%7Eavb/micromathematics/2007/03/le-rve-mathmatique.html">some</a> found</p>
+<blockquote><p> A masterpiece of<br>
+mathematical blogging, a post by Alain Connes in Noncommutative<br>
+Geometry. Strongly recommended. </p></blockquote>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/stalking-the-riemann-hypothesis/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-455 post type-post status-publish format-standard hentry category-featured tag-connes tag-geometry entry">
+	</div><div class="post-203 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-connes tag-geometry tag-kontsevich tag-marcolli tag-noncommutative tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-2/">Connes-Consani for undergraduates (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science/">noncommutative geometry : a medieval science?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 6, 2008 by lieven	</p>
+		Published February 28, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">Last time</a> we have seen how an affine $\mathbb{C} $-algebra R gives us a <strong>maxi-functor</strong> (because the associated sets are typically huge)</p>
-<p>$\mathbf{maxi}(R)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto Hom_{\mathbb{C}-alg}(R, \mathbb{C} A) $</p>
-<p>Substantially smaller sets are produced from  finitely generated $\mathbb{Z} $-algebras S (therefore called <strong>mini-functors</strong>)</p>
-<p>$\mathbf{mini}(S)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) $</p>
-<p>Both these functors are ‘represented’ by existing geometrical objects, for a maxi-functor by the complex affine variety $X_R = \mathbf{max}(R) $ (the set of maximal ideals of the algebra R) with complex coordinate ring R and for a mini-functor by the integral affine scheme $X_S = \mathbf{spec}(S) $ (the set of all prime ideals of the algebra S).</p>
-<p>The ‘philosophy’ of F_un mathematics is that an object over this virtual field with one element $\mathbb{F}_1 $ records the essence of possibly complicated complex- or integral- objects in a small combinatorial thing.</p>
-<p>For example, an n-dimensional complex vectorspace $\mathbb{C}^{n} $ has as its integral form a lattice of rank n $\mathbb{Z}^{\oplus n} $. The corresponding $\mathbb{F}_1 $-objects only records the dimension n, so it is a finite set consisting of n elements (think of them as the set of base-vectors of the vectorspace).</p>
-<p>Similarly, all base-changes of the complex vectorspace $\mathbb{C}^n $ are given by invertible matrices with complex coefficients $GL_n(\mathbb{C}) $. Of these base-changes, the only ones leaving the integral lattice $\mathbb{Z}^{\oplus n} $ intact are the matrices having all their entries integers and their determinant equal to $\pm 1 $, that is the group $GL_n(\mathbb{Z}) $. Of these integral matrices, the only ones that shuffle the base-vectors around are the permutation matrices, that is the group $S_n $ of all possible ways to permute the n base-vectors. In fact, this example also illustrates Tits’ original motivation to introduce $\mathbb{F}_1 $ : the finite group $S_n $ is the Weyl-group of the complex Lie group $GL_n(\mathbb{C}) $.</p>
-<p>So, we expect a geometric $\mathbb{F}_1 $-object to determine a much smaller functor from finite abelian groups to sets, and, therefore we call it a nano-functor</p>
-<p>$\mathbf{nano}(N)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
-<p>but as we do not know yet what the correct geometric object might be we will only assume for the moment that it is a subfunctor of some mini-functor $\mathbf{mini}(S) $. That is, for every finite abelian group A we have an inclusion of sets $N(A) \subset Hom_{\mathbb{Z}-alg}(S,\mathbb{Z} A) $ in such a way that these inclusions are compatible with morphisms. Again, take pen and paper and you are bound to discover the correct definition of what is called a <strong>natural transformation</strong>, that is, a ‘map’ between the two functors $\mathbf{nano}(N) \rightarrow \mathbf{mini}(S) $.</p>
-<p>Right, now to make sense of our virtual F_un geometrical object $\mathbf{nano}(N) $ we have to connect it to properly existing complex- and/or integral-geometrical objects.</p>
-<p>Let us define a <strong>gadget</strong> to be a couple $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $ consisting of a nano- and a maxi-functor together with a ‘map’ (that is, a natural transformation) between them</p>
-<p>$e~:~\mathbf{nano}(N) \rightarrow \mathbf{maxi}(R) $</p>
-<p>The idea of this map is that it visualizes the elements of the set $N(A) $ as $\mathbb{C} A $-points of the complex variety $X_R $ (that is, as a collection of $o(A) $ points of $X_R $, where $o(A) $ is the number of elements of $A $).</p>
-<p>In the example we used <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">last time</a> (the forgetful functor) with $N(A)=A $ any group-element $a \in A $ is mapped to the algebra map $\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A~,~x \mapsto e_a $ in $\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) $. On the geometry side, the points of the variety associated to $\mathbb{C} A $ are all algebra maps $\mathbb{C} A \rightarrow \mathbb{C} $, that is, the $o(A) $ <strong>characters</strong> ${ \chi_1,\ldots,\chi_{o(A)} } $. Therefore, a group-element $a \in A $ is mapped to the $\mathbb{C} A $-point of the complex variety $\mathbb{C}^* = X_{\mathbb{C}[x,x^{-1}]} $ consisting of all character-values at $a $ : ${ \chi_1(a),\ldots,\chi_{o(A)}(g) } $.</p>
-<p>In mathematics we do not merely consider objects (such as the gadgets defined just now), but also the morphisms between these objects. So, what might be a morphism between two gadgets</p>
-<p>$~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow (\mathbf{nano}(N’),\mathbf{maxi}(R’)) $</p>
-<p>Well, naturally it should be a ‘map’  (that is, a natural transformation) between the nano-functors $\phi~:~\mathbf{nano}(N) \rightarrow \mathbf{nano}(N’) $ together with a morphism between the complex varieties $X_R \rightarrow X_{R’} $ (or equivalently, an algebra morphism $\psi~:~R’ \rightarrow R $) such that the extra gadget-structure (the evaluation maps) are preserved.</p>
-<p>That is, for every finite Abelian group $A $ we should have a commuting diagram of maps</p>
-<p>$\xymatrix{N(A) \ar[rr]^{\phi(A)} \ar[d]^{e_N(A)} &amp; &amp; N'(A) \ar[d]^{e_{N’}(A)} \\ Hom_{\mathbb{C}-alg}(R,\mathbb{C} A) \ar[rr]^{- \circ \psi} &amp; &amp; Hom_{\mathbb{C}-alg}(R’,\mathbb{C} A)} $</p>
-<p>Not every gadget is a F_un variety though, for those should also have an integral form, that is, define a mini-functor. In fact, as we will see next time, an affine $\mathbb{F}_1 $-variety is a gadget determining a unique mini-functor $\mathbf{mini}(S) $.</p>
+			<p>According to a science article in the <a href="http://www.nytimes.com/2007/02/27/science/27math.html?_r=1&amp;oref=slogin">New York Times</a>, archeologists have discovered “signs of advanced math” in medieval mosaics. An example of a quasi-crystalline Penrose pattern was found at the Darb-i Imam shrine in Isfahan, Iran.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/penrose.jpg"></p>
+<p>“A new study shows that the Islamic pattern-making process, far more intricate than the laying of one‚Äôs bathroom floor, appears to have involved an advanced math of quasi crystals, which was not understood by modern scientists until three decades ago.  Two years ago, Peter J. Lu, a doctoral student in physics at Harvard University, was transfixed by the geometric pattern on a wall in Uzbekistan. It reminded him of what mathematicians call quasi-crystalline designs. These were demonstrated in the early 1970s by Roger Penrose, a mathematician and cosmologist at the University of Oxford.  Mr. Lu set about examining pictures of other tile mosaics from Afghanistan, Iran, Iraq and Turkey, working with Paul J. Steinhardt, a Princeton cosmologist who is an authority on quasi crystals and had been Mr. Lu’s undergraduate adviser. ”</p>
+<p>Penrose tilings are one of the motivating examples of Alain Connes’ <a href="ftp://ftp.alainconnes.org/book94bigpdf.pdf">book</a> as there is a $C^* $-algebra associated to it. In fact, the algebra is AF ( a limit of semi-simple finite dimensional algebras) so is even a formally smooth algebra in Kontsevichian noncommutative geometry (it is remarkable how quickly one gets used to silly terminology…). However, the Penrose algebra is simple, so rather useless from the point of view of finite dimensional representations… Still, Connesian noncommutative geometry may be a recent incarnation of the medieval Tehran program (pun intended).  Thanks to <a href="http://easwaran.livejournal.com/431416.html">easwaran</a> for the link (via Technorati).</p>
+<p>Added, March 1 : I haven’t looked at the Connes-Marcolli paper <a href="http://www.arxiv.org/abs/math.QA/0601054">A walk in the noncommutative garden</a> for a while but now that I do, I see that they mentioned the above already at the end of their section on Tilings (page 32). They also include clearer pictures.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ConnesMarcolli1.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ConnesMarcolli2.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-448 post type-post status-publish format-standard hentry category-absolute category-imath tag-connes tag-geometry tag-manin tag-marcolli tag-noncommutative entry">
+	</div><div class="post-202 post type-post status-publish format-standard hentry category-imath tag-anabelian tag-connes tag-differential tag-geometry tag-kontsevich tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-hype-resulting-in-new-blog/">F_un hype resulting in new blog</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-bookmarks/">noncommutative bookmarks</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 3, 2008 by lieven	</p>
+		Published February 27, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>At the <a href="http://www.mpim-bonn.mpg.de/">Max-Planck Institute in Bonn</a> Yuri Manin gave a talk about the field of one element, $\mathbb{F}_1 $ earlier this week entitled “Algebraic and analytic geometry over the field F_1”.</p>
-<p>Moreover, Javier Lopez-Pena and Bram Mesland will organize a weekly “F_un Study Seminar” starting <a href="http://www.mpim-bonn.mpg.de/Events/Weekly+Program/">next tuesday</a>.</p>
-<p>Over at Noncommutative Geometry there is an <a href="http://noncommutativegeometry.blogspot.com/2008/10/update-on-field-with-one-element.html">Update on the field with one element</a> pointing us to a YouTube-clip featuring Alain Connes explaining his paper with Katia Consani and Matilde Marcolli entitled “Fun with F_un”. Here’s the clip</p>
-<p></p><center><br>
-<object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/S6J9uyRKiRI&amp;hl=en&amp;fs=1"><param name="allowFullScreen" value="true"><embed src="http://www.youtube.com/v/S6J9uyRKiRI&amp;hl=en&amp;fs=1" type="application/x-shockwave-flash" allowfullscreen="true" width="425" height="344"></object><br>
-</center>
-<p>Finally, as I’ll be running a <a href="http://www.math.ua.ac.be/algeo/?page_id=11">seminar</a> here too on F_un, we’ve set up a group blog with the people from MPI (clearly, <strong>if you are interested to join us, just tell!</strong>). At the moment there are just a few of my old F_un posts and a library of F_un papers, but hopefully a lot will be added soon. So, have a look at <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/">F_un mathematics</a></p>
-<p></p><center><br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/fun"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/FunMath.jpg"></a><br>
-</center>
+			<p>At<br>
+last, some excitement about noncommutative geometry in the blogosphere.
+</p>
+
+<p>From what I deduce from reading the first posts, <a href="http://www.isid.ac.in/~arup/">Arup Pal</a> set up a new blog<br>
+called <a href="http://noncommutativegeometry.blogspot.com/">Noncommutative<br>
+Geometry</a> and subsequently handed it over to <a href="http://www.math.uwo.ca/~masoud/cv/">Masoud Khalkhali</a> who then<br>
+got Alain Connes to post on it who, in turn, is asking people to submit<br>
+posts, such as todays post by <a href="http://www.math.ohio-state.edu/~goss/">David Goss</a>. </p>
+<p>Somehow, most people refer to the Noncommutative Geometry blog as<br>
+“Alain Connes’ blog” (for example  <a href="http://doctorgero.livejournal.com/32369.html">Doctor Gero</a>, <a href="http://www.math.columbia.edu/~woit/wordpress/?p=526">Not Even<br>
+Wrong</a>, <a href="http://golem.ph.utexas.edu/category/2007/02/how_to_write_mathematics_badly.html">the n-category cafe</a> and<br>
+possibly many others). </p>
+<p>David Corfield <a href="http://golem.ph.utexas.edu/category/2007/02/noncommutative_geometry_blog.html">over at the n-category cafe</a> stops<br>
+short of suggesting to rename (by analogy) NeverEndingBooks into<br>
+Kontsevich’s blog</p>
+<blockquote><p>A new blog Noncommutative Geometry<br>
+has begun, which appears to be of the Connesian variety. (Connes himself<br>
+has already commented there.) We mentioned a couple of weeks ago that<br>
+there are different flavours of noncommutative geometry. The<br>
+Kontsevichian variety, nongeometry, finds its blog voice in Lieven Le<br>
+Bruyn‚Äôs NeverEndingBooks. It would be interesting to see some<br>
+interaction.</p></blockquote>
+<p>I don’t think I will opt for a dialectic<br>
+response to the <a href="http://noncommutativegeometry.blogspot.com/index.html">Noncommutative Geometry Blog</a>, although I realize this would result<br>
+in more enjoyable reading for some of you…</p>
+<p>For starters,<br>
+I’ve signed up to another flagship of noncommutative<br>
+_differential_ geometry : <a href="http://www.noncommutativegeometry.net/">noncommutativegeometry.net</a>, though it is unclear to me what action (if any) is<br>
+going on over there.</p>
+<p>Further, I plan to move my talks at the <a href="http://www.math.ua.ac.be/algebra/seminar.php">master class<br>
+noncommutative geometry</a> to the virtual lecture room of this blog,<br>
+hoping to get the desired interaction. We’ll start later this week and<br>
+the pace will be pretty easy going.  A tentative title might be<br>
+“Anabelian versus Noncommutative Geometry”.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-hype-resulting-in-new-blog/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-bookmarks/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-259 post type-post status-publish format-standard hentry category-stories tag-connes tag-cuntz tag-geometry tag-klein tag-kontsevich tag-manin tag-marcolli tag-modular tag-moonshine tag-non-commutative tag-noncommutative tag-quillen tag-quivers tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/non-commutative-geometry/">non-(commutative) geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 21, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Now<br>
+that my <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=247">non-geometry<br>
+post</a> is linked via the comments in <a href="http://golem.ph.utexas.edu/string/archives/000844.html#more">this<br>
+string-coffee-table post</a> which in turn is available through a<br>
+trackback from the <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+paper</a> it is perhaps useful to add a few links. </p>
+<p>The little<br>
+I’ve learned from reading about Connes-style non-commutative geometry is<br>
+this : if you have a situation where a discrete group is acting with a<br>
+bad orbit-space (for example, $GL_2(\mathbb{Z})$ acting on the whole<br>
+complex-plane, rather than just the upper half plane) you can associate<br>
+to this a $C^*$-algebra and study invariants of it and interprete them<br>
+as topological information about this bad orbit space. An intruiging<br>
+example is the one I mentioned and where the additional noncommutative<br>
+points (coming from the orbits on the real axis) seem to contain a lot<br>
+of modular information as clarified by work of Manin&amp;Marcolli and<br>
+Zagier. Probably the best introduction into <strong>Connes-style<br>
+non-commutative geometry</strong> from this perspective are the <a href="http://www.math.fsu.edu/~marcolli/BookVanderbilt.pdf">Lecture on<br>
+Arithmetic Noncommutative Geometry</a> by <a href="http://www.math.fsu.edu/~marcolli/">Matilde Marcolli</a>. To<br>
+algebraists : this trick is very similar to looking at the<br>
+<strong>skew-group algebra</strong> $\mathbb{C}[x_1,\ldots,x_n] * G$ if<br>
+you want to study the _orbifold_ for a finite group action on affine<br>
+space. But as algebraist we have to stick to affine varieties and<br>
+polynomials so we can only deal with the case of a finite group,<br>
+analysts can be sloppier in their functions, so they can also do<br>
+something when the group is infinite. </p>
+<p>By the way, the<br>
+skew-group algebra idea is also why <strong>non-commutative algebraic<br>
+geometry</strong> enters string-theory via the link with orbifolds. The<br>
+easiest (and best understood) example is that of Kleinian singularities.<br>
+The best introduction to this idea is via the <a href="http://www.maths.leeds.ac.uk/~pmtwc/dmvlecs.pdf">Representations<br>
+of quivers, preprojective algebras  and deformations of quotient<br>
+singularities</a> notes by <a href="http://www.maths.leeds.ac.uk/~pmtwc/">Bill Crawley-Boevey</a>.
+</p>
+<p><strong>Artin-style non-commutative geometry</strong> aka<br>
+<strong>non-commutative projective geometry</strong> originated from the<br>
+work of Artin-Tate-Van den Bergh (in the west) and Odeskii-Feigin (in<br>
+the east) to understand Sklyanin algebras associated to elliptic curves<br>
+and automorphisms via ‘geometric’ objects such as point- (and<br>
+fat-point-) modules, line-modules and the like. An excellent survey<br>
+paper on low dimensional non-commutative projective geometry is <a href="http://www.ams.org/bull/2001-38-02/S0273-0979-01-00894-1/S0273-0979-01-00894-1.pdf">Non-commutative curves and surfaces</a> by Toby<br>
+Stafford and <a href="http://alpha.uhasselt.be/Research/Algebra/Members/michel_id.html"><br>
+Michel Van den Bergh</a>. The best introduction is the (also<br>
+neverending…) book-project <a href="http://www.math.washington.edu/~smith/Research/nag.pdf">Non-<br>
+commutative algebraic geometry</a> by <a href="http://www.math.washington.edu/~smith/">Paul Smith</a> who<br>
+maintains a <a href="http://www.math.washington.edu/~smith/Research/research.html"><br>
+noncommutative geometry and algebra resource page</a> page (which is<br>
+also available from the header). </p>
+<p><strong>Non-geometry</strong><br>
+started with the seminal paper ‘Algebra extensions and<br>
+nonsingularity’, J.  Amer. Math. Soc. 8 (1995), 251-289 by <a href="http://www.math.uni-muenster.de/u/cuntz/cuntz.html">Joachim<br>
+Cuntz</a> and Daniel Quillen but which is not available online. An<br>
+online introduction is <a href="http://www.arxiv.org/abs/math.AG/9812158">Noncommutative smooth<br>
+spaces</a> by Kontsevich and Rosenberg. Surely, different people have<br>
+different motivations to study non-geometry. I assume Cuntz got<br>
+interested because inductive limits of separable algebras are quasi-free<br>
+(aka formally smooth aka qurves). Kontsevich and Soibelman want to study<br>
+morphisms and deformations of $A_{\infty}$-categories as they explain in<br>
+their <a href="http://www.arxiv.org/abs/math.AG/9812158">recent<br>
+paper</a>. My own motivation to be interested in non-geometry is the<br>
+hope that in the next decades one will discover new exciting connections<br>
+between finite groups, algebraic curves and arithmetic groups (<a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous<br>
+moonshine</a> being the first, and still not entirely understood,<br>
+instance of this).  Part of the problem is that these three topics seem<br>
+to be quite different, yet by taking group-algebras of finite or<br>
+arithmetic groups and coordinate rings of affine smooth curves they all<br>
+turn out to be quasi-free algebras, so perhaps non-geometry is the<br>
+unifying theory behind these seemingly unrelated topics.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/non-commutative-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-247 post type-post status-publish format-standard hentry category-stories tag-coalgebras tag-connes tag-cuntz tag-differential tag-geometry tag-ginzburg tag-kontsevich tag-non-commutative tag-noncommutative tag-quillen tag-quivers tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/non-geometry/">non-geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 16, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here’s<br>
+an appeal to the few people working in Cuntz-Quillen-Kontsevich-whoever<br>
+noncommutative geometry (the one where smooth affine varieties<br>
+correspond to quasi-free or formally smooth algebras) : let’s rename our<br>
+topic and call it <strong>non-geometry</strong>. I didn’t come up with<br>
+this term, I heard in from Maxim Kontsevich in a talk he gave a couple<br>
+of years ago in Antwerp. There are some good reasons for this name<br>
+change.</p>
+<p>The term _non-commutative geometry_ is already taken by<br>
+much more popular subjects such as _Connes-style noncommutative<br>
+differential geometry_ and _Artin-style noncommutative algebraic<br>
+geometry_. Renaming our topic we no longer have to include footnotes<br>
+(such as the one in the recent <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+paper</a>) :</p>
+<blockquote><p>  We use “formal” non-commutative geometry<br>
+in tensor categories, which is different from  the non-commutative<br>
+geometry in the sense of Alain Connes.  </p></blockquote>
+<p>or to make a<br>
+distinction between _noncommutative geometry in the small_ (which is<br>
+Artin-style) and _noncommutative geometry in the large_ (which in<br>
+non-geometry) as in the <a href="http://www.arxiv.org/abs/math.AG/0506603">Ginzburg notes</a>. </p>
+<p>Besides, the stress in _non-commutative geometry_ (both in Connes-<br>
+and Artin-style) in on _commutative_. Connes-style might also be called<br>
+‘K-theory of $C^*$-algebras’ and they use the topological<br>
+information of K-theoretic terms in the commutative case as guidance to<br>
+speak about geometrical terms in the nocommutative case. Similarly,<br>
+Artin-style might be called ‘graded homological algebra’ and they<br>
+use Serre’s homological interpretation of commutative geometry to define<br>
+similar concepts for noncommutative algebras. Hence, non-commutative<br>
+geometry is that sort of non-geometry which is almost<br>
+commutative…</p>
+<p>But the main point of naming our subject<br>
+non-geometry is to remind us not to rely too heavily on our<br>
+(commutative) geometric intuition. For example, we would expect a<br>
+manifold to have a fixed dimension. One way to define the dimension is<br>
+as the trancendence degree of the functionfield. However, from the work<br>
+of Paul Cohn (I learned about it through Aidan Schofield) we know that<br>
+quasi-free algebras usually do’nt have a specific function ring of<br>
+fractions, rather they have infinitely many good candidates for it and<br>
+these candidates may look pretty unrelated. So, at best we can define a<br>
+_local dimension_ of a noncommutative manifold at a point, say given by<br>
+a simple representation. It follows from the Cunz-Quillen tubular<br>
+neighborhood result that the local ring in such a point is of the<br>
+form</p>
+<p>$M_n(\mathbb{C} \langle \langle z_1,\ldots,z_m \rangle<br>
+\rangle) $</p>
+<p>(this s a noncommutative version of the classical fact<br>
+than the local ring in a point of a d-dimensional manifold is formal<br>
+power series $\mathbb{C} [[ z_1,\ldots,z_d ]] $) but in non-geometry both<br>
+m (the _local_ dimension) and n (the dimension of the simple<br>
+representation) vary from point to point. Still, one can attach to the<br>
+quasi-free algebra A a finite amount of data (in fact, a _finite_ quiver<br>
+and dimension vector) containing enough information to compute the (n,m)<br>
+couples for _all_ simple points (follows from the <a href="http://www.arxiv.org/abs/math.RA/0304196">one quiver to rule them<br>
+all paper</a> or see <a href="http://www.arxiv.org/abs/math.RA/0406618">this</a> for more<br>
+details). </p>
+<p>In fact, one can even extend this to points<br>
+corresponding to semi-simple representations in which case one has to<br>
+replace the matrix-ring above by a ring Morita equivalent to the<br>
+completion of the path algebra of a finite quiver, the _local quiver_ at<br>
+the point (which can also be computer from the one-quiver of A. The<br>
+local coalgebras of distributions at such points of<br>
+Kontsevich&amp;Soibelman are just the dual coalgebras of these local<br>
+algebras (in <a href="http://www.arxiv.org/abs/math.RA/0606241">math.RA/0606241</a> they<br>
+merely deal with the n=1 case but no doubt the general case will appear<br>
+in the second part of their paper).</p>
+<p>The case of the semi-simple<br>
+point illustrates another major difference between commutative geometry<br>
+and non-geometry, whereas commutative simples only have self-extensions<br>
+(so the distribution coalgebra is just the direct sum of all the local<br>
+distributions) noncommutative simples usually have plenty of<br>
+non-isomorphic simples with which they have extensions, so to get at the<br>
+global distribution coalgebra of A one cannot simply add the locals but<br>
+have to embed them in more involved coalgebras.</p>
+<p>The way to do it<br>
+is somewhat concealed in <a href="http://www.math.ua.ac.be/~lebruyn/paper/lebruyn2002d.pdf">the<br>
+third version of my neverending book</a> (the version that most people<br>
+found incomprehensible). Here is the idea : construct a huge uncountable<br>
+quiver by taking as its vertices the isomorphism classes of all simple<br>
+A-representations and with as many arrows between the simple vertices S<br>
+and T as the dimension of the ext-group between these simples (and<br>
+again, these dimensions follow from the knowledge of the one-quiver of<br>
+A). Then, the global coalgebra of distributions of A is the limit over<br>
+all cotensor coalgebras corresponding to finite subquivers). Maybe I’ll<br>
+revamp this old material in connection with the Kontsevich&amp;Soibelman<br>
+paper(s) for the mini-course I’m supposed to give in september.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/non-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -265,7 +491,7 @@ $~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided 
 <span aria-current="page" class="page-numbers current">12</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/13/">13</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/24/">24</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/15/">15</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/13/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -281,7 +507,7 @@ $~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided 
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">448</span>
+        <span class="ssp-id" style="display:none">247</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

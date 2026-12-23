@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,164 +147,326 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>non-commutative</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-301 post type-post status-publish format-standard hentry category-stories tag-geometry tag-non-commutative tag-noncommutative tag-representations entry">
+	<div class="post-318 post type-post status-publish format-standard hentry category-featured tag-geometry tag-non-commutative tag-noncommutative tag-representations tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/back/">back</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-for-aggregates/">A for aggregates</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 9, 2005 by lieven	</p>
+		Published January 9, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/backfromfrance.jpg" alt="" style="float:left;margin-right:10px;">
-</p>
-<p>If you recognize <a href="http://www.ad-valorem.fr/webcam/">where</a> this picture was<br>
-taken, you will know that I\’m back from France. If you look closer you<br>
-will see two bikes, my own <a href="http://www.kockenboxmeer.nl/atbbulls05.htm">Bulls mountainbike</a><br>
-in front and <a href="http://www.win.ua.ac.be/~ssymens/">Stijn\’s</a><br>
-lightweight bike behind.<br>  If you see the relative position of the<br>
-saddles, you will know that Stijn is at least 20 cm taller. Let me add<br>
-that he is also at least 20 yrs. younger and 20 kgs. stronger and it<br>
-will be clear that I had a hard (but fun) time trying to follow him<br>
-uphill. Btw. this picture (and the next dozen or so) was taken by <a href="http://www.verbeeld.be/">Jan</a> and I\’ll try to add the next<br>
-days a couple of shots he likes more.  </p>
-<p>Since then I\’ve been<br>
-writing up a paper which I hope will be ready to put online by<br>
-september. It\’s all about using non-commutative geometry to construct<br>
-representations of arithmetic groups, a bit like the <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fcourses%2Fgranada.pdf">Granada Notes</a> but with a dash of<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=277">Double Poisson<br>
-Algebras</a> to it.  </p>
-<p>A positive outcome of this short break is<br>
-a renewed interest in the NeverEndingBooks project, but more on this<br>
-later. For now, let me just add that <a href="http://www.math.ua.ac.be/algebra/member.php?who=raf.bocklandt">Raf<br>
-</a> decided to feed my <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fbooks%2FLeBruyn2.pdf">noncommutative geometry@n (version 2)</a><br>
-to a printing on demand publisher. So, if you want a perfect bound<br>
-paperback version of it (for 12 Euro approx.) you\’d better <a href="mailto::rafael.bocklandt@ua.ac.be">email him</a> at once (at the<br>
-moment he will order just 5 copies).</p>
+			<p>Let us<br>
+begin with a simple enough question : what are the points of a<br>
+non-commutative variety? Anyone? Probably you\’d say something like :<br>
+standard algebra-geometry yoga tells us that we should associate to a<br>
+non-commutative algebra $A$ on object, say $X_A$ and an arbitrary<br>
+variety is then build from \’gluing\’ such things together. Ok, but what<br>
+is $X_A$?   Commutative tradition whispers $X_A=\mathbf{spec}~A$ the<br>
+[prime spectrum][1] of $A$, that is, the set of all twosided prime<br>
+ideals $P$ (that is, if $aAb \subset P$ then either $a \in P$ or $b \in<br>
+P$) and \’points\’ of $\mathbf{spec}~A$ would then correspond to<br>
+_maximal_ twosided ideals. The good news is that in this set-up, the<br>
+point-set comes equipped with a natural topology, the [Zariski<br>
+topology][2]. The bad news is that the prime spectrum is rarely<br>
+functorial in the noncommutative world. That is, if $\phi~:~A<br>
+\rightarrow B$ is an algebra morphism then $\phi^{-1}(P)$ for $P \in<br>
+\mathbf{spec}~B$ is not always a prime ideal of $A$. For example, take<br>
+$\phi$ the inclusion map $\begin{bmatrix} C[x] &amp; C[x] \\ (x) &amp; C[x]<br>
+\end{bmatrix} \subset \begin{bmatrix} C[x] &amp; C[x] \\ C[x] &amp; C[x]<br>
+\end{bmatrix}$ and $P$ the prime ideal $\begin{bmatrix} (x) &amp; (x) \\ (x)<br>
+&amp; (x) \end{bmatrix}$ then $P Cap \begin{bmatrix} C[x] &amp; C[x] \\ (x) &amp;<br>
+C[x] \end{bmatrix} = P$ but the corresponding quotient is<br>
+$\begin{bmatrix} C &amp; C \\ 0 &amp; C \end{bmatrix}$ which is not a prime<br>
+algebra so $\phi^{-1}(P)$ is not a prime ideal of the smaller algebra.<br>
+Failing this, let us take for $X_A$ something which obviously is<br>
+functorial and worry about topologies later. Take $X_A = \mathbf{rep}~A$<br>
+the set of all finite dimensional representations of $A$, that is<br>
+$\mathbf{rep}~A = \bigsqcup_n \mathbf{rep}_n~A$ where $\mathbf{rep}_n~A<br>
+= \{ Chi~:~A \rightarrow M_n(C)~\}$ with $Chi$ an algebra morphism. Now,<br>
+for any algebra morphism $\phi~:~A \rightarrow B$ there is an obvious<br>
+map $\mathbf{rep}~B \rightarrow \mathbf{rep}~A$ sending $Chi \mapsto Chi<br>
+Circ \phi$. Alernatively, $\mathbf{rep}_n~A$ is the set of all<br>
+$n$-dimensional left $A$-modules $M_{Chi} = C^n_{Chi}$ with $a.m =<br>
+Chi(m)m$. As such, $\mathbf{rep}~A$ is not merely a set but a<br>
+$C$-_category_, that is, all objects are $C$-vectorspaces and all<br>
+morphisms $Hom(M,N)$ are $C$-vectorspaces (the left $A$-module<br>
+morphisms). Moreover, it is an _additive_ category, that is if<br>
+$Chi,\psi$ are representations then we also have a direct sum<br>
+representation $Chi \oplus \psi$ defined by $a \mapsto \begin{bmatrix}<br>
+Chi(a) &amp; 0 \\ 0 &amp; \psi(a) \end{bmatrix}$.   Returning at the task at<br>
+hand let us declare a _non-commutative variety_ $X$ to be (1) _an<br>
+additive_ $C$-_category_ which \’locally\’ looks like $\mathbf{rep}~A$<br>
+for some non-commutative algebra $A$ (even if we do not know at the<br>
+momemt what we mean by locally as we do not have defined a topology,<br>
+yet). Let is call objects of teh category $X$ the \’points\’ of our<br>
+variety and $X$ being additive allows us to speak of _indecomposable_<br>
+points (that is, those objects that cannot be written as a direct sum of<br>
+non-zero objects). By the local description of $X$ an indecomposable<br>
+point corresponds to an indecomposable representation of a<br>
+non-commutative algebra and as such has a local endomorphism algebra<br>
+(that is, all non-invertible endomorphisms form a twosided ideal). But<br>
+if we have this property for all indecomposable points,our category $X$<br>
+will be a Krull-Schmidt category so it is natural to impose also the<br>
+condition (2) : every point of $X$ can be decomposed uniquely into a<br>
+finite direct sum of indecomposable points. Further, as the space of<br>
+left $A$-module morphisms between two finite dimensional modules is<br>
+clearly finite dimensional we have also the following strong finiteness<br>
+condition (3) : For all points $x,y \in X$ the space of morphisms<br>
+$Hom(x,y)$ is a finite dimensional $C$-vectorspace.   In their book<br>
+[Representations of finite-dimensional algebras][3], Peter Gabriel and<br>
+Andrei V. Roiter call an additive category such that all endomorphism<br>
+algebras of indecomposable objects are local algebras and such that all<br>
+morphism spaces are finite dimensional an _aggregate_. So, we have a<br>
+first tentative answer to our question   **the points of a<br>
+non-commutative variety are the objects of an aggregate**   Clearly, as<br>
+$\mathbf{rep}~A$ has stronger properties like being an _Abelian<br>
+category_ (that is, morphisms allow kernels and cokernels) it might also<br>
+be natural to replace \’aggregate\’ by \’Abelian Krull-Schmidt category<br>
+with finite dimensional homs\’ but if Mr. Abelian Category himself finds<br>
+the generalization to aggregates useful I\’m not going to argue about<br>
+this.   Are all aggregates of the form $\mathbf{rep}~A$ or are there<br>
+other interesting examples? A motivating commutative example is : the<br>
+category of all coherent modules $Coh(Y)$ on a _projective_ variety $Y$<br>
+form an aggegate giving us a mental picture of what we might expect of a<br>
+non-commutative variety. Clearly, the above tentative answer cannot be<br>
+the full story as we haven\’t included the topological condition of<br>
+being locally of the form $\mathbf{rep}~A$ yet, but we will do that in<br>
+the next episode _B for Bricks_.     [1]:<br>
+http://planetmath.org/encyclopedia/PrimeSpectrum.html    [2]:<br>
+http://planetmath.org/encyclopedia/ZariskiTopology.html    [3]:<br>
+<iframe title="Representations of Finite-Dimensional Algebras: 73 (Encyclopaedia of Mathematical Sciences, 73)" type="text/html" width="500" height="550" frameborder="0" allowfullscreen style="max-width:100%" src="https://read.amazon.co.uk/kp/card?preview=inline&amp;linkCode=kpd&amp;ref_=k4w_oembed_fATw9g0m8Sh9yK&amp;asin=3540629904&amp;tag=kpembed-20"></iframe><br>
+1/ref=sr_1_8_1/026-3923724-4530018  </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/back/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-for-aggregates/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-231 post type-post status-publish format-standard hentry category-stories tag-geometry tag-moduli tag-non-commutative tag-noncommutative entry">
+	</div><div class="post-294 post type-post status-publish format-standard hentry category-imath tag-geometry tag-non-commutative tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/hectic-days/">hectic days</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/thelibrary-version-2/">TheLibrary (version 2)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published May 19, 2005 by lieven	</p>
+		Published December 31, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Hectic<br>
-days ahead! Today, there is the Ph.D. defense of <a href="http://www.win.ua.ac.be/~ssymens/">Stijn Symens</a> and the<br>
-following two days there is a <a href="http://cage.ugent.be/bnlf/">meeting</a> in Ghent where Jacques<br>
-Alev and me organize a special session on non-commutative algebra. Here<br>
-is the programme of that section  </p>
-<p>Session 1 (Friday 20 May)<br>
-— chair : Jacques Alev (Univ. Reims)  </p>
-<p>15.30-16.25 : <a href="http://www.maths.gla.ac.uk/~ig/">Iain Gordon</a> (Glasgow, United<br>
-Kingdom) : “Rational Cherednik algebras and resolutions of<br>
-symplectic<br>  singularities”  </p>
-<p>16.25-16.35 : break
-</p>
-<p>16.35-17.30 : Olivier Schiffmann (ENS Paris, France) :<br>
-“Elliptic Hall algebras and spherical Cherednik algebras”
-</p>
-<p>Session 2 (Saturday 21 May) — chair : Lieven Le Bruyn<br>
-(Univ. Antwerp)  </p>
-<p>14.30-15.15 : <a href="http://www.math.uni-muenster.de/reine/u/reinekem/">Markus<br>
-Reineke</a> (Munster, Germany) : “Geometry of Quiver Moduli”
- </p>
-<p>15.15-16.00 : <a href="http://www.win.ua.ac.be/~rbockl/research/">Raf Bocklandt</a> &amp;<br>
-<a href="http://www.win.ua.ac.be/~gvdwey/">Geert Van de Weyer</a><br>
-(Antwerp, Belgium) : “The power of slicing in noncommutative<br>
-geometry”  </p>
-<p>Afterwards it will be time to take a short<br>
-vacation (and do some cycling in the French mountains). Here is my<br>
-reading list for next week :  </p>
-<p><a href="http://www.amazon.co.uk/exec/obidos/ASIN/0755307046/qid=1116502339/sr=8-1/ref=sr_8_xs_ap_i1_xgl/026-0885688-5498805">The dark Eye – Ingrid<br>
-Black</a> : Simply because I read her previous novel <a href="http://www.amazon.co.uk/exec/obidos/ASIN/075530702X/qid=1116502339/sr=8-2/ref=sr_8_xs_ap_i2_xgl/026-0885688-5498805">The dead</a>…
-</p>
-<p><a href="http://www.amazon.co.uk/exec/obidos/ASIN/184195568X/qid=1116502421/sr=2-1/ref=sr_2_3_1/026-0885688-5498805">Brass – Helen Walsh</a> : I<br>
-read the first 3 or 4 pages in the shop and couldn\’t stop …  </p>
-<p><a href="http://www.amazon.co.uk/exec/obidos/ASIN/075286467X/qid=1116502475/sr=1-1/ref=sr_1_3_1/026-0885688-5498805">Fleshmarked Alley – Ian<br>
-Rankin</a> : Hey, it\’s vacation!</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/thelibrary.jpg" alt="" style="float:left;margin-right:10px;"> </p>
+<p>Just in time for 2005 : a pretty good approx of what I had in mind<br>
+with <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdfdir.php?dir=%2FTheLibrary%2F">TheLibrary</a>.<br> The major new feature is one-page view. That<br>
+is, if you click on a bookmark or search-page link you will get a page<br>
+(as in the screenshot below) consisting of three frames. The left-bottom<br>
+frame contains the pdf file of _just_ the requested page, hence<br>
+your brwoser no longer has to download the full pdf-file to get at the<br>
+wanted page which speeds up the process. The downside is that you can no<br>
+longer scroll in neighbouring pages. To compensate for this there are<br>
+_previous page_ and _next page_ buttons in the top frame<br>
+as well as a link to the index and search page of the document.<br>
+An added bonus of this set-up is that the author of a document can<br>
+control what readers can do with these pdf-pages. For example, the pages<br>
+of <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fcourses%2F3talks.pdf">3 talks on noncommutative geometry@n</a><br>
+admit all features (such as content-copy, merging pages, printing etc.)<br>
+whence a determined reader can reconstruct the full pdf-document if<br>
+he/she so desires. On the other hand, the pages of <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fbooks%2Fnag2.pdf">version 2</a> can only be printed at a low<br>
+resolution and those of <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fbooks%2Fnag3.pdf">version 3</a> do not even permit this.   </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/libscreen2.jpg" alt="">  </p>
+<p>The bottom-right frame of the pages allow the reader<br>
+to read (and post) marginal notes wrt. the content of the document-text<br>
+(such as : extra references, errors, suggestions etc.). As always,<br>
+comments are great; obnoxious comments get deleted. Deal!<br>  Once<br>
+again, if you like your courses and or books (on a subject from either<br>
+non-commutative geometry or non-commutative algebra) to be included in<br>
+TheLibrary email.<br> All scripts are adapted from the original<br>
+scripts from <a href="http://www.pdfhacks.com/">pdf<br>
+hacks</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/hectic-days/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/thelibrary-version-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-272 post type-post status-publish format-standard hentry category-stories tag-apple tag-arxiv tag-connes tag-differential tag-geometry tag-mac tag-non-commutative tag-tiger entry">
+	</div><div class="post-292 post type-post status-publish format-standard hentry category-imath tag-geometry tag-non-commutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/nostalgia/">nostalgia</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/faq/">FAQ</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published May 4, 2005 by lieven	</p>
+		Published December 28, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Unlike the<br>
-<a href="http://www.rousette.org.uk/blog/archives/2005/05/04/shiny-tiger-things/">cooler people</a> out there, I haven’t received my<br>
-_pre-ordered_ copy (via AppleStore) of <a href="http://www.apple.com/macosx/">Tiger</a> yet. Partly my own fault<br>
-because I couldn’t resist the temptation to bundle up with a<br>
-personalized <a href="http://www.apple.com/ipodphoto/">iPod Photo</a>!<br>
-The good news is that it buys me more time to follow the <a href="http://www.macdevcenter.com/pub/a/mac/2005/04/26/tiger.html"><br>
-housecleaning tips</a>. First, my idea was to make a <a href="http://www.bombich.com/software/ccc.html">CarbonCopyClooner</a>–<br>
-image of my iBook and put it on the _iMac_ upstairs which I<br>
-rarely use these days, do a <a href="http://www.macdevcenter.com/pub/a/mac/2005/04/29/tiger.html">clean<br>
-Tiger install</a> on the iBook and gradually copy over the essential<br>
-programs and files I need (and only those!). But reading the<br>
-macdev-article, I think it is better to keep my iBook running Panther<br>
-and experiment with Tiger on the redundant iMac. (Btw. unless you want<br>
-to have a copy of my Mac-installation there will be hardly a point<br>
-checking this blog the next couple of weeks as I intend to write down<br>
-all details of the Panther/Tiger switch here.)  </p>
-<p>Last week-end I<br>
-started a _Paper-rescue_ operation, that is, to find among the<br>
-multiple copies of books/papers/courses, the ones that contain all the<br>
-required material to re-TeX them and unfortunately my _archive_<br>
-is in a bad state. There is hardly a source-file left of a paper prior<br>
-to 1999 when I started putting all my papers on the <a href="http://www.arxiv.org/">arXiv</a>. </p>
-<p>On the other hand, I do<br>
-have saved most of my undergraduate courses. Most of them were still<br>
-using postscript-crap like _epsfig_ etc. so I had to convert all<br>
-the graphics to PDFs (merely using <a href="http://www.apple.com/macosx/features/pdf/">Preview</a> ) and<br>
-modify the epsfig-command to _includegraphics_. So far, I<br>
-converted all my undergraduate _differential geometry_ courses<br>
-from 1998 to this year and made them available in a uniform<br>
-screen-friendly viewing format at <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdfdir.php?dir=%2FTheLibrary%2Fundergraduate%2F">TheLibrary/undergraduate</a>.</p>
-<p>There are two<br>
-ways to read the changes in these courses over the years. (1) as a shift<br>
-from _differential_ geometry to more _algebraic_ geometry<br>
-and (2) as a shift towards realism wrt.the level of our undegraduate<br>
-students. In <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff1998.pdf">1998</a> I was still thinking<br>
-that I could teach them an easy way into Connes non-commutative standard<br>
-model but didn’t go further than the Lie group sections (maybe one day<br>
-I’ll rewrite this course as a graduate course when I ever get<br>
-reinterested in the Connes’ approach). In <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff1999.pdf">1999</a> I had the illusion that<br>
-it might be a good idea to introduce manifolds-by-examples coming from<br>
-operads! In <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2000.pdf">2000</a> I gave in to the fact<br>
-that most of the students which had to follow this course were applied<br>
-mathematicians so perhaps it was a good idea to introduce them to<br>
-dynamical systems (quod non!). The <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2001.pdf">2001</a> course is probably the<br>
-most realistic one while still doing standard differential geometry. In<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2002.pdf">2002</a> I used the conifold<br>
-singularity and conifold transitions (deformations and blow-ups) as<br>
-motivation but it was clear that the students did have difficulties with<br>
-the blow-up part as they didn’t have enough experience in<br>
-_algebraic_ geometry. So the <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2004.pdf">last two years</a> I’m giving an<br>
-introduction to algebraic geometry culminating in blow-ups and some<br>
-non-commutative geometry.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/neblogo.jpg" alt=""></p>
+<p>This is the first version of a set of general frequently asked<br>
+questions relating to _NeverEndingBooks_. An extended and updated<br>
+version of it is at all times available from the sidebar under the<br>
+heading &apos;FAQ&apos;. If you have a question and/or suggestion for<br>
+these FAQs, please email  and it will be answered/used in an updated<br>
+version.  </p>
+<p><strong>What is NeverEndingBooks ?</strong> <br> <a href="https://lievenlebruyn.github.io/neverendingbooks/">neverendingbooks.org</a> is a<br>
+non-profit PublishingHouse specializing in courses and books on<br>
+non-commutative algebra and/or non-commutative geometry. Our authors<br>
+have a set of notes on a subject in na&amp;g and hope to turn it into a<br>
+book one fine day. We offer them help throughout this process, from<br>
+secure on-screen viewing &amp; commenting of their successive versions<br>
+to the production of a genuine hardcopy version distributed worldwide.<br>
+At all times we aim to keep the costs of our books minimal and the<br>
+royalties &amp; copyrights for our authors maximal.<br>
+NeverEndingBooks&apos; coordinates are :  </p>
+<p>NeverEndingBooks.org<br>
+<br> c/o Lieven Le Bruyn <br> Department Mathematics UA <br>
+Middelheimlaan 1 <br> B-2020 Antwerp, Belgium  </p>
+<p>URL : <a href="https://lievenlebruyn.github.io/neverendingbooks/">neverendingbooks.local</a> <br> ISBN-prefix : 90-809390  </p>
+<p><strong>Why NeverEndingBooks<br>
+?</strong> <br> We all complain about exaggerated prices of<br>
+mathematical books from certain publishers, poor quality of editing and<br>
+refereeing offered as well as far too stringent book-contracts. Rather<br>
+than lamenting about this, NeverEndingBooks gives itself one year to<br>
+learn (and report) about the many aspects of the book-production cyclus<br>
+and to explore whether an alternative exists. If at the end of this year<br>
+we will have produced at least one book this experiment will be<br>
+considered a success. If, however, we find out that it is an impossible<br>
+task, we will explain where it all went wrong and why it is better to<br>
+stick to an established PublishingHouse and accept its terms.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/nostalgia/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/faq/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-293 post type-post status-publish format-standard hentry category-imath tag-azumaya tag-geometry tag-mac tag-modular tag-non-commutative tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/thelibrary-demo/">TheLibrary (demo)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 23, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/thelibrary.jpg" alt="" style="float:left;margin-right:10px;"></p>
+<p>It is far from finished but you can already visit a demo-version of<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdfdir.php?dir=%2FTheLibrary%2F">TheLibrary</a> which I hope will one day be a useful collection of<br>
+online courses and books on non-commutative algebra &amp; geometry. At<br>
+the moment it just contains a few of my own things but I do hope that<br>
+others will find the format interesting enough to allow me to include<br>
+their courses and/or books. So, please try this demo out! But before you<br>
+do, make sure that you have a good webbrowser-plugin to view<br>
+PDF-documents from within your browser (rather than having to download<br>
+the files). If you are using Macintosh 10.3 or better there is a very<br>
+nice <a href="http://www.schubert-it.com/pluginpdf/">plugin</a> freely<br>
+available whch you only have to drag into your _/Library/Internet<br>
+Plug-Ins/_-folder to get it working (after restarting Safari). <br> If you click on the title you will get a page with hyper-links to all<br>
+bookmarks of the pdf-file (for example, if you have used the <a href="http://www.tug.org/applications/hyperref/">hyperref</a> package to<br>
+(La)TeX your file, you get these bookmarks for free). If you only have a<br>
+PDF-file you can always include the required bookmarks using <a href="http://www.adobe.com/products/acrobat/main.html">Acrobat</a>. <br> No doubt the most useful feature (at this moment) of the set-up is<br>
+that all files are fully searchable for keywords. <br> For example, if<br>
+you are at the page of my <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fcourses%2F3talks.pdf">3 talks on noncommutative<br>
+geometry@n</a>-course and fill out “Azumaya” in the Search<br>
+Document-field you will get a screen like the one below  </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/libscreenshot.jpg" alt="">
+</p>
+<p>That is, you wlll get all occurrences of &apos;Azumaya&apos; in<br>
+the document together with some of the context as well as page- or<br>
+section-links nearby that you can click to get to the paragraph you are<br>
+looking for. In the weeks to come I hope to extend the usability of<br>
+_TheLibrary_ by offering a one-page view, modular security<br>
+enhancements, a commenting feature as well as a popularity count. But,<br>
+as always, this may take longer than I want… <br> If you think<br>
+that the present set-up might already be of interest to readers of your<br>
+courses or books and if you have a good PDF-file of it available<br>
+(including bookmarks) then email  and we will try to include your<br>
+material!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/thelibrary-demo/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-344 post type-post status-publish format-standard hentry category-featured tag-cuntz tag-galois tag-geometry tag-kontsevich tag-non-commutative tag-quillen tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/from-galois-to-nog/">From Galois to NOG</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 22, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galois2.jpg" alt=""><br>
+<a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Galois.html">Evariste Galois (1811-1832)</a> must rank pretty high on the all-time<br>
+list of moving last words. Galois was mortally wounded in a duel he<br>
+fought with Perscheux d\’Herbinville on May 30th 1832, the reason for<br>
+the duel not being clear but certainly linked to a girl called<br>
+Stephanie, whose name appears several times as a marginal note in<br>
+Galois\’ manuscripts (see illustration). When he died in the arms of his<br>
+younger brother Alfred he reportedly said “Ne pleure pas, j\’ai besoin<br>
+de tout mon courage pour mourir ‚àö‚Ä† 20 ans”.   In this series I\’ll<br>
+start with a pretty concrete problem in Galois theory and explain its<br>
+elegant solution by <a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a> and <a href="http://alpha.luc.ac.be/Research/Algebra/Members/michel_id.html">Michel Van den Bergh</a>.<br>
+Next, I\’ll rephrase the problem in non-commutative geometry lingo,<br>
+generalise it to absurd levels and finally I\’ll introduce a coalgebra<br>
+(yes, a co-algebra…) that explains it all. But, it will take some time<br>
+to get there.   Start with your favourite basefield $k$ of<br>
+characteristic zero (take $k = \mathbb{Q}$ if you have no strong<br>
+preference of your own). Take three elements $a,b,c$ none of which<br>
+squares, then what conditions (if any) must be imposed on $a,b,c$ and $n<br>
+\in \mathbb{N}$ to construct a <a href="http://planetmath.org/encyclopedia/CentralSimpleAlgebra.html">central simple algebra</a> $\Sigma$ of<br>
+dimension $n^2$ over the function field of an algebraic $k$-variety such<br>
+that the three quadratic fieldextensions $k\sqrt{a}, k\sqrt{b}$ and<br>
+$k\sqrt{c}$ embed into $\Sigma$?   Aidan and Michel show in \’Division<br>
+algebra coproducts of index $n$\’ (Trans. Amer. Math. Soc. 341 (1994),<br>
+505-517) that the only condition needed is that $n$ is an even number.<br>
+In fact, they work a lot harder to prove that one can even take $\Sigma$<br>
+to be a <a href="http://planetmath.org/encyclopedia/DivisionRing.html">division algebra</a>.   They start with the <em>algebra free<br>
+product</em> $A = k\sqrt{a} \ast k\sqrt{b} \ast k\sqrt{c}$ which is a pretty<br>
+monstrous algebra. Take three letters $x,y,z$ and consider all<br>
+non-commutative words in $x,y$ and $z$ <em>without repetition</em> (that is, no<br>
+two consecutive $x,y$ or $z$\’s). These words form a $k$-basis for $A$<br>
+and the multiplication is induced by concatenation of words subject to<br>
+the simplifying relations $x.x=a,y.y=b$ and $z.z=c$.</p>
+<p>Next, they look<br>
+at the affine $k$-varieties $\mathbf{rep}(n) A$ of $n$-dimensional<br>
+$k$-representations of $A$ and their irreducible components. In the<br>
+parlance of $\mathbf{geometry@n}$, these irreducible components correspond<br>
+to the minimal primes of the level $n$-approximation algebra $\int(n) A$.<br>
+Aidan and Michel worry a bit about reducedness of these components but<br>
+nowadays we know that $A$ is an example of a non-commutative manifold (a<br>
+la Cuntz-Quillen or Kontsevich-Rosenberg) and hence all representation<br>
+varieties $\mathbf{rep}<em>n A$ are smooth varieties (whence reduced) though<br>
+they may have several connected components.   To determine the number of<br>
+irreducible (which in this case, is the same as connected) components<br>
+they use _Galois descent</em>, that is, they consider the algebra $A<br>
+\otimes_k \overline{k}$ where $\overline{k}$ is the algebraic closure of<br>
+$k$. The algebra $A \otimes_k \overline{k}$ is the group-algebra of the<br>
+group free product $\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z}<br>
+\ast \mathbb{Z}/2\mathbb{Z}$. (to be continued…)   A digression :   I<br>
+cannot resist the temptation to mention the <em>tetrahedral snake problem</em><br>
+in relation to such groups. If one would have started with $4$ quadratic<br>
+fieldextensions one would get the free product $G =<br>
+\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z} \ast<br>
+\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z}$. Take a supply of<br>
+<a href="http://mathworld.wolfram.com/Tetrahedron.html">tetrahedra</a> and glue them together along common faces so that any<br>
+tertrahedron is glued to maximum two others. In this way one forms a<br>
+tetrahedral-snake and the problem asks whether it is possible to make<br>
+such a snake having the property that the orientation of the<br>
+\’tail-tetrahedron\’ in $\mathbb{R}^3$ is exactly the same as the<br>
+orientation of the \’head-tetrahedron\’. This is <em>not</em> possible and the<br>
+proof of it uses the fact that there are no non-trivial relations<br>
+between the four generators $x,y,z,u$ of $\mathbb{Z}/2\mathbb{Z} \ast<br>
+\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z} \ast<br>
+\mathbb{Z}/2\mathbb{Z}$ which correspond to reflections wrt. a face of<br>
+the tetrahedron (in fact, there are no relations between these<br>
+reflections other than each has order two, so the subgroup generated by<br>
+these four reflections is the group $G$). More details can be found in<br>
+Stan Wagon\’s excellent book <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0521457041/qid=1103717828/sr=1-1/ref=sr_1_8_1/026-3923724-4530018">The Banach-tarski paradox</a>, p.68-71.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/from-galois-to-nog/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -318,7 +480,7 @@ non-commutative geometry.</p>
 <span aria-current="page" class="page-numbers current">6</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/7/">7</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/22/">22</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/13/">13</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/7/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -334,7 +496,7 @@ non-commutative geometry.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">272</span>
+        <span class="ssp-id" style="display:none">344</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

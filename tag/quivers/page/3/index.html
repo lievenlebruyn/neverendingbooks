@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,131 +147,475 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>quivers</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-37 post type-post status-publish format-standard hentry category-featured tag-geometry tag-latex tag-m-geometry tag-noncommutative tag-quivers tag-representations tag-simples entry">
+	<div class="post-163 post type-post status-publish format-standard hentry category-featured tag-coalgebras tag-geometry tag-kontsevich tag-noncommutative tag-puzzle tag-quivers tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/">M-geometry (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry-3/">coalgebras and non-geometry 3</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published September 15, 2007 by lieven	</p>
+		Published September 11, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Take an affine $\mathbb{C} $-algebra A (not necessarily commutative). We will assign to it a strange object called the <strong>tangent-quiver</strong> $\vec{t}~A $, compute it in a few examples and later show how it connects with existing theory and how it can be used. This series of posts can be seen as the promised notes of my talks at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">GAMAP-workshop</a> but in reverse order… If some of the LaTeX-pictures are not in the desired spots, please size and resize your browser-window and they will find their intended positions.</p>
-<p>A <strong>vertex</strong> $v $ of $\vec{t}~A $ corresponds to the isomorphism class of a finite dimensional <strong>simple</strong> A-representations $S_v $ and between any two such vertices, say $v $ and $w $, the number of directed <strong>arrows</strong> from $v $ to $w $ is given by the dimension of the Ext-space</p>
-<p>$dim_{\mathbb{C}}~Ext^1_A(S_v,S_w) $</p>
-<p>Recall that this Ext-space counts the equivalence classes of short exact sequences of A-representations</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] &amp; V \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>where two such sequences (say with middle terms V resp. W) are equivalent if there is an A-isomorphism $V \rightarrow^{\phi} W $ making the diagram below commutative</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] \ar[d]^{id_{S_w}} &amp; V \ar[r] \ar[d]^{\phi} &amp; S_v \ar[r] \ar[d]^{id_{S_v}} &amp; 0 \\\<br>
-0 \ar[r] &amp; S_w \ar[r] &amp; W \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>The Ext-space measures how many non-split extensions there are between the two simples and is always a finite dimensional vectorspace. So the <strong>tangent quiver</strong> $\vec{t}~A $ has the property that in all vertices there are at most finitely many loops and between any two vertices there are a finite number of directed arrows, but in principle a vertex may be the origin of arrows connecting it to infinitely many other vertices.</p>
-<p>Right, now let us at least motivate the terminology. Let $X $ be a (commutative) affine variety with coordinate ring $A = \mathbb{C}[X] $ then what is $\vec{t}~A $ in this case? To begin, as $\mathbb{C}[X] $ is commutative, all its finite dimensional simple representations are one-dimensional and there is one such for every <strong>point</strong> $x \in X $. Therefore, the vertices of $\vec{t}~A $ correspond to the points of the affine variety $X $. The simple A-representation $S_x $ corresponding to a point $x $ is just evaluating polynomials in $x $. Moreover, if $x \not= y $ then there are no non-split extensions between $S_x $ and $S_y $ (a commutative semi-local algebra splits as a direct sum of locals), therefore in $\vec{t}~A $ there can only be loops and no genuine arrows between different vertices. Finally, the number of loops in the vertex corresponding to the point $x $ can be computed using the fact that the self-extensions can be identified with the <strong>tangent space</strong> at $x $, that is</p>
-<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C}[X]}(S_x,S_x) = dim_{\mathbb{C}}~T_x~X $</p>
-<p>That is, if $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety $X $, then the quiver $\vec{t}~A $ is the set of points of $X $ having in each point $x $ as many loops as the dimension of the tangent space $T_x~X $. So, in this case, the quiver $\vec{t}~A $ contains all information about tangent spaces to the variety and that’s why we call it the <strong>tangent quiver</strong>.</p>
-<p>Let’s go into the noncommutative wilderness. A first, quite trivial, example is the <strong>group algebra</strong> $A = \mathbb{C} G $ of a finite group $G $, then the simple A-representations are just the irreducible G-representations and as the group algebra is <strong>semi-simple</strong> every short exact sequence splits so all Ext-spaces are zero. That is, in this case the tangent quiver $\vec{t}~A $ in just a finite set of vertices (as many as there are irreducible G-representations) and no arrows nor loops.</p>
-<p>Now you may ask whether there are examples of tangent quivers having arrows apart from loops. So, take another easy finite dimensional example : the <strong>path algebra</strong> $A = \mathbb{C} Q $ of a finite quiver $Q $ <strong>without oriented cycles</strong>. Recall that the path algebra is the vectorspace having as basis all vertices and all oriented paths in the quiver Q (and as there are no cycles, this basis is finite) and multiplication is induced by concatenation of paths. Here an easy example. Suppose the quiver Q looks like</p>
-<p>[tex]\xymatrix{\vtx{} \ar[r] &amp; \vtx{} \ar[r] &amp; \vtx{}}[/tex]</p>
-<p>then the path algebra is 6 dimensional as there are 3 vertices, 2 paths of length one (the arrows) and one path of length two (going from the leftmost to the rightmost vertex). The concatenation rule shows that the three vertices will give three idempotents in A and one easily verifies that the path algebra can be identified with upper-triangular $3 \times 3 $ matrices</p>
-<p>$\mathbb{C} Q \simeq \begin{bmatrix} \mathbb{C} &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; 0 &amp; \mathbb{C} \end{bmatrix} $</p>
-<p>where the diagonal components correspond to the vertices, the first offdiagonal components to the two arrows and the corner component corresponds to the unique path of length two. Right, for a general finite quiver without oriented cycles is the quite easy to see that all finite dimensional simples are one-dimensional and correspond to the vertex-idempotents, that is every simple is of the form $S_v = e_v \mathbb{C} Q e_v $ where $e_v $ is the vertex idempotent. No doubt, you can guess what the <strong>tangent quiver</strong> $\vec{t}~A = \vec{t}~\mathbb{C} Q $ will be, can’t you?</p>
+			<p>Last<br>
+time  we saw that the _coalgebra of distributions_ of a<br>
+noncommutative manifold can be described as a coalgebra<br>
+Takeuchi-equivalent to the path coalgebra of a huge quiver. This<br>
+infinite quiver has as its vertices the isomorphism classes of finite<br>
+dimensional simple representations of the qurve A (the coordinate ring<br>
+of the noncommutative manifold) and there are as many directed arrows<br>
+between the vertices corresponding to the simples S and T as is the<br>
+dimension of $Ext^1_A(S,T) $.  </p>
+<p>The fact that this<br>
+coalgebra of distributions is equivalent to the path coalgebra of<br>
+_some_ quiver is in the <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+paper</a> though it would have been nice if they had given reference for<br>
+this fact to the paper <a href="http://www.arxiv.org/abs/math.CT/0602016">Wedge Products and<br>
+Cotensor Coalgebras in Monoidal Categories</a> by Ardizzoni or to<br>
+previous work  by P. Jara, D. Llena, L. Merino and D. Stefan,<br>
+“Hereditary and formally smooth coalgebras”, Algebr.<br>
+Represent. Theory 8 (2005), 363-374. In those papers it is shown that a<br>
+ coalgebra with coseparable coradical is hereditary if and only if it<br>
+is  formally smooth if and only if it is a cotensor coalgebra of some<br>
+bicomodule.</p>
+<p>  At first this looks just like the dual version of<br>
+the classical result that a finite dimensional hereditary algebra is<br>
+Morita equivalent to the path algebra of a quiver (which is indeed what<br>
+the proof does) but again the condition that the coradical is<br>
+coseparable does not require the coradical to be finite dimensional…<br>
+In our case, the coradical is indeed coseparable being the direct sum<br>
+over all matrix coalgebras corresponding to the simple representations.<br>
+Hence, we can again recover the _points_ of our noncommutative manifold<br>
+from the direct summands of the coradical.  Fortunately, one can<br>
+compute this huge coalgebra of distributions from a small quiver, the<br>
+_one quiver to rule them all_, but as I’ve been babbling about all of<br>
+this here [numerous<br>
+times](https://lievenlebruyn.github.io/neverendingbooks/?s=one+quiver) I’ll let the<br>
+interested find out for themselves how you use it (a) to get at the<br>
+isoclasses of all simples (hint : morally they are the smooth points of<br>
+the quotient varieties of n-dimensional representations and enough tools<br>
+have been developed recently to spot some fake simples, that is smooth<br>
+proper semi-simple points) and (b) to compute the _ragball_, that is the<br>
+huge quiver with vertex set the simples and arows as described<br>
+above.  Over the years I’ve calculated several one-quivers for a<br>
+variety of qurves (such as amalgamated free products of finite groups<br>
+and smooth curves). If you are in for a puzzle, try to determine it for<br>
+the qurve  $~(\mathbb{C}[x] \ast C_2) \ast_{\mathbb{C}<br>
+C_2} \mathbb{C} PSL_2(\mathbb{Z}) \ast_{\mathbb{C} C_3}<br>
+(\mathbb{C}[x] \ast C_3) $  The answer is a mysterious<br>
+hexagon </p>
+<p> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mysteriehexagon.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry-3/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-177 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-brauer tag-brauer-severi tag-moduli tag-quivers tag-rationality tag-representations entry">
+	</div><div class="post-319 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-coalgebras tag-cuntz tag-geometry tag-grothendieck tag-kontsevich tag-mac tag-modular tag-noncommutative tag-quillen tag-quivers entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/down-with-determinants/">down with determinants</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry/">coalgebras and non-geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published May 18, 2007 by lieven	</p>
+		Published September 6, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The <a href="http://golem.ph.utexas.edu/category/">categorical cafe</a> has a guest post by Tom Leinster <a href="http://golem.ph.utexas.edu/category/2007/05/linear_algebra_done_right.html">Linear Algebra Done Right</a> on the book with the same title by <a href="http://www.axler.net/LADR.html">Sheldon Axler</a>. I haven’t read the book but glanced through his online paper <a href="http://www.axler.net/DwD.html">Down with determinants!</a>. Here is ‘his’ proof of the fact that any n by n matrix A has at least one eigenvector. Take a vector $v \in \mathbb{C}^n $, then as the collection of vectors ${ v,A.v,A^2.v,\ldots,A^n.v } $ must be linearly dependent, there are complex numbers $a_i \in \mathbb{C} $ such that $~(a_0 + a_1 A + a_2 A^2 + \ldots + a_n A^n).v = \vec{0} \in \mathbb{C}^n $ But then as $\mathbb{C} $ is algebraically closed the polynomial on the left factors into linear factors $a_0 + a_1 x + a_2 x^2 + \ldots + a_n x^n = c (x-r_1)(x-r_2) \ldots (x-r_n) $ and therefore as $c(A-r_1I_n)(A-r_2I_n) \ldots (A-r_nI_n).v = \vec{0} $ from which it follows that at least one of the linear transformations $A-r_j I_n $ has a non-trivial kernel, whence A has an eigenvector with eigenvalue $r_j $. Okay, fine, nice even, but does this simple minded observation warrant the extreme conclusion of his paper (on page 18) ?</p>
-<blockquote>
-<p>As mathematicians, we often read a nice new proof of a known theorem, enjoy the different approach, but continue to derive our internal understanding from the method we originally learned. This paper aims to change drastically the way mathematicians think about and teach crucial aspects of linear algebra.</p>
-<p>The simple proof of the existence of eigenvalues given in Theorem 2.1 should be the one imprinted in our minds, written on our blackboards, and published in our textbooks. Generalized eigenvectors should become a central tool for the understanding of linear operators. As we have seen, their use leads to natural definitions of multiplicity and the characteristic polynomial. Every mathematician and every linear algebra student should at least remember that the generalized eigenvectors of an operator always span the domain (Proposition 3.4)‚Äîthis crucial result leads to easy proofs of upper-triangular form (Theorem 6.2) and the Spectral Theorem (Theorems 7.5 and 8.3).</p>
-<p>Determinants appear in many proofs not discussed here. If you scrutinize such proofs, you‚Äôll often discover better alternatives without determinants. Down with Determinants!
-  </p></blockquote>
-<p>I welcome all new proofs of known results as they allow instructors to choose the one best suited to their students (and preferable giving more than one proof showing that there is no such thing as ‘the best way’ to prove a mathematical result). What worries me is Axler’s attitude shared by extremists and dogmatics world-wide : they are so blinded by their own right that they impoverish their own lifes (and if they had their way, also that of others) by not willing to consider other alternatives. A few other comments :</p>
-<ol>
-<li>
-<p>I would be far more impressed if he had given a short argument for the one line he skates over in his proof, that of $\mathbb{C} $ being algebraically closed. Does anyone give a proof of this fact anymore or is this one of the few facts we expect first year students to accept on faith?</p>
-<ol>
-<li>
-<p>I dont understand this aversity to the determinant (probably because of its nonlinear character) but at the same time not having any problems with successive powers of matrices. Surely he knows that the determinant is a fixed $~\mathbb{Q}~ $-polynomial in the traces (which are linear!) of powers of the matrix.</p>
-</li>
-<li>
-<p>The essense of linear algebra is that by choosing a basis cleverly one can express a linear operator in a extremely nice matrix form (a canonical form) so that all computations become much more easy. This crucial idea of considering different bases and their basechange seems to be missing from Axler’s approach. Moreover, I would have thought that everyone would know these days that ‘linear algebra done right’ is a well developed topic called ‘representation theory of quivers’ but I realize this might be viewed as a dogmatic statement. Fortunately someone else is giving the basic linear algebra courses here in Antwerp so students are spared my private obsessions (at least the first few years…). In [his post](http://golem.ph.utexas.edu/category/2007/05/ linear_algebra_done_right.html) Leistner askes “What are determinants good for?” I cannot resist mentioning a trivial observation I made last week when thinking once again about <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=318">THE rationality problem</a> and which may be well known to others. Recall from the previous post that rationality of the quotient variety of matrix-couples $~(A,B) \in M_n(\mathbb{C}) \oplus M_n(\mathbb{C}) / GL_n $ under _simultaneous conjugation_ is a very hard problem. On the other hand, the ‘near miss’ problem of the quotient variety of matrix-couples $ { (A,B)~|~det(A)=0~} / GL_n $ is completely trivial. It is rational for all n. Here is a one-line proof. Consider the quiver $\xymatrix{\vtx{} \ar@/^2ex/[rr] &amp; &amp; \vtx{} \ar@(ur,dr) \ar@/^2ex/[ll]} $ then the dimension vector (n-1,n) is a Schur root and the first fundamental theorem of $GL_n $ (see for example Hanspeter Krafts excellent book on invariant theory) asserts that the corresponding quotient variety is the one above. The result then follows from Aidan Schofield’s paper <a href="http://www.arxiv.org/abs/math/9911014">Birational classification of moduli spaces of representations of quivers</a>. Btw. in this special case one does not have to use the full force of Aidan’s result. <a href="http://www.math.ubc.ca/~reichst/">Zinovy Reichstein</a>, who keeps me updated on events in <a href="http://www.mathcs.emory.edu/~skip/conf/Home.html">Atlanta</a>, emailed the following elegant short proof Here is an outline of a geometric proof. Let $X = {(A, B) : det(A) = 0} \subset M_n^2 $ and $Y = \mathbb{P}^{n-1} \times M_n $. Applying the no-name lemma to the $PGL_n $-equivariant dominant rational map $~X \rightarrow Y $ given by $~(A, B) \rightarrow (Ker(A), B) $ (which makes X into a vector bundle over a dense open $PGL_n $-invariant subset of Y), we see that $X//PGL_n $ is rational over $Y//PGL_n $ On the other hand, $Y//PGLn = M_n//PGL_n $ is an affine space. Thus $X//PGL_n $ is rational. The moment I read this I knew how to do this quiver-wise and that it is just another Brauer-Severi type argument so completely inadequate to help settling the genuine matrix-problem. Update on the <a href="http://www.arxiv.org/abs/0704.3450">paper by Esther Beneish</a> : Esther did submit the paper in february.</p>
-
-</li>
-</ol>
-</li>
-</ol>
+			<p>In this<br>
+series of posts I’ll try to make at least part of the recent<br>
+[Kontsevich-Soibelman paper](http://www.arxiv.org/abs/math.RA/0606241) a<br>
+bit more accessible to algebraists.  In non-geometry, the algebras<br>
+corresponding to *smooth affine varieties* I’ll call **qurves** (note<br>
+that they are called **quasi-free algebras** by Cuntz &amp; Quillen and<br>
+**formally smooth** by Kontsevich). By definition, a qurve in an affine<br>
+$\mathbb{C} $-algebra A having the lifting property for algebra<br>
+maps through nilpotent ideals (extending Grothendieck’s characterization<br>
+of smooth affine algebras in the commutative case).  Examples of qurves<br>
+are : finite dimensional semi-simple algebras (for example, group<br>
+algebras $\mathbb{C} G $ of finite groups), coordinate rings of<br>
+smooth affine curves  or a noncommutative mixture of both, skew-group<br>
+algebras $\mathbb{C}[X] \ast G $ whenever G is a finite group of<br>
+automorphisms of the affine curve X. These are Noetherian examples but<br>
+in general a qurve is quite far from being Noetherian. More typical<br>
+examples of qurves are : free algebras $\mathbb{C} \langle<br>
+x_1,\ldots,x_k \rangle  $ and path algebras of finite quivers<br>
+$~\mathbb{C} Q $. Recall that a finite quiver Q s just a<br>
+directed graph and its path algebra is the vectorspace spanned by all<br>
+directed paths in Q with multiplication induced by concatenation of<br>
+paths.  Out of these building blocks one readily constructs more<br>
+involved qurves via universal algebra operations such as (amalgamated)<br>
+free products, universal localizations etc. In this way, the<br>
+groupalgebra of the modular group $SL_2(\mathbb{Z}) $ (as well<br>
+as that of a congruence subgroup) is a qurve and one can mix groups with<br>
+finite groupactions on curves to get qurves like  $ (\mathbb{C}[X]<br>
+\ast G) \ast_{\mathbb{C} H} \mathbb{C} M $  whenever H is a common<br>
+subgroup of the finite groups G and M. So we have a huge class of<br>
+qurve-examples obtained from mixing finite and arithmetic groups with<br>
+curves and quivers. Qurves can we used as *machines* generating<br>
+interesting $A_{\infty} $-categories.  Let us start by recalling<br>
+some facts about finite closed subschemes of an affine smooth variety Y<br>
+in the commutative case. Let **fdcom** be the category of all finite<br>
+dimensional commutative $\mathbb{C} $-algebras with morphisms<br>
+being onto algebra morphisms, then the study of finite closed subschemes<br>
+of Y is essentially the study of the covariant functor  **fdcom** –&gt;<br>
+**sets**  assigning to a f.d. commutative algebra S the set of all onto<br>
+algebra maps from $\mathbb{C}[Y] $ to S. S being a f.d.<br>
+commutative semilocal algebra is the direct sum of local factors  $S<br>
+\simeq S_1 \oplus \ldots \oplus S_k $  where each factor has a<br>
+unique maximal ideal (a unique point in Y). Hence, our study reduces to<br>
+f.d. commutative images with support in a fixed point p of Y. But all<br>
+such quotients are also quotients of the completion of the local ring of<br>
+Y at p which (because Y is a smooth variety, say of dimension n) is<br>
+isomorphic to formal power series<br>
+$~\mathbb{C}[[x_1,\ldots,x_n]] $. So the local question, at any<br>
+point p of Y,  reduces to finding all settings<br>
+$\mathbb{C}[[x_1,\ldots,x_n]] \twoheadrightarrow S<br>
+\twoheadrightarrow \mathbb{C} $  Now, we are going to do something<br>
+strange (at least to an algebraist), we’re going to take duals and<br>
+translate the above sequence into a coalgebra statement. Clearly, the<br>
+dual $S^{\ast} $ of any finite dimensional commutative algebra<br>
+is a finite dimensional cocommutative coalgebra. In particular<br>
+$\mathbb{C}^{\ast} \simeq \mathbb{C} $ where the<br>
+comultiplication makes 1 into a grouplike element, that is<br>
+$\Delta(1) = 1 \otimes 1 $.  As long as the (co)algebra is<br>
+finite dimensional this duality works as expected : onto maps correspond<br>
+to inclusions, an ideal corresponds to a sub-coalgebra a sub-algebra<br>
+corresponds to a co-ideal, so in particular a local commutative algebra<br>
+corresponds to an pointed irreducible cocommutative coalgebra (a<br>
+coalgebra is said to be irreducible if any two non-zero subcoalgebras<br>
+have non-zero intersection, it is called simple if it has no non-zero<br>
+proper subcoalgebras and is called pointed if all its simple<br>
+subcoalgebras are one-dimensional.  But what about infinite dimensional<br>
+algebras such as formal power series? Well, here the trick is not to<br>
+take all dual functions but only those linear functions whose kernel<br>
+contains a cofinite ideal (which brings us back to the good finite<br>
+dimensional setting). If one takes only those good linear functionals,<br>
+the ‘fancy’-dual $A^o $of an algebra A is indeed a coalgebra. On<br>
+the other hand, the full-dual of a coalgebra is always an algebra. So,<br>
+between commutative algebras and cocommutative coalgebras we have a<br>
+duality by associating to an algebra its fancy-dual and to a coalgebra<br>
+its full-dual (all this is explained in full detail in chapter VI of<br>
+Moss Sweedler’s book ‘Hopf algebras’). So, we can dualize the above pair<br>
+of onto maps to get coalgebra inclusions  $\mathbb{C} \subset<br>
+S^{\ast} \subset U(\mathfrak{a}) $  where the rightmost coalgebra is<br>
+the coalgebra structure on the enveloping algebra of the Abelian Lie<br>
+algebra of dimension n (in which all Lie-elements are primitive, that is<br>
+$\Delta(x) = x \otimes 1 + 1 \otimes x $ and indeed we have that<br>
+$U(\mathfrak{a})^{\ast} \simeq \mathbb{C}[[x_1,\ldots,x_n]] $.<br>
+We have translated our local problem to finding all f.d. subcoalgebras<br>
+(containing the unique simple) of the enveloping algebra. But what is<br>
+the point of this translation? Well, we are not interested in the local<br>
+problem, but in the global problem, so we somehow have to **sum over all<br>
+points**. Now, on the algebra level that is a problem because the sum of<br>
+all local power series rings over all points is no longer an algebra,<br>
+whereas the direct sum of all pointed irreducible coalgebras  $~B_Y<br>
+= \oplus_{p \in Y} U(\mathfrak{a}_p)  $  is again a coalgebra! That<br>
+is, we have found a huge coalgebra (which we call the coalgebra of<br>
+‘distributions’ on Y) such that for every f.d. commutative algebra S we<br>
+have  $Hom_{comm alg}(\mathbb{C}[Y],S) \simeq Hom_{cocomm<br>
+coalg}(S^{\ast},B_Y) $  Can we get Y back from this coalgebra of<br>
+districutions? Well, in a way, the points of Y correspond to the<br>
+group-like elements, and if g is the group-like corresponding to a point<br>
+p, we can recover the tangent-space at p back as the g-primitive<br>
+elements of the coalgebra of distributions, that is the elements such<br>
+that $\Delta(x) = x \otimes g + g \otimes x $. Observe that in<br>
+this commutative case, there are no **skew-primitives**, that is<br>
+elements such that $\Delta(x) = x \otimes g + h \otimes x $ for<br>
+different group-likes g and h. This is the coalgebra translation of the<br>
+fact that a f.d. semilocal commutative algebra is the direct sum of<br>
+local components.  This is something that will definitely change if we<br>
+try to extend the above to the case of qurves (to be continued).</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/down-with-determinants/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-297 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-groups tag-kontsevich tag-mathieu tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-quivers tag-representations tag-riemann tag-simples entry">
+	</div><div class="post-259 post type-post status-publish format-standard hentry category-stories tag-connes tag-cuntz tag-geometry tag-klein tag-kontsevich tag-manin tag-marcolli tag-modular tag-moonshine tag-non-commutative tag-noncommutative tag-quillen tag-quivers tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/">recap and outlook</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/non-commutative-geometry/">non-(commutative) geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published May 7, 2007 by lieven	</p>
+		Published June 21, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>After a lengthy spring-break, let us continue with our course on noncommutative geometry and $SL_2(\mathbb{Z}) $-representations. Last time, we have explained Grothendiecks mantra that <strong>all algebraic curves defined over number fields are contained in the profinite compactification<br>
-$\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of the modular group $SL_2(\mathbb{Z}) $ and in the knowledge of a certain subgroup G of its group of outer automorphisms</strong>. In particular we have seen that many curves defined over the algebraic numbers $\overline{\mathbb{Q}} $ correspond to permutation representations of $SL_2(\mathbb{Z}) $. The profinite compactification $\widehat{SL_2}=\widehat{SL_2(\mathbb{Z})} $ is a continuous group, so it makes sense to consider its <strong>continuous</strong> n-dimensional representations $\mathbf{rep}_n^c~\widehat{SL_2} $ Such representations are known to have a finite image in $GL_n(\mathbb{C}) $ and therefore we get an embedding $\mathbf{rep}_n^c~\widehat{SL_2} \hookrightarrow \mathbf{rep}_n^{ss}~SL_n(\mathbb{C}) $ into all n-dimensional (semi-simple) representations of $SL_2(\mathbb{Z}) $. We consider such semi-simple points as <strong>classical objects</strong> as they are determined by – curves defined over $\overline{Q} $ – representations of (sporadic) finite groups – modlart data of fusion rings in RCTF – etc… To get a feel for the distinction between these continuous representations of the cofinite completion and all representations, consider the case of $\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n \mathbb{Z} $. Its one-dimensional continuous representations are determined by roots of unity, whereas all one-dimensional (necessarily simple) representations of $\mathbb{Z}=C_{\infty} $ are determined by all elements of $\mathbb{C} $. Hence, the image of $\mathbf{rep}_1^c~\hat{\mathbb{Z}} \hookrightarrow \mathbf{rep}_1~C_{\infty} $ is contained in the unit circle</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/unitcircle.jpg" alt=""></p>
-<p>and though these points are very special there are enough of them (technically, they form a Zariski dense subset of all representations). Our aim will be twofold : (1) when viewing a classical object as a representation of $SL_2(\mathbb{Z}) $ we can define its <strong>modular content</strong> (which will be the noncommutative tangent space in this classical point to the noncommutative manifold of $SL_2(\mathbb{Z}) $). In this way we will associate noncommutative gadgets to our classical object (such as orders in central simple algebras, infinite dimensional Lie algebras, noncommutative potentials etc. etc.) which give us new tools to study these objects. (2) conversely, as we control the tangentspaces in these special points, they will allow us to determine other $SL_2(\mathbb{Z}) $-representations and as we vary over all classical objects, we hope to get ALL finite dimensional modular representations. I agree this may all sound rather vague, so let me give one example we will work out in full detail later on. <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=297">Remember</a> that one can reconstruct the sporadic simple Mathieu group $M_{24} $ from the dessin d’enfant</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg" alt=""></p>
-<dl>
-<dt>This</dt>
-<dt>dessin determines a 24-dimensional permutation representation (of</dt>
-<dt>$M_{24} $ as well of $SL_2(\mathbb{Z}) $) which</dt>
-<dt>decomposes as the direct sum of the trivial representation and a simple</dt>
-<dt>23-dimensional representation. We will see that the noncommutative</dt>
-<dt>tangent space in a semi-simple representation of</dt>
-<dt>$SL_2(\mathbb{Z}) $ is determined by a <strong>quiver</strong> (that is, an</dt>
-<dt>oriented graph) on as many vertices as there are non-isomorphic simple</dt>
-<dt>components. In this special case we get the quiver on two points</dt>
-<dt>$\xymatrix{\vtx{} \ar@/^2ex/[rr] &amp; &amp; \vtx{} \ar@/^2ex/[ll]</dt>
-<dt>\ar@{=&gt;}@(ur,dr)^{96} } $ with just one arrow in each direction</dt>
-<dt>between the vertices and 96 loops in the second vertex. To the</dt>
-<dt>experienced tangent space-reader this picture (and in particular that</dt>
-<dt>there is a unique cycle between the two vertices) tells the remarkable</dt>
-<dt>fact that there is **a distinguished one-parameter family of</dt>
-<dt>24-dimensional simple modular representations degenerating to the</dt>
-<dt>permutation representation of the largest Mathieu-group**. Phrased</dt>
-<dt>differently, there is a specific noncommutative modular Riemann surface</dt>
-<dt>associated to $M_{24} $, which is a new object (at least as far</dt>
-<dt>as I’m aware) associated to this most remarkable of sporadic groups.</dt>
-<dt>Conversely, from the matrix-representation of the 24-dimensional</dt>
-<dt>permutation representation of $M_{24} $ we obtain representants</dt>
-<dt>of all of this one-parameter family of simple</dt>
-<dt>$SL_2(\mathbb{Z}) $-representations to which we can then perform</dt>
-<dt>noncommutative flow-tricks to get a Zariski dense set of all</dt>
-<dt>24-dimensional simples lying in the same component. (Btw. there are</dt>
-<dt>also such noncommutative Riemann surfaces associated to the other</dt>
-<dt>sporadic Mathieu groups, though not to the other sporadics…) So this</dt>
-<dt>is what we will be doing in the upcoming posts (10) : explain what a</dt>
-<dt>noncommutative tangent space is and what it has to do with quivers (11)</dt>
-<dd>what is the noncommutative manifold of $SL_2(\mathbb{Z}) $? and what is its connection with the Kontsevich-Soibelman coalgebra? (12)</dd>
-<dd>is there a noncommutative compactification of $SL_2(\mathbb{Z}) $? (and other arithmetical groups) (13) : how does one calculate the noncommutative curves associated to the Mathieu groups? (14) : whatever comes next… (if anything).</dd>
-</dl>
+			<p>Now<br>
+that my <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=247">non-geometry<br>
+post</a> is linked via the comments in <a href="http://golem.ph.utexas.edu/string/archives/000844.html#more">this<br>
+string-coffee-table post</a> which in turn is available through a<br>
+trackback from the <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+paper</a> it is perhaps useful to add a few links. </p>
+<p>The little<br>
+I’ve learned from reading about Connes-style non-commutative geometry is<br>
+this : if you have a situation where a discrete group is acting with a<br>
+bad orbit-space (for example, $GL_2(\mathbb{Z})$ acting on the whole<br>
+complex-plane, rather than just the upper half plane) you can associate<br>
+to this a $C^*$-algebra and study invariants of it and interprete them<br>
+as topological information about this bad orbit space. An intruiging<br>
+example is the one I mentioned and where the additional noncommutative<br>
+points (coming from the orbits on the real axis) seem to contain a lot<br>
+of modular information as clarified by work of Manin&amp;Marcolli and<br>
+Zagier. Probably the best introduction into <strong>Connes-style<br>
+non-commutative geometry</strong> from this perspective are the <a href="http://www.math.fsu.edu/~marcolli/BookVanderbilt.pdf">Lecture on<br>
+Arithmetic Noncommutative Geometry</a> by <a href="http://www.math.fsu.edu/~marcolli/">Matilde Marcolli</a>. To<br>
+algebraists : this trick is very similar to looking at the<br>
+<strong>skew-group algebra</strong> $\mathbb{C}[x_1,\ldots,x_n] * G$ if<br>
+you want to study the _orbifold_ for a finite group action on affine<br>
+space. But as algebraist we have to stick to affine varieties and<br>
+polynomials so we can only deal with the case of a finite group,<br>
+analysts can be sloppier in their functions, so they can also do<br>
+something when the group is infinite. </p>
+<p>By the way, the<br>
+skew-group algebra idea is also why <strong>non-commutative algebraic<br>
+geometry</strong> enters string-theory via the link with orbifolds. The<br>
+easiest (and best understood) example is that of Kleinian singularities.<br>
+The best introduction to this idea is via the <a href="http://www.maths.leeds.ac.uk/~pmtwc/dmvlecs.pdf">Representations<br>
+of quivers, preprojective algebras  and deformations of quotient<br>
+singularities</a> notes by <a href="http://www.maths.leeds.ac.uk/~pmtwc/">Bill Crawley-Boevey</a>.
+</p>
+<p><strong>Artin-style non-commutative geometry</strong> aka<br>
+<strong>non-commutative projective geometry</strong> originated from the<br>
+work of Artin-Tate-Van den Bergh (in the west) and Odeskii-Feigin (in<br>
+the east) to understand Sklyanin algebras associated to elliptic curves<br>
+and automorphisms via ‘geometric’ objects such as point- (and<br>
+fat-point-) modules, line-modules and the like. An excellent survey<br>
+paper on low dimensional non-commutative projective geometry is <a href="http://www.ams.org/bull/2001-38-02/S0273-0979-01-00894-1/S0273-0979-01-00894-1.pdf">Non-commutative curves and surfaces</a> by Toby<br>
+Stafford and <a href="http://alpha.uhasselt.be/Research/Algebra/Members/michel_id.html"><br>
+Michel Van den Bergh</a>. The best introduction is the (also<br>
+neverending…) book-project <a href="http://www.math.washington.edu/~smith/Research/nag.pdf">Non-<br>
+commutative algebraic geometry</a> by <a href="http://www.math.washington.edu/~smith/">Paul Smith</a> who<br>
+maintains a <a href="http://www.math.washington.edu/~smith/Research/research.html"><br>
+noncommutative geometry and algebra resource page</a> page (which is<br>
+also available from the header). </p>
+<p><strong>Non-geometry</strong><br>
+started with the seminal paper ‘Algebra extensions and<br>
+nonsingularity’, J.  Amer. Math. Soc. 8 (1995), 251-289 by <a href="http://www.math.uni-muenster.de/u/cuntz/cuntz.html">Joachim<br>
+Cuntz</a> and Daniel Quillen but which is not available online. An<br>
+online introduction is <a href="http://www.arxiv.org/abs/math.AG/9812158">Noncommutative smooth<br>
+spaces</a> by Kontsevich and Rosenberg. Surely, different people have<br>
+different motivations to study non-geometry. I assume Cuntz got<br>
+interested because inductive limits of separable algebras are quasi-free<br>
+(aka formally smooth aka qurves). Kontsevich and Soibelman want to study<br>
+morphisms and deformations of $A_{\infty}$-categories as they explain in<br>
+their <a href="http://www.arxiv.org/abs/math.AG/9812158">recent<br>
+paper</a>. My own motivation to be interested in non-geometry is the<br>
+hope that in the next decades one will discover new exciting connections<br>
+between finite groups, algebraic curves and arithmetic groups (<a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous<br>
+moonshine</a> being the first, and still not entirely understood,<br>
+instance of this).  Part of the problem is that these three topics seem<br>
+to be quite different, yet by taking group-algebras of finite or<br>
+arithmetic groups and coordinate rings of affine smooth curves they all<br>
+turn out to be quasi-free algebras, so perhaps non-geometry is the<br>
+unifying theory behind these seemingly unrelated topics.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/non-commutative-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-247 post type-post status-publish format-standard hentry category-stories tag-coalgebras tag-connes tag-cuntz tag-differential tag-geometry tag-ginzburg tag-kontsevich tag-non-commutative tag-noncommutative tag-quillen tag-quivers tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/non-geometry/">non-geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 16, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here’s<br>
+an appeal to the few people working in Cuntz-Quillen-Kontsevich-whoever<br>
+noncommutative geometry (the one where smooth affine varieties<br>
+correspond to quasi-free or formally smooth algebras) : let’s rename our<br>
+topic and call it <strong>non-geometry</strong>. I didn’t come up with<br>
+this term, I heard in from Maxim Kontsevich in a talk he gave a couple<br>
+of years ago in Antwerp. There are some good reasons for this name<br>
+change.</p>
+<p>The term _non-commutative geometry_ is already taken by<br>
+much more popular subjects such as _Connes-style noncommutative<br>
+differential geometry_ and _Artin-style noncommutative algebraic<br>
+geometry_. Renaming our topic we no longer have to include footnotes<br>
+(such as the one in the recent <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+paper</a>) :</p>
+<blockquote><p>  We use “formal” non-commutative geometry<br>
+in tensor categories, which is different from  the non-commutative<br>
+geometry in the sense of Alain Connes.  </p></blockquote>
+<p>or to make a<br>
+distinction between _noncommutative geometry in the small_ (which is<br>
+Artin-style) and _noncommutative geometry in the large_ (which in<br>
+non-geometry) as in the <a href="http://www.arxiv.org/abs/math.AG/0506603">Ginzburg notes</a>. </p>
+<p>Besides, the stress in _non-commutative geometry_ (both in Connes-<br>
+and Artin-style) in on _commutative_. Connes-style might also be called<br>
+‘K-theory of $C^*$-algebras’ and they use the topological<br>
+information of K-theoretic terms in the commutative case as guidance to<br>
+speak about geometrical terms in the nocommutative case. Similarly,<br>
+Artin-style might be called ‘graded homological algebra’ and they<br>
+use Serre’s homological interpretation of commutative geometry to define<br>
+similar concepts for noncommutative algebras. Hence, non-commutative<br>
+geometry is that sort of non-geometry which is almost<br>
+commutative…</p>
+<p>But the main point of naming our subject<br>
+non-geometry is to remind us not to rely too heavily on our<br>
+(commutative) geometric intuition. For example, we would expect a<br>
+manifold to have a fixed dimension. One way to define the dimension is<br>
+as the trancendence degree of the functionfield. However, from the work<br>
+of Paul Cohn (I learned about it through Aidan Schofield) we know that<br>
+quasi-free algebras usually do’nt have a specific function ring of<br>
+fractions, rather they have infinitely many good candidates for it and<br>
+these candidates may look pretty unrelated. So, at best we can define a<br>
+_local dimension_ of a noncommutative manifold at a point, say given by<br>
+a simple representation. It follows from the Cunz-Quillen tubular<br>
+neighborhood result that the local ring in such a point is of the<br>
+form</p>
+<p>$M_n(\mathbb{C} \langle \langle z_1,\ldots,z_m \rangle<br>
+\rangle) $</p>
+<p>(this s a noncommutative version of the classical fact<br>
+than the local ring in a point of a d-dimensional manifold is formal<br>
+power series $\mathbb{C} [[ z_1,\ldots,z_d ]] $) but in non-geometry both<br>
+m (the _local_ dimension) and n (the dimension of the simple<br>
+representation) vary from point to point. Still, one can attach to the<br>
+quasi-free algebra A a finite amount of data (in fact, a _finite_ quiver<br>
+and dimension vector) containing enough information to compute the (n,m)<br>
+couples for _all_ simple points (follows from the <a href="http://www.arxiv.org/abs/math.RA/0304196">one quiver to rule them<br>
+all paper</a> or see <a href="http://www.arxiv.org/abs/math.RA/0406618">this</a> for more<br>
+details). </p>
+<p>In fact, one can even extend this to points<br>
+corresponding to semi-simple representations in which case one has to<br>
+replace the matrix-ring above by a ring Morita equivalent to the<br>
+completion of the path algebra of a finite quiver, the _local quiver_ at<br>
+the point (which can also be computer from the one-quiver of A. The<br>
+local coalgebras of distributions at such points of<br>
+Kontsevich&amp;Soibelman are just the dual coalgebras of these local<br>
+algebras (in <a href="http://www.arxiv.org/abs/math.RA/0606241">math.RA/0606241</a> they<br>
+merely deal with the n=1 case but no doubt the general case will appear<br>
+in the second part of their paper).</p>
+<p>The case of the semi-simple<br>
+point illustrates another major difference between commutative geometry<br>
+and non-geometry, whereas commutative simples only have self-extensions<br>
+(so the distribution coalgebra is just the direct sum of all the local<br>
+distributions) noncommutative simples usually have plenty of<br>
+non-isomorphic simples with which they have extensions, so to get at the<br>
+global distribution coalgebra of A one cannot simply add the locals but<br>
+have to embed them in more involved coalgebras.</p>
+<p>The way to do it<br>
+is somewhat concealed in <a href="http://www.math.ua.ac.be/~lebruyn/paper/lebruyn2002d.pdf">the<br>
+third version of my neverending book</a> (the version that most people<br>
+found incomprehensible). Here is the idea : construct a huge uncountable<br>
+quiver by taking as its vertices the isomorphism classes of all simple<br>
+A-representations and with as many arrows between the simple vertices S<br>
+and T as the dimension of the ext-group between these simples (and<br>
+again, these dimensions follow from the knowledge of the one-quiver of<br>
+A). Then, the global coalgebra of distributions of A is the limit over<br>
+all cotensor coalgebras corresponding to finite subquivers). Maybe I’ll<br>
+revamp this old material in connection with the Kontsevich&amp;Soibelman<br>
+paper(s) for the mini-course I’m supposed to give in september.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/non-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-338 post type-post status-publish format-standard hentry category-featured tag-geometry tag-jacobian tag-modular tag-non-commutative tag-quivers tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/why-nag-1/">why nag? (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 26, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Let us<br>
+take a hopeless problem, motivate why something like non-commutative<br>
+algebraic geometry might help to solve it, and verify whether this<br>
+promise is kept.  </p>
+<p>Suppose we want to know all solutions in invertible<br>
+matrices to the braid relation (or Yang-Baxter equation)</p>
+<p><img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af230da0bc1d8a4759ddabce467ef5842.gif" title="X Y X = Y X Y " alt="X Y X
+= Y X Y "></p>
+<p>All such solutions (for varying size of matrices)<br>
+form an additive Abelian category <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5b054112bf1f88f61b7d34e3e4ce0c7e.gif" title="\mathbf{rep}~B_3" alt="\mathbf{rep}~B_3">, so a big step forward would be to know all its<br>
+simple solutions (that is, those whose matrices cannot be brought in<br>
+upper triangular block form). A literature check shows that even this<br>
+task is far too ambitious. The best result to date is the classification<br>
+due to <a href="http://www.arxiv.org/abs/math.RT/9912013">Imre Tuba and<br>
+Hans Wenzl</a> of simple solutions of which the matrix size is at most<br>
+5.</p>
+<p>For fixed matrix size n, finding solutions in <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5b054112bf1f88f61b7d34e3e4ce0c7e.gif" title="\mathbf{rep}~B_3" alt="\mathbf{rep}~B_3"> is the same as solving a system of <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A6595d679e306a127a3fe53268bcaddb2.gif" title="n^2" alt="n^2"> cubic<br>
+polynomial relations in <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A19c0fc78906a304590d664631e893d55.gif" title="2n^2" alt="2n^2"><br>
+unknowns, which quickly becomes a daunting task. Algebraic geometry<br>
+tells us that all solutions, say <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af2f0a83ffd6e7891bf6f16036cee5df2.gif" title="\mathbf{rep}_n~B_3" alt="\mathbf{rep}_n~B_3"> form an affine closed subvariety of <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A6595d679e306a127a3fe53268bcaddb2.gif" title="n^2" alt="n^2">-dimensional affine space. If we assume that <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af2f0a83ffd6e7891bf6f16036cee5df2.gif" title="\mathbf{rep}_n~B_3" alt="\mathbf{rep}_n~B_3"> is a smooth variety (that is, a manifold) and<br>
+if we know one solution explicitly, then we can use the tangent space in<br>
+this point to linearize the problem and to get at all solutions in a<br>
+neighborhood. </p>
+<p>So, here is an idea : assume that <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5b054112bf1f88f61b7d34e3e4ce0c7e.gif" title="\mathbf{rep}~B_3" alt="\mathbf{rep}~B_3"> itself would be a non-commutative manifold, then<br>
+we might linearize our problem by considering tangent spaces and obtain<br>
+new solutions out of already known ones. But, what is a non-commutative<br>
+manifold? Well, by the above we at least require that for all integers n<br>
+the commutative variety <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af2f0a83ffd6e7891bf6f16036cee5df2.gif" title="\mathbf{rep}_n~B_3" alt="\mathbf{rep}_n~B_3"> is a commutative manifold.</p>
+<p>But, there<br>
+is still some redundancy in our problem : if <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af00acce613318349cb04ab296486fc11.gif" title="(X,Y)" alt="(X,Y)"> is a<br>
+solution, then so is any conjugated pair <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A14b2d0c382c04055d9156488d23170f5.gif" title="(g^{-1}Xg,g^{-1}Yg)" alt="(g^{-1}Xg,g^{-1}Yg)"> where <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Add3dfc5b740257798f079c9fb2b89a0a.gif" title="g \in GL_n" alt="g \in
+GL_n"> is a basechange matrix. In categorical terms, we are only<br>
+interested in isomorphism classes of solutions. Again, if we fix the<br>
+size n of matrix-solutions, we consider the affine variety <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af2f0a83ffd6e7891bf6f16036cee5df2.gif" title="\mathbf{rep}_n~B_3" alt="\mathbf{rep}_n~B_3"> as a variety with a <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A4b385554898250bb825ec44e1af36b8d.gif" title="GL_n" alt="GL_n">-action<br>
+and we like to classify the orbits of simple solutions. If <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af2f0a83ffd6e7891bf6f16036cee5df2.gif" title="\mathbf{rep}_n~B_3" alt="\mathbf{rep}_n~B_3"> is a manifold then the theory of Luna slices<br>
+provides a method, both to linearize the problem as well as to reduce<br>
+its complexity. Instead of the tangent space we consider the normal<br>
+space N to the <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A4b385554898250bb825ec44e1af36b8d.gif" title="GL_n" alt="GL_n">-orbit<br>
+(in a suitable solution). On this affine space, the stabilizer subgroup<br>
+<img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A57cdc94ad4d4036fc60f98d6b9a93914.gif" title="GL(\alpha)" alt="GL(\alpha)"> acts and there is a natural one-to-one<br>
+correspondence between <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A4b385554898250bb825ec44e1af36b8d.gif" title="GL_n" alt="GL_n">-orbits<br>
+in <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af2f0a83ffd6e7891bf6f16036cee5df2.gif" title="\mathbf{rep}_n~B_3" alt="\mathbf{rep}_n~B_3"> and <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A57cdc94ad4d4036fc60f98d6b9a93914.gif" title="GL(\alpha)" alt="GL(\alpha)">-orbits in the normal space N (at least in a<br>
+neighborhood of the solution).</p>
+<p>So, here is a refinement of the<br>
+idea : we would like to view <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5b054112bf1f88f61b7d34e3e4ce0c7e.gif" title="\mathbf{rep}~B_3" alt="\mathbf{rep}~B_3"> as a non-commutative manifold with a group action<br>
+given by the notion of isomorphism. Then, in order to get new isoclasses<br>
+of solutions from a constructed one we want to reduce the size of our<br>
+problem by considering a linearization (the normal space to the orbit)<br>
+and on it an easier isomorphism problem.</p>
+<p>However, we immediately<br>
+encounter a problem : calculating ranks of Jacobians we discover that<br>
+already <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A539b882c6785258928742c39ed5602c9.gif" title="\mathbf{rep}_2~B_3" alt="\mathbf{rep}_2~B_3"> is not a smooth variety so there is not a<br>
+chance in the world that <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5b054112bf1f88f61b7d34e3e4ce0c7e.gif" title="\mathbf{rep}~B_3" alt="\mathbf{rep}~B_3"> might be a useful non-commutative manifold.<br>
+Still, if <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af00acce613318349cb04ab296486fc11.gif" title="(X,Y)" alt="(X,Y)"> is a<br>
+solution to the braid relation, then the matrix <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Ad5652f37ba1e3b9cfff4638eeaff42d0.gif" title="(XYX)^2" alt="(XYX)^2"><br>
+commutes with both X and Y.</p>
+<p>If <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Af00acce613318349cb04ab296486fc11.gif" title="(X,Y)" alt="(X,Y)"> is a<br>
+simple solution, this means that after performing a basechange, <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Ac5368985c818cedb51a4b844dac5e6ca.gif" title="C=(XYX)^2" alt="C=(XYX)^2"> becomes a scalar matrix, say <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Ac8e7fe6de064e422825756c8fbb51d65.gif" title="\lambda^6 1_n" alt="\lambda^6 1_n">. But then, <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Abe4d214fbad04c6c18a671acf7e3f9f8.gif" title="(X_1,Y_1) =
+(\lambda^{-1}X,\lambda^{-1}Y)" alt="(X_1,Y_1) =
+(\lambda^{-1}X,\lambda^{-1}Y)"> is a solution to</p>
+<p><img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A04d5f9c3293194a801ef63646540a576.gif" title="XYX = YXY , (XYX)^2 = 1" alt="XYX = YXY , (XYX)^2 = 1"></p>
+<p>and all such solutions form a<br>
+non-commutative closed subvariety, say <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Ae1656285d338b15de3df70e214fbd051.gif" title="\mathbf{rep}~\Gamma" alt="\mathbf{rep}~\Gamma"> of <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5b054112bf1f88f61b7d34e3e4ce0c7e.gif" title="\mathbf{rep}~B_3" alt="\mathbf{rep}~B_3"> and if we know all (isomorphism classes of)<br>
+simple solutions in <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Ae1656285d338b15de3df70e214fbd051.gif" title="\mathbf{rep}~\Gamma" alt="\mathbf{rep}~\Gamma"> we have solved our problem as we just have to<br>
+bring in the additional scalar <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A5dbac7ebb9d77dbe0017507cc30538ac.gif" title="\lambda \in \mathbb{C}^*" alt="\lambda \in \mathbb{C}^*">.</p>
+<p>Here we strike gold : <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Ae1656285d338b15de3df70e214fbd051.gif" title="\mathbf{rep}~\Gamma" alt="\mathbf{rep}~\Gamma"> is indeed a non-commutative manifold. This can<br>
+be seen by identifying <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A07710b5c43702a8bb7b9104eacc6ba71.gif" title="\Gamma" alt="\Gamma"><br>
+with one of the most famous discrete infinite groups in mathematics :<br>
+the modular group <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Abc69c71d3708a3d204abed9d803db3b0.gif" title="PSL_2(\mathbb{Z})" alt="PSL_2(\mathbb{Z})">. The modular group acts by Mobius<br>
+transformations on the upper half plane and this action can be used to<br>
+write <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Abc69c71d3708a3d204abed9d803db3b0.gif" title="PSL_2(\mathbb{Z})" alt="PSL_2(\mathbb{Z})"> as the free group product <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0Abb829e2b1f25a099bf3b27aa41bdc62d.gif" title="\mathbb{Z}_2 \ast
+\mathbb{Z}_3" alt="\mathbb{Z}_2 \ast \mathbb{Z}_3">. Finally, using<br>
+classical representation theory of finite groups it follows that indeed<br>
+all <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A392d12be1af4588390251630706bfa8b.gif" title="\mathbf{rep}_n~\Gamma" alt="\mathbf{rep}_n~\Gamma"> are commutative manifolds (possibly having<br>
+many connected components)! So, let us try to linearize this problem by<br>
+looking at its non-commutative tangent space, if we can figure out what<br>
+this might be.</p>
+<p>Here is another idea (or rather a dogma) : in the<br>
+world of non-commutative manifolds, the role of affine spaces is played<br>
+by <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A803077456b656e6c21a72d3dc3883fcd.gif" title="\mathbf{rep}~Q" alt="\mathbf{rep}~Q"> the representations of finite quivers Q. A quiver<br>
+is just on oriented graph and a representation of it assigns to each<br>
+vertex a finite dimensional vector space and to each arrow a linear map<br>
+between the vertex-vector spaces. The notion of isomorphism in <img src="http://www.math.ua.ac.be/~lebruyn/latexrender/pictures/%0A803077456b656e6c21a72d3dc3883fcd.gif" title="\mathbf{rep}~Q" alt="\mathbf{rep}~Q"> is of course induced by base change actions in all<br>
+of these vertex-vector spaces. (to be continued)</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/why-nag-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -284,7 +628,7 @@ $\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/quivers/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/quivers/page/10/">10</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/quivers/page/6/">6</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/quivers/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -300,7 +644,7 @@ $\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">297</span>
+        <span class="ssp-id" style="display:none">338</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
