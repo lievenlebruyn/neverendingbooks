@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,264 +147,292 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>math</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8430 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative category-number-theory tag-dedekind tag-modular tag-nicolas tag-pauli tag-planat tag-riemann tag-sole entry">
+	<div class="post-6806 post type-post status-publish format-standard hentry category-geometry category-math entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6/">the Riemann hypothesis and Psi</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-topologies-as-functors-to-top/">Grothendieck topologies as functors to Top</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 14, 2019 by lieven	</p>
+		Published November 27, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040">Last time</a> we revisited Robin’s theorem saying that 5040 being the largest counterexample to the bound<br>
-\[<br>
-\frac{\sigma(n)}{n~log(log(n))} 
-There’s an industry of similar results using other arithmetic functions. Today, we’ll focus on <a href="https://en.wikipedia.org/wiki/Dedekind_psi_function">Dedekind’s Psi function</a><br>
-\[<br>
-\Psi(n) = n \prod_{p | n}(1 + \frac{1}{p}) \]<br>
-where $p$ runs over the prime divisors of $n$. It is series <a href="https://oeis.org/A001615">A001615</a> in the online encyclopedia of integer sequences and it starts off with</p>
-<p>1, 3, 4, 6, 6, 12, 8, 12, 12, 18, 12, 24, 14, 24, 24, 24, 18, 36, 20, 36, 32, 36, 24, 48, 30, 42, 36, 48, 30, 72, 32, 48, 48, 54, 48, …</p>
-<p>and here’s a plot of its first 1000 values</p>
-<p></p><center><br>
-<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DedekindPsi.jpeg"><br>
-</center>
-<p>To understand this behaviour it is best to focus on the ‘slopes’ $\frac{\Psi(n)}{n}=\prod_{p|n}(1+\frac{1}{p})$.</p>
-<p></p>
-So, the red dots of minimal ‘slope’ $\approx 1$ correspond to the prime numbers, and the ‘outliers’ have a maximal number of distinct small prime divisors. Look at $210 = 2 \times 3 \times 5 \times 7$ and its multiples $420,630$ and $840$ in the picture.
-<p></p>For this reason the <a href="https://en.wikipedia.org/wiki/Primorial">primorial numbers</a>, which are the products of the fist $k$ prime numbers, play a special role. This is series <a href="https://oeis.org/A002110">A002110</a> starting off with
-<p>1, 2, 6, 30, 210, 2310, 30030, 510510, 9699690, 223092870,…</p>
-<p>In Patrick Solé and  Michel Planat <a href="https://arxiv.org/abs/1011.1825">Extreme values of the Dedekind $\Psi$ function</a>, it is shown that the primorials play a similar role for Dedekind’s Psi as the <a href="https://en.wikipedia.org/wiki/Superabundant_number">superabundant numbers</a> play for the sum-of-divisors function $\sigma(n)$.</p>
-<p></p>
-That is, if $N_k$ is the $k$-th primorial, then for all $n 
-Another easy, but nice, observation is that for all $n$ we have the inequalities<br>
-\[<br>
-n^2 &gt; \phi(n) \times \psi(n) &gt; \frac{n^2}{\zeta(2)} \]<br>
-where $\phi(n)$ is <a href="https://en.wikipedia.org/wiki/Euler%27s_totient_function">Euler’s totient function</a><br>
-\[<br>
-\phi(n) = n \prod_{p | n}(1 – \frac{1}{p}) \]<br>
-This follows as once from the definitions of $\phi(n)$ and $\Psi(n)$<br>
-\[<br>
-\phi(n) \times \Psi(n) = n^2 \prod_{p|n}(1 – \frac{1}{p^2}) 
-In the proof of his theorem, Guy Robin used a result of his Ph.D. advisor Jean-Louis Nicolas
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Nicolas.jpg" width="50%"><br>
-</center>
-<p>known as Nicolas’ criterion for the Riemann hypothesis: RH is true if and only if for all $k$ we have the inequality for the $k$-th primorial number $N_k$<br>
-\[<br>
-\frac{N_k}{\phi(N_k)~log(log(N_k))} &gt; e^{\gamma} \]<br>
-From the above lower bound on $\phi(n) \times \Psi(n)$ we have for $n=N_k$ that<br>
-\[<br>
-\frac{\Psi(N_k)}{N_k} &gt; \frac{N_k}{\phi(N_k) \zeta(2)} \]<br>
-and combining this with Nicolas’ criterion we get<br>
-\[<br>
-\frac{\Psi(N_k)}{N_k~log(log(N_k))} &gt; \frac{N_k}{\phi(N_k)~log(log(N_k)) \zeta(2)} &gt; \frac{e^{\gamma}}{\zeta(2)} \approx 1.08… \]<br>
-In fact, Patrick Solé and  Michel Planat prove in their paper <a href="https://arxiv.org/abs/1011.1825">Extreme values of the Dedekind $\Psi$ function</a> that RH is equivalent to the lower bound<br>
-\[<br>
-\frac{\Psi(N_k)}{N_k~log(log(N_k))} &gt; \frac{e^{\gamma}}{\zeta(2)} \]<br>
-holding for all $k \geq 3$.</p>
-<p></p>Dedekind’s Psi function pops up in lots of interesting mathematics.
-<p></p>In the theory of modular forms, Dedekind himself used it to describe the index of the congruence subgroup $\Gamma_0(n)$ in the full modular group $\Gamma$.
-<p>In other words, it gives us the number of tiles needed in the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">Dedekind tessellation</a> to describe the fundamental domain of the action of $\Gamma_0(n)$ on the upper half-plane by Moebius transformations.</p>
-<p><img decoding="async" width="100%" src="https://ethz.ch/services/en/news-and-events/internal-news/archive/2017/11/when-richard-dedekind-invented-real-numbers-at-eth-zurich/_jcr_content/news_content/fullwidthimage/image.imageformat.lightbox.2134429438.jpg"></p>
-<p>When $n=6$ we have $\Psi(6)=12$ and we can view its fundamental domain via these <a href="http://www.sagemath.org/">Sage</a> commands:</p>
-<p><code><br>
-G=Gamma0(6)<br>
-FareySymbol(G).fundamental_domain()<br>
-</code></p>
-<p>giving us the 24 back or white tiles (note that these tiles are each fundamental domains of the extended modular group, so we have twice as many of them as for subgroups of the modular group)</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg"><br>
-</center>
-<p>But, there are plenty of other, seemingly unrelated, topics where $\Psi(n)$ appears. To name just a few:</p>
+			<p> Either this is horribly wrong, or it must be well-known. So I guess I’m asking for either a rebuttal or a reference.</p>
+<p>Take a ‘smallish’ category $\mathbf{C}$. By this I mean that for every object $C$ the collection of all maps ending in $C$ must be a set. On this set, let’s call it $y(C)$ for Yoneda’s sake, we can define a pre-order $f \leq g$ if there is a commuting diagram</p>
+<p>$\xymatrix{D \ar[rr]^f \ar[rd]_h &amp; &amp; C \\ &amp; E \ar[ru]_g &amp;}$</p>
+<p>A <em>sieve</em> $S$ on $C$ is the same thing as a downset in $y(C)$ with respect to this pre-order. Composition with $h : D \rightarrow C$ gives a map $h : y(D) \rightarrow y(C)$ such that $h^{-1}(S)$ is a downset (or, sieve) in $y(D)$ whenever $S$ is a downset in $y(C)$.</p>
+<p>A <em>Grothendieck topology</em> on $\mathbf{C}$ is a function $J$ which assigns to every object $C$ a collection $J(C)$ of sieves on $C$ satisfying:</p>
 <ul>
-<li>The number of points on the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</li>
-<li>The number of lattices at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</li>
-<li>The number of admissible maximal commuting sets of operators in the Pauli group for the $n$ qudit.</li>
+<li> $y(C) \in J(C)$,</li>
+<li>if $S \in J(C)$ then $h^{-1}(S) \in J(D)$ for every morphism $h : D \rightarrow C$,</li>
+<li>a sieve $R$ on $C$ is in $J(C)$ if there is a sieve $S \in J(C)$ such that $h^{-1}(R) \in J(D)$ for all morphisms $h : D \rightarrow C$ in $S$.</li>
 </ul>
-<p>and there are explicit natural one-to-one correspondences between all these manifestations of $\Psi(n)$, tbc.</p>
+<p>From this it follows for all downsets $S$ and $T$ in $y(C)$ that if $S \subset T$ and $S \in J(C)$ then $T \in J(C)$ and if both $S,T \in J(C)$ then also $S \cap T \in J(C)$.</p>
+<p>In other words, the collection $\mathcal{J}_C = \{ \emptyset \} \cup J(C)$ defines an ordinary topology on $y(C)$, and the second condition implies that we have a covariant functor</p>
+<p>$\mathbf{J} : \mathbf{C} \rightarrow \mathbf{Top}$ sending $C \mapsto (y(C),\mathcal{J}_C)$</p>
+<p>That is, one can view a Grothendieck topology as a functor to ordinary topological spaces.</p>
+<p>Furher, the topos of sheaves on the site $(\mathbf{C},J)$ seems to fit in nicely. To a sheaf</p>
+<p>$A : \mathbf{C}^{op} \rightarrow \mathbf{Sets}$</p>
+<p>one associates a functor of flabby sheaves $\mathcal{A}(C)$ on $(y(C),\mathcal{J}_C)$ having as stalks</p>
+<p>$\mathcal{A}(C)_h = Im(A(h))$ for all points $h : D \rightarrow C$ in $y(C)$</p>
+<p>and as sections on the open set $S \subset y(C)$ all functions of the form</p>
+<p>$s_a : S \rightarrow \bigsqcup_{h \in S} \mathcal{A}(C)_h$ where $s_a(h)=A(h)(a)$ for some $a \in A(C)$.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-topologies-as-functors-to-top/#comments">2 Comments</a></span>		</div>
 	</article>
-	</div><div class="post-8397 post type-post status-publish format-standard hentry category-groups category-math category-number-theory category-stories tag-monster tag-nicolas tag-ramanujan tag-riemann-hypothesis tag-robin entry">
+	</div><div class="post-6690 post type-post status-publish format-standard hentry category-books category-france category-math category-personal category-stories entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040/">the Riemann hypothesis and 5040</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nanowrimo-1/">NaNoWriMo (1)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 7, 2019 by lieven	</p>
+		Published November 5, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Yesterday, there was an interesting post by John Baez at the n-category cafe: <a href="https://golem.ph.utexas.edu/category/2019/07/the_riemann_hypothesis_says_50.html">The Riemann Hypothesis Says 5040 is the Last</a>.</p>
-<p>The 5040 in the title refers to the largest known counterexample to a bound for the sum-of-divisors function<br>
-\[<br>
-\sigma(n) = \sum_{d | n} d = n \sum_{d | n} \frac{1}{d} \]</p>
-<p>In 1983, the french mathematician Guy Robin proved that the Riemann hypothesis is equivalent to<br>
-\[<br>
-\frac{\sigma(n)}{n~log(log(n))}  5040$.</p>
-<p>The other known counterexamples to this bound are the numbers 3,4,5,6,8,9,10,12,16,18,20,24,30,36,48,60,72,84,120,180,240,360,720,840,2520.<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GuyRobin.jpg" width="50%"><br>
-</center><br>
-In Baez’ post there is a nice graph of this function made by Nicolas Tessore, with 5040 indicated with a grey line towards the right and the other counterexamples jumping over the bound 1.78107…<br>
-<center><br>
-<img decoding="async" src="http://math.ucr.edu/home/baez/mathematical/robin's_theorem_nicolas_tessore.png"><br>
-</center><br>
-Robin’s theorem has a remarkable history, starting in 1915 with good old Ramanujan writing a part of this thesis on “highly composite numbers” (numbers divisible by high powers of primes).
-<p>His PhD. adviser Hardy liked his result but called them “in the backwaters of mathematics” and most of it was not published at the time of Ramanujan’s degree ceremony in 1916, due to paper shortage in WW1.</p>
+			<p> Some weeks ago I did register to be a participant of <a href="https://en.wikipedia.org/wiki/National_Novel_Writing_Month">NaNoWriMo 2016</a>. It’s a belated new-year’s resolution.</p>
+<p>When PS (pseudonymous sister), always eager to fill a 10 second silence at family dinners, asked</p>
+<p>(PS) And Lieven, what are your resolutions for 2016?</p>
+<p>she didn’t really expect an answer (for decades my generic reply has been: “I’m not into that kinda nonsense”)</p>
+<p>(Me) I want to write a bit …</p>
+<p>stunned silence</p>
+<p>(PS) … Oh … good … you mean for work, more papers perhaps?</p>
+<p>(Me) Not really, I hope to write a book for a larger audience.</p>
+<p>(PS) Really? … Ok … fine … (appropriate silence) … Now, POB (pseudonymous other brother), what are <em>your</em> plans for 2016?</p>
+<p><img fetchpriority="high" decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/NaNoWriMo_2016_WebBanner_Participant.png" alt="nanowrimo_2016_webbanner_participant" width="1500" height="555" class="alignnone size-full wp-image-6693"></p>
+<p>If you don’t know what NaNoWriMo is all about: the idea is to write a “book” (more like a ‘shitty first draft’ of half a book) consisting of 50.000 words in November.</p>
+<p>We’re 5 days into the challenge, and I haven’t written a single word…</p>
+<p>Part of the problem is that I’m in the French mountains, and believe me, there always more urgent or fun things to do here than to find a place of my own and start writing.</p>
+<p>A more fundamental problem is that I cannot choose between   possible book-projects.</p>
+<p>Here’s one I will definitely not pursue:</p>
+<p><strong>“The Grothendieck heist”</strong></p>
+<p>“A group of hackers uses a weapon of Math destruction to convince Parisian police that a terrorist attack is imminent in the 6th arrondissement. By a cunning strategy they are then able to enter the police station and get to the <a href="https://lievenlebruyn.github.io/neverendingbooks/where-are-grothendiecks-writings">white building behind it</a> to obtain some of Grothendieck’s writings.</p>
+<p>A few weeks later three lengthy articles hit the arXiv, claiming to contain a proof of the Riemann hypothesis, by partially dismantling topos theory.</p>
+<p>Bi-annual conferences are organised  around the globe aimed at understanding this weird new theory, etc. etc. (you get the general idea).</p>
+<p>The papers are believed to have resulted from the Grothendieck heist. But then, similar raids are carried out in Princeton and in Cambridge UK and a sinister plan emerges… “</p>
+<p>Funny as it may be to (ab)use a story to comment on the current state of affairs in mathematics, I’m not known to be the world’s most entertaining story teller, so I’d better leave the subject of math-thrillers to others.</p>
+<p>Here’s another book-idea:</p>
+<p><strong>“The Bourbaki travel guide”</strong></p>
+<p>The idea is to hunt down places in Paris and in the rest of France which were important to Bourbaki, from his birth in 1934 until his death in 1968.</p>
+<p>This includes institutions (IHP, ENS, …), residences, cafes they frequented, venues of Bourbaki meetings, references in La Tribu notices, etc.</p>
+<p>This should lead to some nice Parisian walks (in and around the fifth arrondissement) and a couple of car-journeys through la France profonde.</p>
+<p>Of course, also some of the posts I wrote on possible solutions of the riddles contained  in <a href="https://lievenlebruyn.github.io/neverendingbooks/hasse-le-p-adique-de-lordre-des-diophantiens">Bourbaki’s wedding announcement</a> and the <a href="https://lievenlebruyn.github.io/neverendingbooks/wheres-bourbakis-tomb">avis de deces</a>  will be included.</p>
+<p>Here the advantage is that I have already a good part of the raw material. Of course it still has to be followed up by in-situ research, unless I want to turn it into a ‘virtual math traveler ’s guide’ so that anyone can check out the places on G-maps rather than having to go to France.</p>
+<p>I’m still undecided about this project. Is there a potential readership for this? Is it worth the effort? Can’t it wait until  I retire and will spend even more time in France?</p>
+<p>Here’s yet another idea:</p>
+<p><strong>“Mr. Yoneda takes the Tokyo-subway”</strong></p>
+<p>This is just a working title, others are “the shape of prime numbers”, or “schemes for hipsters”, or “toposes for fashionistas”, or …</p>
+<p>This should be a work-out of the <a href="https://lievenlebruyn.github.io/neverendingbooks/can-one-explain-schemes-to-hipsters">sga4hipsters</a> meme. Is it really possible to explain schemes, stacks, Grothendieck topologies and toposes to a ‘general’ public?</p>
+<p>At the moment I’m re-reading Eugenia Cheng’s “Cakes, custard and category theory”. As much as I admire her fluent writing style it is difficult for me to believe that someone who didn’t knew the basics of it before would get an adequate understanding of category theory after reading it.</p>
+<p>It is often frustrating how few of mathematics there is in most popular maths books. Can’t one do better? Or is it just inherent in the format? Can one write a Cheng-style book replacing the recipes by more mathematics?</p>
+<p>The main problem here is to find good ‘real-life’ analogies for standard mathematical concepts such as topological spaces, categories, sheaves etc.</p>
+<p>The tentative working title is based on a trial text I wrote trying to explain Yoneda’s lemma by taking a subway-network as an example of a category. I’m thinking along similar lines to explain topological spaces via urban-wide wifi-networks, and so on.</p>
+<p>But al this is just the beginning. I’ll consider this a success only if I can get as far as explaining the analogy between prime numbers and knots via etale fundamental groups…</p>
+<p>If doable, I have no doubt it will be time well invested. My main problem here is finding an appropriate ‘voice’.</p>
+<p>At first I wanted to go along with the hipster-gimmick and even learned some the appropriate lingo (you know, deck, fin, liquid etc.) but I don’t think it will work for me, and besides it would restrict the potential readers.</p>
+<p>Then, I thought of writing it as a series of children’s stories. It might be fun to try to explain SGA4 to a (as yet virtual) grandchild. A bit like David Spivak’s short but funny text <a href="https://lievenlebruyn.github.io/neverendingbooks/children-have-always-loved-colimits">“Presheaf the cobbler”</a>.</p>
+<p>Once again, all suggestions or advice are welcome, either as a comment here or privately over email.</p>
+<p>Perhaps, I’ll keep you informed while stumbling along NaNoWriMo.</p>
+<p>At least I wrote 1000 words today…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nanowrimo-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6630 post type-post status-publish format-standard hentry category-math entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/from-chocolate-bars-to-constructivism/">from chocolate bars to constructivism</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 19, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> A fun way to teach first year students the different methods of proof is to play a game with chocolate bars, <a href="https://en.wikipedia.org/wiki/Chomp">Chomp</a>.</p>
+<p>The players take turns to choose one chocolate block and “eat it”, together with all other blocks that are below it and to its right. There is a catch: the top left block contains poison, so the first player forced to eat it dies, that is, looses the game.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2015/09/chocolate.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2015/09/chocolate.jpg" alt="chocolate" wp-image-6268></a></p>
+<p>Let’s prove some results about Chomp illustrating the strengths and weaknesses of different methods of proof.</p>
+<p>[section_title text=”Direct proof”]</p>
+<p>By far the most satisfying method is the ‘direct proof’. Once you understand it, the truth of the statement is unescapable.</p>
+<p><strong>Theorem 1:</strong> The first player to move has a winning strategy for a $2 \times n$ chocolate bar.</p>
+<p>Here’s the winning move: you take the lower right block!</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/chompdirect.jpg"></p>
+<p>What can the other player do? She can bring the bar again in rectangular shape of strictly smaller size (in which case you eat again the lower right block), or she can eat more blocks from the lower row (but then, after her move, you eat as many blocks from the top row bringing the bar again in a shape in which the top row has exactly one more block than the lower one. You’re bound to win!</p>
+<p>Sadly, it is not always possible to prove what you want in such a direct way. That’s why we invented another tactic:</p>
+<p>[section_title text=”Proof by induction”]</p>
+<p>A proof by induction is less satisfactory because it involves a lot more work, but still everyone considers it as a ‘fair’ method: it shows how to arrive at the solution, if only you had enough time and energy…</p>
+<p><strong>Theorem 2:</strong> Given any Chomp position, either the first player to move has a winning strategy or the second player has one.</p>
+<p>A proof by induction relies on simplifying the situation at hand. Here, each move reduces the number of blocks in the chocolate bar, so we can apply induction on the number of blocks.</p>
+<p>If there is just one block, it must contain poison and so the first player has to eat it and looses the game. That is, here the second player has a winning strategy and we indicate this by labelling the position with $0$. This one block position is the ‘basis’ for our induction.</p>
+<p>Now, take a position $P$ for which you want to prove the claim. Look at all possible positions $X$ you get after one move. All these positions have strictly less blocks, so ‘by induction’ we may assume that the result is true for each one of them. So we can label each of these positions with $0$ if it is a second player win, or with $\ast$ if it is a first player win.</p>
+<p>How to label $P$? Well, if all positions in $X$ are labeled $\ast$ we label $P$ with $0$ because it is a second player win. The first player has to move to a starred position (which is a first player win) and so the second player has a winning strategy from it (by moving to a $0$-position). If there is at least one position in $X$ labeled $0$ then we label $P$ with $\ast$. Indeed, the first player can move to the $0$-position and then has a winning strategy, playing second.</p>
+<p>Here’s the chart of the first batch of positions:</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/chompchart.jpg"></p>
+<p>But then, it may take your lifetime to work through the strategy for a complicated starting position…</p>
+<p>What to do if neither a direct proof is found, nor a reduction argument allowing a proof by induction? Virtually all professional mathematicians have no objection whatsoever to resort to a very drastic tactic: proof by contradiction.</p>
+<p>[section_title text=”Proof by contradiction”]</p>
+<p>The law of the excluded third (or ‘tertium non datur’) says that for any proposition $P$ either $P$ or not $P$ is true. In 1927 David Hilbert stated that not much of mathematics would remain without the use of this rule:</p>
+<p>[quote name=”David Hilbert”]To prohibit existence statements and the principle of excluded middle is tantamount to relinquishing the science of mathematics altogether.[/quote]</p>
+<p><strong>Theorem 3:</strong> The first player has a winning strategy for a rectangular starting position.</p>
+<p>We will prove this by contradiction. That is, we will assume that it is false, that is, the first player has not a winning strategy, and derive a contradiction from it. Therefore $\neg \neg P$ is true which is equivalent to $P$ by the law of the excluded<br>
+middle.</p>
+<p>If the first player does not have a winning strategy for that rectangular chocolate bar, the second player must have one by Theorem2. That is, for every possible first move the second player has a winning response.</p>
+<p>Assume the first player eats the lower right block.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/chompcontradiction1.jpg"></p>
+<p>The second player must have <em>some</em> winning response to this. Whatever her move, the resulting position could have been obtained by the first player already after the first move.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/chompcontradiction2.jpg"></p>
+<p>So, the second player cannot have a winning strategy.</p>
+<p>This strategy stealing argument is a cheap cheat. We have not the slightest idea of what the winning strategy for the first player is or how to find it.</p>
+<p>Still, one shouldn’t stress this fact too much to first year students. They’ll have to work through plenty of proofs by contradiction in the years ahead…</p>
+<p>[section_title text=”Accepting constructive mathematics?”]</p>
+<p>Sooner or later in their career they will hear arguments in favour of ‘constructive mathematics’, which does not accept the law of the excluded third.</p>
+<p><a href="http://math.andrej.com/2016/10/10/five-stages-of-accepting-constructive-mathematics/">Andrej Bauer</a> has described was happens next. They will go through the five stages people need to come to terms with life’s traumatising events:  denial, anger, bargaining, depression, and finally acceptance.</p>
+<p>His paper is just out in the Bulletin of the AMS <a href="http://www.ams.org/journals/bull/0000-000-00/S0273-0979-2016-01556-4/S0273-0979-2016-01556-4.pdf">Five stages of accepting constructive mathematics</a>.</p>
+<p>This paper is an extended version of a talk he gave at the IAS.</p>
+<p><iframe width="640" height="360" src="https://www.youtube.com/embed/21qPOReu4FI?rel=0" frameborder="0" allowfullscreen></iframe></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/from-chocolate-bars-to-constructivism/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6555 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/">Toposes alive and kicking at IHES</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 8, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> After 50 years, vivid interest in topos theory seems to have returned to one of the most prestigious research institutes, the <a href="http://www.ihes.fr/jsp/site/Portal.jsp?page_id=218">IHES</a>. Last november, there was the meeting <a href="https://indico.math.cnrs.fr/event/747/">Topos a l’IHES</a>.</p>
+<p>At the meeting, <a href="http://fr.viadeo.com/fr/profile/c%C3%A9line.loozen">Celine Loozen</a> filmed a documentary which is supposed to have as its title “Unifying Worlds”. Its very classy trailer is now on YouTube (via <a href="https://plus.google.com/+DavidRoberts/posts/X5vDFScbA1S">+David Roberts</a>).</p>
+<p><iframe width="640" height="360" src="https://www.youtube.com/embed/pO7dQ48mshU" frameborder="0" allowfullscreen></iframe></p>
+<p>How did topos theory, a topic considered by most to be far too abstract to be useful to main stream mathematics, suddenly return in such force?</p>
+<p>It always helps when a couple of world-class mathematicians become interest in the topic, for their own particular reasons. Clearly, the topic gathers considerable momentum if these people are all permanent members of the IHES.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/AlainConnes.jpg" width="100%"></p>
+<p>A lot of geometric information is contained in the category of all sheaves on the geometric object. Topos theory offers a way to construct ‘geometries’ out of nothing, that is, out of arbitrary categories.</p>
+<p>Take your favourite category $\mathbf{C}$, then “presheaves” on $\mathbf{C}$ are defined to be contravariant functors $\mathbf{C} \rightarrow \mathbf{Sets}$. For any <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topology</a> on $\mathbf{C}$ one can then restrict to the sub-category of “sheaves” for this topology, and that’s your typical topos.</p>
+<p>Alain Connes got interested in topos theory because he observed that even for the most trivial of categories, such as the monoid category with just one object and endomorphisms the multiplicative semigroup $\mathbb{N}_{\geq 1}^{\times}$, and taking the coarsest of all Grothendieck topologies, one gets interesting objects of baffling complexity.</p>
+<p>One of the ‘invariants’ one can associate to a topos is its collection of “points”. Together with Katia Consani, Connes computed in <a href="https://arxiv.org/abs/1502.05580">Geometry of the Arithmetic Site</a> that the collection of points of this simple presheaf topos is exactly the set of adele classes $\mathbb{Q}^{\ast}_+ \backslash \mathbb{A}^f_{\mathbb{Q}} / \hat{\mathbb{Z}}^{\ast}$.</p>
+<p>Here’s what Connes himself said about this revelation (followed by an attempted translation):</p>
+<p><iframe loading="lazy" width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————</p>
+<p>(50.36)</p>
+<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
+<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
+<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
+<p>This is really remarkable, because what does it mean?</p>
+<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
+<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
+<p><strong>But in fact, reality is completely different!</strong></p>
+<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
+<p>It relies only on the natural numbers, viewed multiplicatively.</p>
+<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
+<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
+<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
+<p>(52.27)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/PierreCartier.jpg" width="100%"></p>
+<p>Pierre Cartier has a very wide interest in mathematical theories, the wilder the better: Witt rings, motifs, cosmic Galois groups, toposes…</p>
+<p>He must have been one of the first people to speak about toposes at the Bourbaki seminar. In february 1978 he gave the talk <a href="http://archive.numdam.org/ARCHIVE/SB/SB_1977-1978__20_/SB_1977-1978__20__123_0/SB_1977-1978__20__123_0.pdf">Logique, categories et faisceaux, d’apres F. Lawvere et M. Tierney</a> (and dedicated to Grothendieck’s 50th birthday).</p>
+<p>He also gave the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">opening lecture of the Topos a l’IHES conference</a>.</p>
+<p>In this fragment of an interview with Stephane Dugowson and Anatole Khelif in 2014 he plays down his own role in the development of topos theory, compared to his contributions in other fields, such as motifs.</p>
+<p><iframe loading="lazy" width="640" height="360" src="//www.youtube.com/embed/eZ85Fyl8jrk?rel=0&amp;start=2784&amp;end=2869" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————-</p>
+<p>(46:24)</p>
+<p>Well, I didn’t invest much time in topos theory.</p>
+<p>Except, I once gave a talk at the Bourbaki seminar on the use of topos theory in logic, such as the independence of the axiom of choice, that is, on the idea of forcing.</p>
+<p>But, it was just this talk, I didn’t do anything original in it.</p>
+<p>Then there is nonstandard analysis, where one can formulate certain things in terms of topos theory. When I got interested in nonstandard analysis, I had this possible application of topos theory in mind.</p>
+<p>At the moment when you have a nonstandard model of the integers or more generally of set theory, then one has two models of set theory, that is two different toposes, and then one obviously tries to compare them.</p>
+<p>In that sense, I was completely aware of the fact that everything I was doing could be expressed in the language of toposes,or at least in the philosophy of toposes.</p>
+<p>I haven’t made any important contributions in that theory, for me it merely remained a tool.</p>
+<p>(47:49)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/LaurantLafforgue.jpg" width="100%"></p>
+<p>Laurent Lafforgue says he spend hundredths and hundredths of hours talking to Olivia Caramello about topos theory.</p>
+<p>She must have been quite convincing. The last couple of years Lafforgue is a fierce advocate of Caramello’s work.</p>
+<p>Her basic idea is that the same topos can arise from two very different mathematical settings (that is, two different categories with Grothendieck topologies can have equivalent categories of sheaves).</p>
+<p>The hope then is to translate results from one theory to the other, or as she expresses it, toposes can be used as “bridges” between different mathematical topics.</p>
+<p>At the moment though, is seems a bit far fetched for this idea to be relevant to the Langlands programme.</p>
+<p>Caramello and Lafforgue have just a paper out: <a href="http://preprints.ihes.fr/2016/M/M-16-26.pdf">Sur la dualit´e des topos et de leurs pr´esentations et ses applications : une introduction</a>.</p>
+<p>The paper is based on a lecture Lafforgue gave in April in Nantes. Here’s the video:</p>
+<p><iframe loading="lazy" width="640" height="360" src="//videos.univ-nantes.fr/player/index.php?f=http://videos.univ-nantes.fr/medias/2016/04/91b0f14c5f4c72c1872f9a57ce2af5c2.mp4&amp;w=480&amp;h=270&amp;i=&amp;extrah=0&amp;live=&amp;alt=&amp;noshare=" frameborder="0" allowfullscreen></iframe></p>
+<p>In the introduction they write:</p>
+<p>“It is our conviction that the theory of toposes and their representations, with its essential and structural ambiguity, is destined to have an impact on mathematics comparable to the impact group theory has had from the moment, some decades after its discovery by Galois, the mathematical community began to understand it.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6359 post type-post status-publish format-standard hentry category-france category-geometry category-math category-stories tag-grothendieck tag-lasserre tag-maltsiniotis entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2/">Grothendieck’s gribouillis (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 31, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> We left the story of <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis">Grothendieck’s Lasserre notes</a> early 2015, uncertain whether they would ever be made public.</p>
+<p>Some things have happened since.</p>
+<p>Georges Maltsiniotis gave a talk at the Gothendieck conference in Montpellier in june 2015 having as title “Grothendieck’s manuscripts in Lasserre”, raising perhaps even more questions.</p>
+<p>Philippe Douroux, a journalist at the French newspaper “Liberation”, had a few months ago his book out <a href="https://www.amazon.fr/Alexandre-Grothendieck-traces-dernier-math%C3%A9matiques/dp/2370730854">“Alexandre Grothendieck, sur les traces du dernier genie des mathematiques”</a>. In the first and final couple of chapters he gives details on Grothendieck’s years in Lasserre.</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/RamanujanDegree.jpg" width="100%"><br>
-</center>
-<p>When Ramanujan’s paper “Highly Composite Numbers” was first published in 1988 in ‘The lost notebook and other unpublished papers’ it became clear that Ramanujan had already part of Robin’s theorem.</p>
-<p>Ramanujan states that if the Riemann hypothesis is true, then for $n_0$ large enough we must have for all $n &gt; n_0$ that<br>
-\[<br>
-\frac{\sigma(n)}{n~log(log(n))} 
-</p><p>Nicolas: “Soon after discovering the hidden part, I read it and saw the difference between Ramanujan’s result and Robin’s one. Of course, I would have bet that the error was in Robin’s paper, but after recalculating it several times and asking Robin to check, it turned out that there was an error of sign in what Ramanujan had written.”</p>
-<p></p>
-<p>If you are interested in the full story, read the paper by Jean-Louis Nicolas and Jonathan Sondow: <a href="https://arxiv.org/abs/1211.6944">Ramanujan, Robin, Highly Composite Numbers, and the Riemann Hypothesis</a>.</p>
-<p></p>
-<p>What’s the latest on Robin’s inequality? An <a href="https://arxiv.org/search/math?query=Robin%27s+inequality&amp;searchtype=all&amp;abstracts=show&amp;order=-announced_date_first&amp;size=50">arXiv-search for Robin’s inequality</a> shows a flurry of activity.</p>
-<p></p>
-<p>For starters, it has been verified for all numbers smaller that $10^{10^{13}}$…</p>
-<p></p>
-<p>It has been verified, unconditionally, for certain classes of numbers:</p>
-<ul>
-<li>all odd integers $&gt; 9$</li>
-<li>all numbers not divisible by a 25-th power of a prime</li>
-</ul>
-<p></p>
-<p>Rings a bell? Here’s another hint:</p>
-<p></p>
-According to Xiaolong Wu in <a href="https://arxiv.org/abs/1812.00987">A better method than t-free for Robin’s hypothesis</a> one can replace the condition of ‘not divisible by an N-th power of a prime’ by ‘not divisible by an N-th power of 2’.
-<p></p>
-Further, he claims to have an (as yet unpublished) argument that Robin’s inequality holds for all numbers not divisible by $2^{42}$.
-<p></p>
-So, where should we look for counterexamples to the Riemann hypothesis?
-<p></p>
-What about the orders of huge simple groups?
-<p></p>
-The order of the Monster group is too small to be a counterexample (yet, it is divisible by $2^{46}$).
+<img decoding="async" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/Douroux.jpg"></center>
+<p>In chapter 46 “Que reste-t-il du tresor de Grothendieck?” (what is left of Grothendieck’s treasure?) he recounts what has happened to the ‘Lasserre gribouillis’ and this allows us to piece together some of the jigsaw-puzzle.</p>
+<p><strong>Maltsiniotis’ talk</strong></p>
+<p> These days you don’t have to be present at a conference to get the gist of a talk you’re interested in. That is, if at least one of the people present is as helpful as Damien Calaque was in this case. A couple of email exchanges later I was able to get this post out on Google+:</p>
+<p><!-- Place this tag where you want the widget to render. --></p>
+<div class="g-post" data-href="https://plus.google.com/+lievenlebruyn/posts/2L5wgoQFgLK"></div>
+<p>Below is the relevant part of the picture taken by Edouard Balzin, mentioned in the post.</p>
+<p><img decoding="async" alt="Maltsiniotis blackboard Grothendieck conference" src="http://matrix.cmi.ua.ac.be/DATA3/MaltsiniotisTalk.jpg" width="100%"></p>
+<p>The first three texts are given with plenty of details and add up to say 5000 pages. The fifth text is only given the approximate timing 1993-1998, although they present the bulk of the material (30000 pages).</p>
+<p>A few questions come to mind:</p>
+<p>– Why didn’t Maltsiniotis give more detail on the largest part of the collection?<br>
+– There seem to be at least 15000 pages missing in this roundup (previously, the collection was estimates at about 50000 pages). Were they destroyed?<br>
+– What happened to the post-1998 writings? We know from <a href="http://grothendiecklefilm.tumblr.com/">a certain movie</a> that Grothendieck kept on writing until the very end.</p>
+<p><strong>Douroux’ book</strong></p>
+<p> If you have read Scharlau’s biographical texts on Grothendieck’s life, the middle part of Douroux’ book “Alexandre Grothendieck, sur les traces du dernier genie des mathematiques” will not be too surprising.</p>
+<p>However, the first 5 and final 3 chapters contain a lot of unknown information (at least to me) about his life in Lasserre. The story of ‘his last friend Michel’ is particularly relevant.</p>
+<p>Michel is a “relieur” (book-binder) and Grothendieck used his services to have carton boxes made, giving precise specifications as to their dimensions in mms, to contain his writings.</p>
+<p>In the summer of 2000 there’s a clash between the two, details in chapter 4 “la brouille du relieur”. As a result, all writings from 2000-2014 are not as neatly kept as those before.</p>
+<p>Each box is given a number, from 1 to the last one: 41.</p>
+<p>In chapter 46 we are told that Georges Maltsiniotis spend two days in Lasserre consulting the content of the first 16 boxes, written between 1992 and 1994. He gives also additional information on the content:</p>
+<p>Carton box 1 : “Geometrie elementaire schematique” contains 1100 pages of algebra and algebraic geometry which Maltsiniotis classifies as “assez classique” but which Douroux calls ‘this is solid mathematics on which one has to work hard to understand’ and a bit later (apparently quoting Michel Demasure) ‘we will need 50 years to transform these notes into accessible mathematics’.</p>
+<p>Carton boxes 2-4 : “Structure de la psyche” (3700 pages) also being (according to Douroux) ‘a mathematical text in good form’.</p>
+<p>Carton boxes 5-16 : Philosophical and mystical reflexions, among which “Psyche et structure” and “Probleme du mal” (7500 pages).</p>
+<p>That is, we have an answer to most of the questions raised by Maltsiniotis talk. He only consulted the first 16 boxes, had a quick look at the other boxes and estimated they were ‘more of the same’ and packaged them all together in approximately 30000 pages of ‘Probleme du mal’. Probably he underestimated the number of pages in the 41 boxes containing all writings upto the summer of 2000.</p>
+<p>Remains the problem to guess the amount of post 2000 writings. Here’s a picture taken by Leila Schneps days after Grothendieck’s death in Lasserre:</p>
+<p><img decoding="async" alt="Grothendieck boxes in Lasserre" src="http://matrix.cmi.ua.ac.be/DATA3/Boxes2.jpg" width="100%"></p>
+<p>You will notice the expertly Michel-made carton boxes and a quick count of the middle green and rightmost red metallic box reveals that one could easily pack these 41 carton boxes in 3 metallic cases.</p>
+<p>So, a moderate guess on the number of post 2000 pages is : 35000.</p>
+<p>Why? Read on.</p>
+<p><strong>What does this have to do with the Paris attacks?</strong></p>
+<p><img decoding="async" alt="Grothendieck boxes in Lasserre" src="http://matrix.cmi.ua.ac.be/DATA3/ParisAttacks.jpg" width="100%"></p>
+<p>November 13th 2015 is to the French what 9/11 is to Americans (and 22 March 2016 is to Belgians, I’m sad to add).</p>
+<p>It is also precisely one year after Grothendieck passed away in Saint-Girons.</p>
+<p>On that particular day, the family decided to hand the Grothendieck-collection over to the Bibliotheque Nationale. (G’s last wishes were that everything he ever wrote was to be transferred to the BNF, thereby revoking his infamous letter of 2010, within 7 months after his death, or else had to be destroyed. So, to the letter of his will everything he left should have been destroyed by now. But fortunately none of it is, because 7 months is underestimating the seriousness with which the French ‘notaires’ carry out their trade, I can testify from personal experience).</p>
+<p>While the attacks on the Bataclan and elsewhere were going on, a Mercedes break with on board Alexandre Jr. and Jean-Bernard, a librarian specialised in ancient writings, was approaching Paris from Lasserre. On board: 5 metallic cases, 2 red ones, 1 green and 2 blues (so Leila’s picture missed 1 red).</p>
+<p>At about 2 into the night they arrived at the ‘commissariat du Police’ of the 6th arrondissement, and delivered the cases. It is said that the cases weighted around 400 kg (that is 80kg/case). As in all things Grothendieck concerned, this seems a bit over-estimated.</p>
+<p>Anyway, that’s the last place we know to hold Grothendieck’s Lasserre gribouillis.</p>
+<p>There’s this worrying line in Douroux’ book : ‘Who will get hold of them? The BNF? An american university? A math-obsessed billionaire?’</p>
+<p>Let’s just hope for the best. That the initial plan to open up the gribouillis to the mathematical community at large will become a reality.</p>
+<p>If I counted correctly, there are at least two of these metallic cases full of un-read post 2000 writings. To be continued…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040/#comments">2 Comments</a></span>		</div>
-	</article>
-	</div><div class="post-8303 post type-post status-publish format-standard hentry category-math category-stories category-imath entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-3-history/">G+ recovery 6 : math-history</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 6, 2019 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>In April my Google+ account will disappear. Here I collect some G+ posts, in chronological order, having a common theme. Today, math-history (jokes and puns included).</p>
-<p><strong>September 20th, 2011</strong></p>
-<p>Was looking up pictures of mathematicians from the past and couldn’t help thinking ‘Hey, I’ve seen this face before…’</p>
-<p>Leopold Kronecker = DSK (2/7/2019 : DSK = Dominique Strauss-Kahn)</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistKronecker.jpg"></p>
-<p>Adolf Hurwitz = Groucho Marx</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistHurwitz.jpg"></p>
-<p><strong>June 2nd, 2012</strong></p>
-<p><strong>The ‘Noether boys’ </strong></p>
-<p>(Noether-Knaben in German) were the group of (then) young algebra students around Emmy Noether in the early 1930’s. Actually two of them were girls (Grete Hermann and Olga Taussky).</p>
-<p>The picture is taken from a talk Peter Roquette gave in Heidelberg. Slides of this talk are now available from <a href="http://www.rzuser.uni-heidelberg.de/~ci3/Noether-Heidelberg2010a.pdf">his website</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistNoetherBoys.jpg"></p>
-<p>In 1931 Jacques Herbrand (one of the ‘Noether boys’) fell to his death while mountain-climbing in the Massif des Écrins (France). He was just 23, but already considered one of the greatest minds of his generation.</p>
-<p>He introduced the notion of recursive functions while proving “On the consistency of arithmetic”. In several texts on Herbrand one finds this intriguing quote by Chevalley (one of the first generation Bourbakis):</p>
-<p><strong>“Jacques Herbrand would have hated Bourbaki”</strong> said French mathematician Claude Chevalley quoted in Michèle Chouchan “Nicolas Bourbaki Faits et légendes” Edition du choix, 1995. («Jacques Herbrand aurait détesté Bourbaki» in the original French version).</p>
-<p>Can anyone tell me the underlying story?</p>
-<p><strong>June 26th, 2012</strong></p>
-<p>a 3yr <a href="https://lievenlebruyn.github.io/neverendingbooks/the-scottish-solids-hoax">old post on Scottish vs. Platonic Solids</a>  did hit <a hef="https://www.reddit.com/r/pics/comments/vml5s/4000_year_old_stone_carvings_of_the_platonic/">Reddit/pics</a></p>
-<p>1.4k upvotes. Surreal!</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/scottishballs1.jpg"></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/scottishballs2.jpg"></p>
-<p>I’d better point them to the latest on this then.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/scottish-solids-final-comments">Scottish solids, final(?) comments</a>.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-return-of-the-scottish-solids">The return of the Scottish solids</a></p>
-<p><strong>December 19th, 2012</strong></p>
-<p><strong>Mumford’s treasure map</strong></p>
-<p>+Pieter Belmans (re)discovered a proto-drawing of Mumford’s iconic map of Spec(Z[x]) in his ‘red book’.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistMumfordTreasure.jpg"></p>
-<p>The proto-pic is taken from Mumford’s ‘Lectures on curves on an algebraic surface’ p.28 and tries to depict the integral projective line. The set-up is rather classical (focussing on points of different codimension) whereas the red-book picture is more daring and has been an inspiration for generations of arithmetical geometers.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistMumfordProto.jpg"></p>
-<p>Still there’s the issue of dating these maps.</p>
-<p>Mumford himself dates the P^1 drawing 1964 (although the publication date is 66) and the red-book as 1967. </p>
-<p>Though I’d love to hear more precise dates, I’m convinced they are about right. In the ‘Curves’-book’s preface Mumford apologises to ‘any reader who, hoping that he would find here in these 60 odd pages an easy and concise introduction to schemes, instead becomes hopelessly lost in a maze of unproven assertions and undeveloped suggestions.’ and he stresses by underlining ‘From lecture 12 on, we have proven everything that we need’.</p>
-<p>So, clearly the RedBook was written later, and as he has written in-between his master-piece GIT i’d say Mumford’s own dating is about right.</p>
-<p>Still, it is not a completely vacuous dispute as the ‘Curves’ book (supposedly from 1964 or earlier) contains a marvelous appendix by George Bergman on the Witt ring which would predate Cartier’s account…</p>
-<p>Thanks to +James Borger i know of George’s take on this</p>
-<p>“I was a graduate student taking the course Mumford gave on curves and surfaces; but algebraic geometry was not my main field, and soon into the course I was completely lost.  Then Mumford started a self-contained topic that he was going to weave in — ring schemes — and it made clear and beautiful sense to me; and when he constructed the Witt vector ring scheme, I thought about it, saw a nicer way to do it, talked with him about it and with his permission presented it to the class, and eventually wrote it up as a chapter in his course notes.<br>
-I think that my main substantive contribution was the tying together of the various prime-specific ring schemes into one big ring scheme that works for all primes.  The development in terms of power series may or may not have originated with me; I just don’t remember.”</p>
-<p>which sounds very Bergmannian to me.</p>
-<p>Anyway I’d love to know more about the dating of the ‘Curves’ book and (even more) the first year Mumford delivered his Red-Book-Lectures (my guess 1965-66). Thanks.<br>
-Pieter maintains an “Atlas of this picture” <a href="http://pbelmans.wordpress.com/atlas/">here</a></p>
-<p><strong>June 17th, 2013</strong></p>
-<p><strong>the birthday of schemes : november 5th 1956</strong></p>
-<p>The wikipedia-entry linking Andre Martineau to the origin of the scheme-concept appears to rely on footnote 29 of Cartier’s <a href="http://goo.gl/wv7Vl">‘A mad day’s work, from Grothendieck to Connes and Kontsevich’</a> which reads:</p>
-<p>“Serre first considered the set of maximal ideals of a commutative ring A subject to certain restrictions. Martineau then remarked to him that his arguments remained valid for any commutative ring, provided one takes all prime ideals instead of only maximal ideals. I then proposed a definition of schemes equivalent to the definition of Grothendieck. In my dissertation I confined myself to a framework similar to that of Chevalley, so as to avoid an excessively long exposition of the preliminaries!”</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistSchemes1.jpg" width="100%"></p>
-<p>In the 1956/57 Chevalley seminar Cartier gave the first two talks and in the first one, on november 5th 1956, one finds the first published use of the word ‘scheme’, which he refers to as ‘schemes in the sense of Chevalley-Nagata’. On page 9 of that talk he introduces the prime spectrum with its Zariski topology.</p>
-<p>In the second talk a week later, on november 12th, he then gives the general definition of a scheme (as we know it, by gluing together affine schemes and including the stalks).</p>
-<p>BUT, he did all of this ‘only’ for affine rings over a field, ‘to avoid an excessively long exposition of the preliminaries’…</p>
-<p>Grothendieck then made the quantum-leap to general commutative rings.</p>
-<p><strong>June 18th, 2013</strong></p>
-<p><strong>Correction : scheme-birthday = december 12th, 1955</strong></p>
-<p>Claude Chevalley gave already two talks on ‘Schemes’ in the Cartan-Chevalley seminar of 1955/56, the first one on december 12th 1955, the other a week later.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistSchemes2.jpg" width="100%"></p>
-<p>Chevalley only considers integral schemes, of finite type over a field (Cartier drops the integrality condition on november 5th 1956, a bit later Grothendieck will drop all restrictions).</p>
-<p>Grothendieck’s quote “But then, what are schemes?” uttered in a Parisian Cafe must date from that period. Possibly Cartier explained the concept to him. In a letter to Serre, dated december 15th 1955, Grothendieck is quite impressed with Cartier:</p>
-<p>“Cartier seems to be an amazing person, especially his speed of understanding, and the incredible amount of things he reads and grasps; I really have the impression that in a few years he will be where you are now. I am exploiting him most profitably.”</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistSchemes3.jpg" width="100%"></p>
-<p><strong>June 18th, 2013</strong></p>
-<p><strong>David Mumford on the Italian school of Geometry</strong></p>
-<p><strong>Short version:</strong><br>
-Castelnuovo : the good<br>
-Severi : the bad<br>
-Enriques : the ugly</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistGoodBadUgly.jpg" width="100%"></p>
-<p><strong>The longer version:</strong></p>
-<p>“The best known case is the Italian school of algebraic geometry, which produced extremely good and deep results for some 50 years, but then went to pieces.<br>
-There are 3 key names here — Castelnuovo, Enriques and Severi.</p>
-<p>C was earliest and was totally rigorous, a splendid mathematician.</p>
-<p>E came next and, as far as I know, never published anything that was false, though he openly acknowledged that some of his proofs didn’t cover every possible case (there were often special highly singular cases which later turned out to be central to understanding a situation).  He used to talk about posing “critical doubts”. He had his own standards and was happy to reexamine a “proof” and make it more nearly complete.</p>
-<p>Unfortunately Severi, the last in the line, a fascist with a dictatorial temperament, really killed the whole school because, although he started off with brilliant and correct discoveries, later published books full of garbage (this was in the 30’s and 40’s). The rest of the world was uncertain what had been proven and what not. He gave a keynote speech at the first Int Congress after the war in 1950, but his mistakes were becoming clearer and clearer.</p>
-<p>It took the efforts of 2 great men, Zariski and Weil, to clean up the mess in the 40’s and 50’s although dredging this morass for its correct results continues occasionally to this day.” (<a href="http://goo.gl/e2kyk">David Mumford</a>)</p>
-<p><strong>June 19th, 2014</strong></p>
-<p><strong>Hirune Mendebaldeko – Bourbaki’s muse</strong></p>
-<p>After more than 70 years, credit is finally given to a fine, inspiring and courageous Basque algebraic geometer.</p>
-<p>One of the better held secrets, known only to the first generation Bourbakistas, was released to the general public in april 2012 at the WAGS Spring 2012, the Western Algebraic Geometry Symposium, held at the University of Washington.</p>
-<p>Hirune Mendebaldeko was a Basque pacifist, a contemporary of Nicholas Bourbaki, whom she met in Paris while there studying algebraic geometry. They were rumored to be carrying on a secret affair, with not infrequent trysts in the Pyrenees. Whenever they appeared together in public, however, there was no indication of any personal relationship.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistHirune.jpg" width="100%"></p>
-<p>From the comments, by +Sandor Kovacs:</p>
-<p>+Chris Brav Chris, just between us: the whole thing is a joke. I just tried to put yet another twist on it. Also, until now we have never admitted that it is, so please don’t tell anyone. 😉</p>
-<p>The explanation at the end of +lieven lebruyn’s blog post was indeed the original motivation for the name. We were starting a new “named” lecture series as part of WAGS and wanted to name it after someone not obvious. Basque is a language not related to any other. It seemed a good idea to use that, so very few people would know the meaning of any particular word.</p>
-<p>Then we tried all the words in WAGS, but the other three were actually very similar to the English/etc versions. The first name was chosen by vibe. Then we decided that we needed a bio for our distinguished namesake and the connection to Bourbaki presented itself for various reasons that you can guess. But we wanted a pacifist and it seemed a nice contrast to Bourbaki. So Hirune was born and we were hoping that one day she would gain prominence in the world. Finally, it happened. 🙂</p>
-<p><strong>June 22nd, 2014</strong></p>
-<p><strong>the state of European mathematics in 1927</strong></p>
-<p>This map, from the Rockefeller foundation, gives us the top 3 mathematical institutes in 1927 : Goettingen, Paris and … Rome.<br>
-The pie-charts per university show that algebra was a marginal topic then (wondering how a similar map might look today).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/HistMap.jpg" width="100%"></p>
-<p><strong>December 1st, 2015</strong></p>
-<p><strong>Did Chevalley invent the Zariski topology?</strong></p>
-<p>In his inaugural lecture at #ToposIHES Pierre Cartier stated (around 44m11s):<br>
-“By the way, Zariski topology, as we know it today, was not what Zariski invented. He invented a variant of that, a topology on the set of all valuation rings of a given field, which is not exactly the same thing. As for the Zariski topology, the rumour is that it was invented by Chevalley in a seminar given by Zariski, but I have no real proof.”<br>
-Do you know more about this?</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/OeGj6JqiyHk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></p>
-<p>Btw. the full lecture of Cartier (mostly on sheaf theory) is not on the IHES YouTube channel, but on the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">channel of +Laurence Honnorat</a>.</p>
-<p>The IHES did begin to upload videos of the remaining plenary talks<br>
-<a href="https://www.youtube.com/channel/UC4R1IsRVKs_qlWKTm9pT82Q/videos">here</a> (so far, the wednesday talks are available).</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-3-history/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -418,7 +446,7 @@ Do you know more about this?</p>
 <span aria-current="page" class="page-numbers current">16</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/17/">17</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/32/">32</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/20/">20</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/17/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -434,7 +462,7 @@ Do you know more about this?</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8303</span>
+        <span class="ssp-id" style="display:none">6359</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

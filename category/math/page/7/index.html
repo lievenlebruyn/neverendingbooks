@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,151 +147,345 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>math</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10296 post type-post status-publish format-standard hentry category-geometry category-math entry">
+	<div class="post-9823 post type-post status-publish format-standard hentry category-designermaths category-geometry category-groups category-math tag-conway tag-doyle tag-escher tag-gilman tag-penrose tag-thurston entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/learners-logic/">Learners’ logic</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/imagination-and-the-impossible/">Imagination and the Impossible</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 22, 2022 by lieven	</p>
+		Published May 24, 2021 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/learners-and-poly">Learners and Poly</a>-post we’ve seen that learners from $A$ to $B$ correspond to set-valued representations of a directed graph $G$ and therefore form a presheaf topos.</p>
-<p>Any topos comes with its Mitchell-Benabou language, allowing us to speak of formulas, propositions and their truth values. Two objects play a special role in this: the <a href="https://en.wikipedia.org/wiki/Initial_and_terminal_objects">terminal object</a> $\mathbf{1}$, and the <a href="https://en.wikipedia.org/wiki/Subobject_classifier">subobject classifier</a> $\mathbf{\Omega}$. It is a fun exercise to determine these special learners.</p>
-<p>$T$ is the free rooted tree with branches sprouting from every node $n \in T_0$ for each element in $A \times B$. $C$ will be our set of colours, one for each element of $Maps(A,B) \times Maps(A \times B,A)$.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/learnerlogic1.png" width="100%"></p>
-<p>For every map $\lambda : T_0 \rightarrow C$ we get a coloured rooted tree $T_{\lambda}$, and for each branch $(a,b)$ from the root we get another rooted sub-tree $T_{\lambda}(a,b)$ which is again of the form $T_{\mu}$ for a certain map $\mu : T_0 \rightarrow C$.</p>
-<p>The directed graph $G$ has a vertex $v_{\lambda} \in V$ for each coloured rooted tree $T_{\lambda}$ and a directed edge $v_{\lambda} \rightarrow v_{\mu}$ if $T_{\mu}$ is the isomorphism class of coloured rooted trees of the subtree $T_{\lambda}(a,b)$ for some $(a,b) \in A \times B$.</p>
-<p>There are exactly $\# A \times B$ directed edges leaving every vertex in $G$, but there may be (many) more incoming edges. We can colour each vertex $v_{\lambda}$ with the colour of the root of $T_{\lambda}$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/learnerlogic2.png" width="70%"><br>
-</center>
-<p>The coloured directed graph $G$ depicts the learning process in a neural network, being trained to find a suitable map $A \rightarrow B$. The colour of a vertex $v_{\lambda}$ gives a map $f \in Maps(A,B)$ (and a request function). If the network now gives as output $b \in B$ for a given input $a \in A$, we can move on to the end-vertex $v_{\mu}$ of the directed edge labeled $(a,b)$ out of $v_{\lambda}$. The colour of $v_{\mu}$ gives us a new (hopefully improved) map $f_{new} \in Maps(A,B)$ (and a new request function). A new training data $(a’,b’)$ brings us to a new vertex and map, and so on.</p>
-<p>Clearly, some parts of $G$ are more efficient to find the desired map than others, and the aim of the game is to distinguish efficient from inefficient learners. A first hint that <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topologies</a> and their corresponding sheafifications will turn out to be important.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/learners-and-poly">We’ve seen</a> that a learner, that is a morphism $Py^P \rightarrow C y^{A \times B}$ in $\mathbf{Poly}$, assigns a set $P_{\lambda}$ to every vertex $v_{\lambda}$ (this set may be empty) and a map $P_{\lambda} \rightarrow P_{\mu}$ to every directed edge $v_{\lambda} \rightarrow v_{\mu}$ in $G$.</p>
-<p>The terminal object $\mathbf{1}$ in this setting assigns to each vertex a singleton $\{ \ast \}$, and the obvious maps for each directed edge. In $\mathbf{Poly}$-speak, the terminal object is the morphism<br>
-\[<br>
-\mathbf{1}~:~V y^V \rightarrow C y^{A \times B} \]<br>
-which sends each vertex $v_{\lambda} \in V$ to its colour $c \in C$, and where the backtrack map $\varphi^{\#}_{v_{\lambda}}[c]$ maps $(a,b)$ to $v_{\mu}$ if this is the end-vertex of the edge labelled $(a,b)$ out of $v_{\lambda}$. That is, $\mathbf{1}$ contains all information about the coloured directed graph $G$.</p>
-<p>The subobject classifier $\mathbf{\Omega}$ assigns to each vertex $v_{\lambda}$ the set $\mathbf{\Omega}(v_{\lambda})$ of all subsets $S$ of directed paths in $G$, starting at $v_{\lambda}$, such that if $p \in S$ then also all prolongated paths belong to $S$. Note that the emptyset $\emptyset$ satisfies this requirement, so is an element of this vertex set. Another special element in $\mathbf{\Omega}(v_{\lambda})$ is the set $\mathbf{1}_{\lambda}$ of all oriented paths starting at $v_{\lambda}$.</p>
-<p>$\mathbf{\Omega}(v_{\lambda})$ is an <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a> with $1=\mathbf{1}_{\lambda}$, $0 = \emptyset$, partially ordered via inclusion, and logical operations $\wedge$ (intersection), $\vee$ (union), $\neg$ (with $\neg S$ the largest $S’ \in \mathbf{\Omega}(v_{\lambda})$ disjoint from $S$) and $\Rightarrow$ defined by $S \Rightarrow S’$ is the union of all $S” \in \mathbf{\Omega}(v_{\lambda})$ such that $S” \cap S \subseteq S’$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/learnerlogic4.png" width="70%"><br>
-</center>
-<p>$S \wedge \neg S$ is not always equal to $1$. Here, the union misses the left edge from the root. So, we will not be able to prove things by contradiction.</p>
-<p>If $v_{\lambda} \rightarrow v_{\mu}$ is the directed edge labeled $(a,b)$, then the corresponding map $\mathbf{\Omega}(v_{\lambda}) \rightarrow \mathbf{\Omega}(v_{\mu})$ takes an $S \in \mathbf{\Omega}(v_{\lambda})$, drops all paths which do not pass through $v_{\mu}$ and removes from those who do the initial edge $(a,b)$. If no paths in $S$ pass through $v_{\mu}$ then $S$ is mapped to $\emptyset \in \mathbf{\Omega}(v_{\mu})$.</p>
-<p>If $\Omega = \bigsqcup_{\lambda} \mathbf{\Omega}(v_{\lambda})$ then the subobject classifier is the morphism in $\mathbf{Poly}$<br>
-\[<br>
-\mathbf{\Omega}~:~\Omega y^{\Omega} \rightarrow C y^{A \times B} \]<br>
-sending a path starting in $v_{\lambda}$ to the colour of $v_{\lambda}$ and the backtrack map of $(a,b)$ the image of the path under the map $\mathbf{\Omega}(v_{\lambda}) \rightarrow \mathbf{\Omega}(v_{\mu})$.</p>
-<p>Ok, let’s define the Learner’s Mitchell-Benabou language.</p>
-<p>We’ll view a learner $Py^P \rightarrow C y^{A \times B}$ as a set-valued representation $P$ of the directed graph $G$ with vertex set $P_{\lambda}$ placed at vertex $v_{\lambda}$.</p>
-<p>A <em>formula</em> $\phi(p)$ of the language with a free variable $p$ is a morphism (of representations of $G$) from a learner $P$ to the subobject classifier<br>
-\[<br>
-\phi~:~P \rightarrow \mathbf{\Omega} \]<br>
-Such a morphism determines a sub-representation of $P$ which we can denote $\{ p | \phi(p) \}$ with vertex sets<br>
-\[<br>
-\{ p | \phi(p) \}_{\lambda} = \{ p \in P_{\lambda}~|~\phi(v_{\lambda})(p) = \mathbf{1}_{\lambda} \} \]</p>
-<p>On formulas we can apply logical connectives to get more formulas. For example, the formula $\phi(p) \Rightarrow \psi(q)$ is the composition<br>
-\[<br>
-P \times Q \rightarrow^{\phi \times \psi} \mathbf{\Omega} \times \mathbf{\Omega} \rightarrow^{\Rightarrow} \mathbf{\Omega} \]</p>
-<p>By quantifying all free variables we get a formula without free variables, and those correspond to morphisms $\mathbf{1} \rightarrow \mathbf{\Omega}$, that is, to sub-representations of the terminal object $\mathbf{1}$.</p>
-<p>For example, if $\phi(p)$ is the formula with free variable $p$ corresponding to the morphism $\phi : P \rightarrow \mathbf{\Omega}$, then we have<br>
-\[<br>
-\forall p : \phi(p) = \{ v_{\lambda} \in V~|~\{ p | \phi(p) \}_{\lambda} = P_{\lambda} \} \]<br>
-and<br>
-\[<br>
-\exists p : \phi (p) = \{ v_{\lambda} \in V~|~\{ p | \phi(p) \}_{\lambda} \not= \emptyset \} \]</p>
-<p>Sub-representations of $\mathbf{1}$ again form a Heyting-algebra in the obvious way, so we can assign a “truth-value” to a formula without free variables as that sub-object of $\mathbf{1}$.</p>
-<p>There’s a lot more to say, so perhaps this will be continued.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/learners-logic/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-10277 post type-post status-publish format-standard hentry category-geometry category-math category-stories entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/yet-more-topos-news/">Yet more topos news</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 18, 2022 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Every topos has its own internal language, the so called Mitchell-Bénabou language, allowing us to speak about formulas and their truth values.</p>
-<p>Sadly, <a href="https://en.wikipedia.org/wiki/Jean_B%C3%A9nabou">Jean Bénabou</a> died last week.</p>
-<p>Here’s a nice interview with Bénabou (in French) on category theory, Grothendieck, logic, and a rant on plagiarism among topos theorists (starting at 1:00:16).</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/biQKcTmsIwY?start=3615" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>Yesterday, France Culture’s ‘La methode scientifique’ hosted Alain Connes, Laurent Lafforgue and Olivia Caramello in a special programme <a href="https://www.franceculture.fr/emissions/la-methode-scientifique/grothendieck-la-moisson">Grothendieck: la moisson</a> (Grothendieck, the harvest), dedicated to the recent publication of <a href="https://fr.wikipedia.org/wiki/R%C3%A9coltes_et_Semailles">‘Récoltes et Semailles’</a>.</p>
-<p>An interesting item is ‘le reportage du jour’ by Céline Loozen in which she manages to have a look at the 60.000 pages of Grothendieck’s Lasserre notes, stocked in the cellars of the <a href="http://www.alainbrieux.com/">Librairie Alain Brieux</a>, and talks to Jean-Bernard Gillot who is commissioned by Grothendieck’s son to appraise the work (starts at 36:40).</p>
-<p><iframe src="https://www.franceculture.fr/player/export-reecouter?content=d1808b9b-1520-4769-9337-b3068a734592" width="100%" height="500px"></iframe></p>
-<p>Perhaps the publication of ‘Récoltes et Semailles’ is part of a deal with the family to make these notes available, at last.</p>
-<p>Towards the end of the programme Connes, Caramello and Lafforgue lament that topos theory is still not taken seriously by the mathematical community at large, whereas it is welcomed warmly by the engineers of Huawei.</p>
-<p>In more topos news, I learn from the <a href="https://aroundtoposes.com/a-course-on-toposes-as-bridges/">blog of Olivia Caramello</a>, that Laurent Lafforgue is going to give an online course on toposes as ‘bridges’ at the University of Warwick, the first talk starts today at 14hrs London time.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/yet-more-topos-news/#comments">2 Comments</a></span>		</div>
-	</article>
-	</div><div class="post-10253 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-number-theory category-rants category-stories tag-f1 tag-gartner tag-iutt tag-joshi tag-topos entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-hype-cycle-of-an-idea/">The hype cycle of an idea</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 13, 2022 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>These three ideas (re)surfaced over the last two decades, claiming to have potential applications to major open problems:</p>
+			<p>Two more sources I’d like to draw from for this fall’s <a href="https://lievenlebruyn.github.io/neverendingbooks/designer-maths">maths for designers</a>-course:</p>
+<p>1. <a href="https://math.dartmouth.edu/~doyle/docs/mpls/mpls.pdf">Geometry and the Imagination</a></p>
+<p>A fantastic  collection of handouts for a two week summer workshop entitled ’Geometry and the Imagination’, led by <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a>, <a href="https://math.dartmouth.edu/~doyle/">Peter Doyle</a>, <a href="https://en.wikipedia.org/wiki/Jane_Piore_Gilman">Jane Gilman</a> and <a href="https://en.wikipedia.org/wiki/William_Thurston">Bill Thurston</a> at the Geometry Center in Minneapolis, June 1991, based on a course ‘Geometry and the Imagination’ they taught twice before at Princeton.</p>
+<p>Among the goodies a long list of exercises in imagining (always useful to budding architects) and how to compute curvature by peeling potatoes and other vegetables…</p>
+<p>The course really shines in giving a unified elegant classification of the <a href="https://en.wikipedia.org/wiki/Wallpaper_group">17 wallpaper groups</a>, the <a href="https://en.wikipedia.org/wiki/Frieze_group">7 frieze groups</a> and the <a href="https://mathworld.wolfram.com/SphericalGroup.html#:~:text=There%20are%2014%20families%20of,*%2C%20Nx%2C%20and%20NN.">14 families of spherical groups</a> by using Thurston’s concept of <a href="https://en.wikipedia.org/wiki/Orbifold">orbifolds</a>.</p>
+<p>If you think this will be too complicated, have a look at the proof that the orbifold Euler characteristic of any symmetry pattern in the plane with bounded fundamental domain is zero :</p>
+<p>Take a large region in the plane that is topologically a disk (i.e. without holes). Its Euler characteristic is $1$. This is approximately equal to $N$ times the orbifold Euler characteristic for some large $N$, so the orbifold Euler characteristic must be $0$.</p>
+<p>This then leads to the Orbifold Shop where they sell orbifold parts:</p>
 <ul>
-<li>(2000) $\mathbb{F}_1$-geometry tries to view $\mathbf{Spec}(\mathbb{Z})$ as a curve over <a href="https://en.wikipedia.org/wiki/Field_with_one_element">the field with one element</a>, and mimic Weil’s proof of RH for curves over finite fields to prove the Riemann hypothesis.</li>
-<li>(2012) IUTT, for <a href="https://en.wikipedia.org/wiki/Inter-universal_Teichm%C3%BCller_theory">Inter Universal Teichmuller Theory</a>, the machinery behind Mochizuki’s claimed proof of the ABC-conjecture.</li>
-<li>(2014) topos theory : Connes and Consani redirected their RH-attack using arithmetic sites, while Lafforgue advocated the use of <a href="https://www.oliviacaramello.com/Unification/ToposesBridges.html">Caramello’s bridges</a> for unification, in particular the Langlands programme.</li>
+<li>a handle for 2 Euros,</li>
+<li>a mirror for 1 Euro,</li>
+<li>a cross-cap for 1 Euro,</li>
+<li>an order $n$ cone point for $(n-1)/n$ Euro,</li>
+<li>an order $n$ corner reflector for $(n-1)/2n$ Euro, if you have the required mirrors to install this piece.</li>
 </ul>
-<p>It is difficult to voice an opinion about the (presumed) current state of such projects without being accused of being either a believer or a skeptic, resorting to group-think or being overly critical.</p>
-<p>We lack the vocabulary to talk about the different phases a mathematical idea might be in.</p>
-<p>Such a vocabulary exists in (information) technology, the five phases of the <a href="https://en.wikipedia.org/wiki/Gartner_hype_cycle">Gartner hype cycle</a> to represent the maturity, adoption, and social application of a certain technology :</p>
-<ol>
-<li>Technology Trigger</li>
-<li>Peak of Inflated Expectations</li>
-<li>Trough of Disillusionment</li>
-<li>Slope of Enlightenment</li>
-<li>Plateau of Productivity</li>
-</ol>
-<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hype-Cycle-General.png/640px-Hype-Cycle-General.png" width="100%"></p>
-<p>This model can then be used to gauge in which phase several emerging technologies are, and to estimate the time it will take them to reach the stable plateau of productivity. Here’s Gartner’s recent Hype Cycle for emerging Artificial Intelligence technologies.</p>
 <p></p><center><br>
-<img decoding="async" src="https://miro.medium.com/max/1400/1*otjihWm7qj4qOORUH7M-AQ.png" width="100%"><br>
-Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai-2021-3c11c1d80358">Gartner Hype Cycle for AI 2021</a><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/orbifolds.png" width="100%"><br>
 </center>
-<p>What might these phases be in the hype cycle of a <em>mathematical</em> idea?</p>
-<ol>
-<li>Technology Trigger: a new idea or analogy is dreamed up, marketed to be the new approach to that problem. A small group of enthusiasts embraces the idea, and tries to supply proper definitions and the very first results.</li>
-<li>Peak of Inflated Expectations: the idea spreads via talks, blogposts, mathoverflow and twitter, and now has enough visibility to justify the first conferences devoted to it. However, all this activity does not result in major breakthroughs and doubt creeps in.</li>
-<li>Trough of Disillusionment:  the project ran out of steam. It becomes clear that existing theories will not lead to a solution of the motivating problem. Attempts by key people to keep the idea alive (by lengthy papers, regular meetings or seminars) no longer attract new people to the field.</li>
-<li>Slope of Enlightenment: the optimistic scenario. One abandons the original aim, ditches the myriad of theories leading nowhere, regroups and focusses on the better ideas the project delivered.
-<p>A negative scenario is equally possible. Apart for a few die-hards the idea is abandoned, and on its way to the graveyard of forgotten ideas.</p></li>
-<li>Plateau of Productivity: the polished surviving theory has applications in other branches and becomes a solid tool in mathematics.</li>
-</ol>
-<p>It would be fun so see more knowledgable people draw such a hype cycle graph for recent trends in mathematics.</p>
-<p>Here’s my own (feeble) attempt to gauge where the three ideas mentioned at the start are in their cycles, and here’s why:</p>
-<ul>
-<li>IUTT: recent work of Kirti Joshi, for example <a href="https://arxiv.org/abs/2106.11452">this</a>, and <a href="https://arxiv.org/abs/2111.04890">this</a>, and <a href="https://arxiv.org/abs/2111.06771">that</a>, draws from IUTT while using conventional language and not making exaggerated claims.</li>
-<li>$\mathbb{F}_1$: the preliminary programme of <a href="https://funworldseminar.wordpress.com/">their seminar</a> shows little evidence the $\mathbb{F}_1$-community learned from the past 20 years.</li>
-<li>Topos: Developing more general theory is not the way ahead, but concrete examples may carry surprises, even though <a href="https://lievenlebruyn.github.io/neverendingbooks/closing-in-on-gabriels-topos">Gabriel’s topos</a> will remain elusive.</li>
-</ul>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/3hypecycles.png" width="100%"></p>
-<p>Clearly, you don’t agree, and that’s fine. We now have a common terminology, and you can point me to results or events I must have missed, forcing me to redraw my graph.</p>
+<p>Here’s a standard brick wall, with its fundamental domain and corresponding orbifold made from a mirror piece (1 Euro), two order $2$ corner reflectors (each worth $.25$ Euro), and one order $2$ cone point (worth $.5$ Euro). That is, this orbifold will cost you exactly $2$ Euros.</p>
+<p>If you spend exactly $2$ Euros at the Orbifold Shop (and there are $17$ different ways to do this), you will have an orbifold coming from a symmetry pattern in the plane with bounded fundamental domain, that is, one of the $17$ wallpaper patterns.</p>
+<p>For the mathematicians among you desiring more details, please read <a href="https://www.researchgate.net/publication/263488290_The_Orbifold_Notation_for_Two-Dimensional_Groups">The orbifold notation for two-dimensional groups</a> by Conway and Daniel Huson, from which the above picture was taken.</p>
+<p>2. <a href="https://www.jstor.org/stable/1575844?seq=1#metadata_info_tab_contents">On the Cohomology of Impossible Figures</a> by <a href="https://en.wikipedia.org/wiki/Roger_Penrose">Roger Penrose</a></p>
+<p>The aspiring architect should be warned that some constructions are simply not possible in 3D, even when they look convincing on paper, such as Escher’s <a href="https://en.wikipedia.org/wiki/Waterfall_(M._C._Escher)">Waterfall</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://upload.wikimedia.org/wikipedia/en/e/e8/Escher_Waterfall.jpg" width="50%"><br>
+M.C. Escher, Waterfall – <a href="https://en.wikipedia.org/wiki/Waterfall_(M._C._Escher)">Photo Credit</a><br>
+</center>
+<p>In his paper, Penrose gives a unified approach to debunk such drawings by using cohomology groups.</p>
+<p>Clearly I have no desire to introduce cohomology, but it may still be possible to get the underlying idea across. Let’s take the <a href="https://en.wikipedia.org/wiki/Penrose_triangle">Penrose triangle</a> (all pictures below taken from Penrose’s paper)</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tribar1.png" width="50%"><br>
+</center>
+<p>The idea is to break up such a picture in several parts, each of which we do know to construct in 3D (that is, we take a particular cover of our figure). We can slice up the Penrose triangle in three parts, and if you ever played with Lego you’ll know how to construct each one of them.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tribar2.png" width="50%"><br>
+</center>
+<p>Next, position the constructed pieces in space as in the picture and decide which of the two ends is closer to you. In $Q_1$ it is clear that point $A_{12}$ is closer to you than $A_{13}$, so we write $A_{12} 
+Similarly, looking at $Q_2$ and $Q_3$ we see that $A_{23} 
+Next, if we try to reassemble our figure we must glue $A_{12}$ to $A_{21}$, that is $A_{12}=A_{21}$, and similarly $A_{23}=A_{32}$ and $A_{31}=A_{13}$. But, then we get<br>
+\[<br>
+A_{13}=A_{31} Once again, if you have suggestions for more material to be included, please let me know.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-hype-cycle-of-an-idea/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/imagination-and-the-impossible/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9798 post type-post status-publish format-standard hentry category-art category-designermaths category-geometry category-math tag-architecture tag-burry tag-kappraff entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/designer-maths/">Designer Maths</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 22, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>This fall, I’ll be teaching ‘Mathematics for Designers’ to first year students in Architecture.</p>
+<p>The past few weeks I’ve been looking around for topics to be included in such as course, relevant to architects/artists (not necessarily to engineers/mathematicians).</p>
+<p>One of the best texts I’ve found on this (perhaps in need of a slight update) is the 1986-paper by <a href="https://en.wikipedia.org/wiki/Jay_Kappraff">Jay Kappraff</a>: <a href="https://core.ac.uk/download/pdf/82088903.pdf">A course in the mathematics of design</a>. He suggests the following list of topics:</p>
+<ul>
+<li>graph theory</li>
+<li>polyhedra</li>
+<li>tilings of the plane</li>
+<li>three dimensional packings</li>
+<li>proportion and the golden mean</li>
+<li>transformations</li>
+<li>symmetry</li>
+<li>vectors</li>
+</ul>
+<p>We all know that an awful lot of math and computation is needed to design a building, but today all of the hardcore use of vectors, equations and transformations is conveniently hidden from the architect’s view by digital design platforms and CAD-programs.</p>
+<p>These computational tools offer new creative possibilities, as illustrated in the beautiful book <a href="https://www.amazon.com/New-Mathematics-Architecture-Jane-Burry/dp/0500290253">The new mathematics of architecture</a> by <a href="https://www.swinburne.edu.au/research/our-research/access-our-research/find-a-researcher-or-supervisor/researcher-profile/?id=jburry">Jane Burry</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/7/https/mcburry.net/">Mark Burry</a>, also available in Dutch with a cover picture of the <a href="https://www.nextroom.at/data/media/med_binary/original/1132572252.pdf">Möbius bridge in Bristol</a></p>
+<p></p><center><br>
+<img decoding="async" src="https://media.s-bol.com/gJJ0JPlg9OZ3/550x585.jpg" width="80%"><br>
+</center>
+<p>In this book, about 50 recent architectural projects are clustered around these topics:</p>
+<ul>
+<li>mathematical surfaces and seriality</li>
+<li>chaos, complexity, emergence</li>
+<li>packings and tilings</li>
+<li>optimization</li>
+<li>topology</li>
+<li>datascapes and multi-dimensionality</li>
+</ul>
+<p>In the description of the projects, cool math-topics are (sadly only) touched, including</p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Ammann%E2%80%93Beenker_tiling">Amman tilings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aperiodic_tiling#:~:text=An%20aperiodic%20tiling%20is%20a,known%20examples%20of%20aperiodic%20tilings.">Aperiodic tilings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cellular_automaton">Cellular automata</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chaos_theory">Chaos theory</a></li>
+<li><a href="https://prezi.com/oa4kt6-iby29/danzer-packing/">Danzer packings</a></li>
+<li><a ref="https://en.wikipedia.org/wiki/Fractal">Fractals</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Homology_(mathematics)">Homology</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knot_theory">Knot theory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Classification_of_manifolds">Higher dimensional manifolds</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Minimal_surface">Minimal surfaces</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline#:~:text=Non%2Duniform%20rational%20basis%20spline,mathematical%20formulae)%20and%20modeled%20shapes.">NURBS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tilings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Singularity_theory">Singularity theory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Voronoi_diagram">Voronoi diagrams</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Seifert_surface">Seifert surfaces</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quasicrystal#:~:text=A%20quasiperiodic%20crystal%2C%20or%20quasicrystal,but%20it%20lacks%20translational%20symmetry.">Quasicrystals</a></li>
+</ul>
+<p>It will take me some time to find a balance between these two approaches. Common themes clearly are</p>
+<ul>
+<li><strong>Shapes</strong> : what is possible/impossible in 2D and 3D, and how can mathematics help us to find new exciting shapes (think minimal and Seifert surfaces, knot complements, etc.)</li>
+<li><strong>Symmetry</strong> : what is possible/impossible in 2D and 3D, and what can mathematics tell us about new symmetries (think emerging symmetries from aperiodic tilings and quasicrystals)</li>
+</ul>
+<p>Over the coming months I’ll be writing the course notes and may post about it here. For this reason I’ve included a new category <a href="https://lievenlebruyn.github.io/neverendingbooks/category/designermaths">DesignerMaths</a>.</p>
+<p>If you have suggestions, please let me know.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/designer-maths/#comments">2 Comments</a></span>		</div>
+	</article>
+	</div><div class="post-9664 post type-post status-publish format-standard hentry category-france category-math category-imath tag-cartier tag-connes tag-dixmier tag-serre entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/bourbaki-and-grothendieck-serre/">Bourbaki and Grothendieck-Serre</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 16, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>This time of year I’m usually in France, or at least I was before Covid. This might explain for my recent obsession with French math YouTube interviews.</p>
+<p>Today’s first one is about Bourbaki’s golden years, the period between WW2 and 1975. Alain Connes is trying to get some anecdotes from <a href="https://en.wikipedia.org/wiki/Jean-Pierre_Serre">Jean-Pierre Serre</a>, <a href="https://en.wikipedia.org/wiki/Pierre_Cartier_(mathematician)">Pierre Cartier</a>, and <a href="https://en.wikipedia.org/wiki/Jacques_Dixmier">Jacques Dixmier</a>.</p>
+<p>If you don’t have the time to sit through the whole thing, perhaps you might have a look at the discussion on whether or not to include categories in Bourbaki (starting at 51.40 into the clip).</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/QqR459KxDVU?start=3100" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>Here are some other time-slots (typed on a qwerty keyboard, mes excuses) with some links.</p>
+<ul>
+<li>8.59 : Canular stupide (<a href="https://lievenlebruyn.github.io/neverendingbooks/according-to-groth-iv-22">mort de Bourbaki</a>)</li>
+<li>15.45 : recrutement de <a href="https://en.wikipedia.org/wiki/Jean-Louis_Koszul">Koszul</a></li>
+<li>17.45 : recrutement de Grothendieck</li>
+<li>26.15 : influence de Serre</li>
+<li>28.05 : importance des ultra filtres</li>
+<li>35.35 : <a href="https://en.wikipedia.org/wiki/Yves_Meyer">Meyer</a></li>
+<li>37.20 : faisceaux</li>
+<li>51.00 : Grothendieck</li>
+<li>51.40 : des categories, <a href="https://www.elsevier.com/books/introduction-to-algebraic-geometry-and-algebraic-groups/demazure/978-0-444-85443-8">Gabriel-Demazure</a></li>
+<li>57.50 : lemme de Serre, theoreme de Weil</li>
+<li>1.03.20 : Chevalley vs. Godement</li>
+<li>1.05.26 : retraite Dieudonne</li>
+<li>1.07.05 : retraite</li>
+<li>1.10.00 : Weil vs. Serre-Borel</li>
+<li>1.13.50 : hierarchie Bourbaki</li>
+<li>1.20.22 : categories</li>
+<li>1.21.30 : Bourbaki, une secte?</li>
+<li>1.22.15 : <a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-rejected-proposal-ever">Grothendieck C.N.R.S. 1984</a></li>
+</ul>
+<p>The second one is an interview conducted by Alain Connes with Jean-Pierre Serre on the <a href="https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Letters/GS.pdf">Grothendieck-Serre correspondence</a>.</p>
+<p>Again, if you don’t have the energy to sit through it all, perhaps I can tempt you with Serre’s reaction to Connes bringing up the subject of toposes (starting at 14.36 into the clip).</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/pOv-ygSynRI?start=875" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<ul>
+<li>2.10 : 2e these de Grothendieck: des faisceaux</li>
+<li>3.50 : Grothendieck -&gt; Bourbaki</li>
+<li>6.46 : Tohoku</li>
+<li>8.00 : categorie des diagrammes</li>
+<li>9.10 : <a href="https://lievenlebruyn.github.io/neverendingbooks/krull-paris">schemas et Krull</a></li>
+<li>10.50 : motifs</li>
+<li>11.50 : cohomologie etale</li>
+<li>14.05 : Weil</li>
+<li>14.36 : topos</li>
+<li>16.30 : Langlands</li>
+<li>19.40 : Grothendieck, <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-3">cours d’ecologie</a></li>
+<li>24.20 : Dwork</li>
+<li>25.45 : Riemann-Roch</li>
+<li>29.30 : influence de Serre</li>
+<li>30.50 : fin de correspondence</li>
+<li>32.05 : pourquoi?</li>
+<li>33.10 : SGA 5</li>
+<li>34.50 : methode G. vs. theorie des nombres</li>
+<li>37.00 : paranoia</li>
+<li>37.15 : Grothendieck = centrale nucleaire</li>
+<li>38.30 : <a href="http://cm2vivi2002.free.fr/AG-biblio/AG-clesonges.pdf">Clef des songes</a></li>
+<li>42.35 : <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-4">30.000 pages, probleme du mal</a></li>
+<li>44.25 : Ribenboim</li>
+<li>45.20 : Grothendieck a Paris, publication <a href="https://fr.wikipedia.org/wiki/R%C3%A9coltes_et_Semailles">R et S</a></li>
+<li>48.00 : 50 ans IHES, lettre a Bourguignon</li>
+<li>50.46 : Laurant Lafforgue</li>
+<li>51.35 : <a href="https://lievenlebruyn.github.io/neverendingbooks/g-spots-saint-girons">Lasserre</a></li>
+<li>53.10 : l’humour</li>
+</ul>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/bourbaki-and-grothendieck-serre/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9280 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-stories tag-dynkin tag-kneser tag-lattices tag-leech tag-lie tag-niemeier tag-weyl tag-witt entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/witt-and-his-niemeier-lattices/">Witt and his Niemeier lattices</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 19, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><strong>Sunday, January 28th 1940, Hamburg</strong></p>
+<p><a href="https://en.wikipedia.org/wiki/Ernst_Witt">Ernst Witt</a> wants to get two papers out of his system because he knows he’ll have to enter the Wehrmacht in February.</p>
+<p>The first one, <a href="https://www.semanticscholar.org/paper/Spiegelungsgruppen-und-Aufz%C3%A4hlung-halbeinfacher-Witt/165e95a3eabc637a3d0a8c909d02a7f38f52a333">“Spiegelungsgruppen und Aufzählung halbeinfacher Liescher Ringe”</a>, contains his own treatment of the root systems of semisimple Lie algebras and their reflexion groups, following up on previous work by Killing, Cartan, Weyl, van der Waerden and Coxeter.</p>
+<p></p><center><br>
+<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/ErnstWitt_PaulBernays_etc_1932_MFO.jpg?1616138270884" width="100%"><br>
+</center>
+<p>(Photo: Natascha Artin, Nikolausberg 1933): From left to right: Ernst Witt; Paul Bernays; Helene Weyl; <a href="https://en.wikipedia.org/wiki/Hermann_Weyl">Hermann Weyl</a>; Joachim Weyl, Emil Artin; Emmy Noether; Ernst Knauf; unknown woman; Chiuntze Tsen; Erna Bannow (later became wife of Ernst Witt)</p>
+<p>Important for our story is that this paper contains the result stating that integral lattices generated by norm 2 elements are direct sums of root systems of the simply laced Dynkin diagrans $A_n, D_n$ and $E_6,E_7$ or $E_8$ (Witt uses a slightly different notation).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DynkinDiagrams.jpg" width="50%"><br>
+</center>
+<p>In each case, Witt knows of course the number of roots and the determinant of the Gram matrix<br>
+\[<br>
+\begin{array}{c|cc}<br>
+&amp; \# \text{roots} &amp; \text{determinant} \\<br>
+\hline<br>
+A_n &amp; n^2+n &amp; n+1 \\<br>
+D_n &amp; 2n^2-2n &amp; 4 \\<br>
+E_6 &amp; 72 &amp; 3 \\<br>
+E_7 &amp; 126 &amp; 2 \\<br>
+E_8 &amp; 240 &amp; 1<br>
+\end{array}<br>
+\]<br>
+The second paper <a href="https://www.semanticscholar.org/paper/Eine-Identit%C3%A4t-zwischen-Modulformen-zweiten-Grades-Witt/ff9a4e216014bf433dc870eebf07baf6d9630a7c">“Eine Identität zwischen Modulformen zweiten Grades”</a> proves that there are just two positive definite even unimodular lattices (those in which every squared length is even, and which have one point per unit volume, that is, have determinant one) in dimension sixteen, $E_8 \oplus E_8$ and $D_{16}^+$. Previously, <a href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/7/https/en.wikipedia.org/wiki/Louis_J._Mordell">Louis Mordell</a> showed that the only unimodular even lattice in dimension $8$ is $E_8$.</p>
+<p>The connection with modular forms is via their theta series, listing the number of lattice points of each squared length<br>
+\[<br>
+\theta_L(q) = \sum_{m=0}^{\infty} \#\{ \lambda \in L : (\lambda,\lambda)=m \} q^{m} \]<br>
+which is a modular form of weight $n/2$ ($n$ being the dimension which must be divisible by $8$) in case $L$ is a positive definitive even unimodular lattice.</p>
+<p>The algebra of all modular forms is generated by the Eisenstein series $E_2$ and $E_3$ of weights $4$ and $6$, so in dimension $8$ we have just one possible theta series<br>
+\[<br>
+\theta_L(q) = E_2^2 = 1+480 q^2+ 61920 q^4+ 1050240 q^6+ \dots \]</p>
+<p>It is interesting to read Witt’s proof of his main result (Satz 3) in which he explains how he constructed the possible even unimodular lattices in dimension $16$.</p>
+<p>He knows that the sublattice of $L$ generated by the $480$ norm two elements must be a direct sum of root lattices. His knowledge of the number of roots in each case tells him there are only two possibilities<br>
+\[<br>
+E_8 \oplus E_8 \qquad \text{and} \qquad D_{16} \]<br>
+The determinant of the Gram matrix of $E_8 \oplus E_8$ is one, so this one is already unimodular. The remaining possibility<br>
+\[<br>
+D_{16} = \{ (x_1,\dots,x_{16}) \in \mathbb{Z}^{16}~|~x_1+ \dots + x_{16} \in 2 \mathbb{Z} \} \]<br>
+has determinant $4$ so he needs to add further lattice points (necessarily contained in the dual lattice $D_{16}^*$) to get it unimodular. He knows the coset representatives of $D_{16}^*/D_{16}$:<br>
+\[<br>
+\begin{cases}<br>
+[0]=(0, \dots,0) &amp;~\text{of norm $0$} \\<br>
+[1]=(\tfrac{1}{2},\dots,\tfrac{1}{2}) &amp;~\text{of norm $4$} \\<br>
+[2]=(0,\dots,0,1) &amp;~\text{of norm $1$} \\<br>
+[3]=(\tfrac{1}{2},\dots,\tfrac{1}{2},-\tfrac{1}{2}) &amp;~\text{of norm $4$}<br>
+\end{cases}<br>
+\]<br>
+and he verifies that the determinant of $D_{16}^+=D_{16}+([1]+D_{16})$ is indeed one (btw. adding coset $[3]$ gives an isomorphic lattice). Witt calls this procedure to arrive at the correct lattices forced (‘zwangslaufig’).</p>
+<p>So, how do you think Witt would go about finding even unimodular lattices in dimension $24$?</p>
+<p>To me it is clear that he would start with a direct sum of root lattices whose dimensions add up to $24$, compute the determinant of the Gram matrix and, if necessary, add coset classes to arrive at a unimodular lattice.</p>
+<p>Today we would call this procedure ‘adding glue’, after <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Martin Kneser</a>, who formalised this procedure in 1967.</p>
+<p>On January 28th 1940, Witt writes that he found more than $10$ different classes of even unimodular lattices in dimension $24$ (without giving any details) and mentioned that the determination of the total number of such lattices will not be entirely trivial (‘scheint nicht ganz leicht zu sein’).</p>
+<p>The complete classification of all $24$ even unimodular lattices in dimension $24$ was achieved by <a href="https://en.wikipedia.org/wiki/Hans-Volker_Niemeier">Hans Volker Niemeier</a> in his <a href="https://www.mathgenealogy.org/id.php?id=57076">1968 Ph.D. thesis</a> “Definite quadratische Formen der Dimension 24 und Diskriminante 1”, under the direction of Martin Kneser. Naturally, these lattices are now known as the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>.</p>
+<p><strong>Which of the Niemeier lattices were known to Witt in 1940?</strong></p>
+<p>There are three obvious certainties: $E_8 \oplus E_8 \oplus E_8$, $E_8 \oplus D_{16}^+$ (both already unimodular, the second by Witt’s work) and $D_{24}^+$ with a construction analogous to the one of $D_{16}^+$.</p>
+<p>To make an educated guess about the remaining Witt-Niemeier lattices we can do two things:</p>
+<ol>
+<li>use our knowledge of Niemeier lattices to figure out which of these Witt was most likely to stumble upon, and</li>
+<li>imagine how he would adapt his modular form approach in dimension $16$ to dimension $24$.</li>
+</ol>
+<p>Here’s Kneser’s neighbourhood graph of the Niemeier lattices. Its vertices are the $24$ Niemeiers and there’s an edge between $L$ and $M$ whenever the intersection $L \cap M$ is of index $2$ in both $L$ and $M$. In this case, $L$ and $M$ are called neighbours.</p>
+<p></p><center><br>
+<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Neighborhood_graph_of_Niemeier_lattices.svg/1080px-Neighborhood_graph_of_Niemeier_lattices.svg.png" width="60%"><br>
+</center>
+<p>Although the theory of neighbours was not known to Witt, the graph may give an indication of how likely it is to dig up a new Niemeier lattice by poking into an already discovered one.<br>
+The three certainties are the three lattices at the bottom of the neighborhood graph, making it more likely for the lattices in the lower region to be among Witt’s list.</p>
+<p>For the other approach, the space of modular forms of weight $12$ is two dimensional, with a basis formed by the series<br>
+\[<br>
+\begin{cases}<br>
+E_6(q) = 1 + \tfrac{65520}{691}(q+2049 q^2 + 177148 q^3+4196353q^4+\dots \\<br>
+\Delta(q) = q-24 q^2+252q^3-1472q^4+ \dots<br>
+\end{cases}<br>
+ \]</p>
+<p>If you are at all with me, Witt would start with a lattice $R$ which is a direct sum of root lattices, so he would know the number of its roots (the norm $2$ vectors in $R$), let’s call this number $r$. Now, he wants to construct an even unimodular lattice $L$ containing $R$, so the theta series of both $L$ and $R$ must start off with $1 + r q^2 + \dots$. But, then he knows<br>
+\[<br>
+\theta_L(q) = E_6(q) + (r-\frac{65520}{691})\Delta(q) \]<br>
+and comparing coefficients of $\theta_L(q)$ with those of $\theta_R(q)$ will give him an idea what extra vectors he has to throw in.</p>
+<p>If we’re generous to Witt (and frankly, why shouldn’t we), we may believe that he used his vast knowledge of Steiner systems (a few years earlier he wrote the definite paper on the Mathieu groups, and a paper on Steiner systems) to construct in this way the lattices $(A_1^{24})^+$ and $(A_2^{12})^+$.</p>
+<p>The ‘glue’ for $(A_1^{24})^+$ is coming from the <a href="https://en.wikipedia.org/wiki/Binary_Golay_code#:~:text=The%20extended%20binary%20Golay%20code,bit%20errors%20can%20be%20detected.">extended binary Golay code</a>, which itself uses the Steiner system $S(5,8,24)$. $(A_2^{12})^+$ is constructed using the <a href="https://en.wikipedia.org/wiki/Ternary_Golay_code#:~:text=The%20extended%20ternary%20Golay%20code,as%20the%20ternary%20Golay%20code.">extended ternary Golay code</a>, based on the Steiner system $S(5,6,12)$.</p>
+<p>The one thing that would never have crossed his mind that sunday in 1940 was to explore the possibility of an even unimodular 24-dimensional lattice $\Lambda$ without any roots!</p>
+<p>One with $r=0$, and thus with a theta series starting off as<br>
+\[<br>
+\theta_{\Lambda}(q) = 1 + 196560 q^4 + 16773120 q^6 + \dots \]<br>
+No, he did <strong>not</strong> find the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> that day.</p>
+<p>If he would have stumbled upon it, it would have simply blown his mind.</p>
+<p>It would have been so much against all his experiences and intuitions that he would have dropped everything on the spot to write a paper about it, or at least, he would have mentioned in his ‘more than $10$ lattices’-claim that, surprisingly, one of them was an even unimodular lattice without any roots.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/witt-and-his-niemeier-lattices/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9078 post type-post status-publish format-standard hentry category-math category-rants category-stories category-imath tag-borcherds tag-grover tag-koblitz tag-menezes tag-quantum-comuters tag-shor entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/teapot-supremacy/">Teapot supremacy</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 13, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>No, this is not another timely post about the British Royal family.</p>
+<p>It’s about Richard Borcherds’ “teapot test” for <a href="https://en.wikipedia.org/wiki/Quantum_computing">quantum computers</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/teapot.jpg" width="100%"><br>
+</center>
+<p>A lot of money is being thrown at the quantum computing hype, causing people to leave academia for quantum computing firms. A recent example (<a href="https://press.vub.ac.be/vub-alumnus-bob-coecke-to-head-cambridge-quantum-computing">hitting the press</a> even in Belgium) being the <a href="https://www.prnewswire.com/news-releases/cambridge-quantum-computing-appoints-oxford-university-professor-bob-coecke-as-chief-scientist-301200425.html">move of Bob Coecke</a> from Oxford University to <a href="https://cambridgequantum.com/">Cambridge Quantum Computing</a>.</p>
+<p>Sure, quantum computing is an enticing idea, and we have fantastic quantum algorithms such as <a href="https://en.wikipedia.org/wiki/Shor%27s_algorithm">Shor’s factorisation algorithm</a> and <a href="https://en.wikipedia.org/wiki/Grover%27s_algorithm">Grover’s search algorithm</a>.</p>
+<p>The (engineering) problem is building quantum computers with a large enough number of qubits, which is very difficult due to <a href="https://en.wikipedia.org/wiki/Quantum_decoherence">quantum decoherence</a>. To an outsider it may appear that the number of qubits in a working quantum computer is growing at best linearly, if not logarithmic, in sharp contrast to <a href="https://en.wikipedia.org/wiki/Moore%27s_law">Moore’s law</a> for classical computers, stating that the number of transistors in an integrated circuit doubles every two years.</p>
+<p>Quantum computing evangelists assure us that this is nonsense, and that we should replace Moore’s law by <a href="https://hackernoon.com/nevens-law-paradigm-shift-in-quantum-computers-e6c429ccd1fc">Neven’s law</a> claiming that the computing power of quantum computers will grow not just exponentially, but doubly exponentially!</p>
+<p>What is behind these exaggerated claims?</p>
+<p>In 2015 the NSA released a policy statement on the need for <a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">post-quantum cryptography</a>. In the paper <a href="https://eprint.iacr.org/2015/1018.pdf">“A riddle wrapped in an enigma”</a>, <a href="https://en.wikipedia.org/wiki/Neal_Koblitz">Neil Koblitz</a> and <a href="https://en.wikipedia.org/wiki/Alfred_Menezes">Alfred Menezes</a> carefully examined NSA’s possible strategies behind this assertion.</p>
+<p>Can the NSA break <a href="https://csrc.nist.gov/projects/post-quantum-cryptography">PQC</a>? Can the NSA break <a href="https://en.wikipedia.org/wiki/RSA_(cryptosystem)">RSA</a>? Does the NSA believes that <a href="https://crypto.stackexchange.com/questions/35343/rsa-3072-is-65-536-more-difficult-to-factor-than-2048">RSA-3072</a> is much more quantum-resistant than <a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">ECC-256</a> and even ECC-384?, and so on.</p>
+<p>Perhaps the most plausible of all explanations is this one : the NSA is using a diversion strategy aimed at Russia and China.</p>
+<blockquote><p>Suppose that the NSA believes that, although a large-scale quantum computer might eventually be built, it will be hugely expensive. From a cost standpoint it will be less analogous to Alan Turing’s bombe than to the Manhattan Project or the Apollo program, and it will be within the capabilities of only a small number of nation-states and huge corporations.</p>
+<p>Suppose also that, in thinking about the somewhat adversarial relationship that still exists between the U.S. and both China and Russia, especially in the area of cybersecurity, the NSA asked itself “How did we win the Cold War? The main strategy was to goad the Soviet Union into an arms race that it could not afford, essentially bankrupting it. Their GNP was so much less than ours, what was a minor set-back for our economy was a major disaster for theirs. It was a great strategy. Let’s try it again.”</p></blockquote>
+<p>This brings us to the claim of <a href="https://en.wikipedia.org/wiki/Quantum_supremacy">quantum supremacy</a>, that is, demonstrating that a programmable quantum device can solve a problem that no classical computer can solve in any feasible amount of time.</p>
+<p>In 2019, Google claimed “to have reached quantum supremacy with an array of 54 qubits out of which 53 were functional, which were used to perform a series of operations in 200 seconds that would take a supercomputer about 10,000 years to complete”. In December 2020, a group based in USTC reached quantum supremacy by implementing a type of Boson sampling on 76 photons with their photonic quantum computer. They stated that to generate the number of samples the quantum computer generates in 20 seconds, a classical supercomputer would require 600 million years of computation.</p>
+<p>Richard Borcherds rants against the type of problems used to claim quantum ‘supremacy’. He proposes the ‘teapot problem’ which a teapot can solve instantaneously, but will be impossibly hard for classical (and even quantum) computers. That is, any teapot achieves ‘teapot supremacy’ over classical and quantum computers!</p>
+<p>Another point of contention are the ‘real-life applications’ quantum computers are said to be used for. Probably he is referring to <a href="https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-5507">Volkswagen’s plan for traffic optimization with a D-Wave quantum computer in Lisbon</a>.</p>
+<blockquote><p>“You could give these guys a time machine and all they’d use it for was going back to watch some episodes of some soap opera they missed”</p></blockquote>
+<p>Enjoy!</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/sFhhQRxWTIM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/teapot-supremacy/#comments">One Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -305,7 +499,7 @@ Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/8/">8</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/32/">32</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/20/">20</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -321,7 +515,7 @@ Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">10253</span>
+        <span class="ssp-id" style="display:none">9078</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

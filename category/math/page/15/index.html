@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,277 +147,192 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>math</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8516 post type-post status-publish format-standard hentry category-groups category-math category-number-theory tag-congruence-subgroup tag-dessins-denfant tag-farey tag-kulkarni tag-monstrous tag-sage entry">
+	<div class="post-7453 post type-post status-publish format-standard hentry category-groups category-math tag-conway tag-monster tag-moonshine tag-norton entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/">Monstrous dessins 3</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24/">The defining property of 24</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published August 3, 2019 by lieven	</p>
+		Published January 2, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2">A long while ago</a> I promised to take you from the action by the modular group $\Gamma=PSL_2(\mathbb{Z})$ on the lattices at hyperdistance $n$ from the standard orthogonal laatice $L_1$ to the corresponding ‘monstrous’ Grothendieck dessin d’enfant.</p>
-<p>Speaking of dessins d’enfant, let me point you to the latest intriguing paper by Yuri I. Manin and Matilde Marcolli, ArXived a few days ago <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a>, on how to build a quantum system for the absolute Galois group from dessins d’enfant (more on this, I promise, later).</p>
-<p>Where were we?</p>
-<p>We’ve seen natural one-to-one correspondences between (a) points on the projective line over $\mathbb{Z}/n\mathbb{Z}$, (b) lattices at hyperdistance $n$ from $L_1$, and (c) coset classes of the congruence subgroup $\Gamma_0(n)$ in $\Gamma$.</p>
-<p>How to get from there to a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">dessin d’enfant</a>?</p>
-<p>The short answer is: it’s all in Ravi S. Kulkarni’s paper, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1135.</p>
-<p>It is a complete mystery to me why Tatitscheff, He and McKay don’t mention Kulkarni’s paper in <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>. Because all they do (and much more) is in Kulkarni.</p>
-<p>I’ve blogged about Kulkarni’s paper years ago:</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">the Dedekind tessalation</a> it was all about assigning special polygons to subgroups of finite index of $\Gamma$.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams">Modular quilts and cuboid tree diagram</a> it did go on assigning (multiple) cuboid trees to a (conjugacy class) of such finite index subgroup.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons">Hyperbolic Mathieu polygons</a> the story continued on a finite-to-one connection between special hyperbolic polygons and cuboid trees.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes">Farey codes</a> it was shown how to encode such polygons by a Farey-sequence.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups">Generators of modular subgroups</a> it was shown how to get generators of the finite index subgroups from this Farey sequence.</p>
-<p>The modular group is a free product<br>
-\[<br>
-\Gamma = C_2 \ast C_3 = \langle s,u~|~s^2=1=u^3 \rangle \]<br>
-with lifts of $s$ and $u$ to $SL_2(\mathbb{Z})$ given by the matrices<br>
-\[<br>
-S=\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix},~\qquad U= \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; -1 \end{bmatrix} \]</p>
-<p>As a result, any permutation representation of $\Gamma$ on a set $E$ can be represented by a $2$-coloured graph (with black and white vertices) and edges corresponding to the elements of the set $E$.</p>
-<p>Each white vertex has two (or one) edges connected to it and every black vertex has three (or one). These edges are the elements of $E$ permuted by $s$ (for white vertices) and $u$ (for black ones), the order of the 3-cycle determined by going counterclockwise round the vertex.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rulesGamma.jpg" width="100%"><br>
-</center>
-<p>Clearly, if there’s just one edge connected to a vertex, it gives a fixed point (or 1-cycle) in the corresponding permutation.</p>
-<p>The ‘monstrous dessin’ for the congruence subgroup $\Gamma_0(n)$ is the picture one gets from the permutation $\Gamma$-action on the points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$, or equivalently, on the coset classes or on the lattices at hyperdistance $n$.</p>
-<p>Kulkarni’s paper (or the blogposts above) tell you how to get at this picture starting from a fundamental domain of $\Gamma_0(n)$ acting on teh upper half-plane by Moebius transformations.</p>
-<p>Sage gives a nice image of this fundamental domain via the command</p>
-<p><code><br>
-FareySymbol(Gamma0(n)).fundamental_domain()<br>
-</code></p>
-<p>Here’s the image for $n=6$:</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg" width="60%"><br>
-</center>
-<p>The boundary points (on the halflines through $0$ and $1$ and the $4$ half-circles need to be identified which is indicaed by matching colours. So the 2 halflines are identified as are the two blue (and green) half-circles (in opposite direction).</p>
-<p>To get the dessin from this, let’s first look at the interior points. A white vertex is a point in the interior where two black and two white tiles meet, a black vertex corresponds to an interior points where three black and three white tiles meet.</p>
-<p>Points on the boundary where tiles meet are coloured red, and after identification two of these reds give one white or black vertex. Here’s the intermediate picture</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi6.jpg" width="60%"><br>
-</center>
-<p>The two top red points are identified giving a white vertex as do the two reds on the blue half-circles and the two reds on the green half-circles, because after identification two black and two white tiles meet there.</p>
-<p>This then gives us the ‘monstrous’ modular dessin for $n=6$ of the Tatitscheff, He and McKay paper:</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
-</center>
-<p>Let’s try a more difficult example: $n=12$. Sage gives us as fundamental domain</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.jpg" width="60%"><br>
-</center>
-<p>giving us the intermediate picture</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi12.jpg" width="60%"><br>
-</center>
-<p>and spotting the correct identifications, this gives us the ‘monstrous’ dessin for $\Gamma_0(12)$ from the THM-paper:</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"></p>
-<p>In general there are several of these 2-coloured graphs giving the same permutation representation, so the obtained ‘monstrous dessin’ depends on the choice of fundamental domain.</p>
-<p>You’ll have noticed that the domain for $\Gamma_0(6)$ was symmetric, whereas the one Sage provides for $\Gamma_0(12)$ is not.</p>
-<p>This is caused by Sage using the Farey-code<br>
-\[<br>
-\xymatrix{<br>
-0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_1 &amp; \frac{1}{5} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; 1}<br>
-\]</p>
-<p>One of the nice results from Kulkarni’s paper is that for any $n$ there is a symmetric Farey-code, giving a perfectly symmetric fundamental domain for $\Gamma_0(n)$. For $n=12$ this symmetric code is</p>
+			<p>From <a href="https://en.wikipedia.org/wiki/24_(number)">Wikipedia on 24</a>:</p>
+<p>“$24$ is the only number whose divisors, namely $1, 2, 3, 4, 6, 8, 12, 24$, are exactly those numbers $n$ for which every invertible element of the commutative ring $\mathbb{Z}/n\mathbb{Z}$ is a square root of $1$. It follows that the multiplicative group $(\mathbb{Z}/24\mathbb{Z})^* = \{ \pm 1, \pm 5, \pm 7, \pm 11 \}$ is isomorphic to the additive group $(\mathbb{Z}/2\mathbb{Z})^3$. This fact plays a role in <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a>.”</p>
+<p>Where did that come from?</p>
+<p>In the original <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">“Monstrous Moonshine” paper by John Conway and Simon Norton</a>, section 3 starts with:</p>
+<p>“It is a curious fact that the divisors $h$ of $24$ are precisely those numbers $h$ for which $x.y \equiv 1~(mod~h)$ implies $x \equiv y~(mod~h)$.”</p>
+<p>and a bit further they even call this fact:</p>
+<p> “our ‘defining property of $24$'”.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/ConwayPicture.jpg"></p>
+<p>The proof is pretty straightforward.</p>
+<p>We want all $h$ such that every unit in $\mathbb{Z}/h \mathbb{Z}$ has order two.</p>
+<p>By the Chinese remainder theorem we only have to check this for prime powers dividing $h$.</p>
+<p>$5$ is a unit of order $4$ in $\mathbb{Z}/16 \mathbb{Z}$.</p>
+<p>$2$ is a unit of order $6$ in $\mathbb{Z}/ 9 \mathbb{Z}$.</p>
+<p>A generator of the cyclic group $(\mathbb{Z}/p\mathbb{Z})^*$ is a unit of order $p-1 &gt; 2$ in $\mathbb{Z}/p \mathbb{Z}$, for any prime number $p \geq 5$.</p>
+<p>This only leaves those $h$ dividing $2^3.3=24$.</p>
+<p>But, what does it have to do with monstrous moonshine?</p>
+<p>Moonshine assigns to elements of the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a> $\mathbb{M}$ a specific subgroup of $SL_2(\mathbb{Q})$ containing a cofinite congruence subgroup</p>
 <p>\[<br>
-\xymatrix{<br>
-0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; \frac{5}{6} \ar@{-}[r]_1 &amp; 1}<br>
-\]</p>
-<p>It would be nice to see whether using these symmetric Farey-codes gives other ‘monstrous dessins’ than in the THM-paper.</p>
-<p>Remains to identify the edges in the dessin with the lattices at hyperdistance $n$ from $L_1$.</p>
-<p>Using the tricks from the previous post it is quite easy to check that for any $n$ the monstrous dessin for $\Gamma_0(n)$ starts off with the lattices $L_{M,\frac{g}{h}} = M,\frac{g}{h}$ as below</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/startdessin.jpg" width="50%"><br>
-</center>
-<p>Let’s do a sample computation showing that the action of $s$ on $L_n$ gives $L_{\frac{1}{n}}$:</p>
+\Gamma_0(N) = \{ \begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}~|~a,b,c,d \in \mathbb{Z}, ad-Nbc = 1 \} \]</p>
+<p>for some natural number $N = h.n$ where $n$ is the order of the monster-element, $h^2$ divides $N$ and … $h$ is a divisor of $24$.</p>
+<p>To begin to understand how the defining property of $24$ is relevant in this, take any strictly positive rational number $M$ and any pair of coprime natural numbers $g fixes $M \frac{g}{h}$ if we have that<br>
+\[<br>
+\alpha_{M\frac{g}{h}} \Gamma_0(N) \alpha_{M\frac{g}{h}}^{-1} \subset SL_2(\mathbb{Z}) \]</p>
+<p>For those in the know, $M \frac{g}{h}$ stands for the $2$-dimensional integral lattice<br>
+\[<br>
+\mathbb{Z} (M \vec{e}_1 + \frac{g}{h} \vec{e}_2) \oplus \mathbb{Z} \vec{e}_2 \]<br>
+and the condition tells that $\Gamma_0(N)$ preserves this lattice under base-change (right-multiplication).</p>
+<p>In “Understanding groups like $\Gamma_0(N)$” Conway describes the groups appearing in monstrous moonshine as preserving specific finite sets of these lattices.</p>
+<p>For this, it is crucial to determine all $M\frac{g}{h}$ fixed by $\Gamma_0(N)$.</p>
 <p>\[<br>
-L_n.s = \begin{bmatrix} n &amp; 0 \\ 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} \]</p>
-<p>and then, as last time, to determine the class of the lattice spanned by the rows of this matrix we have to compute</p>
+\alpha_{M\frac{g}{h}}.\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} 1 &amp; M \\ 0 &amp; 1 \end{bmatrix} \]</p>
+<p>so we must have that $M$ is a natural number, or that $M\frac{g}{h}$ is a number-like lattice, in Conway-speak.</p>
 <p>\[<br>
-\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -n \end{bmatrix} \]</p>
-<p>which is class $L_{\frac{1}{n}}$. And similarly for the other edges.</p>
+\alpha_{M\frac{g}{h}}.\begin{bmatrix} 1 &amp; 0 \\ N &amp; 1 \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} 1 + \frac{Ng}{Mh} &amp; – \frac{Ng^2}{Mh^2} \\ \frac{N}{M} &amp; 1 – \frac{Ng}{Mh} \end{bmatrix} \]</p>
+<p>so $M$ divides $N$, $Mh$ divides $Ng$ and $Mh^2$ divides $Ng^2$. As $g$ and $h$ are coprime it follows that $Mh^2$ must divide $N$.</p>
+<p>Now, for an arbitrary element of $\Gamma_0(N)$ we have</p>
+<p>\[<br>
+\alpha_{M\frac{g}{h}}.\begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} a + c \frac{Ng}{Mh} &amp; Mb – c \frac{Ng^2}{Mh^2} – (a-d) \frac{g}{h} \\ c \frac{N}{M} &amp; d – c \frac{Ng}{Mh} \end{bmatrix} \]<br>
+and using our divisibility requirements it follows that this matrix belongs to $SL_2(\mathbb{Z})$ if $a-d$ is divisible by $h$, that is if $a \equiv d~(mod~h)$.</p>
+<p>We know that $ad-Nbc=1$ and that $h$ divides $N$, so $a.d \equiv 1~(mod~h)$, which implies $a \equiv d~(mod~h)$ if $h$ satisfies the defining property of $24$, that is, if $h$ divides $24$.</p>
+<p>Concluding, $\Gamma_0(N)$ preserves exactly those lattices $M\frac{g}{h}$ for which<br>
+\[<br>
+1~|~M~|~\frac{N}{h^2}~\quad~\text{and}~\quad~h~|~24 \]</p>
+<p>A first step towards figuring out the <a href="https://lievenlebruyn.github.io/neverendingbooks/looking-for-the-moonshine-picture">Moonshine Picture</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/#comments">2 Comments</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8489 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-big-picture tag-conway tag-modular-group tag-monstrous-moonshine entry">
+	</div><div class="post-7444 post type-post status-publish format-standard hentry category-math category-stories entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/">Monstrous dessins 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-matharty-2018/">A Math(Art)y 2018</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 24, 2019 by lieven	</p>
+		Published January 1, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Let’s try to identify the $\Psi(n) = n \prod_{p|n}(1+\frac{1}{p})$ <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</a> with the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from the standard lattice $L_1$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</p>
-<p>Here are all $24=\Psi(12)$ lattices at hyperdistance $12$ from $L_1$ (the boundary lattices):</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12.jpg" width="100%"></p>
-<p>You can also see the $4 = \Psi(3)$ lattices at hyperdistance $3$ (those connected to $1$ with a red arrow) as well as the intermediate $12 = \Psi(6)$ lattices at hyperdistance $6$.</p>
-<p>The vertices of Conway’s Big Picture are the projective classes of integral sublattices of the standard lattice $\mathbb{Z}^2=\mathbb{Z} e_1 \oplus \mathbb{Z} e_2$.</p>
-<p>Let’s say our sublattice is generated by the integral vectors $v=(v_1,v_2)$ and $w=(w_1.w_2)$. How do we determine its class $L_{M,\frac{g}{h}}$ where $M \in \mathbb{Q}_+$ is a strictly positive rational number and $0 \leq \frac{g}{h} 
-Here’s an example: the sublattice (the thick dots) is spanned by the vectors $v=(2,1)$ and $w=(1,4)$</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/sublattice2114.jpg" width="60%"><br>
-</center>
-<p>Well, we try to find a basechange matrix in $SL_2(\mathbb{Z})$ such that the new 2nd base vector is of the form $(0,z)$. To do this take coprime $(c,d) \in \mathbb{Z}^2$ such that $cv_1+dw_1=0$ and complete with $(a,b)$ satisfying $ad-bc=1$ via <a href="https://en.wikipedia.org/wiki/B%C3%A9zout%27s_theorem">Bezout</a> to a matrix in $SL_2(\mathbb{Z})$ such that<br>
-\[<br>
-\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \begin{bmatrix} v_1 &amp; v_2 \\ w_1 &amp; w_2 \end{bmatrix} = \begin{bmatrix} x &amp; y \\ 0 &amp; z \end{bmatrix} \]<br>
-then the sublattice is of class $L_{\frac{x}{z},\frac{y}{z}~mod~1}$.</p>
-<p>In the example, we have<br>
-\[<br>
-\begin{bmatrix} 0 &amp; 1 \\ -1 &amp; 2 \end{bmatrix} \begin{bmatrix} 2 &amp; 1 \\ 1  &amp; 4 \end{bmatrix} = \begin{bmatrix} 1 &amp; 4 \\ 0 &amp; 7 \end{bmatrix} \]<br>
-so this sublattice is of class $L_{\frac{1}{7},\frac{4}{7}}$.</p>
-<p>Starting from a class $L_{M,\frac{g}{h}}$ it is easy to work out its hyperdistance from $L_1$: let $d$ be the smallest natural number making the corresponding matrix integral<br>
-\[<br>
-d. \begin{bmatrix} M &amp; \frac{g}{h} \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} u &amp; v \\ 0 &amp; w \end{bmatrix} \in M_2(\mathbb{Z}) \]<br>
-then $L_{M,\frac{g}{h}}$ is at hyperdistance $u . w$ from $L_1$.</p>
-<p>Now that we know how to find the lattice class of any sublattice of $\mathbb{Z}^2$, let us assign a class to any point $[c:d]$ of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
-<p>As $gcd(c,d)=1$, by Bezout we can find a integral matrix with determinant $1$<br>
-\[<br>
-S_{[c:d]} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \]<br>
-But then the matrix<br>
-\[<br>
-\begin{bmatrix} a.n &amp; b.n \\ c &amp; d \end{bmatrix} \]<br>
-has determinant $n$.</p>
-<p>Working backwards we see that the class $L_{[c:d]}$ of the sublattice of $\mathbb{Z}^2$ spanned by the vectors $(a.n,b.n)$ and $(c,d)$ is of hyperdistance $n$ from $L_1$.</p>
-<p>This is how the correspondence between points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ and classes in Conway’s big picture at hyperdistance $n$ from $L_1$ works.</p>
-<p>Let’s do an example. Take the point $[7:3] \in \mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">last time</a>), then<br>
-\[<br>
-\begin{bmatrix} -2 &amp; -1 \\ 7 &amp; 3 \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
-so we have to determine the class of the sublattice spanned by $(-24,-12)$ and $(7,3)$. As before we have to compute<br>
-\[<br>
-\begin{bmatrix} -2 &amp; -7 \\ 7 &amp; 24 \end{bmatrix} \begin{bmatrix} -24 &amp; -12 \\ 7 &amp; 3 \end{bmatrix} = \begin{bmatrix} -1 &amp; 3 \\ 0 &amp; -12 \end{bmatrix} \]<br>
-giving us that the class $L_{[7:3]} = L_{\frac{1}{12}\frac{3}{4}}$ (remember that the second term must be taken $mod~1$).</p>
-<p>If you do this for all points in $\mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (and $\mathbb{P}^1(\mathbb{Z}/6\mathbb{Z})$ and $\mathbb{P}^1(\mathbb{Z}/3 \mathbb{Z})$) you get this version of the picture we started with</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12coordinates.jpg" width="100%"><br>
-</center>
-<p>You’ll spot that the preimages of a canonical coordinate of $\mathbb{P}^1(\mathbb{Z}/m\mathbb{Z})$ for $m | n$ are the very same coordinate together with ‘new’ canonical coordinates in $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
-<p>To see that this correspondence is one-to-one and that the index of the congruence subgroup<br>
-\[<br>
-\Gamma_0(n) = \{ \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}~|~n|r~\text{and}~ps-qr=1 \} \]<br>
-in the full modular group $\Gamma = PSL_2(\mathbb{Z})$ is equal to $\Psi(n)$ it is useful to consider the action of $PGL_2(\mathbb{Q})^+$ on the right on the classes of lattices.</p>
-<p>The stabilizer of $L_1$ is the full modular group $\Gamma$ and the stabilizer of any class is a suitable conjugate of $\Gamma$. For example, for the class $L_n$ (that is, of the sublattice spanned by $(n,0)$ and $(0,1)$, which is of hyperdistance $n$ from $L_1$) this stabilizer is<br>
-\[<br>
-Stab(L_n) = \{ \begin{bmatrix} a &amp; \frac{b}{n} \\ c.n &amp; d \end{bmatrix}~|~ad-bc = 1 \} \]<br>
-and a very useful observation is that<br>
-\[<br>
-Stab(L_1) \cap Stab(L_n) = \Gamma_0(n) \]<br>
-This is the way Conway likes us to think about the congruence subgroup $\Gamma_0(n)$: it is the joint stabilizer of the classes $L_1$ and $L_n$ (as well as all classes in the ‘thread’ $L_m$ with $m | n$).</p>
-<p>On the other hand, $\Gamma$ acts by rotations on the big picture: it only fixes $L_1$ and maps a class to another one of the same hyperdistance from $L_1$.The index of $\Gamma_0(n)$ in $\Gamma$ is then the number of classes at hyperdistance $n$.</p>
-<p>To see that this number is $\Psi(n)$, first check that the classes at hyperdistance $p^k$ for $p$ a prime number and for all $k$ for the $p+1$ free valent tree with root $L_1$, so there are exactly $p^{k-1}(p+1)$ classes as hyperdistance $p^k$.</p>
-<p>To get from this that the number of hyperdistance $n$ classes is indeed $\Psi(n) = \prod_{p|n}p^{v_p(n)-1}(p+1)$ we have to use the prime- factorisation of the hyperdistance (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">this post</a>).</p>
-<p>The fundamental domain for the action of $\Gamma_0(12)$ by Moebius tranfos on the upper half plane must then consist of $48=2 \Psi(12)$ black or white hyperbolic triangles<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.png" width="60%"><br>
-</center>
-<p>Next time we’ll see how to deduce the ‘monstrous’ Grothendieck dessin d’enfant for $\Gamma_0(12)$ from it</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"><br>
-</center>
+			<p>Last night, on our way to the fireworks in Antwerp, we walked by this definition of prime numbers:</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/MAF.jpg"></p>
+<p>“The numbers, only divisible by $1$ and itself are: $2,3$ and every number before or after a multiple of $6$, without their squares or products.” (<a href="https://www.maarfo.com/purius-zeroest">Peter Wynen</a>)</p>
+<p>True enough.</p>
+<p>And a lot more user-friendly than: the generators of the multiplicative monoid of all natural numbers which are $\pm 1$ modulo $6$ are the prime numbers, except for $2$ and $3$.</p>
+<p>I wish you a 2018 full of math (and artistic) pleasures.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-matharty-2018/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8480 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-noncommutative category-number-theory tag-conway tag-dessins-denfant tag-grothendieck tag-mckay tag-monster tag-moonshine tag-ono tag-stein entry">
+	</div><div class="post-7374 post type-post status-publish format-standard hentry category-math category-number-theory tag-arithmetic-topology tag-knots tag-minhyong-kim tag-primes entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/">Monstrous dessins 1</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/arithmetic-topology-in-quanta/">Arithmetic topology in Quanta</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 22, 2019 by lieven	</p>
+		Published December 3, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6">Dedekind’s Psi-function</a> $\Psi(n)= n \prod_{p |n}(1 + \frac{1}{p})$ pops up in a number of topics:</p>
-<ul>
-<li>$\Psi(n)$ is the index of the congruence subgroup $\Gamma_0(n)$ in the modular group $\Gamma=PSL_2(\mathbb{Z})$,</li>
-<li>$\Psi(n)$ is the number of points in the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$,</li>
-<li>$\Psi(n)$ is the number of classes of $2$-dimensional lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">Conway’s big picture</a> from the standard lattice $L_1$,</li>
-<li>$\Psi(n)$ is the number of admissible maximal commuting sets of operators in the Pauli group of a single qudit.</li>
-</ul>
-<p>The first and third interpretation have obvious connections with <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous Moonshine</a>.</p>
-<p>Conway’s big picture originated from the desire to better understand the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">Moonshine groups</a>, and <a href="https://arxiv.org/pdf/1411.5354.pdf">Ogg’s Jack Daniels problem</a><br>
-asks for a conceptual interpretation of the fact that the prime numbers such that $\Gamma_0(p)^+$ is a genus zero group are exactly the prime divisors of the order of the Monster simple group.</p>
-<p>Here’s a nice talk by Ken Ono : <a href="https://www.youtube.com/watch?v=Jliw4bpefGU">Can’t you just feel the Moonshine?</a></p>
+			<p>Consider subscribing to the feed of the <a href="https://www.quantamagazine.org/mathematics/">mathematics section of Quantamagazine</a>.</p>
+<p>The articles there are invariably of high quality and quite informative.</p>
+<p>Their latest is <a href="https://www.quantamagazine.org/secret-link-uncovered-between-pure-math-and-physics-20171201/">Secret Link Uncovered Between Pure Math and Physics</a> by Kevin Hartnett.</p>
+<p>It features the work by number-theorist <a href="https://www.maths.ox.ac.uk/people/minhyong.kim">Minhyong Kim</a> of Oxford University.</p>
 <p></p><center><br>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Jliw4bpefGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+<img decoding="async" src="https://d2r55xnwy6nx47.cloudfront.net/uploads/2017/12/MHK_2K_01.jpg"><br>
 </center>
-<p>For this reason it might be worthwhile to make the connection between these two concepts and the number of points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ as explicit as possible.</p>
-<p>Surely all of this is classical, but it is nicely summarised in the paper by Tatitscheff, He and McKay <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>.</p>
-<p>The ‘monstrous dessins’ from their title refers to the fact that the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from $L_1$ are permuted by the action of the modular groups and so determine a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessin d’enfant</a>. In this paper they describe the dessins corresponding to the $15$ genus zero congruence subgroups $\Gamma_0(n)$, that is when $n=1,2,3,4,5,6,7,8,9,10,12,13,16,18$ or $25$.</p>
-<p>Here’s the ‘monstrous dessin’ for $\Gamma_0(6)$</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
-</center>
-<p>But, one can compute these dessins for arbitrary $n$, describing the ripples in Conway’s big picture, and try to figure out whether they are consistent with the Riemann hypothesis.</p>
-<p>We will get there eventually, but let’s start at an easy pace and try to describe <strong>the points of the projective line $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</strong>.</p>
-<p>Over a field $k$ the points of $\mathbb{P}^1(k)$ correspond to the lines through the origin in the affine plane $\mathbb{A}^2(k)$ and they can represented by projective coordinates $[a:b]$ which are equivalence classes of couples $(a,b) \in k^2- \{ (0,0) \}$ under scalar multiplication with non-zero elements in $k$, so with points $[a:1]$ for all $a \in k$ together with the point at infinity $[1:0]$. When $n=p$ is a prime number we have $\# \mathbb{P}^1(\mathbb{Z}/p\mathbb{Z}) = p+1$. Here are the $8$ lines through the origin in $\mathbb{A}^2(\mathbb{Z}/7\mathbb{Z})$</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/projline7.png" width="60%"><br>
-</center>
-<p>Over an arbitrary (commutative) ring $R$ the points of $\mathbb{P}^1(R)$ again represent equivalence classes, this time of pairs<br>
-\[<br>
-(a,b) \in R^2~:~aR+bR=R \]<br>
-with respect to scalar multiplication by units in $R$, that is<br>
-\[<br>
-(a,b) \sim (c,d)~\quad~\text{iff}~\qquad \exists \lambda \in R^*~:~a=\lambda c, b = \lambda d \]<br>
-For $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ we have to find all pairs of integers $(a,b) \in \mathbb{Z}^2$ with $0 \leq a,b Cremona’s trick to test for equivalence:<br>
-\[<br>
-(a,b) = (c,d) \in \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})~\quad \text{iff}~\quad ad-bc \equiv 0~mod~n \]<br>
-The problem is to find a canonical representative in each class in an efficient way because this is used a huge number of times in working with modular symbols.</p>
-<p>Perhaps the best algorithm, for large $n$, is sketched in pages 145-146 of Bill Stein’s <a href="https://wstein.org/books/modform/stein-modform.pdf">Modular forms: a computational approach</a>.</p>
-<p>For small $n$ the algorithm in $\S 1.3$ in the Tatitscheff, He and McKay paper suffices:</p>
-<ul>
-<li>Consider the action of $(\mathbb{Z}/n\mathbb{Z})^*$ on $\{ 0,1,…,n-1 \}=\mathbb{Z}/n\mathbb{Z}$ and let $D$ be the set of the smallest elements in each orbit,</li>
-<li>For each $d \in D$ compute the stabilizer subgroup $G_d$ for this action and let $C_d$ be the set of smallest elements in each $G_d$-orbit on the set of all elements in $\mathbb{Z}/n \mathbb{Z}$ coprime with $d$,</li>
-<li>Then $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})= \{ [c:d]~|~d \in D, c \in C_d \}$.</li>
-</ul>
-<p>Let’s work this out for $n=12$ which will be our running example (the smallest non-squarefree non-primepower):</p>
-<ul>
-<li>$(\mathbb{Z}/12\mathbb{Z})^* = \{ 1,5,7,11 \} \simeq C_2 \times C_2$,</li>
-<li>The orbits on $\{ 0,1,…,11 \}$ are<br>
-\[<br>
-\{ 0 \}, \{ 1,5,7,11 \}, \{ 2,10 \}, \{ 3,9 \}, \{ 4,8 \}, \{ 6 \} \]<br>
-and $D=\{ 0,1,2,3,4,6 \}$,</li>
-<li>$G_0 = C_2 \times C_2$, $G_1 = \{ 1 \}$, $G_2 = \{ 1,7 \}$, $G_3 = \{ 1,5 \}$, $G_4=\{ 1,7 \}$ and $G_6=C_2 \times C_2$,</li>
-<li>$1$ is the only number coprime with $0$, giving us $[1:0]$,</li>
-<li>$\{ 0,1,…,11 \}$ are all coprime with $1$, and we have trivial stabilizer, giving us the points $[0:1],[1:1],…,[11:1]$,</li>
-<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $2$ and under the action of $\{ 1,7 \}$ they split into the orbits<br>
-\[<br>
-\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
-giving us the points $[1:2],[3:2]$ and $[5:2]$,</li>
-<li>$\{ 1,2,4,5,7,8,10,11 \}$ are coprime with $3$, the action of $\{ 1,5 \}$ gives us the orbits<br>
-\[<br>
-\{ 1,5 \},~\{ 2,10 \},~\{ 4,8 \},~\{ 7,11 \} \]<br>
-and additional points $[1:3],[2:3],[4:3]$ and $[7:3]$,</li>
-<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $4$ and under the action of $\{ 1,7 \}$ we get orbits<br>
-\[<br>
-\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
-and points $[1:4],[3:4]$ and $[5,4]$,</li>
-<li>Finally, $\{ 1,5,7,11 \}$ are the only coprimes with $6$ and they form a single orbit under $C_2 \times C_2$ giving us just one additional point $[1:6]$.</li>
-</ul>
-<p>This gives us all $24= \Psi(12)$ points of $\mathbb{P}^1(\mathbb{Z}/12 \mathbb{Z})$ (strangely, op page 43 of the T-H-M paper they use different representants).</p>
-<p>One way to see that $\# \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \Psi(n)$ comes from a consequence of the Chinese Remainder Theorem that for the prime factorization $n = p_1^{e_1} … p_k^{e_k}$ we have<br>
-\[<br>
-\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \mathbb{P}^1(\mathbb{Z}/p_1^{e_1} \mathbb{Z}) \times … \times \mathbb{P}^1(\mathbb{Z}/p_k^{e_k} \mathbb{Z}) \]<br>
-and for a prime power $p^k$ we have canonical representants for $\mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z})$<br>
-\[<br>
-[a:1]~\text{for}~a=0,1,…,p^k-1~\quad \text{and} \quad [1:b]~\text{for}~b=0,p,2p,3p,…,p^k-p \]<br>
-which shows that $\# \mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z}) = (p+1)p^{k-1}= \Psi(p^k)$.</p>
-<p>Next time, we’ll connect $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ to Conway’s big picture and the congruence subgroup $\Gamma_0(n)$.</p>
+<p>In it, Minhyong Kim comes out of the closet, revealing that many of his results on rational points of algebraic curves were inspired by analogies he sees between number theory and physics.</p>
+<p>So far he refrained from mentioning this inspiration in papers because “Number theorists are a pretty tough-minded group of people,” he said.</p>
+<p>Yesterday, Peter Woit had a post on this <a href="http://www.math.columbia.edu/~woit/wordpress/?p=9777">on his blog ‘Not Even Wrong’</a>, stuffed with interesting links to recent talks and papers by Minhyong Kim.</p>
+<p>Minhyong Kim’s ideas grew out the topic of <a href="https://ncatlab.org/nlab/show/arithmetic+topology">arithmetic topology</a>, that is, the analogy between number rings and $3$-dimensional compact manifolds and between their prime ideals and embedded knots.</p>
+<p>In this analogy, which is based on the similarity between finite connected covers of manifolds on the one hand and connected etale extensions of rings on the other, the prime spectrum of $\mathbb{Z}$ should correspond (due to Minkowski’s result on discriminants and Perelman’s proof of the Poincare-conjecture) to the $3$-sphere $S^3$.</p>
+<p>I’ve written more about this analogy here:</p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/mazurs-dictionary">Mazur’s knotty dictionary</a>.</p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/what-is-the-knot-associated-to-a-prime">What is the knot associated to a prime?</a></p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy">Who dreamed up the knots=primes analogy?</a></p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthday-of-the-primesknots-analogy">The birthday of the primes=knots analogy</a>.</p>
+<p>And probably I’ll mention it later this month when I give a couple of talks at the <a href="https://thefunseminarsghent.wordpress.com/">$\mathbb{F}_1$-seminar in Ghent</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/arithmetic-topology-in-quanta/#comments">4 Comments</a></span>		</div>
+	</article>
+	</div><div class="post-7269 post type-post status-publish format-standard hentry category-books category-groups category-math tag-math-writing tag-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/pariah-moonshine-and-math-writing/">Pariah moonshine and math-writing</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 20, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Getting mathematics into Nature (the journal) is next to impossible. Ask <a href="https://lievenlebruyn.github.io/neverendingbooks/can-one-explain-schemes-to-hipsters">David Mumford and John Tate</a> about it.</p>
+<p>Last month, <a href="https://sites.google.com/site/johnfrduncan/research">John Duncan</a>, <a href="">Michael Mertens</a> and <a href="http://www.mathcs.emory.edu/~ono/about-me/">Ken Ono</a> managed to do just that.</p>
+<p>Inevitably, they had to suffer through a photoshoot and give their university’s PR-people some soundbites.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan.jpg" alt="" width="1000" height="666" class="alignnone size-full wp-image-7274"></a></p>
+<p><strong>CAPTION</strong></p>
+<p>In the simplest terms, an elliptic curve is a doughnut shape with carefully placed points, explain Emory University mathematicians Ken Ono, left, and John Duncan, right. “The whole game in the math of elliptic curves is determining whether the doughnut has sprinkles and, if so, where exactly the sprinkles are placed,” Duncan says.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan2.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan2.jpg" alt="" width="1000" height="667" class="alignnone size-full wp-image-7278"></a></p>
+<p><strong>CAPTION</strong></p>
+<p>“Imagine you are holding a doughnut in the dark,” Emory University mathematician Ken Ono says. “You wouldn’t even be able to decide whether it has any sprinkles. But the information in our O’Nan moonshine allows us to ‘see’ our mathematical doughnuts clearly by giving us a wealth of information about the points on elliptic curves.”</p>
+<p>(Photos by Stephen Nowland, Emory University. See <a href="https://www.eurekalert.org/multimedia/pub/151114.php?from=371299">here</a> and <a href="https://www.eurekalert.org/multimedia/pub/151115.php?from=371299">here</a>.)</p>
+<p><a href="https://plus.google.com/+DavidRoberts/posts/F77fznyVsUU">Some</a> may find this kind of sad, or a bad example of over-popularisation.</p>
+<p>I think they do a pretty good job of getting the notion of rational points on elliptic curves across.</p>
+<p>That’s what the arithmetic of elliptic curves is all about, finding structure in patterns of sprinkles on special doughnuts. And hey, you can get <a href="http://www.claymath.org/millennium-problems/birch-and-swinnerton-dyer-conjecture">rich and famous</a> if you’re good at it.</p>
+<p>Their Nature-paper <a href="https://arxiv.org/abs/1709.08867">Pariah moonshine</a> is a must-read for anyone aspiring to write a math-book aiming at a larger audience.</p>
+<p>It is an introduction to and a summary of the results they arXived last February <a href="https://arxiv.org/abs/1702.03516">O’Nan moonshine and arithmetic</a>.</p>
+<p><strong>Update (October 21st)</strong></p>
+<p>John Duncan send me this comment via email:</p>
+<p>“Strictly speaking the article was published in Nature Communications (https://www.nature.com/ncomms/). We were also rejected by Nature. But Nature forwarded our submission to Nature Communications, and we had a great experience. Specifically, the review period was very fast (compared to most math journals), and the editors offered very good advice.</p>
+<p>My understanding is that Nature Communications is interested in publishing more pure mathematics. If someone reading this has a great mathematical story to tell, I (humbly) recommend to them this option. Perhaps the work of Mumford–Tate would be more agreeably received here.</p>
+<p>By the way, our Nature Communications article is open access, available at https://www.nature.com/articles/s41467-017-00660-y.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/pariah-moonshine-and-math-writing/#comments">2 Comments</a></span>		</div>
+	</article>
+	</div><div class="post-7256 post type-post status-publish format-standard hentry category-geometry category-math tag-grothendieck entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-seminar-at-the-ens/">Grothendieck seminar at the ENS</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 19, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Next week, the brand new <a href="http://www.math.ens.fr/seminaire_G/#1">séminaire « Lectures grothendieckiennes »</a> will kick off on Tuesday October 24th at 18hr (h/t <a href="http://www-lmpa.univ-littoral.fr/~stubbe/">Isar Stubbe</a>).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothLectures.jpg"><br>
+</center>
+<p>There will be one talk a month, on a tuesday evening from 18hr-20hr. Among the lecturers are the ‘usual suspects’:</p>
+<p><a href="http://www.ihes.fr/~cartier/">Pierre Cartier</a> (October 24th) will discuss the state of functional analysis before Grothendieck entered the scene in 1948 and effectively ‘killed the subject’ (said Dieudonné).</p>
+<p><a href="http://www.alainconnes.org/en/">Alain Connes</a> (November 7th) will talk on the origins of Grothendieck’s introduction of toposes.</p>
+<p>In fact, toposes will likely be a recurrent topic of the seminar.</p>
+<p><a href="https://www.laurentlafforgue.org/">Laurant Lafforgue</a>‘s title will be ‘La notion de vérité selon Grothendieck'(January 9th) and on March 6th there will be a lecture by <a href="http://www.oliviacaramello.com/">Olivia Caramello</a>.</p>
+<p>Also, <a href="http://philosophy.case.edu/faculty/colin-mclarty/">Colin McLarty</a> will speak about them on May 3rd: “Nonetheless one should learn the language of topos: Grothendieck on building houses”.</p>
+<p>The closing lecture will be delivered by <a href="https://webusers.imj-prg.fr/~georges.maltsiniotis/">Georges Maltsiniotis</a> on June 5th 2018.</p>
+<p>Further Grothendieck news, there’s the exhibition of a sculpture by Nina Douglas, the wife of <a href="http://scgp.stonybrook.edu/people/faculty/bios/michael-r-douglas">Michael Douglas</a>, at the Simons Center for Geometry and Physics (h/t <a href="http://www.math.stonybrook.edu/~jstarr/">Jason Starr</a>).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Grothendieck1.jpg"><br>
+</center>
+<p>It depicts Grothendieck as shepherd. The lambs in front of him have Riemann surfaces inserted into them and on the staff is Grothendieck’s ‘Hexenkuche’ (his proof of the Riemann-Roch theorem).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Grothendieck2.jpg"><br>
+</center>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-seminar-at-the-ens/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -431,7 +346,7 @@ which shows that $\# \mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z}) = (p+1)p^{k-1}= \Ps
 <span aria-current="page" class="page-numbers current">15</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/16/">16</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/32/">32</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/20/">20</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/16/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -447,7 +362,7 @@ which shows that $\# \mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z}) = (p+1)p^{k-1}= \Ps
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8480</span>
+        <span class="ssp-id" style="display:none">7256</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

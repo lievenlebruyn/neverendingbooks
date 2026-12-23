@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,248 +147,303 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>number theory</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8337 post type-post status-publish format-standard hentry category-math category-number-theory category-stories tag-iuteich tag-mochizuki entry">
+	<div class="post-7160 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-4-iuteich-2/">G+ recovery 4 : #IUTeich (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/">How to dismantle scheme theory?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 5, 2019 by lieven	</p>
+		Published July 24, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here’s batch 2 of my old google+ posts on ‘Inter Universal Teichmuller theory’, or rather on the number theoretic examples of Frobenioids.</p>
-<p><strong>June 5th, 2013</strong></p>
-<p><strong>Mochizuki’s categorical prime number sieve</strong></p>
-<p>And now for the interesting part of Frobenioids1: after replacing a bunch of arithmetic schemes and maps between them by a huge category, we will reconstruct this classical picture by purely categorical means.</p>
-<p>Let’s start with the simplest case, that of the ‘baby arithmetic Frobenioid’ dismantling $\mathbf{Spec}(\mathbb{Z}) (that is, the collection of all prime numbers) and replacing it by the category having as its objects</p>
-<p>all $(a)$ where $a$ is a strictly positive rational number</p>
-<p>and morphisms labeled by triples $(n,r,z)$ where $n$ and $z$ are strictly positive integers and $r$ is a strictly positive rational number and connecting two objects</p>
+			<p>In several of his <a href="http://www.kurims.kyoto-u.ac.jp/~motizuki/travel-english.html">talks</a> on <strong>#IUTeich</strong>, Mochizuki argues that usual scheme theory over $\mathbb{Z}$ is not suited to tackle problems such as the <a href="https://en.wikipedia.org/wiki/Abc_conjecture">ABC-conjecture</a>.</p>
+<p>The idea appears to be that ABC involves both the additive and multiplicative nature of integers, making rings into ‘2-dimensional objects’ (and clearly we use both ‘dimensions’ in the theory of schemes).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch1.jpg" class="alignnone size-full wp-image-7161"></p>
+<p>So, perhaps we should try to ‘dismantle’ scheme theory, and replace it with something like geometry over the <a href="https://en.wikipedia.org/wiki/Field_with_one_element">field with one element $\mathbb{F}_1$</a>.</p>
+<p>The usual $\mathbb{F}_1$ mantra being: ‘forget all about the additive structure and only retain the multiplicative monoid’.</p>
+<p>So perhaps there is yet another geometry out there, forgetting about the multiplicative structure, and retaining just the addition…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch2.jpg" class="alignnone size-full wp-image-7163"></p>
+<p>This made me wonder.</p>
+<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/forgetting-cant-be-that-hard-can-it">forgetting can’t be that hard, can it?</a>-post we have seen that the forgetful functor</p>
 <p>\[<br>
-(n,r,z) : (a) \rightarrow (b) \quad \text{ if and only if } \quad a^n.z=b.r \]</p>
-<p>Composition of morphisms is well-defined and looks like $(m,s,v) \circ (n,r,u) = (m.n,r^m.s,u^m.v)$ as one quickly checks.</p>
-<p>The challenge is to recover all prime numbers back from this ‘Frobenioid’. We would like to take an object $(a)$ and consider the maps $(1,1,p)$ from it for all prime numbers $p$, but cannot do this as categorically we have to drop all labels of objects and arrows. That is, we have to recognize the map $(1,1,p)$ among all maps starting from a given object.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT5.jpg" width="100%"></p>
-<p>We can identify all isomorphisms in the category and check that they are precisely the morphisms labeled $(1,r,1)$. In particular, this implies that all objects are isomorphic and that there is a natural correspondence between arrows leaving $(a)$ and arrows leaving $(b)$ by composing them with the iso $(1,b/a,1) : (b) \rightarrow (a)$.</p>
-<p>Another class of arrows we can spot categorically are the ‘irreducibles’, which are maps $f$ which are not isos but have the property that in any factorization $f=g \circ h$ either $g$ or $h$ must be an iso. One easily verifies from the composition rule that these come in two flavours:</p>
-<p>– those of Frobenius type : $(p,r,1)$ for any prime number $p$<br>
-– those of Order type : $(1,r,p)$ for any prime number $p$</p>
-<p>We would like to color the froBs Blue and the oRders Red, but there seems to be no way to differentiate between the two classes by purely categorical means, until you spot Mochizuki’s clever little trick.</p>
-<p>start with a Red say $(1,r,q)$ for a prime number $q$ and compose it with the Blue $(p,1,1)$, then you get the morphism $(p,r^p,q^p)$ which you can factor as a composition of $p+1$ irreducibles</p>
+F_{+,\times}~:~\mathbf{rings} \rightarrow \mathbf{sets} \]</p>
+<p>(that is, forgetting both multiplicative and additive information of the ring) is representable by the polynomial ring $\mathbb{Z}[x]$.</p>
+<p>So, what about our ‘dismantling functors’ in which we selectively forget just one of these structures:</p>
 <p>\[<br>
-(p,r^p,q^p) = (1,r,q) \circ (1,r,q) \circ …. \circ (1,r,q)o(p,1,1) \]</p>
-<p>and if $p$ grows, so will the number of factors in this composition.</p>
-<p>On the other hand, if you start with a Blue and compose it with either a Red or a Blue irreducible, the obtained map cannot be factored in more irreducibles.</p>
-<p>Thus, we can identify the Order-type morphisms as those irreducibles $f$ for which there exists an irreducible $g$ such that the composition $g \circ f$ can be factored as the composition in at least $n$ irreducibles, where we can take n arbitrarily large.</p>
-<p>Finally we say that two Reds out of $(a)$ are equivalent iff one is obtained from the other by composing with an isomorphism and it is clear that the equivalence classes are exactly the arrows labeled $(1,r,p)$ for fixed prime number $p$.</p>
-<p>So we do indeed recover all prime numbers from the category.</p>
-<p>Similarly, we can see that equivalence classes of Frobs from $(a)$ are of the form $(p,r,1)$ for fixed prime $p$. An amusing fact is that we can recover the prime $p$ for a Frob by purely categorical ways using the above long factorization of a composition with a Red.</p>
-<p>There seems to be no categorical way to determine the prime number associated to an equivalence class of Order-morphisms though… Or, am i missing something trivial?</p>
-<p><strong>June 7th, 2013</strong></p>
-<p><strong>Mochizuki’s Frobenioids for the Working Category Theorist</strong></p>
-<p>Many of you, including +David Roberts  +Charles Wells  +John Baez  (and possibly others, i didn’t look at all comments left on all reshares of the past 4 posts in this <strong>MinuteMochizuki</strong> project) hoped that there might be a more elegant category theoretic description of Frobenioids, the buzz-word apparently being ‘Grothendieck fibration’ …</p>
-<p>Hence this attempt to deconstruct Frobenioids. Two caveats though:</p>
-<p>– i am not a category theorist (the few who know me IRL are by now ROFL)<br>
-– these categories are meant to include all arithmetic information of number fields, which is a messy business, so one should only expect clear cut fibrations in easy situation such as principal ideal domains (think of the integers $\mathbb{Z}$).</p>
-<p>Okay, we will try to construct the Frobenioid associated to a number field $K$ (that is, a finite dimensional extension of the rationals $\mathbb{Q}$) with ring of integers $R$ (the integral closure of $\mathbb{Z}$ in $K$). For a concrete situation, look at the quadratic case.</p>
-<p>The objects will be <strong>fractional ideals</strong> of K which are just the R-submodules $I$ of $K$ such that there in an $r$ in $R$ such that $I.r$ is a proper ideal of $R$. Dedekind showed that any such thing can be written uniquely as a product</p>
+F_+~:~\mathbf{rings} \rightarrow \mathbf{monoids} \quad \text{and} \quad F_{\times}~:~\mathbf{rings} \rightarrow \mathbf{abelian~groups} \]</p>
+<p>Are these functors representable too?</p>
+<p>Clearly, ring maps from $\mathbb{Z}[x]$ to our ring $R$ give us again the elements of $R$. But now, we want to encode the way two of these elements add (or multiply).</p>
+<p>This can be done by adding extra structure to the ring $\mathbb{Z}[x]$, namely a comultiplication $\Delta$ and a counit $\epsilon$</p>
 <p>\[<br>
-I = P_1^{a_1} … P_k^{a_k} \]</p>
-<p>where the $P_i$ are prime ideals of $R$ and the $a_i$ are integers (if they are all natural numbers, I will be a proper ideal of $R$). Clearly, if one multiplies two fractional ideals $I$ and $J$, the result $I.J$ is again a fractional ideal, so they form a group and by Dedekind’s trick this group is the free Abelian group on all prime ideals of $R$.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT6.jpg" width="100%"></p>
-<p>Next, we define an <strong>equivalence relation</strong> on this set, calling two fractional ideals $I$ and $J$ equivalent if there is a $k$ in $K$ such that $I=J.k$ (or if you prefer, if they are isomorphic as $R$-modules).</p>
-<p>We have a set with an equivalence relation and hence a <strong>groupoid</strong> where these is a unique isomorphism between any two equivalent objects. This groupoid is precisely the groupoid of isomorphisms of the Frobenioid we’re after.</p>
-<p>The number of equivalence classes is <strong>finite</strong> and these classes correspond to the element of a finite group $Cl(R)$ called the <strong>class group</strong> of $R$ which is the quotient group of ideals modulo principal ideals (so if your $R$ is a principal ideal domain there is just one component). The ‘groups’ corresponding to each connected component of the groupoid are all isomorphic to the quotient group of the units in $K$ by the units in $R$.</p>
-<p>Next, we will add the other morphisms. By definition they are all compositions of <strong>irreducibles</strong> which come in 2 flavours:</p>
-<p>– the <strong>order-morphisms</strong> $P$ for any prime ideal $P$ of $R$ sending $I$ to $I.P$. Typically, these maps switch between different equivalence classes (unless $P$ itself is principal). We can even explicitly compute small norm prime ideals which will generate all elements in the class group $Cl(R)$.<br>
-– the <strong>power-maps</strong> $[p]$ for any prime number $p$ which sends $I$ to $I^p$. The nature of these maps really depend on the order of the component in the finite group $Cl(R)$.</p>
-<p>Well, that’s it basically for the layer of the Frobenioid corresponding to the number field $K$. (You have to repeat all this for any subfield between $\mathbb{Q}$ and $K$). A cute fact is that all endomorphism-monoids of objects in the layer of K are all isomorphic as abstract monoid to the skew-monoid</p>
-<p>$\mathbb{N}^x_{&gt;0} x Prin(R)$ of the multiplicative group of all strictly positive integers $n$ with the monoid of all principal ideals in R with multiplication defined by</p>
+\Delta~:~\mathbb{Z}[x] \rightarrow \mathbb{Z}[x] \otimes \mathbb{Z}[x] \quad \text{and} \quad \epsilon~:~\mathbb{Z}[x] \rightarrow \mathbb{Z} \]</p>
+<p>The idea of the comultiplication being that if we have two elements $r,s \in R$ with corresponding ring maps $f_r~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto r$ and $f_s~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto s$, composing their tensorproduct with the comultiplication</p>
 <p>\[<br>
-(n,Ra).(m,Rb)=(nm,Rab^n) \]</p>
-<p>The only extra-type morphisms we still have to include are those between the different layers of the Frobenioid, the green ones which M calls the pull-back morphisms.<br>
-They are of the following form: if $R_1$ and $R_2$ are rings of integers in the fields $K_1$ contained in $K_2$, then for any ringmorphism $\sigma : R_1 \rightarrow R_2$ one can extend a fractional ideal $I$ of $R_1$ to $K_2$ by considering $R_2.\sigma(I)$. These then give the morphism $r_2\sigma(I) \rightarrow I$ and as we will see in a next instalment, they encode the splitting behaviour of prime ideals.</p>
-<p><strong>a question for category people</strong></p>
-<p>Take the simplest situation, that of the integers $\mathbb{Z}$. So, we have just a groupoid with extra morphisms generated by the order-maps $o_p$ and the power maps $f_p$. The endo-ring of any object is then isomorphic top the abstract group generated by the $f_p$ and $o_p$ and satisfying following relations</p>
+f_v~:~\mathbb{Z}[x] \rightarrow^{\Delta}  \mathbb{Z}[x] \otimes \mathbb{Z}[x] \rightarrow^{f_r \otimes f_s} R<br>
+ \]</p>
+<p>determines another element $v \in R$ which we can take either the product $v=r.s$ or sum $v=r+s$, depending on the comultiplication map $\Delta$.</p>
+<p>The role of the counit is merely sending $x$ to the identity element of the operation.</p>
+<p>Thus, if we want to represent the functor forgetting the addition, and retaining the multiplication we have to put on $\mathbb{Z}[x]$ the structure of a <strong>biring</strong></p>
 <p>\[<br>
-o_p.o_q=o_q.o_p \]<br>
-\[<br>
-f_p.f_q=f_q.f_p \]<br>
-\[<br>
-f_p.o_q=o_q^p.f_p \]</p>
-<p>My question now is: if for two different primes $p$ and $q$ i switch their role in the endo-ring of 1 object and propagate this via all isos to all morphisms, do i get a category equivalence? (or am i missing something?).  (tbc)</p>
-<p><strong>June 11th, 2013</strong></p>
-<p><strong>my problem with Mochizuki’s Frobenioid1</strong></p>
-<p>Let us see how much arithmetic information can be reconstructed from an arithmetic Frobenioids. Recall that for a fixed finite Galois extension $L$ of $\mathbb{Q}$ this is a category with objects all fractional ideals in subfields of $L$, and maps generated by multiplication-maps with ideals in rings of integers, power-maps and Galois-extension maps.</p>
-<p>When all objects and morphisms are labeled it is quite easy to reconstruct the Galois field $L$ from it as well as all maps between prime spectra of rings of integers in intermediate fields, which after all was the intended use of Frobenioids, to ‘dismantle’ these arithmetic schemes and endow them with extra structure given by the power-maps.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT7.jpg" width="100%"></p>
-<p>However, in this reconstruction process we are only allowed t use the category structure, so all objects and morphisms are unlabelled (the situation top left) and we want to reconstruct from it the different layers of the Frobenioid (corresponding to the different subfields) and divide all arrows according to their type (situation bottom left).</p>
-<p>First we can look at all isomorphisms. They will divide the category in the dashed regions, some of them will be an entire layer (for example for $\mathbb{Q}$) but in general a finite number of these regions will make up the full layer of a subfield (the regions labeled by the elements of the ideal class group).</p>
-<p>Another categorical notion we can use are ‘irreducible morphisms’, that is a morphism $f$ which is not an iso but having the property that in each factorisation $f = g \circ h$ either $g$ or $h$ must be an iso. If we remember the different types of morphisms in our Frobenioid we see that the irreducibles come in 3 flavours:</p>
-<p>– oRder-maps (Red) : multiplication by a prime ideal $P$ of the ring of integers of the subfield<br>
-– froBenius or power-maps (Blue) sendingg a fractional ideal $I$ to $I^p$ for a prime number $p$<br>
-– Galois-maps (Green) extending ideals for a subfield $K$ to $K’$ having no intermediate field.</p>
-<p>We would like to determine the colour of these irreducibles purely categorical. The idea is that reds have the property that they can be composed with another irreducible (in fact, of power type) such that the composition can again be decomposed in irreducibles and that there is no a priori bound on the number of these terms (this uses the fact that $[p] \circ Q = Q \circ Q \circ … Q \circ [p]$ and that there are infinitely many prime numbers $p$). One checks that compositions of order or Galois maps with irreducibles have factorisation with a bounded number of irreducibles.</p>
-<p>The most interesting case is the composition of a Galois map with an order map $P$, this can be decomposed alternatively as order maps in the bigger field followed by a Galois map, the required order maps are the bigger primes $Q_i$ occurring in the decomposition of the extended ideal</p>
+\Delta(x) = x \otimes x \quad \text{and} \quad \epsilon(x) = 1 \]</p>
+<p>(making $x$ into a ‘group-like’ element for Hopf-ists).</p>
+<p>The functor $F_{\times}$ forgetting the multiplication but retaining the addition is represented by the <strong>Hopf-ring</strong> $\mathbb{Z}[x]$, this time with</p>
 <p>\[<br>
-S.P = Q_1.Q_2….Q_k \]</p>
-<p>but the number $k$ of this decomposition is bounded by the dimension of the bigger field over the smaller one. Summarizing:</p>
-<p>– we can determine all the red maps, which will then give us also the different layers<br>
-– we can determine the green maps as they move between different layers<br>
-– to the remaining blue ones we can even associate their label $[p]$ by the observed property of composition with order maps.</p>
-<p>Taking an object in a layer, we get the set of prime ideals of the ring on integers in that field as the set of all red arrows leaving that object unto equivalence (by composing with an isomorphism), so we get the prime spectra $\mathbf{Spec}(S)$.</p>
-<p>For a ring-extension  $R \rightarrow S$ we also can recover the cover map $\mathbf{Spec}(S) \rightarrow \mathbf{Spec}(R)$</p>
-<p>Indeed, composing the composition of the Galois map with the order-map $P$ and decomposing it alternatively will give us the finite number of prime ideals $Q_i$ of $S$ lying over $P$. That is, we get all splitting behaviour of prime ideals in intermediate field-extensions.</p>
-<p>Let $K$ be a Galois subfield of $L$ then we have a way to see how a prime ideals in $\mathbf{Spec}(\mathbb{Z})$ splits, ramifies or remains inert in $K$ and so by Chebotarev density this gives us the dimension of $K$ as well as the Galois group. And, if we could label the prime ideal by a prime number $p$, we could even reconstruct $K$ itself as $K$ is determined once we know all prime numbers which completely split.</p>
-<p>The problem i have is that i do not see a categorical way to label the red arrows in $Frob(\mathbb{Z})$ by prime numbers. Mochizuki says we can do this in the proof of Thm 6.4(iii) by using the fact that the $log(p)$ are linearly independent over $\mathbb{Q}$.</p>
-<p>This suggests that one might use the ‘Arakelov information’ (that is the archimidean valuations) to do this (the bit i left out so far), but i do not see this in the case of $\mathbb{Q}$ as there is just 1 extra (real) valuation determined by the values of the nonarchimidean valuations.</p>
-<p>Probably i am missing something so all sorts of enlightenment re welcome!</p>
+\Delta(x) = x \otimes 1 + 1 \otimes x \quad \text{and} \quad \epsilon(x) = 0 \]</p>
+<p>(that is, this time $x$ becomes a ‘primitive’ element).</p>
+<p>Perhaps this adds another feather of weight to the proposal in which one defines algebras over the field with one element $\mathbb{F}_1$ to be birings over $\mathbb{Z}$, with the co-ring structure playing the role of descent data from $\mathbb{Z}$ to $\mathbb{F}_1$.</p>
+<p>As, for example, in my note <a href="https://arxiv.org/abs/1509.00749">The coordinate biring of $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$.</a></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-4-iuteich-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8320 post type-post status-publish format-standard hentry category-math category-number-theory category-stories tag-iuteich tag-mochizuki entry">
+	</div><div class="post-7114 post type-post status-publish format-standard hentry category-groups category-number-theory category-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-3-iuteich-1/">G+ recovery 3 : #IUTeich (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshine-for-everyone/">Moonshine for everyone</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 4, 2019 by lieven	</p>
+		Published July 18, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Perhaps the ‘hottest’ topic I got involved with on Google+ was Mochizuki’s (claimed) proof of the ABC-conjecture.</p>
-<p>Rereading these posts in chronological order shows my changing attitude to this topic, from early skepticism, over attempts to understand at least one pre-IUTeich paper (Frobenioids 1) to a level of belief, to … resignation.</p>
-<p>Here’s the first batch of <strong>#IUTeich</strong> posts (here IUTeich stands for Mochizuki’s ‘Inter Universal Teichmuller theory).</p>
-<p><strong>June 12th, 2012</strong></p>
-<p>Linked post: <a href="https://sbseminar.wordpress.com/2012/06/12/abc-conjecture-rumor-2/">ABC conjecture rumor</a> at the Secret Blogging Seminar.</p>
-<p>My understanding is that Google+ is for spreading (or debunking) such rumours. Sure would love to have more details!</p>
-<p><strong>May 26th, 2013</strong></p>
-<p>The Mochizuki craze continues…<br>
-Now Ted Nelson claims Mochizuki must be none other than the mysterious Satoshi Nakamoto, inventor of BitCoin.<br>
-I’ve seen BitCoin explained in 60 second on YouTube. It would be great if someone did something similar and try to explain inter-universal Teichmuller theory in 60 seconds…</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/emDJTGTrEm0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p><strong>May 27th, 2013</strong></p>
-<p><strong>in IUTeich the theta function corresponds to the gaze of the little girl into the “small house”</strong></p>
-<p>Yesterday i was hoping for a 60 second introduction to inter-universal Teichmuller theory. Today i learned that Mochizuki himself provided such a thing.</p>
-<p>Well, sort of…</p>
-<p>In a <a href="http://goo.gl/F6wbs">one-page post</a> he gives an ‘explanation’ of IUTeich via Sokkuri-Animation (Sokkuri being the Japanese for mirror-image). </p>
-<p>IUTeich, he says, should be viewed as a sequence of nested universes, which are represented by ‘houses’ in Sokkuri-Animation.<br>
-Galois groups and arithmetic fundamental groups behave as though they are made of a “mysterious substance” and in Sokkuri this “mysterious substance” corresponds to the “mysterious stars” that form the link between the “small” and “large” houses.<br>
-And, most importantly, the bridge between these nested universes corresponds to the gaze of the little girl into the “small house”…</p>
-<p>Well, that explains everything, i think.</p>
-<p>There’s a small image in the post but the link no longer works as the service stopped in january (via Google-translate).</p>
-<p>A <a href="http://goo.gl/wvKSt">post at Hacker news</a> identifies the image as coming from the YouTube linked below (2/4/2019 : link lost) and  discovers a connection to the paper titled <a href="http://goo.gl/MGYPg">‘The ABC Conjecture and the Last Judgment by Giotto’</a> </p>
-<p>Yesterday i seriously doubted Ted Nelson’s claim that Mochizuki might be the anonymous Hatoshi Nakamoto, designer of BitCoin, having found little or no evidence of CypherPunk-parlance in Mochizuki’s papers…</p>
-<p>Today, i’m not that certain any more.</p>
-<p><strong>May 28th, 2013</strong></p>
-<p><strong>MochizukiDenial</strong></p>
-<p>Starting head-on with the 4 papers on inter-universal Teichmuller theory (IUTeich for the fans) is probably not the smartest move to enter Mochizuki-territory.</p>
-<p>If you glanced through any of these papers or one of his numerous talks, you’ll know he makes a point of ‘extending’ or even ‘partially dismantling’  scheme theory using the new notion of Frobenioids, which should be some generalisation of Galois categories. </p>
-<p>So if you ever feel like wasting some months trying to figure out what his claimed proof of the ABC-conjecture is all about, a more advisable route might be to start with his two papers on ‘the geometry of Frobenioids’.</p>
-<p>Lots of people must have tried that entrance before, and some even started a blog to record their progress as did the person (or persons) behind <a href="https://mochizukidenial.wordpress.com/">MochizukiDenial</a>. Here’s the idea:</p>
-<p>“Mochizuki deniers by contrast believe that the claim is not serious. They believe that the body of Mochizuki’s work contains neither a proof outline nor ideas powerful enough to resolve the ABC conjecture. We might be wrong. How do we propose to determine whether or not we are. In contrast to Mochizuki boosters on the internet, we will do this by determining what it is that Mochizuki’s papers purport to do. Stay tuned.”</p>
-<p>Unfortunately, the project was given up after 2 days and three posts…</p>
-<p>Today i tried to acquaint myself with the 126 pages of Frobenioids1 and have a splitting headache because i miss an extra 2Gb RAM to remember the 173 (or more) new concepts he introduces. </p>
-<p><strong>May 29th, 2013</strong></p>
-<p><strong>a baby Arithmetic Frobenioid</strong></p>
-<p>probably i should start-up a YouTube channel <strong>MinuteMochizuki</strong> but until i do here’s what i learned today: Alexei Bondal once told me that some Russians start a paper at the end and work their way to the front when needed. Sound advice when approaching M-papers!</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT1.jpg" width="100%"></p>
-<p>So today i did start with the last section ‘Some Motivating Examples’ from Frobenioids1 and worked out what the simplest possible ArithmeticFrobenioid might be, that associated to the integers $\mathbb{Z}$.</p>
-<p>Brace yourself here it comes. It is the category $\mathbf{C}$ with objects $(a)$ where $a$ is a strictly positive rational number and morphisms<br>
-$(a) \rightarrow (b)$ given by a couple $(n,c)$ where $n$ is a strictly positive integer and $c$ a strictly positive rational number subject to the condition that $a^n$ divides $c.b$ (meaning that the quotient is a strictly positive integer).</p>
-<p>Cute (trivial) fact: compositions exist in the sense that<br>
-\[<br>
-(m,d) \circ (n,c)=(n.m,c^m.d). \]<br>
-What makes $\mathbf{C}$ a frobenioid is that it comes with a functor $\mathbf{C} \rightarrow \mathbf{F}$ where $\mathbf{F}$ is the category with one object $*$ and morphisms elements of the noncommutative monoid consisting of all couples $(n,c)$ as before and multiplication as composition above, functor sending all $(a)$ to $*$ and morphisms to corresponding element of the monoid.</p>
-<p>Mochizuki proves that we can recover $\mathbf{C}$ from the functor $\mathbf{C} \rightarrow \mathbf{F}$ (look at endomorphism-submonoids of the nc-monoid above) and that $\mathbf{C}$ contains enough info to reconstruct the scheme $\mathbf{Spec}(\mathbb{Z})$ from it (again, use the functor).</p>
-<p>Next goal: bring in some Galois categories (tbc)…</p>
-<p><strong>May 31st, 2013</strong></p>
-<p><strong>MinuteMochizuki 2 : a quadratic arithmetic Frobenioid</strong></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT3.jpg" width="100%"></p>
-<p>Let $m$ be a squarefree number not 1 mod 4 and say you want to recover the classical arithmetic scheme cover $\mathbf{Spec}(\mathbb{Z}[\sqrt{m}])$ onto $\mathbf{Spec}(\mathbb{Z})$ (top left hand corner for m=3).<br>
-Prime ideals of $\mathbb{Z}$ may remain prime in $\mathbb{Z}[\sqrt{m}]$ (e.g. (5) and (7)) or split into two prime ideals (e.g. (11)) or ramify (only (2) and (3)), all this governed by the Kronecker symbol.<br>
-If it remains prime then the quotient $\mathbb{Z}[\sqrt{m}]/(p)$ is the finite field on $p^2$ elements so has a non-trivial Frobenius morphism, which cannot be lifted to an auto of $\mathbb{Z}[\sqrt{m}]$ to cannot be expressed in scheme language.</p>
-<p>For this reason (i think) Mochizuki introduced Frobenioids which are categories allowing one to recover the classical scheme cover but also containing info on the power maps $x \rightarrow x^n$ for all $n$.</p>
-<p>In the quadratic case, the objects of the Frobenioid for $\mathbb{Z}[\sqrt{m}]$ is the union of all fractional ideals (that is submodules of $\mathbb{Q}(\sqrt{m})$ of the form $I.q$ where $I$ is an ideal and $q$ non-zero in $\mathbb{Q}(\sqrt{m}))$ and all fractional ideals of $\mathbb{Z}$ (similar defined). Dedekind already knew they correspond to elements of the free Abelian groups on the set of prime ideals and hence have a natural poset-structure.</p>
-<p>Now, there are monoid actions on these two posets, giving another set of arrows (for fractional ideals of $\mathbb{Z}[\sqrt{m}]$ the black arrows indicate the poset and the red arrow is the action. Now, the morphisms in the Frobenioid $\mathbf{C}(m)$ are all compositions of an action arrow followed by a poset-arrow (the green ones in the $\mathbb{Z}[\sqrt{m}]$ part, the red ones in the $\mathbb{Z}$-part. Then there is a third set of arrows encoding the Galois-covering info (the black arrows between the two parts). Again, one verifies that compositions exist.</p>
-<p>A very special case of Mochizuki’s first Frobenioid paper is that $\mathbf{C}(m)$ contains enough info to recover the scheme cover and even the quadratic field $\mathbb{Q}(\sqrt{m})$. That is, if $\mathbf{C}(m)$ is equivalent to another such one $\mathbf{C}(m’)$ then $m=m’$. Also note that $\mathbf{C}(m)$ contains info on all power maps, so we have somehow ‘lifted’ the Frobenius-maps from the quotients to $\mathbb{Z}[\sqrt{m}]$ at the expense of ‘partially dismantling scheme theory’ (M’s words).</p>
-<p>Another neat fact about $\mathbf{C}(m)$ is that all arrows are epimorphisms (compare this to groupoids where all morphisms are isomorphisms). Of course, this only becomes important for more complicated Galois-settings, ideally for the algebraic closure of $\mathbb{Q}$.</p>
-<p><strong>June 1st, 2013</strong></p>
-<p><strong>Should I stay or should I blog now?</strong></p>
-<p>+Alex Nelson commented on +John Baez reshare of my last post on Mochizuki’s Frobenioids:<br>
- <br>
-“I just wish he’d blog these, to make it a wee bit easier to read…and print out…”</p>
-<p>Valid point, so i did spend some time to make blog-versions of my two G+ posts on this, the last one is linked below, the first one is here (2/4/2019 : lost post).</p>
-<p>I’m not sure whether i should continue with this cross-posting. I kinda liked the quick-and-dirty approach of instant-uploading snaps-shots of doodles here. Writing a blogpost  takes more time.</p>
-<p>Let me know if it does make a difference to you.</p>
-<p><strong>June 3rd, 2013</strong></p>
-<p><strong>Mochizuki’s menagerie of morphisms</strong></p>
-<p>After zillions of definitions, Mochizuki almost shows empathy with the reader (on page 26 of Frobenioids1) and remarks  that it may be useful to draw a “Chart of Types of Morphisms in a Frobenioid”  (and does this on page 124).</p>
-<p>Extremely useful indeed. Try to figure out what a morphism of Frobenius-type might be. It starts like this: it is an LB-invertible base-isomorphism. An LB-invertible map itself is a co-angular and isometric map. A co-angular map itself is defined by the property that for any factorization aoboc of it, where a is linear, b is an isometric pre-step and either a or c are base-isomorphisms, it follows that b is an isomorphism. A pre-step itself is …. etc.etc.</p>
-<p>Today i tried to work out what all this means in the case of an arithmetic Frobenioid. Recall that this is a category with objects the elements of layers of posets, each layer (meant to represent the ‘dismantled’ prime-spectrum of a ring of integers $R$ in a number field $K$) the set of fractional ideals in the number field. In each layer we have operations of three types</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT2.jpg" width="100%"></p>
-<p>– Frobenius-type : sending a fractional ideal $I$ to an n-th power $I^n$ (the blue morphisms)<br>
-– Poset-type : given by multiplying $I$ with an ideal $K$ of $R$ (the red morphisms, the ‘steps’ in M-parlance)<br>
-– Isomorphisms (the blacks, ‘isometric pre-steps’ according to M) which are either isos of fractional ideals (given by multiplying with a non-zero element $q$ of $K$) or Galois action maps on fractional ideals.</p>
-<p>The relevant operation between different layers is that of extension of fractional ideals. So, let $\sigma : R \rightarrow S$ be a ring-map induced by a field-iso on $L$, the number-field of $S$, then this operation sends a fractional ideal $J$ in $K$ to the extended fractional ideal $S.\sigma(J)$ in $L$.</p>
-<p>What Mochizuki shows is that any arrow in the arithmetic Frobenioid has an essentially unique factorisation into these four types of morphisms (essentially meaning unto irrelevant  isos trown in at one place and compensated by the inverse at the next place).</p>
-<p>Let’s work this out for the baby arithmetic Frobenioid corresponding to the integers.</p>
-<p>Objects correspond to strictly positive rational numbers $a$, and morphisms are of the form $\phi=(n,q,z) : a \rightarrow b$  where $n$ and $z$ are strictly positive integers and $q$ a strictly positive rational number satisfying $a^n.z=b.q$.</p>
-<p>This map can then be factored as a Frobenius-type map $(n,1,1)$ sending $a$ to $a^n$, followed by a poset-map $(1,1,z)$ sending $a^n$ to $a^n.z$ followed by an isomorphism $(1,q^{-1},1)$ sending $a^n.z$ to $a^n.z.q^{-1}=b$.</p>
-<p>These different types of morphisms will become important when we want to reconstruct the arithmetic schemes (and covers) from the category structure of the Frobenioid. The essential trick will be to classify and distinguish the irreducible morphisms which are non-isomorphisms phi such that in any factorisation $\phi = \alpha \circ \beta$, either $\alpha$ or $\beta$ must be an isomorphism. (tbc)</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-3-iuteich-1/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-8250 post type-post status-publish format-standard hentry category-books category-geometry category-noncommutative category-number-theory tag-connes tag-dessin-denfant tag-grothendieck tag-moonshine tag-noncommutative-geometry tag-riemann entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/rh-and-the-ishango-bone/">RH and the Ishango bone</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published December 8, 2018 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>“She simply walked into the pond in Kensington Gardens Sunday morning and drowned herself in three feet of water.”</p>
-<p>This is the opening sentence of <a href="http://kasmana.people.cofc.edu/MATHFICT/mfview.php?callnumber=mf1120">The Ishango Bone</a>, a novel by Paul Hastings Wilson. It (re)tells the story of a young mathematician at Cambridge, Amiele, who (dis)proves the Riemann Hypothesis at the age of 26, is denied the Fields medal, and commits suicide.</p>
-<p>In his <a href="http://kasmana.people.cofc.edu/MATHFICT/mfview.php?callnumber=mf1120">review of the novel on MathFiction</a>, Alex Kasman casts he story in the 1970ties, based on the admission of the first female students to Trinity.</p>
-<p>More likely, the correct time frame is in the first decade of this century. On page 121 Amiele meets Alain Connes, said to be a “past winner of the Crafoord Prize”, which Alain obtained in 2001. In fact, noncommutative geometry and its interaction with quantum physics plays a crucial role in her ‘proof’.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ishangobone.jpg" width="70%"><br>
-</center>
-<p>The <a href="https://en.wikipedia.org/wiki/Ishango_bone">Ishango artefact</a> only appears in the Coda to the book. There are a number of theories on the nature and grouping of the scorings on the bone. In one column some people recognise the numbers 11, 13, 17 and 19 (the primes between 10 and 20).</p>
-<p>In the book, Amiele remarks that the total number of lines scored on the bone (168) “happened to be the exact total of all the primes between 1 and 1000” and “if she multiplied 60, the total number of lines in one side column, by 168, the grand total of lines, she’d get 10080,…,not such a far guess from 9592, the actual total of primes between 1 and 100000.” (page 139-140)</p>
-<p>The bone is believed to be more than 20000 years old, prime numbers were probably not understood until about 500 BC…</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ishango4.gif"><br>
-</center>
-<p>More interesting than these speculations on the nature of the Ishango bone is the description of the tools Amiele thinks to need to tackle the Riemann Hypothesis:</p>
-<p>“These included algebraic geometry (which combines commutative algebra with the language and problems of geometry); noncommutative geometry (concerned with the geometric approach to associative algebras, in which multiplication is not commutative, that is, for which $x$ times $y$ does not always equal $y$ times $x$); quantum field theory on noncommutative spacetime, and mathematical aspects of quantum models of consciousness, to name a few.” (page 115)</p>
-<p>The breakthrough came two years later when Amiele was giving a lecture on Grothendieck’s <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">dessins d’enfant</a>.</p>
-<p>“Dessin d’enfant, or ‘child’s drawing’, which Amiele had discovered in Grothendieck’s work, is a type of graph drawing that seemed technically simple, but had a very strong impression on her, partly due to the familiar nature of the objects considered. (…) Amiele found subtle arithmetic invariants associated with these dessins, which were completely transformed, again, as soon as another stroke was added.” (page 116)</p>
-<p>Amiele’s ‘disproof’ of RH is outlined on pages 122-124 of “The Ishango Bone” and is a mixture of recognisable concepts and ill-defined terms.</p>
-<p>“Her final result proved that Riemann’s Hypothesis was false, a zero must fall to the east of Riemann’s critical line whenever the zeta function of point $q$ with momentum $p$ approached the aelotropic state-vector (this is a simplification, of course).” (page 123)</p>
-<p>More details are given in a footnote:</p>
-<p>“(…) a zero must fall to the east of Riemann’s critical line whenever:</p>
+			<p>Today, Samuel Dehority, Xavier Gonzalez, Neekon Vafa and Roger Van Peski arXived their paper <a href="https://arxiv.org/abs/1707.05249">Moonshine for all finite groups</a>.</p>
+<p>Originally, <a href="https://lievenlebruyn.github.io/neverendingbooks/the-mckay-thompson-series">Moonshine</a> was thought to be connected to the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a>. McKay and Thompson observed that the first coefficients of the normalized elliptic modular invariant</p>
 <p>\[<br>
-\zeta(q_p) = \frac{( | \uparrow \rangle + \Psi) + \frac{1}{2}(1+cos(\Theta))\frac{\hbar}{\pi}}{\int(\Delta_p)} \]</p>
-<p>(…) The intrepid are invited to try the equation for themselves.” (page 124)</p>
-<p>Wilson’s “The Ishango Bone” was published in 2012. A fair number of topics covered (the Ishango bone, dessin d’enfant, Riemann hypothesis, quantum theory) also play a prominent role in the 2015 paper/story by Michel Planat <a href="https://arxiv.org/abs/1503.02677">“A moonshine dialogue in mathematical physics”</a>, but this time with additional story-line: <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a>…</p>
-<p>Such a paper surely deserves a separate post.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/moonshinedialogue.gif"><br>
-</center>
+J(\tau) = q^{-1} + 196884 q + 21493760 q^2 + 864229970 q^3 + \ldots<br>
+\]</p>
+<p>could be written as sums of dimensions of the first few irreducible representations of the monster group:</p>
+<p>\[<br>
+1=1,~\quad 196884=196883+1,~\quad 21493760=1+196883+21296876,~\quad … \]</p>
+<p>Soon it transpired that there ought to be an infinite dimensional graded vectorspace, the moonshine module</p>
+<p>\[<br>
+V^{\sharp} = \bigoplus_{n=-1}^{\infty}~V^{\sharp}_n \]</p>
+<p>with every component $V^{\sharp}_n$ being a representation of the monster group $\mathbb{M}$ of which the dimension coincides with the coefficient of $q^n$ in $J(\tau)$.</p>
+<p>It only got better, for any conjugacy class $[ g ]$ of the monster, if you took the character series</p>
+<p>\[<br>
+T_g(\tau) = \sum_{n=-1}^{\infty} Tr(g | V^{\sharp}_n) q^n \]</p>
+<p>you get a function invariant under the action of the subgroup</p>
+<p>\[<br>
+\Gamma_0(n) = \{ \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}~:~c = 0~mod~n \} \]</p>
+<p>acting via transformations $\tau \mapsto \frac{a \tau + b}{c \tau + d}$ on the upper half plane where $n$ is the order of $g$ (or, for the experts, almost).</p>
+<p>Soon, further instances of ‘moonshine’ were discovered for other simple groups, the unifying feature being that one associates to a group $G$ a graded representation $V$ such that the character series of this representation for an element $g \in G$ is an invariant modular function with respect to the subgroup $\Gamma_0(n)$ of the modular group, with $n$ being the order of $g$.</p>
+<p>Today, this group of people proved that there is ‘moonshine’ for any finite group whatsoever.</p>
+<p>They changed the definition of moonshine slightly to introduce the notion of moonshine of depth $d$ which meant that they want the dimension sequence of their graded module to be equal to $J(\tau)$ under the action of the normalized $d$-th Hecke operator, which means equal to</p>
+<p>\[<br>
+\sum_{ac=d,0 \leq b &lt; c} J(\frac{a \tau + b}{c}) \]<br>
+as they are interested in the asymptotic behaviour of the components $V_n$ with respect to the regular representation of $G$.</p>
+<p><break></break></p>
+<p>What baffled me was their much weaker observation (remark 2) saying that you get ‘moonshine’ in the form described above, that is, a graded representation $V$ such that for every $g \in G$ you get a character series which is invariant under $\Gamma_0(n)$ with $n=ord(g)$ (and no smaller divisor of $n$), for every finite group $G$.</p>
+<p>And, more importantly, you can explain this to any student taking a first course in group theory as all you need is <a href="https://en.wikipedia.org/wiki/Cayley%27s_theorem">Cayley’s theorem</a> stating that any finite group is a subgroup of some symmetric group $S_n$.</p>
+<p>Here’s the idea: take the original monster-moonshine module $V^{\sharp}$ but forget all about the action of $\mathbb{M}$ (that is, consider it as a plain vectorspace) and consider the graded representation</p>
+<p>\[<br>
+V = (V^{\sharp})^{\otimes n} \]</p>
+<p>with the natural action of $S_n$ on the tensor product.</p>
+<p>Now, embed a la Cayley $G$ into $S_n$ then you know that the order of $g \in G$ is the least common multiple of the cycle lengths of the permutation it it send to. Now, it is fairly trivial to see that the character series of $V$ with respect to $g$ (having cycle lengths $(k_1,k_2,\dots,k_l)$, including cycles of length one) is equal to the product</p>
+<p>\[<br>
+J(k_1 \tau) J(k_2 \tau) \dots J(k_l \tau) \]</p>
+<p>which is invariant under $\Gamma_0(n)$ with $n = lcm(k_i)$ (but no $\Gamma_0(m)$ with $m$ a proper divisor of $n$).</p>
+<p>For example, for $G=S_4$ we have as character series of $(V^{\sharp})^{\otimes 4}$</p>
+<p>\[<br>
+(1)(2)(3)(4) \mapsto J(\tau)^4 \]</p>
+<p>\[<br>
+(12)(3)(4) \mapsto J(2 \tau) J(\tau)^2 \]</p>
+<p>\[<br>
+(12)(34) \mapsto J(2 \tau)^2 \]</p>
+<p>\[<br>
+(123)(4) \mapsto J(3 \tau) J(\tau) \]</p>
+<p>\[<br>
+(1234) \mapsto J(4 \tau) \]</p>
+<p>Clearly, the main results of the paper are much more subtle, but I’m already happy with this version of ‘moonshine for everyone’!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/rh-and-the-ishango-bone/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshine-for-everyone/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6555 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/">Toposes alive and kicking at IHES</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 8, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> After 50 years, vivid interest in topos theory seems to have returned to one of the most prestigious research institutes, the <a href="http://www.ihes.fr/jsp/site/Portal.jsp?page_id=218">IHES</a>. Last november, there was the meeting <a href="https://indico.math.cnrs.fr/event/747/">Topos a l’IHES</a>.</p>
+<p>At the meeting, <a href="http://fr.viadeo.com/fr/profile/c%C3%A9line.loozen">Celine Loozen</a> filmed a documentary which is supposed to have as its title “Unifying Worlds”. Its very classy trailer is now on YouTube (via <a href="https://plus.google.com/+DavidRoberts/posts/X5vDFScbA1S">+David Roberts</a>).</p>
+<p><iframe width="640" height="360" src="https://www.youtube.com/embed/pO7dQ48mshU" frameborder="0" allowfullscreen></iframe></p>
+<p>How did topos theory, a topic considered by most to be far too abstract to be useful to main stream mathematics, suddenly return in such force?</p>
+<p>It always helps when a couple of world-class mathematicians become interest in the topic, for their own particular reasons. Clearly, the topic gathers considerable momentum if these people are all permanent members of the IHES.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/AlainConnes.jpg" width="100%"></p>
+<p>A lot of geometric information is contained in the category of all sheaves on the geometric object. Topos theory offers a way to construct ‘geometries’ out of nothing, that is, out of arbitrary categories.</p>
+<p>Take your favourite category $\mathbf{C}$, then “presheaves” on $\mathbf{C}$ are defined to be contravariant functors $\mathbf{C} \rightarrow \mathbf{Sets}$. For any <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topology</a> on $\mathbf{C}$ one can then restrict to the sub-category of “sheaves” for this topology, and that’s your typical topos.</p>
+<p>Alain Connes got interested in topos theory because he observed that even for the most trivial of categories, such as the monoid category with just one object and endomorphisms the multiplicative semigroup $\mathbb{N}_{\geq 1}^{\times}$, and taking the coarsest of all Grothendieck topologies, one gets interesting objects of baffling complexity.</p>
+<p>One of the ‘invariants’ one can associate to a topos is its collection of “points”. Together with Katia Consani, Connes computed in <a href="https://arxiv.org/abs/1502.05580">Geometry of the Arithmetic Site</a> that the collection of points of this simple presheaf topos is exactly the set of adele classes $\mathbb{Q}^{\ast}_+ \backslash \mathbb{A}^f_{\mathbb{Q}} / \hat{\mathbb{Z}}^{\ast}$.</p>
+<p>Here’s what Connes himself said about this revelation (followed by an attempted translation):</p>
+<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————</p>
+<p>(50.36)</p>
+<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
+<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
+<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
+<p>This is really remarkable, because what does it mean?</p>
+<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
+<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
+<p><strong>But in fact, reality is completely different!</strong></p>
+<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
+<p>It relies only on the natural numbers, viewed multiplicatively.</p>
+<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
+<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
+<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
+<p>(52.27)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/PierreCartier.jpg" width="100%"></p>
+<p>Pierre Cartier has a very wide interest in mathematical theories, the wilder the better: Witt rings, motifs, cosmic Galois groups, toposes…</p>
+<p>He must have been one of the first people to speak about toposes at the Bourbaki seminar. In february 1978 he gave the talk <a href="http://archive.numdam.org/ARCHIVE/SB/SB_1977-1978__20_/SB_1977-1978__20__123_0/SB_1977-1978__20__123_0.pdf">Logique, categories et faisceaux, d’apres F. Lawvere et M. Tierney</a> (and dedicated to Grothendieck’s 50th birthday).</p>
+<p>He also gave the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">opening lecture of the Topos a l’IHES conference</a>.</p>
+<p>In this fragment of an interview with Stephane Dugowson and Anatole Khelif in 2014 he plays down his own role in the development of topos theory, compared to his contributions in other fields, such as motifs.</p>
+<p><iframe width="640" height="360" src="//www.youtube.com/embed/eZ85Fyl8jrk?rel=0&amp;start=2784&amp;end=2869" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————-</p>
+<p>(46:24)</p>
+<p>Well, I didn’t invest much time in topos theory.</p>
+<p>Except, I once gave a talk at the Bourbaki seminar on the use of topos theory in logic, such as the independence of the axiom of choice, that is, on the idea of forcing.</p>
+<p>But, it was just this talk, I didn’t do anything original in it.</p>
+<p>Then there is nonstandard analysis, where one can formulate certain things in terms of topos theory. When I got interested in nonstandard analysis, I had this possible application of topos theory in mind.</p>
+<p>At the moment when you have a nonstandard model of the integers or more generally of set theory, then one has two models of set theory, that is two different toposes, and then one obviously tries to compare them.</p>
+<p>In that sense, I was completely aware of the fact that everything I was doing could be expressed in the language of toposes,or at least in the philosophy of toposes.</p>
+<p>I haven’t made any important contributions in that theory, for me it merely remained a tool.</p>
+<p>(47:49)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/LaurantLafforgue.jpg" width="100%"></p>
+<p>Laurent Lafforgue says he spend hundredths and hundredths of hours talking to Olivia Caramello about topos theory.</p>
+<p>She must have been quite convincing. The last couple of years Lafforgue is a fierce advocate of Caramello’s work.</p>
+<p>Her basic idea is that the same topos can arise from two very different mathematical settings (that is, two different categories with Grothendieck topologies can have equivalent categories of sheaves).</p>
+<p>The hope then is to translate results from one theory to the other, or as she expresses it, toposes can be used as “bridges” between different mathematical topics.</p>
+<p>At the moment though, is seems a bit far fetched for this idea to be relevant to the Langlands programme.</p>
+<p>Caramello and Lafforgue have just a paper out: <a href="http://preprints.ihes.fr/2016/M/M-16-26.pdf">Sur la dualit´e des topos et de leurs pr´esentations et ses applications : une introduction</a>.</p>
+<p>The paper is based on a lecture Lafforgue gave in April in Nantes. Here’s the video:</p>
+<p><iframe loading="lazy" width="640" height="360" src="//videos.univ-nantes.fr/player/index.php?f=http://videos.univ-nantes.fr/medias/2016/04/91b0f14c5f4c72c1872f9a57ce2af5c2.mp4&amp;w=480&amp;h=270&amp;i=&amp;extrah=0&amp;live=&amp;alt=&amp;noshare=" frameborder="0" allowfullscreen></iframe></p>
+<p>In the introduction they write:</p>
+<p>“It is our conviction that the theory of toposes and their representations, with its essential and structural ambiguity, is destined to have an impact on mathematics comparable to the impact group theory has had from the moment, some decades after its discovery by Galois, the mathematical community began to understand it.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6518 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/">The group algebra of all algebraic numbers</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 5, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> Some weeks ago, Robert Kucharczyk and Peter Scholze found a topological realisation of the ‘hopeless’ part of the absolute Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$. That is, they constructed a compact connected space $M_{cyc}$ such that etale covers of it correspond to Galois extensions of the cyclotomic field $\mathbb{Q}_{cyc}$. This gives, at least in theory, a handle on the hopeless part of the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$, see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots">the previous post in this series</a>.</p>
+<p>Here, we will get halfway into constructing $M_{cyc}$. We will try to understand the topology of the prime ideal spectrum $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ of the complex group algebra of the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all non-zero algebraic numbers.</p>
+<p>[section_title text=”Pontryagin duals”]</p>
+<p>Take an Abelian locally compact group $A$ (for example, an Abelian group equipped with the discrete topology), then its <a href="https://en.wikipedia.org/wiki/Pontryagin_duality">Pontryagin dual</a> $A^{\vee}$ is the space of all continuous group morphisms $A \rightarrow \mathbb{S}^1$ to the unit circle $\mathbb{S}^1$ endowed with the compact open topology.</p>
+<p>There are these topological properties of the locally compact group $A^{\vee}$:</p>
+<p>– $A^{\vee}$ is compact if and only if $A$ has the discrete topology,</p>
+<p>– $A^{\vee}$ is connected if and only if $A$ is a torsion free group,</p>
+<p>– $A^{\vee}$ is totally disconnected if and only if $A$ is a torsion group.</p>
+<p>If we take the additive group of rational numbers with the discrete topology, the dual space $\mathbb{Q}^{\vee}$ is the one-dimensional <a href="https://en.wikipedia.org/wiki/Solenoid_(mathematics)">solenoid</a></p>
+<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Smale-Williams_Solenoid_Large.png" width="100%"></p>
+<p>It is a compact and connected group, but is not path connected. In fact, it path connected components can be identified with the finite adele classes $\mathbb{A}_f/\mathbb{Q} = \widehat{\mathbb{Z}}/\mathbb{Z}$ where $\widehat{\mathbb{Z}}$ is the ring of profinite integers.</p>
+<p>Keith Conrad has an excellent readable paper on this fascinating object: <a href="http://www.math.uconn.edu/~kconrad/blurbs/gradnumthy/characterQ.pdf">The character group of $\mathbb{Q}$</a>. Or you might have a look at <a href="https://lievenlebruyn.github.io/neverendingbooks/mathbfextmathbbqmathbbz-and-the-solenoid-widehatmathbbq">this post</a>.</p>
+<p>[section_title text=”The multiplicative group of algebraic numbers”]</p>
+<p>A torsion element $x$ in the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all algebraic numbers must satisfy $x^N=1$ for some $N$ so is a root of unity, so we have the exact sequence of Abelian groups</p>
+<p>$0 \rightarrow \pmb{\mu}_{\infty} \rightarrow \overline{\mathbb{Q}}^{\times} \rightarrow \overline{\mathbb{Q}}^{\times}_{tf} \rightarrow 0$</p>
+<p>where the last term is the maximal torsion-free quotient of $\overline{\mathbb{Q}}^{\times}$. By Pontryagin duality this gives us an exact sequence of compact topological groups</p>
+<p>$0 \rightarrow (\overline{\mathbb{Q}}^{\times}_{tf})^{\vee} \rightarrow (\overline{\mathbb{Q}}^{\times})^{\vee} \rightarrow \pmb{\mu}^{\vee}_{\infty} \rightarrow 0$</p>
+<p>Here, the left-most space is connected and $\pmb{\mu}^{\vee}_{\infty}$ is totally disconnected. That is, the connected components of $(\overline{\mathbb{Q}}^{\times})^{\vee}$ are precisely the translates of the connected subgroup $(\overline{\mathbb{Q}}^{\times}_{tf})^{\vee}$.</p>
+<p>[section_title text=”Prime ideal spectra”]</p>
+<p>The short exact sequence of Abelian groups gives a short exact sequence of the corresponding group schemes</p>
+<p>$0 \rightarrow \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) \rightarrow  \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}] \rightarrow \mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \rightarrow 0$</p>
+<p>The torsion free abelian group $\overline{\mathbb{Q}}^{\times}_{tf}$ is the direct limit $\underset{\rightarrow}{lim}~M_i$ of finitely generated abelian groups $M_i$ and as the corresponding group algebra $\mathbb{C}[M_i] = \mathbb{C}[x_1,x_1^{-1},\cdots, x_k,x_k^{-1}]$, we have that $\mathbf{Spec}(\mathbb{C}[M_i])$ is connected. But then this also holds for</p>
+<p>$\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) = \underset{\leftarrow}{lim}~\mathbf{Spec}(\mathbb{C}[M_i])$</p>
+<p>The underlying group of $\mathbb{C}$-points of $\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}])$ is $\pmb{\mu}_{\infty}^{\vee}$ and is therefore totally disconnected. But then we have</p>
+<p>$\pi_0(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}]) \simeq \pi_0(\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \simeq \pmb{\mu}_{\infty}^{\vee}$</p>
+<p>and, more importantly, for the etale fundamental group</p>
+<p>$\pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}],x) \simeq \pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}],y)$</p>
+<p>So, we have to compute the latter one. Again, write the torsion-free quotient as a direct limit of finitely generated torsion-free Abelian groups and recall that connected etale covers of $\mathbf{Spec}(\mathbb{C}[M_i])=\mathbf{Spec}(\mathbb{C}[x_1,x_1^{-1},\cdots,x_k,x_k^{-1}])$  are all of the form $\mathbf{Spec}(\mathbb{C}[N])$, where $N$ is a subgroup of $M_i \otimes \mathbb{Q}$ that contains $M_i$ with finite index (that is, adjoining roots of the $x_i$).</p>
+<p>Again, this goes through the limit and so a connected etale cover of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}])$ would be determined by a subgroup of the $\mathbb{Q}$-vectorspace $\overline{\mathbb{Q}}^{\times}_{tf} \otimes \mathbb{Q}$ containing $\overline{\mathbb{Q}}^{\times}_{tf}$ with finite index.</p>
+<p>But, $\overline{\mathbb{Q}}^{\times}_{tf}$ is already a $\mathbb{Q}$-vectorspace as we can take arbitrary roots in it (remember we’re using the multiplicative structure). That is, $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ is simply connected!</p>
+<p>[section_title text=”Bringing in the Galois group”]</p>
+<p>Now, we’re closing in on the mysterious space $M_{cyc}$. Clearly, it cannot be the complex points of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ as this has no proper etale covers, but we still have to bring the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ into the game.</p>
+<p>The group algebra $\mathbb{C}[\overline{\mathbb{Q}}^{\times}]$ is a commutative and cocommutative Hopf algebra, and all the elements of the Galois group act on it as Hopf-automorphisms, so it is natural to consider the fixed Hopf algebra</p>
+<p>$H_{cyc}=\mathbb{C}[\overline{\mathbb{Q}}^{\times}]^{\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})}$</p>
+<p>This Hopf algebra has an interesting alternative description as a subalgebra of the <a href="https://lievenlebruyn.github.io/neverendingbooks/big-witt-vectors-for-everyone-12">Witt ring</a> $W(\mathbb{Q}_{cyc})$, bringing it into the realm of $\mathbb{F}_1$-geometry.</p>
+<p>This ring of Witt vectors has as its underlying set of elements $1 + \mathbb{Q}_{cyc}[[t]]$ of formal power series in $\mathbb{Q}_{cyc}[[t]]$. Addition on this set is defined by <em>multiplication</em> of power series. The surprising fact is that we can then put a ring structure on it by demanding that the product $\odot$ should obey the rule that for all $a,b \in \mathbb{Q}_{cyc}$ we have</p>
+<p>$(1-at) \odot (1-bt) = 1 – ab t$</p>
+<p>In this mind-boggling ring the Hopf algebra $H_{cyc}$ is the subring consisting of all power series having a rational expression of the form</p>
+<p>$\frac{1+a_1t+a_2t^2+ \cdots + a_n t^n}{1+b_1 t + b_2 t^2 + \cdots + b_m t^m}$</p>
+<p>with all $a_i,b_j \in \mathbb{Q}_{cyc}$.</p>
+<p>We can embed $\pmb{\mu}_{\infty}$ by sending a root of unity $\zeta$ to $1 – \zeta t$, and then the desired space $M_{cyc}$ will be close to</p>
+<p>$\mathbf{Spec}(H_{cyc} \otimes_{\mathbb{Z}[\pmb{\mu}_{\infty}]} \mathbb{C})$</p>
+<p>but I’ll spare the details for another time.</p>
+<p>In case you want to know more about the title-picture, quoting from John Baez’ post <a href="http://math.ucr.edu/home/baez/roots/">The Beauty of Roots</a>:</p>
+<p>“Sam Derbyshire decided to to make a high resolution plot of some roots of polynomials. After some experimentation, he decided that his favorite were polynomials whose coefficients were all 1 or -1 (not 0). He made a high-resolution plot by computing all the roots of all polynomials of this sort having degree ≤ 24. That’s $2^{24}$ polynomials, and about $24 \times 2^{24}$ roots — or about 400 million roots! It took Mathematica 4 days to generate the coordinates of the roots, producing about 5 gigabytes of data.”</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/beautyroots.jpg"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6378 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots/">Topology and the symmetries of roots</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 21, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> We know embarrassingly little about the symmetries of the roots of all polynomials with rational coefficients, or if you prefer, the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
+<p>In the title picture the roots of polynomials of degree $\leq 4$ with small coefficients are plotted and coloured by degree: blue=4, cyan=3, red=2, green=1. Sums and products of roots are again roots and by a symmetry we mean a map on all roots, sending sums to sums and products to products and leaving all the green dots (the rational numbers) fixed.</p>
+<p>John Baez has an excellent post on <a href="http://math.ucr.edu/home/baez/roots/">the beauty of roots</a>, including a picture of all polynomials of degree $\leq 5$ with integer coefficients between $-4$ and $4$ and, this time, colour-coded by: grey=2, cyan=3, red=4 and black=5.</p>
+<p><img decoding="async" width="100%" alt="beauty of roots" src="http://matrix.cmi.ua.ac.be/DATA3/roots5.jpg"></p>
+<p>In both pictures there’s a hint of the unit circle, black in the title picture and spanning the ‘white gaps’ in the picture above.</p>
+<p>If we’d only consider the sub-picture of all (sums and products of) roots including the rational numbers on the horizontal axis and the roots of unity on the unit circle we’d get the cyclotomic field $\mathbb{Q}_{cyc} = \mathbb{Q}(\mu_{\infty})$. Here we know all symmetries: they are generated by taking powers of the roots of unity. That is, we know all about the Galois group $Gal(\mathbb{Q}_{cyc}/\mathbb{Q})$.</p>
+<p>The ‘missing’ symmetries, that is the Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ remained a deep mystery, <em>until last week…</em></p>
+<p>[section_title text=”The oracle speaks”]</p>
+<p> On september 15th, Robert Kucharczyk and Peter Scholze (aka the <a href="https://www.quantamagazine.org/20160628-peter-scholze-arithmetic-geometry-profile/">“oracle of arithmetic”</a> according to Quanta-magazine) arXived their paper <a href="http://arxiv.org/abs/1609.04717">Topological realisations of absolute Galois groups</a>.</p>
+<p><img decoding="async" width="100%" alt="Peter Scholze" src="https://www.quantamagazine.org/wp-content/uploads/2016/06/Scholze_1K.jpg"></p>
+<p>They discovered a concrete compact connected Hausdorff space $M_{cyc}$ such that Galois extensions of $\mathbb{Q}_{cyc}$ correspond to connected etale covers of $M_{cyc}$.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/2foldcover.jpg" align="left"> Let’s look at a finite field $\mathbb{F}_p$. Here, Galois extensions of $\mathbb{F}_p$ (and there is just one such extension of degree $n$, upto isomorphism) correspond to connected etale covers of the circle $S^1$.</p>
+<p>An etale map $X \rightarrow S^1$ is such that every circle point has exactly $n$ pre-images. Here again, up to homeomorphism, there is a unique such $n$-fold cover of $S^1$ (the picture on the left gives the cover for $n=2$).</p>
+<p>.</p>
+<p>If we replace $\mathbb{F}_p$ by the cyclotomic field $\mathbb{Q}_{cyc}$ then the compact space $M_{cyc}$ replaces the circle $S^1$. So, if we take a splitting polynomial of degree $n$ with coefficients in $\mathbb{Q}_{cyc}$, then there is a corresponding etale $n$-fold cover $X \rightarrow M_{cyc}$ such that for a specific point $p$ in $M_{cyc}$ its pre-images correspond to the roots of the polynomial. Nice!</p>
+<p>Sadly, there’s a catch. Even though we have a concrete description of $M_{cyc}$ it turns out to be a horrible infinite dimensional space, it is connected but not path-connected, and so on.</p>
+<p>Even Peter Scholze says it’s unclear whether new results can be proved from this result (see around 39.15 in his Next Generation Outreach Lecture).</p>
+<p>Btw. if your German is ok, this talk is a rather good introduction to classical Galois theory and etale fundamental groups, including the <a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy">primes=knots analogy</a>.</p>
+<p></p><center><br>
+<iframe loading="lazy" width="640" height="360" src="https://www.youtube.com/embed/3i1OCeW6i_w?rel=0" frameborder="0" allowfullscreen></iframe><br>
+</center>
+<p>[section_title text=”the imaginary field with one element”]</p>
+<p>Of course there’s no mention of it in the Kucharczyk-Scholze paper, but this result is excellent news for those trying to develop a geometry over the imaginary field with one element $\mathbb{F}_1$ and hope to apply this theory to problems in number theory.</p>
+<p>As a side remark, some of these people have just published a book with the EMS Publishing House: <a href="https://www.ems-ph.org/books/book.php?proj_nr=204">Absolute arithmetic and $\mathbb{F}_1$-geometry</a></p>
+<p></p><center><br>
+<img decoding="async" src="https://www.ems-ph.org/img/books/thas_mini_2016.jpg"><br>
+</center>
+<p>The basic idea is that the collection of all prime numbers, $\mathbf{Spec}(\mathbb{Z})$ is far too large an object to be a terminal object (as it is in schemes). One should therefore extend the setting of schemes to so called $\mathbb{F}_1$-schemes, in which $\mathbf{Spec}(\mathbb{Z})$ is some higher dimensional object.</p>
+<p>Initially, one hoped that $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$ might look like a curve, so that one could try to mimick Weil’s proof of the Riemann hypothesis for curves to prove the genuine Riemann hypothesis.</p>
+<p>But, over the last decade it became clear that $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$ looks like an infinite dimensional space, a bit like the space $M_{cyc}$ above.</p>
+<p>I’ll spare this to a couple of follow-up posts, but for now I’ll leave you with the punchline:</p>
+<p>The compact connected Hausdorff space $M_{cyc}$ of Kucharczyk and Scholze is nothing but the space of complex points of $\mathbf{Spec}(\mathbb{Q}_{cyc})/\mathbb{F}_1$!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -402,7 +457,7 @@ If it remains prime then the quotient $\mathbb{Z}[\sqrt{m}]/(p)$ is the finite f
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/8/">8</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/18/">18</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/11/">11</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -418,7 +473,7 @@ If it remains prime then the quotient $\mathbb{Z}[\sqrt{m}]/(p)$ is the finite f
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8250</span>
+        <span class="ssp-id" style="display:none">6378</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

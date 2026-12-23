@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,148 +147,422 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>math</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10027 post type-post status-publish format-standard hentry category-geometry category-math tag-belfiore tag-bennequin tag-fong tag-locale tag-neural-networks tag-poset tag-spivak tag-toposes entry">
+	<div class="post-8701 post type-post status-publish format-standard hentry category-groups category-math tag-baez tag-cameron tag-corona-blogging tag-higman tag-outer-automorphism tag-sylvester entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/deep-learning-and-toposes/">Deep learning and toposes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/sylvesters-synthemes/">Sylvester’s synthemes</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 16, 2022 by lieven	</p>
+		Published March 19, 2020 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Judging from <a href="https://arxiv.org/abs/2101.11487">this</a> and <a href="https://arxiv.org/abs/2007.12213">that</a> paper, <a href="https://en.wikipedia.org/wiki/Deep_learning">deep learning</a> is the string theory of the 2020s for geometers and representation theorists.</p>
-<blockquote class="twitter-tweet">
-<p lang="en" dir="ltr">String theory is the 90s answer to the tears of algebraic geometers worldwide trying to write the &quot;Applications&quot; part of their grant proposals. <a href="https://t.co/AboZ5WkPtc">https://t.co/AboZ5WkPtc</a></p>
-<p>— algebraic geometer BLM (@BarbaraFantechi) <a href="https://twitter.com/BarbaraFantechi/status/1471804656712134659?ref_src=twsrc%5Etfw">December 17, 2021</a></p></blockquote>
-<p> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
-<p>If you want to know quickly what neural networks <em>really</em> are, I can recommend the post <a href="https://bdtechtalks.com/2021/01/28/deep-learning-explainer/">demystifying deep learning</a>.</p>
-<p>The typical layout of a deep neural network has an <em>input layer</em> $L_0$ allowing you to feed $N_0$ numbers to the system (a vector $\vec{v_0} \in \mathbb{R}^{N_0}$), an <em>output layer</em> $L_p$ spitting $N_p$ numbers back (a vector $\vec{v_p} \in \mathbb{R}^{N_p}$), and $p-1$ <em>hidden layers</em> $L_1,\dots,L_{p-1}$ where all the magic happens. The hidden layer $L_i$ has $N_i$ <em>virtual neurons</em>, their states giving a vector $\vec{v_i} \in \mathbb{R}^{N_i}$.</p>
+			<p>I was running a bachelor course on representations of finite groups and a master course on simple (mainly sporadic) groups until Corona closed us down. Perhaps these blog-posts can be useful to some.</p>
+<p>A curious fact, with ripple effect on Mathieu sporadic groups, is that the symmetric group $S_6$ has an automorphism $\phi$, different from an automorphism by conjugation.</p>
+<p>In the course notes the standard approach was given, based on the $5$-Sylow subgroups of $S_5$.</p>
+<p>Here’s the idea. Let $S_6$ act by permuting $6$ elements and consider the subgroup $S_5$ fixing say $6$. If such an odd automorphism $\phi$ would exist, then the subgroup $\phi(S_5)$ cannot fix one of the six elements (for then it would be conjugated to $S_5$), so it must act transitively on the six elements.</p>
+<p>The alternating group $A_5$ is the rotation symmetry group of the icosahedron</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DNN.jpg" width="100%"><br>
-Picture taken from <a href="https://arxiv.org/abs/2108.04751">Logical informations cells I</a><br>
+<img decoding="async" src="https://sites.google.com/site/h2obsession/_/rsrc/1500801405101/twisty-puzzles/images/Icosahedron%20Mono.jpg?width=200"><br>
 </center>
-<p>For simplicity let’s assume all neurons in layer $L_i$ are wired to every neuron in layer $L_{i+1}$, the relevance of these connections given by a matrix of <em>weights</em> $W_i \in M_{N_{i+1} \times N_i}(\mathbb{R})$.</p>
-<p>If at any given moment the ‘state’ of the neural network is described by the state-vectors $\vec{v_1},\dots,\vec{v_{p-1}}$ and the weight-matrices $W_0,\dots,W_p$, then an input $\vec{v_0}$ will typically result in new states of the neurons in layer $L_1$ given by</p>
-<p>\[<br>
-\vec{v_1}’ = c_0(W_0.\vec{v_0}+\vec{v_1}) \]</p>
-<p>which will then give new states in layer $L_2$</p>
-<p>\[<br>
-\vec{v_2}’ = c_1(W_1.\vec{v_1}’+\vec{v_2}) \]</p>
-<p>and so on, rippling through the network, until we get as the output</p>
-<p>\[<br>
-\vec{v_p} = c_{p-1}(W_{p-1}.\vec{v_{p-1}}’) \]</p>
-<p>where all the $c_i$ are fixed smooth <em>activation functions</em> $c_i : \mathbb{R}^{N_{i+1}} \rightarrow \mathbb{R}^{N_{i+1}}$.</p>
-<p>This is just the dynamic, or forward working of the network.</p>
-<p>The <em>learning</em> happens by comparing the computed output with the expected output, and working backwards through the network to alter slightly the state-vectors in all layers, and the weight-matrices between them. This process is called <a href="https://en.wikipedia.org/wiki/Backpropagation"><em>back-propagation</em></a>, and involves the <em>gradient descent</em> procedure.</p>
-<p>Even from this (over)simplified picture it seems doubtful that <em>set valued (!)</em> toposes are suitable to describe deep neural networks, as the <a href="https://lievenlebruyn.github.io/neverendingbooks/huawei-and-topos-theory">Paris-Huawei-topos-team</a> claims in their recent paper <a href="https://arxiv.org/abs/2106.14587">Topos and Stacks of Deep Neural Networks</a>.</p>
-<p>Still, there is a vast generalisation of neural networks: <em>learners</em>, developed by <a href="http://www.brendanfong.com/">Brendan Fong</a>, <a href="https://math.mit.edu/~dspivak/">David Spivak</a> and <a href="http://www.normalesup.org/~tuyeras/">Remy Tuyeras</a> in their paper <a href="https://arxiv.org/abs/1711.10455">Backprop as Functor: A compositional perspective on supervised learning</a> (which btw is an excellent introduction for mathematicians to neural networks).</p>
-<p>For any two sets $A$ and $B$, a <em>learner</em> $A \rightarrow B$ is a tuple $(P,I,U,R)$ where</p>
+<p>Any $5$-Sylow subgroup of $A_5$ is the cyclic group $C_5$ generated by a rotation among one of the six body-diagonals of the icosahedron. As $A_5$ is normal in $S_5$, also $S_5$ has six $5$-Sylows.</p>
+<p>More lowbrow, such a subgroup is generated by a permutation of the form $(1,2,a,b,c)$, of which there are six. Good old Sylow tells us that these $5$-Sylow subgroups are conjugated, giving a monomorphism<br>
+\[<br>
+S_5 \rightarrow Sym(\{ 5-Sylows \})\simeq S_6 \]<br>
+and its image $H$ is a subgroup of $S_6$ of index $6$ (and isomorphic to $S_5$) which acts transitively on six elements.</p>
+<p>Left multiplication gives an action of $S_6$ on the six cosets $S_6/H =\{ \sigma H~:~\sigma \in S_6 \}$, that is a groupmorphism<br>
+\[<br>
+\phi : S_6 \rightarrow Sym(\{ \sigma H \}) = S_6 \]<br>
+which is our odd automorphism (actually it is even, of order two). A calculation shows that $\phi$ sends permutations of cycle shape $2.1^4$ to shape $2^3$, so can’t be given by conjugation (which preserves cycle shapes).</p>
+<p>An alternative approach is given by Noah Snyder in an old post at the <a href="https://sbseminar.wordpress.com/2007/10/28/the-outer-automorphism-of-s_6/">Secret Blogging Seminar</a>.</p>
+<p>Here, we like to identify the six points $\{ a,b,c,d,e,f \}$ with the six points $\{ 0,1,2,3,4,\infty \}$ of the projective line $\mathbb{P}^1(\mathbb{F}_5)$ over the finite field $\mathbb{F}_5$.</p>
+<p>There are $6!$ different ways to do this set-theoretically, but lots of them are the same up to an automorphism of $\mathbb{P}^1(\mathbb{F}_5)$, that is an element of $PGL_2(\mathbb{F}_5)$ acting via <a href="https://en.wikipedia.org/wiki/M%C3%B6bius_transformation">Mobius transformations</a> on $\mathbb{P}^1(\mathbb{F}_5)$.</p>
+<p>$PGL_2(\mathbb{F}_5)$ acts $3$-transitively on $\mathbb{P}^1(\mathbb{F}_5)$ so we can fix three elements in each class, say $a=0,b=1$ and $f=\infty$, leaving six different ways to label the points of the projective line<br>
+\[<br>
+\begin{array}{c|cccccc}<br>
+&amp; a &amp; b &amp; c &amp; d &amp; e &amp; f \\<br>
+\hline<br>
+1 &amp; 0 &amp; 1 &amp; 2 &amp; 3 &amp; 4 &amp; \infty \\<br>
+2 &amp; 0 &amp; 1 &amp; 2 &amp; 4 &amp; 3 &amp; \infty \\<br>
+3 &amp; 0 &amp; 1 &amp; 3 &amp; 2 &amp; 4 &amp; \infty \\<br>
+4 &amp; 0 &amp; 1 &amp; 3 &amp; 4 &amp; 2 &amp; \infty \\<br>
+5 &amp; 0 &amp; 1 &amp; 4 &amp; 2 &amp; 3 &amp; \infty \\<br>
+6 &amp; 0 &amp; 1 &amp; 4 &amp; 3 &amp; 2 &amp; \infty<br>
+\end{array}<br>
+\]<br>
+A permutation of the six elements $\{ a,b,c,d,e,f \}$ will result in a permutation of the six classes of $\mathbb{P}^1(\mathbb{F}_5)$-labelings giving the odd automorphism<br>
+\[<br>
+\phi : S_6 = Sym(\{ a,b,c,d,e,f \}) \rightarrow Sym(\{ 1,2,3,4,5,6 \}) = S_6 \]<br>
+An example: the involution $(a,b)$ swaps the points $0$ and $1$ in $\mathbb{P}^1(\mathbb{F}_5)$, which can be corrected via the Mobius-automorphism $t \mapsto 1-t$. But this automorphism has an effect on the remaining points<br>
+\[<br>
+2 \leftrightarrow 4 \qquad 3 \leftrightarrow 3 \qquad \infty \leftrightarrow \infty \]<br>
+So the six different $\mathbb{P}^1(\mathbb{F}_5)$ labelings are permuted as<br>
+\[<br>
+\phi((a,b))=(1,6)(2,5)(3,4) \]<br>
+showing (again) that $\phi$ is not a conjugation-automorphism.</p>
+<p>Yet another, and in fact the original, approach by <a href="https://en.wikipedia.org/wiki/James_Joseph_Sylvester">James Sylvester</a> uses the strange terminology of <em>duads</em>, <em>synthemes</em> and <em>synthematic totals</em>.</p>
 <ul>
-<li>$P$ is a set, a <em>parameter space</em> of some functions from $A$ to $B$.</li>
-<li>$I$ is the <em>interpretation map</em> $I : P \times A \rightarrow B$ describing the functions in $P$.</li>
-<li>$U$ is the <em>update map</em> $U : P \times A \times B \rightarrow P$, part of the learning procedure. The idea is that $U(p,a,b)$ is a map which sends $a$ closer to $b$ than the map $p$ did.</li>
-<li>$R$ is the <em>request map</em> $R : P \times A \times B \rightarrow A$, the other part of the learning procedure. The idea is that the new element $R(p,a,b)=a’$ in $A$ is such that $p(a’)$ will be closer to $b$ than $p(a)$ was.</li>
+<li>A <em>duad</em> is a $2$-element subset of $\{ 1,2,3,4,5,6 \}$ (there are $15$ of them).</li>
+<li>A <em>syntheme</em> is a partition of $\{ 1,2,3,4,5,6 \}$ into three duads (there are $15$ of them).</li>
+<li>A <em>(synthematic) total</em> is a partition of the $15$ duads into $5$ synthemes, and they are harder to count.</li>
 </ul>
-<p>The request map is also crucial is defining the <em>composition</em> of two learners $A \rightarrow B$ and $B \rightarrow C$. $\mathbf{Learn}$ is the (symmetric, monoidal) category with objects all sets and morphisms equivalence classes of learners (defined in the natural way).</p>
-<p>In this way we can view a deep neural network with $p$ layers as before to be the composition of $p$ learners<br>
+<p>There’s a <a href="https://cameroncounts.wordpress.com/2010/05/11/the-symmetric-group-3/">nice blog-post by Peter Cameron</a> on this, as well as his paper <a href="https://cameroncounts.files.wordpress.com/2015/01/m12.pdf">From $M_{12}$ to $M_{24}$ (after Graham Higman)</a>. As my master-students have to work their own way through this paper I will not spoil their fun in trying to deduce that</p>
+<ul>
+<li>Two totals have exactly one syntheme in common, so synthemes are ‘duads of totals’.</li>
+<li>Three synthemes lying in disjoint pairs of totals must consist of synthemes containing a fixed duad, so duads are ‘synthemes of totals’.</li>
+<li>Duads come from disjoint synthemes of totals in this way if and only if they share a point, so points are ‘totals of totals’</li>
+</ul>
+<p>My hint to the students was “Google for John Baez+six”, hoping they’ll discover Baez’ marvellous post <a href="http://math.ucr.edu/home/baez/six.html">Some thoughts on the number $6$</a>, and in particular, the image (due to Greg Egan) in that post</p>
+<p></p><center><br>
+<img decoding="async" src="http://math.ucr.edu/home/baez/mathematical/tutte-coxeter_graph_duads_synthemes.png"><br>
+</center>
+<p>which makes everything visually clear.</p>
+<p>The duads are the $15$ red vertices, the synthemes the $15$ blue vertices, connected by edges when a duad is contained in a syntheme. One obtains the <a href="https://en.wikipedia.org/wiki/Tutte%E2%80%93Coxeter_graph">Tutte-Coxeter graph</a>.</p>
+<p>The $6$ concentric rings around the picture are the $6$ synthematic totals. A band of color appears in one of these rings near some syntheme if that syntheme is part of that synthematic total.</p>
+<p>If $\{ t_1,t_2,t_3,t_4,t_5,t_6 \}$ are the six totals, then any permutation $\sigma$ of $\{ 1,2,3,4,5,6 \}$ induces a permutation $\phi(\sigma)$ of the totals, giving the odd automorphism<br>
 \[<br>
-\mathbb{R}^{N_0} \rightarrow \mathbb{R}^{N_1} \rightarrow \mathbb{R}^{N_2} \rightarrow \dots \rightarrow \mathbb{R}^{N_p} \]<br>
-where the learner describing the transition from the $i$-th to the $i+1$-th layer is given by the equivalence class of data $(A_i,B_i,P_i,I_i,U_i,R_i)$ with<br>
-\[<br>
-A_i = \mathbb{R}^{N_i},~B_i = \mathbb{R}^{N_{i+1}},~P_i = M_{N_{i+1} \times N_i}(\mathbb{R}) \times \mathbb{R}^{N_{i+1}} \]<br>
-and interpretation map for $p = (W_i,\vec{v}_{i+1}) \in P_i$<br>
-\[<br>
-I_i(p,\vec{v_i}) = c_i(W_i.\vec{v_i}+\vec{v}_{i+1}) \]<br>
-The update and request maps (encoding back-propagation and gradient-descent in this case) are explicitly given in theorem III.2 of the paper, and they behave functorial (whence the title of the paper).</p>
-<p>More generally, we will now associate objects of a topos (actually just sheaves over a simple topological space) to a network op $p$ learners<br>
-\[<br>
-A_0 \rightarrow A_1 \rightarrow A_2 \rightarrow \dots \rightarrow A_p \]<br>
-inspired by section I.2 of <a href="https://arxiv.org/abs/2106.14587">Topos and Stacks of Deep Neural Networks</a>.</p>
-<p>The underlying category will be the poset-category (the opposite of the ordering of the layers)<br>
-\[<br>
-0 \leftarrow 1 \leftarrow 2 \leftarrow \dots \leftarrow p \]<br>
-The presheaf on a poset is a locale and in this case even the topos of sheaves on the topological space with $p+1$ nested open sets.<br>
-\[<br>
-X = U_0 \supseteq U_1 \supseteq U_2 \supseteq \dots \supseteq U_p = \emptyset \]<br>
-If the learner $A_i \rightarrow A_{i+1}$ is (the equivalence class) of the tuple $(A_i,A_{i+1},P_i,I_i,U_i,R_i)$ we will now describe two sheaves $\mathcal{W}$ and $\mathcal{X}$ on the topological space $X$.</p>
-<p>$\mathcal{W}$ has as sections $\Gamma(\mathcal{W},U_i) = \prod_{j=i}^{p-1} P_i$ and the obvious projection maps as the restriction maps.</p>
-<p>$\mathcal{X}$ has as sections $\Gamma(\mathcal{X},U_i) = A_i \times \Gamma(\mathcal{W},U_i)$ and restriction map to the next smaller open<br>
-\[<br>
-\rho^i_{i+1}~:~\Gamma(\mathcal{X},U_i) \rightarrow \Gamma(\mathcal{X},U_{i+1}) \qquad (a_i,(p_i,p’)) \mapsto (p_i(a_i),p’) \]<br>
-and other retriction maps by composition.</p>
-<p>A major result in <a href="https://arxiv.org/abs/2106.14587">Topos and Stacks of Deep Neural Networks</a> is that back-propagation is a natural transformation, that is, a sheaf-morphism $\mathcal{X} \rightarrow \mathcal{X}$.</p>
-<p>In this general setting of layered learners we can always define a map on the sections of $\mathcal{X}$ (for every open $U_i$), $\Gamma(\mathcal{X},U_i) \rightarrow \Gamma(\mathcal{X},U_i)$<br>
-\[<br>
-(a_,(p_i,p’)) \mapsto (R(p_i,a_i,p_i(a_i)),(U(p_i,a_i,p_i(a_i)),p’) \]<br>
-But, in order for this to define a sheaf-morphism, compatible with the restrictions, we will have to impose restrictions on the update and restriction maps of the learners, in general.</p>
-<p>Still, in the special case of deep neural networks, this compatibility follows from the functoriality property of <a href="https://arxiv.org/abs/1711.10455">Backprop as Functor: A compositional perspective on supervised learning</a>.</p>
-<p>To be continued.</p>
+\phi : S_6 = Sym(\{ 1,2,3,4,5,6 \}) \rightarrow Sym(\{ t_1,t_2,t_3,t_4,t_5,t_6 \}) = S_6 \]</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/deep-learning-and-toposes/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/sylvesters-synthemes/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9996 post type-post status-publish format-standard hentry category-geometry category-math category-stories tag-caramello tag-duskin tag-grothendieck tag-lawvere tag-mclarty entry">
+	</div><div class="post-8536 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-belyi tag-dessins tag-ellenberg tag-grothendieck tag-manin tag-marcolli tag-monodromy tag-wood entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-talks/">Grothendieck talks</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/">Dessinflateurs</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 10, 2022 by lieven	</p>
+		Published August 10, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In 2017-18, the seminar <a href="https://www.ens.psl.eu/agenda/lectures-grothendieckiennes/2018-06-05t160000">Lectures grothendieckiennes</a> took place at the ENS in Paris. Among the speakers were Alain Connes, Pierre Cartier, Laurent Lafforgue and <a href="https://webusers.imj-prg.fr/~georges.maltsiniotis/">Georges Maltsiniotis</a>.</p>
-<p>Olivia Caramello, who also contributed to the seminar, posts on her blog <a href="https://aroundtoposes.com/lectures-grothendieckiennes/">Around Toposes</a> that the proceedings of this lectures series is now available <a href="https://smf.emath.fr/publications/lectures-grothendieckiennes">from the SMF</a>.</p>
-<p>Olivia’s blogpost links also to the <a href="https://www.youtube.com/playlist?list=PLt6rik8WDbuRC4pwgKQOnb7NPGG1oJ4Fo">YouTube channel of the seminar</a>. Several of these talks are well worth your time watching.</p>
-<p>If you are at all interested in toposes and their history, and if you have 90 minutes to kill, I strongly recommend watching <a href="https://en.wikipedia.org/wiki/Colin_McLarty">Colin McLarthy’s</a> talk <a href="https://www.youtube.com/watch?v=5AR55ZsHmKI&amp;list=PLt6rik8WDbuRC4pwgKQOnb7NPGG1oJ4Fo&amp;index=9">Grothendieck’s 1973 topos lectures</a>:</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/5AR55ZsHmKI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>In 1973, Grothendieck gave three lectures series at the Department of Mathematics of SUNY at Buffalo, the first on ‘Algebraic Geometry’, the second on ‘The Theory of Algebraic Groups’ and the third one on ‘Topos Theory’.</p>
-<p>All of these Grothendieck talks were audio(!)-taped by <a href="http://nlab-pages.s3.us-east-2.amazonaws.com/nlab/show/John+Duskin">John (Jack) Duskin</a>, who kept and preserved them with the help of <a href="https://en.wikipedia.org/wiki/William_Lawvere">William Lawvere</a>. They constitute more than 100 hours of rare <a href="https://mathoverflow.net/questions/2596/are-there-any-recordings-of-grothendieck-online">recordings of Grothendieck</a>.</p>
-<p>This MathOverflow (soft) question links to <a href="https://v1.archmathsci.org/catalogue/general-chronology-of-recordings-since-1973/chronology-of-recordings-1973-1980/1973-recordings/">this page</a> stating:</p>
-<p>“The copyright of all these recordings is that of the Department of Mathematics of  SUNY at Buffalo to whose representatives, in particular Professors Emeritus Jack DUSKIN and Bill LAWVERE exceptional thanks are due both for the preservation and transmission of this historic archive,  the only substantial archive of recordings of courses given by one of the greatest mathematicians of all time,  whose work and ideas exercised arguably the most profound influence of any individual figure in shaping the mathematics of the second half od the 20th Century. The material which it is proposed to make available here, with their agreement, will form a mirror site to the principal site entitled “Grothendieck at Buffalo” (url:   ).”</p>
-<p>Sadly, the URL is still missing.</p>
-<p>Fortunately, another answer links to the Grothendieck project <a href="https://agrothendieck.github.io/">Thèmes pour une Harmonie</a> by <a href="https://carmonamateo.github.io/">Mateo Carmona</a>. If you scroll down to the 1973-section, you’ll find there all of the recordings of these three Grothendieck series of talks!</p>
-<p>To whet your appetite, here’s the first part of his talk on topos theory on April 4th, 1973:</p>
-<p><audio controls><source src="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/9/horse.ogg" type="audio/ogg"><source src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothTopos1.mp3" type="audio/mpeg">Your browser does not support the audio element.</audio></p>
-<p>For all subsequent recordings of his talks in the Topos Theory series on May 11th, May 18th, May 25th, May 30th, June 4th, June 6th, June 20th, June 27th, July 2nd, July 10th, July 11th and July 12th, please consult Mateo’s <a href="https://agrothendieck.github.io/">website</a> (under section 1973).</p>
+			<p>I’m trying to get into the latest Manin-Marcolli paper <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a> on how to create from <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessins d’enfant</a> a quantum system, generalising the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a> to the non-Abelian part of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
+<p>In doing so they want to extend the action of the multiplicative monoid $\mathbb{N}_{\times}$ by power maps on the roots of unity to the action of a larger monoid on all dessins d’enfants.</p>
+<p>Here they use an idea, originally due to Jordan Ellenberg, worked out by <a href="https://math.berkeley.edu/~mmwood/">Melanie Wood</a> in her paper <a href="https://arxiv.org/abs/math/0304489">Belyi-extending maps and the Galois action on dessins d’enfants</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://math.berkeley.edu/~mmwood/Pictures/Melanie_Wood.jpg"><br>
+</center>
+<p>To grasp this, it’s best to remember what dessins have to do with Belyi maps, which are maps defined over $\overline{\mathbb{Q}}$<br>
+\[<br>
+\pi : \Sigma \rightarrow \mathbb{P}^1 \]<br>
+from a Riemann surface $\Sigma$ to the complex projective line (aka the 2-sphere), ramified only in $0,1$ and $\infty$. The dessin determining $\pi$ is the 2-coloured graph on the surface $\Sigma$ with as black vertices the pre-images of $0$, white vertices the pre-images of $1$ and these vertices are joined by the lifts of the closed interval $[0,1]$, so the number of edges is equal to the degree $d$ of the map.</p>
+<p>Wood considers a very special subclass of these maps, which she calls Belyi-extender maps, of the form<br>
+\[<br>
+\gamma : \mathbb{P}^1 \rightarrow \mathbb{P}^1 \]<br>
+defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,1,\infty \}$ into $\{ 0,1,\infty \}$.</p>
+<p>The upshot being that post-compositions of Belyi’s with Belyi-extenders $\gamma \circ \pi$ are again Belyi maps, and if two Belyi’s $\pi$ and $\pi’$ lie in the same Galois orbit, then so must all $\gamma \circ \pi$ and $\gamma \circ \pi’$.</p>
+<p>The crucial Ellenberg-Wood idea is then to construct “new Galois invariants” of dessins by checking existing and easily computable Galois invariants on the dessins of the Belyi’s $\gamma \circ \pi$.</p>
+<p>For this we need to know how to draw the dessin of $\gamma \circ \pi$ on $\Sigma$ if we know the dessins of $\pi$ and of the Belyi-extender $\gamma$. Here’s the procedure</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DessinInf.jpg" width="70%"><br>
+</center>
+<p>Here, the middle dessin is that of the Belyi-extender $\gamma$ (which in this case is the power map $t \rightarrow t^4$) and the upper graph is the unmarked dessin of $\pi$.</p>
+<p>One has to replace each of the black-white edges in the dessin of $\pi$ by the dessin of the expander $\gamma$, but one must be very careful in respecting the orientations on the two dessins. In the upper picture just one edge is replaced and one has to do this for all edges in a compatible manner.</p>
+<p>Thus, a Belyi-expander $\gamma$ inflates the dessin $\pi$ with factor the degree of $\gamma$. For this reason i prefer to call them <strong>dessinflateurs</strong>, a contraction of dessin+inflator.</p>
+<p>In her paper, Melanie Wood says she can separate dessins for which all known Galois invariants were the same, such as these two dessins,</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/testdessins.jpg"><br>
+</center>
+<p>by inflating them with a suitable Belyi-extender and computing the monodromy group of the inflated dessin.</p>
+<p>This monodromy group is the permutation group generated by two elements, the first one gives the permutation on the edges given by walking counter-clockwise around all black vertices, the second by walking around all white vertices.</p>
+<p>For example, by labelling the edges of $\Delta$, its monodromy is generated by the permutations $(2,3,5,4)(1,6)(8,10,9)$ and $(1,3,2)(4,7,5,8)(9,10)$ and GAP tells us that the order of this group is $1814400$. For $\Omega$ the generating permutations are $(1,2)(3,6,4,7)(8,9,10)$ and $(1,2,4,3)(5,6)(7,9,8)$, giving an isomorphic group.</p>
+<p>Let’s inflate these dessins using the Belyi-extender $\gamma(t) = -\frac{27}{4}(t^3-t^2)$ with corresponding dessin</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging1.jpg" width="50%"><br>
+</center>
+<p>It took me a couple of attempts before I got the inflated dessins correct (as i knew from Wood that this simple extender would not separate the dessins). Inflated $\Omega$ on top:</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Dessinflateurs.jpg"><br>
+</center>
+<p>Both dessins give a monodromy group of order $35838544379904000000$.</p>
+<p>Now we’re ready to do serious work.</p>
+<p>Melanie Wood uses in her paper the extender $\zeta(t)=\frac{27 t^2(t-1)^2}{4(t^2-t+1)^3}$ with associated dessin</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging2.jpg" width="50%"><br>
+</center>
+<p>and says she can now separate the inflated dessins by the order of their monodromy groups. She gets for the inflated $\Delta$ the order $19752284160000$ and for inflated $\Omega$ the order $214066877211724763979841536000000000000$.</p>
+<p>It’s very easy to make mistakes in these computations, so probably I did something horribly wrong but I get for both $\Delta$ and $\Omega$ that the order of the monodromy group of the inflated dessin is $214066877211724763979841536000000000000$.</p>
+<p>I’d be very happy when someone would be able to spot the error!</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BerekeningDelta.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-talks/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/#comments">One Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9986 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory category-representations category-imath entry">
+	</div><div class="post-8516 post type-post status-publish format-standard hentry category-groups category-math category-number-theory tag-congruence-subgroup tag-dessins-denfant tag-farey tag-kulkarni tag-monstrous tag-sage entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mathbbf_1-world-seminar/">The $\mathbb{F}_1$ World Seminar</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/">Monstrous dessins 3</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 8, 2022 by lieven	</p>
+		Published August 3, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>For some time I knew it was in the making, now they are ready to launch it:</p>
-<p><a href="https://funworldseminar.wordpress.com/">The $\mathbb{F}_1$ World Seminar</a>, an online seminar dedicated to the <a href="https://en.wikipedia.org/wiki/Field_with_one_element">“field with one element”</a>, and its many connections to areas in mathematics such as arithmetic, geometry, representation theory and combinatorics. The organisers are <a href="https://scholar.google.com/citations?user=3g_Z1vEAAAAJ&amp;hl=en">Jaiung Jun</a>, <a href="https://orcid.org/0000-0003-4670-2211">Oliver Lorscheid</a>, <a href="https://en.wikipedia.org/wiki/Yuri_Manin">Yuri Manin</a>, <a href="http://math.bu.edu/people/szczesny/">Matt Szczesny</a>, <a href="https://cage.ugent.be/~kthas/">Koen Thas</a> and <a href="https://sites.google.com/site/youngmatthewb/">Matt Young</a>.</p>
-<p>From the announcement:</p>
-<p>“While the origins of the “$\mathbb{F}_1$-story” go back to attempts to transfer Weil’s proof of the Riemann Hypothesis from the function field case to that of number fields on one hand, and Tits’s Dream of realizing Weyl groups as the $\mathbb{F}_1$ points of algebraic groups on the other, the “$\mathbb{F}_1$” moniker has come to encompass a wide variety of phenomena and analogies spanning algebraic geometry, algebraic topology, arithmetic, combinatorics, representation theory, non-commutative geometry etc. It is therefore impossible to compile an exhaustive list of topics that might be discussed. The following is but a small sample of topics that may be covered:</p>
-<p>Algebraic geometry in non-additive contexts – monoid schemes, lambda-schemes, blue schemes, semiring and hyperfield schemes, etc.<br>
-Arithmetic – connections with motives, non-archimedean and analytic geometry<br>
-Tropical geometry and geometric matroid theory<br>
-Algebraic topology – K-theory of monoid and other “non-additive” schemes/categories, higher Segal spaces<br>
-Representation theory – Hall algebras, degenerations of quantum groups, quivers<br>
-Combinatorics – finite field and incidence geometry, and various generalizations”</p>
-<p>The seminar takes place on alternating Wednesdays from 15:00 PM – 16:00 PM European Standard Time (=GMT+1). There will be room for mathematical discussion after each lecture.</p>
-<p>The first meeting takes place Wednesday, January 19th 2022. If you want to receive abstracts of the talks and their Zoom-links, you should sign up for the <a href="https://sympa.usu.edu/wws/info/f1worldseminar">mailing list</a>.</p>
-<p>Perhaps I’ll start posting about $\mathbb{F}_1$ again, either here, or on the dormant <a href="http://cage.ugent.be/~kthas/Fun/">$\mathbb{F}_1$ mathematics blog</a>. (see <a href="https://lievenlebruyn.github.io/neverendingbooks/3-related-new-math-sites">this post</a> for its history).</p>
-<p><a href="http://cage.ugent.be/~kthas/Fun/"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fun.jpg" width="100%"></a></p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2">A long while ago</a> I promised to take you from the action by the modular group $\Gamma=PSL_2(\mathbb{Z})$ on the lattices at hyperdistance $n$ from the standard orthogonal laatice $L_1$ to the corresponding ‘monstrous’ Grothendieck dessin d’enfant.</p>
+<p>Speaking of dessins d’enfant, let me point you to the latest intriguing paper by Yuri I. Manin and Matilde Marcolli, ArXived a few days ago <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a>, on how to build a quantum system for the absolute Galois group from dessins d’enfant (more on this, I promise, later).</p>
+<p>Where were we?</p>
+<p>We’ve seen natural one-to-one correspondences between (a) points on the projective line over $\mathbb{Z}/n\mathbb{Z}$, (b) lattices at hyperdistance $n$ from $L_1$, and (c) coset classes of the congruence subgroup $\Gamma_0(n)$ in $\Gamma$.</p>
+<p>How to get from there to a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">dessin d’enfant</a>?</p>
+<p>The short answer is: it’s all in Ravi S. Kulkarni’s paper, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1135.</p>
+<p>It is a complete mystery to me why Tatitscheff, He and McKay don’t mention Kulkarni’s paper in <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>. Because all they do (and much more) is in Kulkarni.</p>
+<p>I’ve blogged about Kulkarni’s paper years ago:</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">the Dedekind tessalation</a> it was all about assigning special polygons to subgroups of finite index of $\Gamma$.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams">Modular quilts and cuboid tree diagram</a> it did go on assigning (multiple) cuboid trees to a (conjugacy class) of such finite index subgroup.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons">Hyperbolic Mathieu polygons</a> the story continued on a finite-to-one connection between special hyperbolic polygons and cuboid trees.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes">Farey codes</a> it was shown how to encode such polygons by a Farey-sequence.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups">Generators of modular subgroups</a> it was shown how to get generators of the finite index subgroups from this Farey sequence.</p>
+<p>The modular group is a free product<br>
+\[<br>
+\Gamma = C_2 \ast C_3 = \langle s,u~|~s^2=1=u^3 \rangle \]<br>
+with lifts of $s$ and $u$ to $SL_2(\mathbb{Z})$ given by the matrices<br>
+\[<br>
+S=\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix},~\qquad U= \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; -1 \end{bmatrix} \]</p>
+<p>As a result, any permutation representation of $\Gamma$ on a set $E$ can be represented by a $2$-coloured graph (with black and white vertices) and edges corresponding to the elements of the set $E$.</p>
+<p>Each white vertex has two (or one) edges connected to it and every black vertex has three (or one). These edges are the elements of $E$ permuted by $s$ (for white vertices) and $u$ (for black ones), the order of the 3-cycle determined by going counterclockwise round the vertex.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rulesGamma.jpg" width="100%"><br>
+</center>
+<p>Clearly, if there’s just one edge connected to a vertex, it gives a fixed point (or 1-cycle) in the corresponding permutation.</p>
+<p>The ‘monstrous dessin’ for the congruence subgroup $\Gamma_0(n)$ is the picture one gets from the permutation $\Gamma$-action on the points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$, or equivalently, on the coset classes or on the lattices at hyperdistance $n$.</p>
+<p>Kulkarni’s paper (or the blogposts above) tell you how to get at this picture starting from a fundamental domain of $\Gamma_0(n)$ acting on teh upper half-plane by Moebius transformations.</p>
+<p>Sage gives a nice image of this fundamental domain via the command</p>
+<p><code><br>
+FareySymbol(Gamma0(n)).fundamental_domain()<br>
+</code></p>
+<p>Here’s the image for $n=6$:</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg" width="60%"><br>
+</center>
+<p>The boundary points (on the halflines through $0$ and $1$ and the $4$ half-circles need to be identified which is indicaed by matching colours. So the 2 halflines are identified as are the two blue (and green) half-circles (in opposite direction).</p>
+<p>To get the dessin from this, let’s first look at the interior points. A white vertex is a point in the interior where two black and two white tiles meet, a black vertex corresponds to an interior points where three black and three white tiles meet.</p>
+<p>Points on the boundary where tiles meet are coloured red, and after identification two of these reds give one white or black vertex. Here’s the intermediate picture</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi6.jpg" width="60%"><br>
+</center>
+<p>The two top red points are identified giving a white vertex as do the two reds on the blue half-circles and the two reds on the green half-circles, because after identification two black and two white tiles meet there.</p>
+<p>This then gives us the ‘monstrous’ modular dessin for $n=6$ of the Tatitscheff, He and McKay paper:</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
+</center>
+<p>Let’s try a more difficult example: $n=12$. Sage gives us as fundamental domain</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.jpg" width="60%"><br>
+</center>
+<p>giving us the intermediate picture</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi12.jpg" width="60%"><br>
+</center>
+<p>and spotting the correct identifications, this gives us the ‘monstrous’ dessin for $\Gamma_0(12)$ from the THM-paper:</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"></p>
+<p>In general there are several of these 2-coloured graphs giving the same permutation representation, so the obtained ‘monstrous dessin’ depends on the choice of fundamental domain.</p>
+<p>You’ll have noticed that the domain for $\Gamma_0(6)$ was symmetric, whereas the one Sage provides for $\Gamma_0(12)$ is not.</p>
+<p>This is caused by Sage using the Farey-code<br>
+\[<br>
+\xymatrix{<br>
+0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_1 &amp; \frac{1}{5} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; 1}<br>
+\]</p>
+<p>One of the nice results from Kulkarni’s paper is that for any $n$ there is a symmetric Farey-code, giving a perfectly symmetric fundamental domain for $\Gamma_0(n)$. For $n=12$ this symmetric code is</p>
+<p>\[<br>
+\xymatrix{<br>
+0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; \frac{5}{6} \ar@{-}[r]_1 &amp; 1}<br>
+\]</p>
+<p>It would be nice to see whether using these symmetric Farey-codes gives other ‘monstrous dessins’ than in the THM-paper.</p>
+<p>Remains to identify the edges in the dessin with the lattices at hyperdistance $n$ from $L_1$.</p>
+<p>Using the tricks from the previous post it is quite easy to check that for any $n$ the monstrous dessin for $\Gamma_0(n)$ starts off with the lattices $L_{M,\frac{g}{h}} = M,\frac{g}{h}$ as below</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/startdessin.jpg" width="50%"><br>
+</center>
+<p>Let’s do a sample computation showing that the action of $s$ on $L_n$ gives $L_{\frac{1}{n}}$:</p>
+<p>\[<br>
+L_n.s = \begin{bmatrix} n &amp; 0 \\ 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} \]</p>
+<p>and then, as last time, to determine the class of the lattice spanned by the rows of this matrix we have to compute</p>
+<p>\[<br>
+\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -n \end{bmatrix} \]</p>
+<p>which is class $L_{\frac{1}{n}}$. And similarly for the other edges.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mathbbf_1-world-seminar/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/#comments">2 Comments</a></span>		</div>
+	</article>
+	</div><div class="post-8489 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-big-picture tag-conway tag-modular-group tag-monstrous-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/">Monstrous dessins 2</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 24, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Let’s try to identify the $\Psi(n) = n \prod_{p|n}(1+\frac{1}{p})$ <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</a> with the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from the standard lattice $L_1$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</p>
+<p>Here are all $24=\Psi(12)$ lattices at hyperdistance $12$ from $L_1$ (the boundary lattices):</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12.jpg" width="100%"></p>
+<p>You can also see the $4 = \Psi(3)$ lattices at hyperdistance $3$ (those connected to $1$ with a red arrow) as well as the intermediate $12 = \Psi(6)$ lattices at hyperdistance $6$.</p>
+<p>The vertices of Conway’s Big Picture are the projective classes of integral sublattices of the standard lattice $\mathbb{Z}^2=\mathbb{Z} e_1 \oplus \mathbb{Z} e_2$.</p>
+<p>Let’s say our sublattice is generated by the integral vectors $v=(v_1,v_2)$ and $w=(w_1.w_2)$. How do we determine its class $L_{M,\frac{g}{h}}$ where $M \in \mathbb{Q}_+$ is a strictly positive rational number and $0 \leq \frac{g}{h} 
+Here’s an example: the sublattice (the thick dots) is spanned by the vectors $v=(2,1)$ and $w=(1,4)$</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/sublattice2114.jpg" width="60%"><br>
+</center>
+<p>Well, we try to find a basechange matrix in $SL_2(\mathbb{Z})$ such that the new 2nd base vector is of the form $(0,z)$. To do this take coprime $(c,d) \in \mathbb{Z}^2$ such that $cv_1+dw_1=0$ and complete with $(a,b)$ satisfying $ad-bc=1$ via <a href="https://en.wikipedia.org/wiki/B%C3%A9zout%27s_theorem">Bezout</a> to a matrix in $SL_2(\mathbb{Z})$ such that<br>
+\[<br>
+\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \begin{bmatrix} v_1 &amp; v_2 \\ w_1 &amp; w_2 \end{bmatrix} = \begin{bmatrix} x &amp; y \\ 0 &amp; z \end{bmatrix} \]<br>
+then the sublattice is of class $L_{\frac{x}{z},\frac{y}{z}~mod~1}$.</p>
+<p>In the example, we have<br>
+\[<br>
+\begin{bmatrix} 0 &amp; 1 \\ -1 &amp; 2 \end{bmatrix} \begin{bmatrix} 2 &amp; 1 \\ 1  &amp; 4 \end{bmatrix} = \begin{bmatrix} 1 &amp; 4 \\ 0 &amp; 7 \end{bmatrix} \]<br>
+so this sublattice is of class $L_{\frac{1}{7},\frac{4}{7}}$.</p>
+<p>Starting from a class $L_{M,\frac{g}{h}}$ it is easy to work out its hyperdistance from $L_1$: let $d$ be the smallest natural number making the corresponding matrix integral<br>
+\[<br>
+d. \begin{bmatrix} M &amp; \frac{g}{h} \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} u &amp; v \\ 0 &amp; w \end{bmatrix} \in M_2(\mathbb{Z}) \]<br>
+then $L_{M,\frac{g}{h}}$ is at hyperdistance $u . w$ from $L_1$.</p>
+<p>Now that we know how to find the lattice class of any sublattice of $\mathbb{Z}^2$, let us assign a class to any point $[c:d]$ of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
+<p>As $gcd(c,d)=1$, by Bezout we can find a integral matrix with determinant $1$<br>
+\[<br>
+S_{[c:d]} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \]<br>
+But then the matrix<br>
+\[<br>
+\begin{bmatrix} a.n &amp; b.n \\ c &amp; d \end{bmatrix} \]<br>
+has determinant $n$.</p>
+<p>Working backwards we see that the class $L_{[c:d]}$ of the sublattice of $\mathbb{Z}^2$ spanned by the vectors $(a.n,b.n)$ and $(c,d)$ is of hyperdistance $n$ from $L_1$.</p>
+<p>This is how the correspondence between points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ and classes in Conway’s big picture at hyperdistance $n$ from $L_1$ works.</p>
+<p>Let’s do an example. Take the point $[7:3] \in \mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">last time</a>), then<br>
+\[<br>
+\begin{bmatrix} -2 &amp; -1 \\ 7 &amp; 3 \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
+so we have to determine the class of the sublattice spanned by $(-24,-12)$ and $(7,3)$. As before we have to compute<br>
+\[<br>
+\begin{bmatrix} -2 &amp; -7 \\ 7 &amp; 24 \end{bmatrix} \begin{bmatrix} -24 &amp; -12 \\ 7 &amp; 3 \end{bmatrix} = \begin{bmatrix} -1 &amp; 3 \\ 0 &amp; -12 \end{bmatrix} \]<br>
+giving us that the class $L_{[7:3]} = L_{\frac{1}{12}\frac{3}{4}}$ (remember that the second term must be taken $mod~1$).</p>
+<p>If you do this for all points in $\mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (and $\mathbb{P}^1(\mathbb{Z}/6\mathbb{Z})$ and $\mathbb{P}^1(\mathbb{Z}/3 \mathbb{Z})$) you get this version of the picture we started with</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12coordinates.jpg" width="100%"><br>
+</center>
+<p>You’ll spot that the preimages of a canonical coordinate of $\mathbb{P}^1(\mathbb{Z}/m\mathbb{Z})$ for $m | n$ are the very same coordinate together with ‘new’ canonical coordinates in $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
+<p>To see that this correspondence is one-to-one and that the index of the congruence subgroup<br>
+\[<br>
+\Gamma_0(n) = \{ \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}~|~n|r~\text{and}~ps-qr=1 \} \]<br>
+in the full modular group $\Gamma = PSL_2(\mathbb{Z})$ is equal to $\Psi(n)$ it is useful to consider the action of $PGL_2(\mathbb{Q})^+$ on the right on the classes of lattices.</p>
+<p>The stabilizer of $L_1$ is the full modular group $\Gamma$ and the stabilizer of any class is a suitable conjugate of $\Gamma$. For example, for the class $L_n$ (that is, of the sublattice spanned by $(n,0)$ and $(0,1)$, which is of hyperdistance $n$ from $L_1$) this stabilizer is<br>
+\[<br>
+Stab(L_n) = \{ \begin{bmatrix} a &amp; \frac{b}{n} \\ c.n &amp; d \end{bmatrix}~|~ad-bc = 1 \} \]<br>
+and a very useful observation is that<br>
+\[<br>
+Stab(L_1) \cap Stab(L_n) = \Gamma_0(n) \]<br>
+This is the way Conway likes us to think about the congruence subgroup $\Gamma_0(n)$: it is the joint stabilizer of the classes $L_1$ and $L_n$ (as well as all classes in the ‘thread’ $L_m$ with $m | n$).</p>
+<p>On the other hand, $\Gamma$ acts by rotations on the big picture: it only fixes $L_1$ and maps a class to another one of the same hyperdistance from $L_1$.The index of $\Gamma_0(n)$ in $\Gamma$ is then the number of classes at hyperdistance $n$.</p>
+<p>To see that this number is $\Psi(n)$, first check that the classes at hyperdistance $p^k$ for $p$ a prime number and for all $k$ for the $p+1$ free valent tree with root $L_1$, so there are exactly $p^{k-1}(p+1)$ classes as hyperdistance $p^k$.</p>
+<p>To get from this that the number of hyperdistance $n$ classes is indeed $\Psi(n) = \prod_{p|n}p^{v_p(n)-1}(p+1)$ we have to use the prime- factorisation of the hyperdistance (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">this post</a>).</p>
+<p>The fundamental domain for the action of $\Gamma_0(12)$ by Moebius tranfos on the upper half plane must then consist of $48=2 \Psi(12)$ black or white hyperbolic triangles<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.png" width="60%"><br>
+</center>
+<p>Next time we’ll see how to deduce the ‘monstrous’ Grothendieck dessin d’enfant for $\Gamma_0(12)$ from it</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"><br>
+</center>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8480 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-noncommutative category-number-theory tag-conway tag-dessins-denfant tag-grothendieck tag-mckay tag-monster tag-moonshine tag-ono tag-stein entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/">Monstrous dessins 1</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 22, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6">Dedekind’s Psi-function</a> $\Psi(n)= n \prod_{p |n}(1 + \frac{1}{p})$ pops up in a number of topics:</p>
+<ul>
+<li>$\Psi(n)$ is the index of the congruence subgroup $\Gamma_0(n)$ in the modular group $\Gamma=PSL_2(\mathbb{Z})$,</li>
+<li>$\Psi(n)$ is the number of points in the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$,</li>
+<li>$\Psi(n)$ is the number of classes of $2$-dimensional lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">Conway’s big picture</a> from the standard lattice $L_1$,</li>
+<li>$\Psi(n)$ is the number of admissible maximal commuting sets of operators in the Pauli group of a single qudit.</li>
+</ul>
+<p>The first and third interpretation have obvious connections with <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous Moonshine</a>.</p>
+<p>Conway’s big picture originated from the desire to better understand the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">Moonshine groups</a>, and <a href="https://arxiv.org/pdf/1411.5354.pdf">Ogg’s Jack Daniels problem</a><br>
+asks for a conceptual interpretation of the fact that the prime numbers such that $\Gamma_0(p)^+$ is a genus zero group are exactly the prime divisors of the order of the Monster simple group.</p>
+<p>Here’s a nice talk by Ken Ono : <a href="https://www.youtube.com/watch?v=Jliw4bpefGU">Can’t you just feel the Moonshine?</a></p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Jliw4bpefGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+</center>
+<p>For this reason it might be worthwhile to make the connection between these two concepts and the number of points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ as explicit as possible.</p>
+<p>Surely all of this is classical, but it is nicely summarised in the paper by Tatitscheff, He and McKay <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>.</p>
+<p>The ‘monstrous dessins’ from their title refers to the fact that the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from $L_1$ are permuted by the action of the modular groups and so determine a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessin d’enfant</a>. In this paper they describe the dessins corresponding to the $15$ genus zero congruence subgroups $\Gamma_0(n)$, that is when $n=1,2,3,4,5,6,7,8,9,10,12,13,16,18$ or $25$.</p>
+<p>Here’s the ‘monstrous dessin’ for $\Gamma_0(6)$</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
+</center>
+<p>But, one can compute these dessins for arbitrary $n$, describing the ripples in Conway’s big picture, and try to figure out whether they are consistent with the Riemann hypothesis.</p>
+<p>We will get there eventually, but let’s start at an easy pace and try to describe <strong>the points of the projective line $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</strong>.</p>
+<p>Over a field $k$ the points of $\mathbb{P}^1(k)$ correspond to the lines through the origin in the affine plane $\mathbb{A}^2(k)$ and they can represented by projective coordinates $[a:b]$ which are equivalence classes of couples $(a,b) \in k^2- \{ (0,0) \}$ under scalar multiplication with non-zero elements in $k$, so with points $[a:1]$ for all $a \in k$ together with the point at infinity $[1:0]$. When $n=p$ is a prime number we have $\# \mathbb{P}^1(\mathbb{Z}/p\mathbb{Z}) = p+1$. Here are the $8$ lines through the origin in $\mathbb{A}^2(\mathbb{Z}/7\mathbb{Z})$</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/projline7.png" width="60%"><br>
+</center>
+<p>Over an arbitrary (commutative) ring $R$ the points of $\mathbb{P}^1(R)$ again represent equivalence classes, this time of pairs<br>
+\[<br>
+(a,b) \in R^2~:~aR+bR=R \]<br>
+with respect to scalar multiplication by units in $R$, that is<br>
+\[<br>
+(a,b) \sim (c,d)~\quad~\text{iff}~\qquad \exists \lambda \in R^*~:~a=\lambda c, b = \lambda d \]<br>
+For $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ we have to find all pairs of integers $(a,b) \in \mathbb{Z}^2$ with $0 \leq a,b Cremona’s trick to test for equivalence:<br>
+\[<br>
+(a,b) = (c,d) \in \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})~\quad \text{iff}~\quad ad-bc \equiv 0~mod~n \]<br>
+The problem is to find a canonical representative in each class in an efficient way because this is used a huge number of times in working with modular symbols.</p>
+<p>Perhaps the best algorithm, for large $n$, is sketched in pages 145-146 of Bill Stein’s <a href="https://wstein.org/books/modform/stein-modform.pdf">Modular forms: a computational approach</a>.</p>
+<p>For small $n$ the algorithm in $\S 1.3$ in the Tatitscheff, He and McKay paper suffices:</p>
+<ul>
+<li>Consider the action of $(\mathbb{Z}/n\mathbb{Z})^*$ on $\{ 0,1,…,n-1 \}=\mathbb{Z}/n\mathbb{Z}$ and let $D$ be the set of the smallest elements in each orbit,</li>
+<li>For each $d \in D$ compute the stabilizer subgroup $G_d$ for this action and let $C_d$ be the set of smallest elements in each $G_d$-orbit on the set of all elements in $\mathbb{Z}/n \mathbb{Z}$ coprime with $d$,</li>
+<li>Then $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})= \{ [c:d]~|~d \in D, c \in C_d \}$.</li>
+</ul>
+<p>Let’s work this out for $n=12$ which will be our running example (the smallest non-squarefree non-primepower):</p>
+<ul>
+<li>$(\mathbb{Z}/12\mathbb{Z})^* = \{ 1,5,7,11 \} \simeq C_2 \times C_2$,</li>
+<li>The orbits on $\{ 0,1,…,11 \}$ are<br>
+\[<br>
+\{ 0 \}, \{ 1,5,7,11 \}, \{ 2,10 \}, \{ 3,9 \}, \{ 4,8 \}, \{ 6 \} \]<br>
+and $D=\{ 0,1,2,3,4,6 \}$,</li>
+<li>$G_0 = C_2 \times C_2$, $G_1 = \{ 1 \}$, $G_2 = \{ 1,7 \}$, $G_3 = \{ 1,5 \}$, $G_4=\{ 1,7 \}$ and $G_6=C_2 \times C_2$,</li>
+<li>$1$ is the only number coprime with $0$, giving us $[1:0]$,</li>
+<li>$\{ 0,1,…,11 \}$ are all coprime with $1$, and we have trivial stabilizer, giving us the points $[0:1],[1:1],…,[11:1]$,</li>
+<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $2$ and under the action of $\{ 1,7 \}$ they split into the orbits<br>
+\[<br>
+\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
+giving us the points $[1:2],[3:2]$ and $[5:2]$,</li>
+<li>$\{ 1,2,4,5,7,8,10,11 \}$ are coprime with $3$, the action of $\{ 1,5 \}$ gives us the orbits<br>
+\[<br>
+\{ 1,5 \},~\{ 2,10 \},~\{ 4,8 \},~\{ 7,11 \} \]<br>
+and additional points $[1:3],[2:3],[4:3]$ and $[7:3]$,</li>
+<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $4$ and under the action of $\{ 1,7 \}$ we get orbits<br>
+\[<br>
+\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
+and points $[1:4],[3:4]$ and $[5,4]$,</li>
+<li>Finally, $\{ 1,5,7,11 \}$ are the only coprimes with $6$ and they form a single orbit under $C_2 \times C_2$ giving us just one additional point $[1:6]$.</li>
+</ul>
+<p>This gives us all $24= \Psi(12)$ points of $\mathbb{P}^1(\mathbb{Z}/12 \mathbb{Z})$ (strangely, op page 43 of the T-H-M paper they use different representants).</p>
+<p>One way to see that $\# \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \Psi(n)$ comes from a consequence of the Chinese Remainder Theorem that for the prime factorization $n = p_1^{e_1} … p_k^{e_k}$ we have<br>
+\[<br>
+\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \mathbb{P}^1(\mathbb{Z}/p_1^{e_1} \mathbb{Z}) \times … \times \mathbb{P}^1(\mathbb{Z}/p_k^{e_k} \mathbb{Z}) \]<br>
+and for a prime power $p^k$ we have canonical representants for $\mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z})$<br>
+\[<br>
+[a:1]~\text{for}~a=0,1,…,p^k-1~\quad \text{and} \quad [1:b]~\text{for}~b=0,p,2p,3p,…,p^k-p \]<br>
+which shows that $\# \mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z}) = (p+1)p^{k-1}= \Psi(p^k)$.</p>
+<p>Next time, we’ll connect $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ to Conway’s big picture and the congruence subgroup $\Gamma_0(n)$.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -302,7 +576,7 @@ Combinatorics – finite field and incidence geometry, and various generalizatio
 <span aria-current="page" class="page-numbers current">9</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/10/">10</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/32/">32</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/20/">20</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/math/page/10/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -318,7 +592,7 @@ Combinatorics – finite field and incidence geometry, and various generalizatio
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">9986</span>
+        <span class="ssp-id" style="display:none">8480</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

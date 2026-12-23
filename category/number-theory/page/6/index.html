@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,245 +147,262 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>number theory</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8430 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative category-number-theory tag-dedekind tag-modular tag-nicolas tag-pauli tag-planat tag-riemann tag-sole entry">
+	<div class="post-7524 post type-post status-publish format-standard hentry category-groups category-math category-number-theory tag-atkin tag-congruence-subgroup tag-conway tag-lehner tag-monster tag-moonshine entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6/">the Riemann hypothesis and Psi</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that/">Snakes, spines, threads and all that</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 14, 2019 by lieven	</p>
+		Published January 5, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040">Last time</a> we revisited Robin’s theorem saying that 5040 being the largest counterexample to the bound<br>
+			<p>Conway introduced his <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">Big Picture</a> to make it easier to understand and name the groups appearing in <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous Moonshine</a>.</p>
+<p>For $M \in \mathbb{Q}_+$ and $0 \leq \frac{g}{h} fix $M,\frac{g}{h}$ if<br>
 \[<br>
-\frac{\sigma(n)}{n~log(log(n))} 
-There’s an industry of similar results using other arithmetic functions. Today, we’ll focus on <a href="https://en.wikipedia.org/wiki/Dedekind_psi_function">Dedekind’s Psi function</a><br>
+\alpha_{M,\frac{g}{h}}.G.\alpha_{M,\frac{g}{h}}^{-1} \subset SL_2(\mathbb{Z}) \]<br>
+The full group of all elements fixing $M,\frac{g}{h}$ is the conjugate<br>
 \[<br>
-\Psi(n) = n \prod_{p | n}(1 + \frac{1}{p}) \]<br>
-where $p$ runs over the prime divisors of $n$. It is series <a href="https://oeis.org/A001615">A001615</a> in the online encyclopedia of integer sequences and it starts off with</p>
-<p>1, 3, 4, 6, 6, 12, 8, 12, 12, 18, 12, 24, 14, 24, 24, 24, 18, 36, 20, 36, 32, 36, 24, 48, 30, 42, 36, 48, 30, 72, 32, 48, 48, 54, 48, …</p>
-<p>and here’s a plot of its first 1000 values</p>
-<p></p><center><br>
-<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DedekindPsi.jpeg"><br>
-</center>
-<p>To understand this behaviour it is best to focus on the ‘slopes’ $\frac{\Psi(n)}{n}=\prod_{p|n}(1+\frac{1}{p})$.</p>
-<p></p>
-So, the red dots of minimal ‘slope’ $\approx 1$ correspond to the prime numbers, and the ‘outliers’ have a maximal number of distinct small prime divisors. Look at $210 = 2 \times 3 \times 5 \times 7$ and its multiples $420,630$ and $840$ in the picture.
-<p></p>For this reason the <a href="https://en.wikipedia.org/wiki/Primorial">primorial numbers</a>, which are the products of the fist $k$ prime numbers, play a special role. This is series <a href="https://oeis.org/A002110">A002110</a> starting off with
-<p>1, 2, 6, 30, 210, 2310, 30030, 510510, 9699690, 223092870,…</p>
-<p>In Patrick Solé and  Michel Planat <a href="https://arxiv.org/abs/1011.1825">Extreme values of the Dedekind $\Psi$ function</a>, it is shown that the primorials play a similar role for Dedekind’s Psi as the <a href="https://en.wikipedia.org/wiki/Superabundant_number">superabundant numbers</a> play for the sum-of-divisors function $\sigma(n)$.</p>
-<p></p>
-That is, if $N_k$ is the $k$-th primorial, then for all $n 
-Another easy, but nice, observation is that for all $n$ we have the inequalities<br>
+\alpha_{M,\frac{g}{h}}^{-1}.SL_2(\mathbb{Z}).\alpha_{M,\frac{g}{h}} \]<br>
+For a <em>number lattice</em> $N=N,0$ the elements of this group are all of the form<br>
 \[<br>
-n^2 &gt; \phi(n) \times \psi(n) &gt; \frac{n^2}{\zeta(2)} \]<br>
-where $\phi(n)$ is <a href="https://en.wikipedia.org/wiki/Euler%27s_totient_function">Euler’s totient function</a><br>
+\begin{bmatrix} a &amp; \frac{b}{N} \\ cN &amp; d \end{bmatrix} \qquad \text{with} \qquad \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
+and the intersection with $SL_2(\mathbb{Z})$ (which is the group of all elements fixing the lattice $1=1,0$) is the congruence subgroup<br>
 \[<br>
-\phi(n) = n \prod_{p | n}(1 – \frac{1}{p}) \]<br>
-This follows as once from the definitions of $\phi(n)$ and $\Psi(n)$<br>
+\Gamma_0(N) = \{ \begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}~|~ad-Nbc = 1 \} \]<br>
+Conway argues that this is the real way to think of $\Gamma_0(N)$, as the joint stabilizer of the two lattices $N$ and $1$!</p>
+<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24">defining definition of 24</a> tells us that $\Gamma_0(N)$ fixes more lattices. In fact, it fixes exactly the latices $M \frac{g}{h}$ such that<br>
 \[<br>
-\phi(n) \times \Psi(n) = n^2 \prod_{p|n}(1 – \frac{1}{p^2}) 
-In the proof of his theorem, Guy Robin used a result of his Ph.D. advisor Jean-Louis Nicolas
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Nicolas.jpg" width="50%"><br>
-</center>
-<p>known as Nicolas’ criterion for the Riemann hypothesis: RH is true if and only if for all $k$ we have the inequality for the $k$-th primorial number $N_k$<br>
+1~|~M~|~\frac{N}{h^2} \quad \text{with} \quad h^2~|~N \quad \text{and} \quad h~|~24 \]<br>
+Conway calls the sub-graph of the Big Picture on these lattices the <strong>snake</strong> of $(N|1)$.</p>
+<p>Here’s the $(60|1)$-snake (note that $60=2^2.3.5$ so $h=1$ or $h=2$ and edges corresponding to the prime $2$ are coloured red, those for $3$ green and for $5$ blue).</p>
+<p>\[<br>
+\xymatrix{&amp; &amp; &amp; 15 \frac{1}{2} \ar@[red]@{-}[dd] &amp; &amp; \\<br>
+&amp; &amp; 5 \frac{1}{2} \ar@[red]@{-}[dd] &amp; &amp; &amp; \\<br>
+&amp; 15 \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 30 \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 60 \ar@[blue]@{-}[dd] \\<br>
+5 \ar@[green]@{-}[ru] \ar@[blue]@{-}[dd] \ar@[red]@{-}[rr] &amp; &amp; 10 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 20 \ar@[green]@{-}[ru] \ar@[blue]@{-}[dd] &amp; \\<br>
+&amp; 3 \ar@[red]@{-}[rr] &amp; &amp; 6 \ar@[red]@{-}[rr] \ar@[red]@{-}[dd] &amp; &amp; 12 \\<br>
+1 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr] &amp; &amp; 2 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr] \ar@[red]@{-}[dd] &amp; &amp; 4 \ar@[green]@{-}[ru] &amp; \\<br>
+&amp; &amp; &amp; 3\frac{1}{2} &amp; &amp; \\<br>
+&amp; &amp; 1 \frac{1}{2} &amp; &amp; &amp;} \]</p>
+<p>The sub-graph of lattices fixed by $\Gamma_0(N)$ for $h=1$, that is all number-lattices $M=M,0$ for $M$ a divisor of $N$ is called the <strong>thread</strong> of $(N|1)$. Here’s the $(60|1)$-thread</p>
+<p>\[<br>
+\xymatrix{<br>
+&amp; 15 \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 30 \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 60 \ar@[blue]@{-}[dd] \\<br>
+5 \ar@[green]@{-}[ru] \ar@[blue]@{-}[dd] \ar@[red]@{-}[rr] &amp; &amp; 10 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 20 \ar@[green]@{-}[ru] \ar@[blue]@{-}[dd] &amp; \\<br>
+&amp; 3 \ar@[red]@{-}[rr] &amp; &amp; 6 \ar@[red]@{-}[rr]  &amp; &amp; 12 \\<br>
+1 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr] &amp; &amp; 2 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr]  &amp; &amp; 4 \ar@[green]@{-}[ru] &amp;<br>
+} \]</p>
+<p>If $N$ factors as $N = p_1^{e_1} p_2^{e_2} \dots p_k^{e_k}$ then the $(N|1)$-thread is the product of the $(p_i^{e_i}|1)$-threads and has a symmetry group of order $2^k$.</p>
+<p>It is generated by $k$ involutions, each one the reflexion in one $(p_i^{e_i}|1)$-thread and the identity on the other $(p_j^{e_j}|1)$-threads.<br>
+In the $(60|1)$-thread these are the reflexions in the three mirrors of the figure.</p>
+<p>So, there is one involution for every divisor $e$ of $N$ such that $(e,\frac{N}{e})=1$. For such an $e$ there are matrices, with $a,b,c,d \in \mathbb{Z}$, of the form<br>
 \[<br>
-\frac{N_k}{\phi(N_k)~log(log(N_k))} &gt; e^{\gamma} \]<br>
-From the above lower bound on $\phi(n) \times \Psi(n)$ we have for $n=N_k$ that<br>
+W_e = \begin{bmatrix} ae &amp; b \\ cN &amp; de \end{bmatrix} \quad \text{with} \quad ade^2-bcN=e \]<br>
+Think of <a href="https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity">Bezout</a> and use that $(e,\frac{N}{e})=1$.</p>
+<p>Such $W_e$ normalizes $\Gamma_0(N)$, that is, for any $A \in \Gamma_0(N)$ we have that $W_e.A.W_e^{-1} \in \Gamma_0(N)$. Also, the determinant of $W_e^e$ is equal to $e^2$ so we can write $W_e^2 = e A$ for some $A \in \Gamma_0(N)$.</p>
+<p>That is, the transformation $W_e$ (left-multiplication) sends any lattice in the thread or snake of $(N|1)$ to another such lattice (up to projective equivalence) and if we apply $W_e^2$ if fixes each such lattice (again, up to projective equivalence), so it is the desired reflexion corresponding with $e$.</p>
+<p>Consider the subgroup of $GL_2(\mathbb{Q})$ generated by $\Gamma_0(N)$ and some of these matrices $W_e,W_f,\dots$ and denote by $\Gamma_0(N)+e,f,\dots$ the quotient modulo positive scalar matrices, then<br>
 \[<br>
-\frac{\Psi(N_k)}{N_k} &gt; \frac{N_k}{\phi(N_k) \zeta(2)} \]<br>
-and combining this with Nicolas’ criterion we get<br>
+\Gamma_0(N) \qquad \text{is a normal subgroup of} \qquad \Gamma_0(N)+e,f,\dots \]<br>
+with quotient isomorphic to some $(\mathbb{Z}/2\mathbb{Z})^l$ isomorphic to the subgroup generated by the involutions corresponding to $e,f,\dots$.</p>
+<p>More generally, consider the $(n|h)$-thread for number lattices $n=n,0$ and $h=h,0$ such that $h | n$ as the sub-graph on all number lattices $l=l,0$ such that $h | l | n$. If we denote with $\Gamma_0(n|h)$ the point-wise stabilizer of $n$ and $h$, then we have that<br>
 \[<br>
-\frac{\Psi(N_k)}{N_k~log(log(N_k))} &gt; \frac{N_k}{\phi(N_k)~log(log(N_k)) \zeta(2)} &gt; \frac{e^{\gamma}}{\zeta(2)} \approx 1.08… \]<br>
-In fact, Patrick Solé and  Michel Planat prove in their paper <a href="https://arxiv.org/abs/1011.1825">Extreme values of the Dedekind $\Psi$ function</a> that RH is equivalent to the lower bound<br>
+\Gamma(n|h) = \begin{bmatrix} h &amp; 0 \\ 0 &amp; 1 \end{bmatrix}^{-1}.\Gamma_0(\frac{n}{h}).\begin{bmatrix} h &amp; 0 \\ 0 &amp; 1 \end{bmatrix} \]<br>
+and we can then denote with<br>
 \[<br>
-\frac{\Psi(N_k)}{N_k~log(log(N_k))} &gt; \frac{e^{\gamma}}{\zeta(2)} \]<br>
-holding for all $k \geq 3$.</p>
-<p></p>Dedekind’s Psi function pops up in lots of interesting mathematics.
-<p></p>In the theory of modular forms, Dedekind himself used it to describe the index of the congruence subgroup $\Gamma_0(n)$ in the full modular group $\Gamma$.
-<p>In other words, it gives us the number of tiles needed in the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">Dedekind tessellation</a> to describe the fundamental domain of the action of $\Gamma_0(n)$ on the upper half-plane by Moebius transformations.</p>
-<p><img decoding="async" width="100%" src="https://ethz.ch/services/en/news-and-events/internal-news/archive/2017/11/when-richard-dedekind-invented-real-numbers-at-eth-zurich/_jcr_content/news_content/fullwidthimage/image.imageformat.lightbox.2134429438.jpg"></p>
-<p>When $n=6$ we have $\Psi(6)=12$ and we can view its fundamental domain via these <a href="http://www.sagemath.org/">Sage</a> commands:</p>
-<p><code><br>
-G=Gamma0(6)<br>
-FareySymbol(G).fundamental_domain()<br>
-</code></p>
-<p>giving us the 24 back or white tiles (note that these tiles are each fundamental domains of the extended modular group, so we have twice as many of them as for subgroups of the modular group)</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg"><br>
-</center>
-<p>But, there are plenty of other, seemingly unrelated, topics where $\Psi(n)$ appears. To name just a few:</p>
-<ul>
-<li>The number of points on the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</li>
-<li>The number of lattices at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</li>
-<li>The number of admissible maximal commuting sets of operators in the Pauli group for the $n$ qudit.</li>
-</ul>
-<p>and there are explicit natural one-to-one correspondences between all these manifestations of $\Psi(n)$, tbc.</p>
+\Gamma_0(n|h)+e,f,\dots \]<br>
+the conjugate of the corresponding group $\Gamma_0(\frac{n}{h})+e,f,\dots$.</p>
+<p>If $h$ is the largest divisor of $24$ such that $h^2$ divides $N$, then Conway calls the <strong>spine</strong> of the $(N|1)$-snake the subgraph on all lattices of the snake whose distance from its periphery is exactly $log(h)$.</p>
+<p>For $N=60$, $h=2$ and so the spine of the $(60|1)$-snake is the central piece connected with double black edges</p>
+<p>\[<br>
+\xymatrix{&amp; &amp; &amp; 15 \frac{1}{2} \ar@[red]@{-}[dd] &amp; &amp; \\<br>
+&amp; &amp; 5 \frac{1}{2} \ar@[red]@{-}[dd] &amp; &amp; &amp; \\<br>
+&amp; 15 \ar@[red]@{-}[rr] \ar@[blue]@{-}[dd] &amp; &amp; 30 \ar@[red]@{-}[rr] \ar@[black]@{=}[dd] &amp; &amp; 60 \ar@[blue]@{-}[dd] \\<br>
+5 \ar@[green]@{-}[ru] \ar@[blue]@{-}[dd] \ar@[red]@{-}[rr] &amp; &amp; 10 \ar@[black]@{=}[ru] \ar@[red]@{-}[rr] \ar@[black]@{=}[dd] &amp; &amp; 20 \ar@[green]@{-}[ru] \ar@[blue]@{-}[dd] &amp; \\<br>
+&amp; 3 \ar@[red]@{-}[rr] &amp; &amp; 6 \ar@[red]@{-}[rr] \ar@[red]@{-}[dd] &amp; &amp; 12 \\<br>
+1 \ar@[green]@{-}[ru] \ar@[red]@{-}[rr] &amp; &amp; 2 \ar@[black]@{=}[ru] \ar@[red]@{-}[rr] \ar@[red]@{-}[dd] &amp; &amp; 4 \ar@[green]@{-}[ru] &amp; \\<br>
+&amp; &amp; &amp; 3\frac{1}{2} &amp; &amp; \\<br>
+&amp; &amp; 1 \frac{1}{2} &amp; &amp; &amp;} \]</p>
+<p>which is the $(30|2)$-thread.</p>
+<p>The upshot of all this is to have a visual proof of the <strong>Atkin-Lehner theorem</strong> which says that the full normalizer of $\Gamma_0(N)$ is the group $\Gamma_0(\frac{N}{h}|h)+$ (that is, adding all involutions) where $h$ is the largest divisor of $24$ for which $h^2|N$.</p>
+<p>Any element of this normalizer must take every lattice in the $(N|1)$-snake fixed by $\Gamma_0(N)$ to another such lattice. Thus it follows that it must take the snake to itself.<br>
+Conversely, an element that takes the snake to itself must conjugate into itself the group of all matrices that fix every point of the snake, that is to say, must normalize $\Gamma_0(N)$.</p>
+<p>But the elements that take the snake to itself are precisely those that take the spine to itself, and since this spine is just the $(\frac{N}{h}|h)$-thread, this group is just $\Gamma_0(\frac{N}{h}|h)+$.</p>
+<p><strong>Reference</strong>: J.H. Conway, “Understanding groups like $\Gamma_0(N)$”, in “Groups, Difference Sets, and the Monster”, Walter de Gruyter-Berlin-New York, 1996</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8397 post type-post status-publish format-standard hentry category-groups category-math category-number-theory category-stories tag-monster tag-nicolas tag-ramanujan tag-riemann-hypothesis tag-robin entry">
+	</div><div class="post-7374 post type-post status-publish format-standard hentry category-math category-number-theory tag-arithmetic-topology tag-knots tag-minhyong-kim tag-primes entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040/">the Riemann hypothesis and 5040</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/arithmetic-topology-in-quanta/">Arithmetic topology in Quanta</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 7, 2019 by lieven	</p>
+		Published December 3, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Yesterday, there was an interesting post by John Baez at the n-category cafe: <a href="https://golem.ph.utexas.edu/category/2019/07/the_riemann_hypothesis_says_50.html">The Riemann Hypothesis Says 5040 is the Last</a>.</p>
-<p>The 5040 in the title refers to the largest known counterexample to a bound for the sum-of-divisors function<br>
-\[<br>
-\sigma(n) = \sum_{d | n} d = n \sum_{d | n} \frac{1}{d} \]</p>
-<p>In 1983, the french mathematician Guy Robin proved that the Riemann hypothesis is equivalent to<br>
-\[<br>
-\frac{\sigma(n)}{n~log(log(n))}  5040$.</p>
-<p>The other known counterexamples to this bound are the numbers 3,4,5,6,8,9,10,12,16,18,20,24,30,36,48,60,72,84,120,180,240,360,720,840,2520.<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GuyRobin.jpg" width="50%"><br>
-</center><br>
-In Baez’ post there is a nice graph of this function made by Nicolas Tessore, with 5040 indicated with a grey line towards the right and the other counterexamples jumping over the bound 1.78107…<br>
-<center><br>
-<img decoding="async" src="http://math.ucr.edu/home/baez/mathematical/robin's_theorem_nicolas_tessore.png"><br>
-</center><br>
-Robin’s theorem has a remarkable history, starting in 1915 with good old Ramanujan writing a part of this thesis on “highly composite numbers” (numbers divisible by high powers of primes).
-<p>His PhD. adviser Hardy liked his result but called them “in the backwaters of mathematics” and most of it was not published at the time of Ramanujan’s degree ceremony in 1916, due to paper shortage in WW1.</p>
+			<p>Consider subscribing to the feed of the <a href="https://www.quantamagazine.org/mathematics/">mathematics section of Quantamagazine</a>.</p>
+<p>The articles there are invariably of high quality and quite informative.</p>
+<p>Their latest is <a href="https://www.quantamagazine.org/secret-link-uncovered-between-pure-math-and-physics-20171201/">Secret Link Uncovered Between Pure Math and Physics</a> by Kevin Hartnett.</p>
+<p>It features the work by number-theorist <a href="https://www.maths.ox.ac.uk/people/minhyong.kim">Minhyong Kim</a> of Oxford University.</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/RamanujanDegree.jpg" width="100%"><br>
+<img decoding="async" src="https://d2r55xnwy6nx47.cloudfront.net/uploads/2017/12/MHK_2K_01.jpg"><br>
 </center>
-<p>When Ramanujan’s paper “Highly Composite Numbers” was first published in 1988 in ‘The lost notebook and other unpublished papers’ it became clear that Ramanujan had already part of Robin’s theorem.</p>
-<p>Ramanujan states that if the Riemann hypothesis is true, then for $n_0$ large enough we must have for all $n &gt; n_0$ that<br>
-\[<br>
-\frac{\sigma(n)}{n~log(log(n))} 
-</p><p>Nicolas: “Soon after discovering the hidden part, I read it and saw the difference between Ramanujan’s result and Robin’s one. Of course, I would have bet that the error was in Robin’s paper, but after recalculating it several times and asking Robin to check, it turned out that there was an error of sign in what Ramanujan had written.”</p>
-<p></p>
-<p>If you are interested in the full story, read the paper by Jean-Louis Nicolas and Jonathan Sondow: <a href="https://arxiv.org/abs/1211.6944">Ramanujan, Robin, Highly Composite Numbers, and the Riemann Hypothesis</a>.</p>
-<p></p>
-<p>What’s the latest on Robin’s inequality? An <a href="https://arxiv.org/search/math?query=Robin%27s+inequality&amp;searchtype=all&amp;abstracts=show&amp;order=-announced_date_first&amp;size=50">arXiv-search for Robin’s inequality</a> shows a flurry of activity.</p>
-<p></p>
-<p>For starters, it has been verified for all numbers smaller that $10^{10^{13}}$…</p>
-<p></p>
-<p>It has been verified, unconditionally, for certain classes of numbers:</p>
-<ul>
-<li>all odd integers $&gt; 9$</li>
-<li>all numbers not divisible by a 25-th power of a prime</li>
-</ul>
-<p></p>
-<p>Rings a bell? Here’s another hint:</p>
-<p></p>
-According to Xiaolong Wu in <a href="https://arxiv.org/abs/1812.00987">A better method than t-free for Robin’s hypothesis</a> one can replace the condition of ‘not divisible by an N-th power of a prime’ by ‘not divisible by an N-th power of 2’.
-<p></p>
-Further, he claims to have an (as yet unpublished) argument that Robin’s inequality holds for all numbers not divisible by $2^{42}$.
-<p></p>
-So, where should we look for counterexamples to the Riemann hypothesis?
-<p></p>
-What about the orders of huge simple groups?
-<p></p>
-The order of the Monster group is too small to be a counterexample (yet, it is divisible by $2^{46}$).
+<p>In it, Minhyong Kim comes out of the closet, revealing that many of his results on rational points of algebraic curves were inspired by analogies he sees between number theory and physics.</p>
+<p>So far he refrained from mentioning this inspiration in papers because “Number theorists are a pretty tough-minded group of people,” he said.</p>
+<p>Yesterday, Peter Woit had a post on this <a href="http://www.math.columbia.edu/~woit/wordpress/?p=9777">on his blog ‘Not Even Wrong’</a>, stuffed with interesting links to recent talks and papers by Minhyong Kim.</p>
+<p>Minhyong Kim’s ideas grew out the topic of <a href="https://ncatlab.org/nlab/show/arithmetic+topology">arithmetic topology</a>, that is, the analogy between number rings and $3$-dimensional compact manifolds and between their prime ideals and embedded knots.</p>
+<p>In this analogy, which is based on the similarity between finite connected covers of manifolds on the one hand and connected etale extensions of rings on the other, the prime spectrum of $\mathbb{Z}$ should correspond (due to Minkowski’s result on discriminants and Perelman’s proof of the Poincare-conjecture) to the $3$-sphere $S^3$.</p>
+<p>I’ve written more about this analogy here:</p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/mazurs-dictionary">Mazur’s knotty dictionary</a>.</p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/what-is-the-knot-associated-to-a-prime">What is the knot associated to a prime?</a></p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy">Who dreamed up the knots=primes analogy?</a></p>
+<p>– <a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthday-of-the-primesknots-analogy">The birthday of the primes=knots analogy</a>.</p>
+<p>And probably I’ll mention it later this month when I give a couple of talks at the <a href="https://thefunseminarsghent.wordpress.com/">$\mathbb{F}_1$-seminar in Ghent</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040/#comments">2 Comments</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/arithmetic-topology-in-quanta/#comments">4 Comments</a></span>		</div>
 	</article>
-	</div><div class="post-8342 post type-post status-publish format-standard hentry category-math category-number-theory category-stories tag-iuteich tag-mochizuki entry">
+	</div><div class="post-7345 post type-post status-publish format-standard hentry category-books category-number-theory category-imath entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-5-iuteich-3/">G+ recovery 5 : #IUTeich (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathematics-in-times-of-internet/">Mathematics in times of internet</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 5, 2019 by lieven	</p>
+		Published November 26, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The final part, starting with a reaction of Mochizuki himself on my previous IUTeich-posts.</p>
-<p><strong>July 7th, 2013</strong></p>
-<p><strong>Mochizuki update</strong></p>
-<p>While i’ve been away from G+, someone emailed Mochizuki my last post on the problem i have with Frobenioids1. He was kind enough to forward  me M’s reply:</p>
-<p>“There is absolutely nothing difficult or subtle going on here (e.g., by comparison to the portion of the theory cited in the discussion preceding the statement of this “problem”!).  The nontrivial result is the fact that the degree is <strong>rational</strong>, i.e., the initial portion of [FrdI], Theorem 6.4, (iii), which is a consequence of a highly nontrivial result in transcendence theory due to Lang (i.e., [FrdI], Lemma 6.5, (ii)).  Once one knows this rationality, the conclusion that distinct prime numbers are not confused with one another is a formal consequence (i.e., no complicated subtle arguments!) of the fact that the ratio of the natural logarithm of any two distinct prime numbers is never rational.<br>
-Sincerely, Shinichi Mochizuki”</p>
-<p>Being back, i’ll give it another go.</p>
-<p>Having read the <a href="http://projectwordsworth.com/the-paradox-of-the-proof/">shared article below</a> (2/5/2019 ‘the paradox of the proof’), it’s comforting to know that other people, including  +Aise Johan de Jong and +Cathy O’Neil, are also frustrated by M’s opaque latest writings.</p>
-<p><strong>July 11th, 2013</strong></p>
-<p><strong>Mochizuki’s Frobenioid reconstruction: the final bit</strong></p>
-<p>In <a href="http://goo.gl/3tWTC~">“The geometry of Frobenioids 1”</a> Mochizuki ‘dismantles’ arithmetic schemes and replaces them by huge categories called Frobenioids. Clearly, one then wants to reconstruct the schemes from these categories and we almost understood how he manages to to this, modulo the ‘problem’ that there might be auto-equivalences of $Frob(\mathbb{Z})$, the Frobenioid corresponding to $\mathbf{Spec}(\mathbb{Z})$ i.e.the collection of all prime numbers, reshuffling distinct prime numbers.</p>
-<p>In previous posts i’ve simplified things a lot, leaving out the ‘Arakelov’ information contained in the infinite primes, and feared that this lost info might be crucial to understand the final bit. Mochizuki’s email also points in that direction.</p>
-<p>Here’s what i hope to have learned this week:</p>
-<p><strong>the full Frobenioid $Frob(\mathbb{Z})$</strong></p>
-<p><strong>objects</strong> of $Frob(\mathbb{Z})$ consist of pairs $(q,r)$ where $q$ is a strictly positive rational number and $r$ is a real number.</p>
-<p><strong>morphisms</strong> are of the form $f=(n,a,(z,s)) : (q,r) \rightarrow (q’,r’)$ (where $n$ and $z$ are strictly positive integers, $a$ a strictly positive rational number and $s$ a positive real number) subject to the relations that</p>
-<p>\[<br>
-q^n.z = q’.a  \quad \text{and} \quad n.r+s = r’+log(a) \]</p>
-<p>$n$ is called the Frobenious degree of $f$ and $(z,s)$ the divisor of $f$.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT8.jpg" width="100%"></p>
-<p>All this may look horribly complicated until you realise that the isomorphism classes in $Frob(\mathbb{Z})$ are exactly the ‘curves’ $C(\alpha)$ consisting of all pairs $(q,r)$ such that $r-log(q)=\alpha$, and that morphisms with the same parameters as $f$ send points in $C(\alpha)$ to points in $C(\beta)$ where</p>
-<p>\[<br>
-\beta = n.\alpha + s – log(a) \]</p>
-<p>So, the isomorphism classes can be identified with the real numbers $\mathbb{R}$ and special linear morphisms of type $(1,a,(1,s))$ and their compositions are compatible with the order-structure and addition on $\mathbb{R}$.</p>
-<p>Crucial is Mochizuki’s observation that $C(0)$ are precisely the ‘Frobenious-trivial’ objects in $Frob(\mathbb{Z})$ (i’ll spare you the details but it is a property on having sufficiently many nice endomorphisms).</p>
-<p>Now, consider an auto-equivalence $E$ of $Frob(\mathbb{Z})$. It will induce a map between the isoclasses $E : \mathbb{R} \rightarrow \mathbb{R}$ which is additive and as Frob-trivs are mapped under $E$ to Frob-trivs this will map $0$ to $0$, so $E$ will be an additive group-endomorphism on $\mathbb{R}$ hence of the form $x \rightarrow r.x$ for some fixed real number $r$, and we want to show that $r=1$.</p>
-<p>Linear irreducible morphisms are of type $(1,a,(p,0))$ where $p$ is a prime number and they map $C(\alpha)$ to $C(\alpha-log(p))$. As irreducibles are preserved under equivalence this means that for each prime $p$ there must exist a prime $q$ such that $r log(p) = log(q)$.</p>
-<p>Now if $r$ is an irrational number, there must be at least three triples $(p_1,q_1),(p_2,q_2)$ and $(p_3,q_3)$ satisfying $r log(p_i) = log(q_i)$ but this contradicts a fairly hard result, due to Lang, that for 6 distinct primes l_1,…,l_6 there do not exist positive rational numbers $a,b$ such that</p>
-<p>\[<br>
-log(l_1)/log(l_2) = a log(l_3)/log(l_4) = b log(l_5)/log(l_6) \]</p>
-<p>So, $r$ must be rational and of the form $n/m$, but then $r=1$ (if not the correspondence $r.log(p) = log(q)$ gives $p^n=q^m$ contradicting unique factorisation). This then shows that under the auto-equivalence each prime $p$ (corresponding to a linear irreducible map) is send to itself.</p>
-<p>This was the remaining bit left to show that the Frobenioid corresponding to any Galois extension of the rationals contains enough information to reconstruct from it the schemes of all rings of integers in intermediate fields.</p>
-<p><strong>August 15th, 2013</strong></p>
-<p><strong>Szpiro’s Marabout-Flash on number theory</strong></p>
-<p>For travellers into Mochizuki-territory the indispensable rough guide is Lucien Szpiro’s ‘Marabout-Flash de théorie des nombres algébriques’, aka section I.1.3 in  <a href="http://goo.gl/6npMg7">‘Séminaire sur les pinceaux arithmétiques: la conjecture de Mordell’</a>.</p>
-<p><a href="http://goo.gl/T5EIzV">Marabout Flash</a> was a Franco-Belge series of do-it-yourself booklets, quite popular in the 60ties and 70ties, on almost every aspect of everyday’s life.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/IUT9.jpg" width="100%"></p>
-<p>In just a couple of pages Szpiro describes how one can extend the structure sheaf of a fractional ideal of a ring of integers to a ‘metrized’ (or Arakelov) line-bundle on the completed prime spectrum (including the infinite places). These bundles then satisfy properties similar to those of line-bundles on smooth projective curves, including a version of the Riemann-Roch theorem and a criterium to have non-zero global sections.</p>
-<p>These (fairly simple) results then quickly lead to proofs of the first major results in number theory such as the Hermite-Minkowski theorem and Dirichlet’s unit theorem.</p>
-<p><strong>December 29th, 2014</strong></p>
-<p><strong>Mochizuki in denial</strong></p>
-<p>From M’s 2014 <a href="http://goo.gl/1TC6LU">IUTeich-Progress-Report</a> (17 pages, the 2013-edition was only 7 pages long):</p>
-<p>“Activities surrounding IUTeich appears to be in a stage of transition from a focus on verification to a focus on dissemination.”</p>
-<p>If only…</p>
-<p>He further lists hypotheses as to why nobody (apart from his 3 disciples Yamashita,Saidi and Hoshi) makes a serious effort to  “study the theory carefully and systematically from the beginning”:</p>
-<p>1. it is too long (1500-2500 pages)<br>
-2. there’s lack of textbooks on anabelian geometry<br>
-3. we are obsessed with the Langlands program<br>
-4. there’s little room for generalisations<br>
-5. it may not be directly useful for our own research</p>
-<p>But then, why should anyone make such an effort, as:</p>
-<p>“With the exception of the handful of researchers already involved in the verification activities concerning IUTeich, every researcher in arithmetic geometry throughout the world is a complete novice with respect to the mathematics surrounding IUTeich, and hence, in particular, <strong>is simply not qualified to issue a definite judgment concerning the validity of IUTeich</strong> on the basis of a ‘deep understanding’ arising from his/her previous research achievements.”</p>
-<p>No Mochizuki, the next phase will not be dissemination, it will be denial.</p>
-<p>Other remarkable sentences are:</p>
-<p>“IUTeich is ‘the correct theory’ in the sense that it leads one to doubt the existence of any sort of ‘alternative proof’, i.e. via essentially different techniques, of the ABC Conjecture.”</p>
-<p>and:</p>
-<p>“the status of IUTeich in the field of arithmetic geometry constitutes a sort of faithful miniature model of the status of pure mathematics in human society.”</p>
-<p>Already looking forward to the 2015 ‘progress’ report…</p>
-<p><strong>October 8th, 2015</strong></p>
-<p><strong>Proud to be working at a well-known university</strong></p>
-<p>First time I’m mentioned in <a href="https://www.nature.com/news/the-biggest-mystery-in-mathematics-shinichi-mochizuki-and-the-impenetrable-proof-1.18509">“Nature”</a>, they issue this correction:</p>
-<p><strong>Corrected</strong>: An earlier version of this story incorrectly located the University of Antwerp in the Netherlands. It is in Belgium. The text has been updated.</p>
-<p>Not particularly proud of the quote they took from my blog though:</p>
-<p>“Is it just me, or is Mochizuki really sticking up his middle finger to the mathematical community”.</p>
-<p><strong>December 17th, 2017</strong></p>
-<p><strong>We’re heading for a bad ending</strong></p>
-<p>Yesterday, my feeds became congested by (Japanese) news saying that Mochizuki’s (claimed) proof of the abc-conjecture had been vetted and considered fit to be published in a respectable journal.</p>
-<p>Today, long term supporters of M’s case began their Echternachian-retreat after finding out that Mochizuki himself is the editor in charge of that respectable journal.</p>
-<p>Attached is Ed Frenkel’s retraction of his previous tweet. Also, Taylor Dupuy deemed the latest action a bridge too far, see <a href="https://twitter.com/DupuyTaylor/status/942210427471134720">here</a>.</p>
-<blockquote class="twitter-tweet">
-<p lang="en" dir="ltr">I have deleted my earlier tweet which I wrote being unaware that S.Mochizuki is Editor-in-Chief of the journal to which he submitted his papers. This is unfortunate. It creates the appearance of a conflict of interest &amp; hence undermines one&apos;s confidence in the refereeing process. <a href="https://t.co/LOHvpE3EYE">pic.twitter.com/LOHvpE3EYE</a></p>
-<p>— Edward Frenkel (@edfrenkel) <a href="https://twitter.com/edfrenkel/status/942155566411005952?ref_src=twsrc%5Etfw">December 16, 2017</a></p></blockquote>
-<p> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
-<p>Peter Woit did a great job in his  <a href="http://www.math.columbia.edu/~woit/wordpress/?p=9871">recent post</a><br>
-pinpointing a critical argument in the 500-page long papers having as its  “proof” that it followed trivially from the definitions…</p>
-<p>I’d expect any board of editors to resign in such a case.<br>
-I fear this can only end badly.</p>
+			<p>A few weeks more of (heavy) teaching ahead, and then I finally hope to start on a project, slumbering for way too long: to write a book for a broader audience.</p>
+<p>Prepping for this I try to read most of the popular math-books hitting the market.</p>
+<p>The latest two explore how the internet changed the way we discuss, learn and do mathematics. Think <a href="http://mathblogging.org/posts.html">Math-Blogs</a>, <a href="https://mathoverflow.net/">MathOverflow</a> and <a href="https://polymathprojects.org/">Polymath</a>.</p>
+<p><strong>‘Gina says’, Adventures in the Blogosphere String War</strong></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GinaSays.jpg"><br>
+</center>
+<p>The ‘string wars’ started with the publication of the books by Peter Woit:</p>
+<p><a href="https://www.amazon.com/Not-Even-Wrong-Failure-Physical/dp/0465092764">Not even wrong: the failure of string theory and the search for unity in physical law</a></p>
+<p>and Lee Smolin:</p>
+<p><a href="https://www.amazon.com/Trouble-Physics-String-Theory-Science/dp/061891868X/">The trouble with physics: the rise of string theory, the fall of a science, and what comes next</a>.</p>
+<p>In the summer of 2006, <a href="http://www.ma.huji.ac.il/~kalai/">Gil Kalai</a> got himself an extra gmail acount, invented the fictitious ‘Gina’ and started commenting (some would argue trolling) on blogs such as Peter Woit’s own <a href="http://www.math.columbia.edu/~woit/wordpress/">Not Even Wring</a>, John Baez and Co.’s <a href="https://golem.ph.utexas.edu/category/">the n-Category Cafe</a> and Clifford Johnson’s <a href="http://asymptotia.com/">Asymptotia</a>.</p>
+<p>Gil then copy-pasted Gina’s comments, and the replies they provoked, into a leaflet and put it on his own blog in June 2009: <a href="http://gilkalai.wordpress.com/2009/06/23/my-book-gina-says-adventures-in-the-blogsphere-string-war/">“Gina says”, Adventures in the Blogosphere String War</a>.</p>
+<p>Back then, it was fun to waste an afternoon re-reading all of this, and I wrote about it here:</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/now-heres-an-idea">Now here’s an idea</a> (June 2009)</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/gina-says-continued">Gina says, continued</a> (August 2009)</p>
+<p>With only minor editing, and including some drawings by Gil’s daughter, these leaflets have now resurfaced as a book…?!</p>
+<p>After more than 10 years I had hoped that Gil would have taken this test-case to say some smart things about the math-blogging scene and its potential to attract more people to mathematics, or whatever.</p>
+<p>In 2009 I wrote:</p>
+<p>“Having read the first 20 odd pages in full and skimmed the rest, two remarks : (1) it shouldn’t be too difficult to borrow this idea and make a much better book out of it and (2) it raises the question about copyrights on blog-comments…”</p>
+<p><strong>Closing the gap: the quest to understand prime numbers</strong></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/ClosingtheGap.jpg"><br>
+</center>
+<p>I can hear you sigh, but no, this is <strong>not</strong> yet another prime number book.</p>
+<p>In May 2013, <a href="https://en.wikipedia.org/wiki/Yitang_Zhang">Yitang Zhang</a> startled the mathematical world by proving that there are infinitely many prime pairs, each no more than 70.000.000 apart.</p>
+<p>Perhaps a small step towards the <a href="https://en.wikipedia.org/wiki/Twin_prime">twin prime conjecture</a> but it was the first time someone put a bound on this prime gap.</p>
+<p><a href="http://people.maths.ox.ac.uk/neale/index.html">Vicky Neal</a>‘s book tells the story of closing this gap. In less than a year the bound of 70.000.000 was brought down to 246.</p>
+<p>If you’ve read all popular prime books, there are a handful of places in the book where you might sigh: ‘oh no, not that story again’, but by far the larger part of the book explains exciting results on prime number progressions, not found anywhere else.</p>
+<p>Want to know about sieve methods?</p>
+<p>Which results made <a href="https://gowers.wordpress.com/">Tim Gowers</a> or <a href="https://terrytao.wordpress.com/">Terry Tao</a> famous?</p>
+<p>What is <a href="https://en.wikipedia.org/wiki/Szemer%C3%A9di%27s_theorem">Szemeredi’s theorem</a> or the <a href="https://en.wikipedia.org/wiki/Hardy%E2%80%93Littlewood_circle_method">Hardy-Littlewood circle method</a>?</p>
+<p>Ever heard about the Elliot-Halberstam or the Erdos-Turan conjecture? The work by Tao on Erdos discrepancy problem or that of James Maynard (and Tao) on closing the prime gap?</p>
+<p><a href="https://global.oup.com/academic/product/closing-the-gap-9780198788287?cc=be&amp;lang=en&amp;">Closing the gap</a> is the book to read about all of this.</p>
+<p>But it is much more.</p>
+<p>It tells about the origins and successes of the <a href="https://polymathprojects.org/">Polymath project</a>, and details the progress made by Polymath8 on closing the gap, it gives an insight into how mathematics is done, what role conferences, talks and research institutes a la Oberwolfach play, and more.</p>
+<p>Looking for a gift for that niece of yours interested in maths? Look no further. Closing the gap is a great book!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-5-iuteich-3/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathematics-in-times-of-internet/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7328 post type-post status-publish format-standard hentry category-absolute category-number-theory tag-abc tag-iut tag-mochizuki entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-latest-on-mochizuki/">The latest on Mochizuki</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published November 19, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Once in every six months there’s a flurry of online excitement about Mochizuki’s alleged proof of the abc-conjecture.</p>
+<p>It seems to be that time of the year again.</p>
+<p>The twitter-account of the ever optimistic <a href="https://twitter.com/math_jin">@math_jin</a> is probably the best source for (positive) news about IUT/ABC. He now announces the latest version of Yamashita’s ‘summary’ of Mochizuki’s proof:</p>
+<blockquote class="twitter-tweet" data-lang="en">
+<p lang="ja" dir="ltr">山下剛さんのIUTサーベイが更新されました。<br>Go Yamashita<br>A proof of the abc conjecture after Mochizuki.<br>preprint. last updated on 18/Nov/2017.<a href="https://t.co/XtnMEO3zoQ">https://t.co/XtnMEO3zoQ</a><a href="https://twitter.com/hashtag/IUTABC?src=hash&amp;ref_src=twsrc%5Etfw">#IUTABC</a></p>
+<p>— math_jin (@math_jin) <a href="https://twitter.com/math_jin/status/931802566446292992?ref_src=twsrc%5Etfw">November 18, 2017</a></p></blockquote>
+<p><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
+<p>Another informed source is <a href="http://www.edwardfrenkel.com/">Ed Frenkel</a>. He sometimes uses his twitter-account <a href="https://twitter.com/edfrenkel">@edfrenkel</a> to broadcast <a href="https://www.maths.nottingham.ac.uk/personal/ibf/">Ivan Fesenko</a>‘s enthusiasm.</p>
+<blockquote class="twitter-tweet" data-lang="en">
+<p lang="en" dir="ltr">Big news on Mochizuki&apos;s groundbreaking IUT: Over 1000 comments on his 4 papers have been addressed &amp; the final versions sent back to the journal for approval. Hopefully, will be published soon.<br>Here&apos;s Ivan Fesenko&apos;s interview about IUT on the AMS website.<a href="https://t.co/6GLk3Xh0lm">https://t.co/6GLk3Xh0lm</a></p>
+<p>— Edward Frenkel (@edfrenkel) <a href="https://twitter.com/edfrenkel/status/931631974879391744?ref_src=twsrc%5Etfw">November 17, 2017</a></p></blockquote>
+<p><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
+<p>Googling further, I stumbled upon an older (newspaper) article on the subject: <a href="http://www.sueddeutsche.de/wissen/mathematik-das-grosse-abc-1.3141614">das grosse ABC</a> by <a href="">Marlene Weiss</a>, for which she got silver at the 2017 <a href="https://sjawards.aaas.org/awards/field_award_year/2017-85">science journalism awards</a>.</p>
+<p>In case you prefer an English translation: <a href="https://mcmprodaaas.s3.amazonaws.com/s3fs-public/ABC_translation.pdf?h89CxF.OybOlwYpvLIgsaSYnnRko9KBs">The big ABC</a>.</p>
+<p>Here’s her opening paragraph:</p>
+<p>“In a children’s story written by the Swiss author Peter Bichsel, a lonely man decides to invent his own language. He calls the table “carpet”, the chair “alarm clock”, the bed “picture”. At first he is enthusiastic about his idea and always thinks of new words, his sentences sound original and funny. But after a while, he begins to forget the old words.”</p>
+<p>The article is less optimistic than other recent popular accounts of Mochizuki’s story, including:</p>
+<p><a href="https://www.nature.com/news/monumental-proof-to-torment-mathematicians-for-years-to-come-1.20342">Monumental proof to torment mathematicians for years to come</a> in Nature by Davide Castelvecchi.</p>
+<p><a href="https://www.quantamagazine.org/hope-rekindled-for-abc-proof-20151221/">Hope Rekindled for Perplexing Proof</a> in Quanta-magazine by Kevin Hartnett.</p>
+<p><a href="https://www.newscientist.com/article/2146647-baffling-abc-maths-proof-now-has-impenetrable-300-page-summary/">Baffling ABC maths proof now has impenetrable 300-page ‘summary’</a> in the New Scientist by Timothy Revell.</p>
+<p>Marlene Weiss fears a sad ending:</p>
+<p>“Table is called “carpet”, chair is called “alarm clock”, bed is called “picture”. In the story by Peter Bichsel, the lonely man ends up having so much trouble communicating with other people that he speaks only to himself. It is a very sad story.”</p>
+<p>Perhaps things will turn out for the better, and we’ll hear about it sometime.</p>
+<p>In six months, I’d say…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-latest-on-mochizuki/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7201 post type-post status-publish format-standard hentry category-games category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/life-on-gaussian-primes/">Life on Gaussian primes</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 26, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>At the moment I’m re-reading Siobhan Roberts’ biography of <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">John Horton Conway</a>, <a href="http://www.siobhanroberts.com/genius-at-play/">Genius at play – the curious mind of John Horton Conway</a>.</p>
+<p>In fact, I’m also re-reading Alexander Masters’ biography of <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Simon Norton</a>, <a href="https://www.theguardian.com/books/2011/aug/24/genius-in-my-basement-review">The genius in my basement – the biography of a happy man</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/ConwayNorton.jpg" alt="" class="alignnone size-full wp-image-7206"></p>
+<p>If you’re in for a suggestion, try to read these two books at about the same time. I believe it is beneficial to both stories.</p>
+<p>Whatever. Sooner rather than later the topic of <a href="https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life">Conway’s game of life</a> pops up.</p>
+<p>Conway’s present pose is to yell whenever possible ‘I hate life!’. Problem seems to be that in book-indices in which his name is mentioned (and he makes a habit of checking them all) it is for his invention of the game of Life, and not for his greatest achievement (ihoo), the discovery of the <a href="https://en.wikipedia.org/wiki/Surreal_number">surreal numbers</a>.</p>
+<p>If you have an hour to spare (btw. enjoyable), here are Siobhan Roberts and John Conway, giving a talk at Google: “On His LOVE/HATE Relationship with LIFE”</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/r1bDSlt1n9M" frameborder="0" allowfullscreen></iframe></p>
+<p>By <a href="https://en.wikipedia.org/wiki/Synchronicity">synchronicity</a> I encounter the game of life now wherever I look.</p>
+<p>Today it materialised in following up on an old post by <a href="https://plus.google.com/101584889282878921052/posts/G6562q3LQkD">Richard Green on G+</a> on Gaussian primes.</p>
+<p>As you know the Gaussian integers $\mathbb{Z}[i]$ have unique factorization and its irreducible elements are called Gaussian primes.</p>
+<p>The units of $\mathbb{Z}[i]$ are $\{ \pm 1,\pm i \}$, so Gaussian primes appear in $4$- or $8$-tuples having the same distance from the origin, depending on whether a prime number $p$ remains prime in $\mathbb{Z}[i]$ or splits.</p>
+<p>Here’s a nice picture of Gaussian primes, taken from Oliver Knill’s paper <a href="https://arxiv.org/abs/1606.05971">Some experiments in number theory</a></p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/GaussPrimes.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/GaussPrimes.jpg" alt="" width="600" height="544" class="alignnone size-full wp-image-7211"></a></p>
+<p>Note that the natural order of prime numbers is changed in the process (look at the orbits of $3$ and $5$ (or $13$ and $17$).</p>
+<p>Because the lattice of Gaussian integers is rectangular we can look at the locations of all Gaussian primes as the living cell in the starting position on which to apply the rules of Life.</p>
+<p>Here’s what happens after one move (left) and after three moves (right):</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/LifeGauss.jpg" class="alignnone size-full wp-image-7213"></p>
+<p>Knill has a page where you can watch <a href="http://math.harvard.edu/~knill/primes/life.html">life on Gaussian primes</a> in action.</p>
+<p>Even though the first generations drastically reduce the number of life spots, you will see that there remains enough action, at least close enough to the origin.</p>
+<p>Knill has this conjecture:</p>
+<p><strong>When applying the game of life cellular automaton to the Gaussian primes, there is motion arbitrary far away from the origin.</strong></p>
+<p>What’s the point?</p>
+<p>Well, this conjecture is equivalent to the <a href="https://en.wikipedia.org/wiki/Twin_prime">twin prime conjecture</a> for the Gaussian integers $\mathbb{Z}[i]$, which is formulated as</p>
+<p>“there are infinitely pairs of Gaussian primes whose Euclidian distance is $\sqrt{2}$.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/life-on-gaussian-primes/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -399,7 +416,7 @@ I fear this can only end badly.</p>
 <span aria-current="page" class="page-numbers current">6</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/7/">7</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/18/">18</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/11/">11</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/7/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -415,7 +432,7 @@ I fear this can only end badly.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8342</span>
+        <span class="ssp-id" style="display:none">7201</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

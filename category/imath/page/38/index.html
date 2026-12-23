@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,274 +147,245 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>web</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-239 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-brain tag-foaf tag-mac tag-osx entry">
+	<div class="post-96 post type-post status-publish format-standard hentry category-imath tag-google tag-latex tag-mac tag-osx entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/added-to-mybrain-arxiv/">added to MyBrain : arXiv</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-latex-system/">the best LaTeX system</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 31, 2006 by lieven	</p>
+		Published January 3, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Clearly, someone who <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238"><br>
-subscribed to your brain</a> shouldn’t have to check the <a href="http://www.arxiv.org/">arXiv</a> every morning only to find out<br>
-that you still haven’t posted _the_ paper s(h)e is expecting of<br>
-you, based on your recent BrainActivity… </p>
-<p>So why not<br>
-package this into your Brain subscription? It is easy enough to get all<br>
-posts by a specific author from the archive but, unfortunately, the<br>
-arXiv doesn’t provide RSS-feeds of this information (at least, not to my<br>
-knowledge). Still, it is possible to fix this with <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/arxivposts.pl">a tiny<br>
-Perl-script</a>.</p>
-<p>So copy the code and adjust it replacing MyInfo<br>
-by Yours (or sligthly safer, get the <a href="https://lievenlebruyn.github.io/neverendingbooks/SOURCES/arxivpost.pl">arxivpost.pl<br>
-</a> file as I had to add a few spaces to get it un-parsed) and safe it<br>
-somewhere on your system.</p>
-<p>So how to put this to use? Btw. I know<br>
-that all of you know this by heart and that I may have given you the<br>
-(false, i swear) illusion to be fairly knowledgeable writing a<br>
-Perl-script in half an hour, but believe me, in two months (and sooner<br>
-when it’s up to me) I will have completely eradicated all this<br>
-techie-stuff from MyBrain. Then, it will take me infinitely longer to<br>
-remember/reconstruct things than it will take me now to blog this here,<br>
-so please either bear with me or go somewhere more interesting.</p>
-<p>You’d better have Perl installed on your system, but then you have to<br>
-install extra modules from <a href="http://www.cpan.org/">CPAN</a> the<br>
-Comprehensive Perl Archive Network (this is to Perl what <a href="http://www.ctan.org/">CTAN</a> is to TeX for the mathematicians<br>
-among us). That’s pretty easy if you remember the correct commands. The<br>
-generic way to do this is by firing up your Terminal and typing things<br>
-like</p>
-<pre><code> iBookLieven:~ lieven$ sudo perl -MCPAN -e shell
-Password:  cpan shell -- CPAN exploration and modules installation
-(v1.83) ReadLine support enabled  cpan&gt; install Template::Extract
-</code></pre>
-<p>and similarly for the other modules you’ll need,<br>
-LWP::Simple and XML::RSS. You may be asked questions but just go for the<br>
-default. If something goes wrong and you get a message that the module<br>
-failed to install, you have to go for a manual override…</p>
-<p>Go to <a href="http://www.cpan.org/">CPAN</a> and do a <a href="http://search.cpan.org/">search</a> on the module’s name. You’ll<br>
-be given a list op files to download, go for the one you need and<br>
-download the souce somewhere. Then, again in Terminal do the following<br>
-routine</p>
-<ul>
-<li>cd to the downloaded and extracted directory
-</li>
-<li>perl Makefile.PL  </li>
-<li>make  </li>
-<li>make test  </li>
-<li>sudo make install  </li>
-</ul>
-<p>Even if the test fails with<br>
-certain errors, just go ahead (it will not matter for the trivial uses<br>
-we have for these modules) and the last command is Mac OSX only (I’m<br>
-pretty certain that Linux-fanatics know what to do instead and for<br>
-Windows-diehards, well….).</p>
-<p>Having all modules installed<br>
-you can execute the file with </p>
-<p><code> perl arxivpost.pl<br>
-</code></p>
-<p>(assuming you created the Directory in which the program<br>
-is supposed to safe the arxivXXX.rdf file and assuming you made it<br>
-writable). That’s it. You now have your own RSS feeds of all your papers<br>
-on the arXiv which you should make for of YourBrain subscription). </p>
-<p>Just one more thing you should do. Make this a <a href="http://www.unixgeeks.org/security/newbie/unix/cron-1.html">cron<br>
-job</a>. Check at what local time the arXiv puts online the new papers<br>
-of the day (assume it is 3am) then do a <strong>sudo crontab -e</strong><br>
-and then add a line to the file as</p>
-<p><code> 5 3 * * Mon-Fri perl<br>
-/pathtowhereitis/arxivpost.pl </code></p>
-<p>and your subscribers will<br>
-only have to wait 5 minutes to know whether you did it…(or not).<br>
-You can check it out either by subscribing to MyBrain or subscribing to<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/FOAF/arxivLLB.rdf">http://www.<br>
-neverendingbooks.org/FOAF/arxivLLB.rdf</a>.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/itex.jpg" style="float:left;margin-right:10px;"> If you are<br>
+a mathematician, you’d better have a functioning TeX on your computer<br>
+which I do not have at the moment as I completely erased my HD yesterday<br>
+and started brand new. Some time ago this would make me slightly nervous<br>
+but as I did install TeX on a number of computers recently I hope to get<br>
+it up and running in no time. However, as the install process changes<br>
+slighly each time I’ll log here my actions for future reference.<br>
+Further this log may convince you to buy a Macintosh because I really do<br>
+not know of a better TeX system around.</p>
+<p> A good source<br>
+for TeX material is the <a href="http://www.esm.psu.edu/mac-tex/">PennState Mac-TeX</a> page. The<br>
+first thing to do is to get a good editor such as the freeware <i>BBedit<br>
+Lite</i> but the present <a href="http://www.barebones.com/products/bbedit/index.shtml" target="_blank" rel="noopener">link</a> directs to the commercial version so has this<br>
+Lite version been taken off the net? Fortunately not, a quick<br>
+<i>Google</i> tells me that BareBones still maintain a <a href="http://www.barebones.com/products/bblite/index.shtml" target="_blank" rel="noopener">BBedit Lite</a> page from which you can get the 6.1.2<br>
+version (it contains a version for OS X and one running under System 9),<br>
+so copy the BBedit Folder to the ApplicationFolder and the OSX program<br>
+to the Dock.</p>
+<p> Next, we will need a spelling checker<br>
+like <i>Excalibur</i> which you can find under the<br>
+<i>Tools/Utilities</i> of the PennState-site. So download from the links<br>
+: Excalibur 4.0 (782k), the Mathematical Lexicon (29k) and the Dutch<br>
+dictionary (791k), put these two Folders (or any other Dictionaries you<br>
+like to download) in the ExcaliburFolder and copy this to the<br>
+ApplicationsFolder and Excalibur itself to the Dock. These matters<br>
+settled, it is now time for the big gun : TeX itself.</p>
+<p>  You can get there from the <i>Engines</i> subsection of the<br>
+PennSate site but it’s better to go directly to the excellent <a href="http://www.rna.nl/tex.html" target="_blank" rel="noopener">TeX on Mac OS X</a> page and follow the instructions (which as I mentioned before tend<br>
+to change slightly). I used to get the <i>iInstaller</i> first and<br>
+install then the required packages but this time I’ll go for the quick<br>
+and dirty route : I’ll get myself the <b>TeX-fat.dmg</b> disk image<br>
+(77Mb) which contains TeX and Ghostscript 8 and the i-Installer!<br> What you obtain is a Volume with the i-Installer, a i-Packages<br>
+Folder, some files to read and the <b>TeX-fat.iid</b>. Take the<br>
+i-Installer to the <i>Applications/Utilities</i> Folder and to the Dock.<br>
+Drag the TeX-fat.iid file on the mounted volume on the i-Installer<br>
+application icon. You will be presented with an i-Directory with two<br>
+packages on the volume. Install all of them. It is best to install<br>
+ghostscript after you have installed TeX as it may contain configuration<br>
+material that can take advantage of TeX. I got a warning message but<br>
+choose to ignore it, seems to install as expected. Along the way you are<br>
+asked a few simple questions (such as paper size, formats you want to<br>
+have etc.) when in doubt go for the default! Okay : Task finished! But I<br>
+still have to install the ghostscript 8 package but this goes a lot<br>
+faster. So we should now have a working TeX installation but are still<br>
+missing a <i>front-end</i>. These you can download fllowing the links at<br>
+the beginning of the <a href="http://www.rna.nl/tex.html" target="_blank" rel="noopener">TeX on Mac OS X</a> page. I usually go for <a href="http://www.uoregon.edu/~koch/texshop/texshop.html" target="_blank" rel="noopener">TeXShop</a> which is a 3.1Mb disk-image download. Drag<br>
+TeXShop into the ApplicationsFolder and the Dock. Find the file named<br>
+“pdfsync.sty” in the distribution directory. Drag a copy of this file<br>
+to ~/Library/texmf/tex/latex. Here ~/Library is the Library folder in<br>
+your home directory. You may need to create the folders texmf, tex, and<br>
+latex if they do not already exist. Alternatively, you can gp for <a href="https://sourceforge.net/project/showfiles.php?group_id=58056" target="_blank" rel="noopener">iTeXMac</a> (I never figured out what went wrong<br>
+between these two developers, but surely it was something<br>
+<i>big</i>).</p>
+<p> At a later stage I am sure I want to add<br>
+new style files from <a href="http://www.ctan.org/" target="_blank" rel="noopener">CTAN</a>. So here is the drill : copy them in the<br>
+diectory</p>
+<p> <b>/usr/local/teTeX/share/texmf.local/tex/latex/…</b></p>
+<p> and do a <b>texhash</b> from the command line (as root).<br>
+I noticed that lately one do no longer need to adjust parameters to get<br>
+a heavy xy-pic file being compiled but if one does not to change any of<br>
+the values : be root and go to</p>
+<p> <b>/usr/local/teTeX/share/texmf/web2c/texmf.cnf</b></p>
+<p> increase values and do a <b>texhash</b>. Finally, if you want to<br>
+print chess or go-diagrams or other fancy pictures requiring<br>
+<i>metafont</i> files here is the drill : be root and copy the .mf files<br>
+in an apropriate directory under</p>
+<p> <b>/usr/local/teTeX/share/texmf/fonts/source/public/</b></p>
+<p> (if necessary change the owner of the directory) and<br>
+then do a <b>texhash</b>.  </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/added-to-mybrain-arxiv/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-latex-system/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-238 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-blogging tag-brain tag-cuntz tag-foaf entry">
+	</div><div class="post-95 post type-post status-publish format-standard hentry category-imath tag-mac entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/subscribe-to-my-brain/">subscribe to my brain</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-fink-project/">the fink project</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 30, 2006 by lieven	</p>
+		Published January 3, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>or<br>
-rather, I’d like to subscribe to your brain! But I figure you’d allow<br>
-this (at best) only on a ‘share-alike’ basis so let me take the first<br>
-step.    Maybe you already have your newsaggregator pointed to this<br>
-weblog, but what if you could be able to follow all traces I leave on<br>
-the web (or at least those you feel like following)? It’s a great idea<br>
-which started off with a couple of posts. Like John Resig’s <a href="http://ejohn.org/blog/life-as-rss/">Life as RSS</a>   </p>
-<blockquote><p>
-A little while ago I began to realize just how much of my personal<br>
-information is digitally created every day. This is both scary and<br>
-enticing (to me). Scary, due to the fact that people can harness this<br>
-information for evil/marketing. Enticing because I should be able to<br>
-(theoretically) harness this information to provide a better user<br>
-experience for the people who care (me and my friends, I assume). So,<br>
-the other day I sat down and tried to figure out every accessible data<br>
-medium that I generate and have access to.<br> … My masterplan:<br>
-Essentially, an RSS aggregator (makes sense, nothing special) that pulls<br>
-all of my personal RSS feeds into one place and provides an overall<br>
-statistical view of the information that it contains. I may even provide<br>
-some detailed information, save for things in the ‘Personal’ category.<br>
-What I like about this is the fact that most of this information is<br>
-completely public (or is possible to make completely public) – they’re<br>
-all using common/widely available programs or tools. So, stage one: Set<br>
-up a personal life browser – stage two: Open it up for the world to play<br>
-with. </p></blockquote>
-<p>   soon to be followed upp by Lost Boy’s <a href="http://www.ldodds.com/blog/archives/000050.html">My Life in<br>
-RDF</a> and continued by Louche Cannon <a href="http://www.breakawayrepublic.com/blog/?p=40">I want to subscribe<br>
-to your brain</a>   </p>
-<blockquote><p> The other day I was talking to a former<br>
-colleague and I was trying to explain how I have gradually switched to<br>
-using an assortment of social content tools as my primary mechanism for<br>
-finding relevant and authoritative information on the web. With these<br>
-tools, I can subscribe to an assortment of RSS feeds produced by people<br>
-who I trust and think of as authorities in their respective subjects. In<br>
-short, I said, “I can subscribe to their brains”.<br>  Or at least I<br>
-can in theory! At the moment, for those of non-geekly tendencies, the<br>
-practicalities of “subscribing to somebody’s brain” are a little<br>
-daunting. If you have an RSS-aware browser or have installed one of the<br>
-useful bookmarklets provided by the likes of bloglines, then subscribing<br>
-to individual RSS feeds is relatively easy. The problem is that I might<br>
-be interested subscribing to:<br>  – What person X is blogging  <br>
-– What person X is bookmarking- on several social bookmarking sites<br>
-(e.g. del.isio.us, CiteULike, Furl)  <br> – What person X is listening<br>
-to (e.g. AudioScrobbler)  <br> – What person X is taking pictures of<br>
-(e.g. Flickr)  <br> – What person X’s travel schedule is (e.g. iCal)<br>
-<br> – What books X is reading or planning on reading (e.g. Amazon<br>
-wish lists)  <br>  The first problem is finding out what feeds person<br>
-X provides. Most of the time you have to ask them, or search through the<br>
-individual services for the person’s name. If you are dealing with a<br>
-relatively clued-in person, you might be lucky enough to find links to<br>
-their various feeds off of their home page or in the margins of their<br>
-blogs. If you are dealing with an uber-geek, then you might find this<br>
-information encoded in their FOAF file. All that seems to be missing is<br>
-the button titled “Subscribe to X’s Brain”. </p></blockquote>
-<p>   While it is<br>
-still a Work In Progress (and will continue to be for some time as I’d<br>
-like to get used to the idea and explore its possibilities) you’ll find<br>
-a button to ‘subscribe to my brain’ on the buttom left. Look out for<br>
-this :    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb1.jpg"><br>
-  Click on it and you’ll stare at a text-file. Save it to your desktop,<br>
-fire up your Newsaggregator (which I assume is something like <a href="http://ranchero.com/netnewswire/">NetNewsWire</a> ). Look under<br>
-‘File’ for ‘Import Subscriptions’ and open the saved<br>
-BrainLeBruynL.opml-file. It will make a folder with name the present<br>
-date&amp;time but you can always rename the folder to something like<br>
-‘Lieven’s brain’… Then you will look at something like<br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb2.jpg">    which<br>
-will give you a pretty good idea of what I was upto just now (posting a<br>
-few references on Cuntz and Berest to <a href="http://www.citeulike.org/">CiteULike</a> while listening to <a href="http://www.rebekkabakken.com/">Rebekka Bakken</a> via iTunes. If<br>
-you’ll open up the folder you get an even clearer picture    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb3.jpg">    which tells<br>
-you that since last time I’ve posted three new references to CiteULike,I<br>
-listened to at least 10 new songs (Audioscrobbler only remember the last<br>
-10 ones) and that there is one new post here! You can also check on my<br>
-recent bookmarks at del.icio.us and over the next few weeks you may also<br>
-detect activity in a few other places (and I may add an arXiv scraper<br>
-just in case you think I’m not posting there anymore).    Clearly, it is<br>
-up to you to unsubscribe to those regions of my brain you don’t care to<br>
-follow but the overall picture may give you a pretty accurate picture of<br>
-my present ‘state of mind’.    In the coming posts I’ll take you through<br>
-the process of setting up a ‘subscribe to my brain’ for yourself and<br>
-I’ll explore (for myself) some of the possible uses of this scheme. The<br>
-ultmate aim being to see buttons like    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png">    appear on<br>
-your site as well!</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fink.jpg" style="float:left;margin-right:10px;">   The <a href="http://fink.sourceforge.net/" target="_blank" rel="noopener">Fink project</a><br>
+ports open source Unix applications to Mac OS X which you can download<br>
+either in binary format or with the full source to compile them locally<br>
+on your computer. As I made a clear start with my iMac yesterday and as<br>
+I am likely to need quite a few open source packages, I’ll reinstall<br>
+fink and log my actions here for future reference. First we need the <a href="http://fink.sourceforge.net/download/" target="_blank" rel="noopener">Fink 0.6.2 binary installer</a> which we unpack in the usual way (at the end<br>
+of which a Terminal window pops up to ask you whether it’s good create<br>
+a <i>.profile</i>, just say Yes). After this the install process goes<br>
+ahead for a while (processing Fink and optimizing the HD and system<br>
+performance) and we are done!</p>
+<p> Usually one controls<br>
+Fink via the command line : <b>sudo fink install package-name</b> will<br>
+install the package and if you want to remove it at a later stage just<br>
+type <b>sudo fink remove package-name</b>. One can also browse through a<br>
+list of packages via <b>sudo dselect</b> but as I skrewed up earlier I<br>
+am now going for a graphical user-interface approach called <a href="http://finkcommander.sourceforge.net/">FinkCommander</a>.</p>
+<p> I choose for the binary disk image download which<br>
+presents no problem and copy the resulting <i>FinkCommander</i> both to<br>
+my <i>Application Folder</i> and to my <i>Dock</i>. More help on the<br>
+FinkCommander is available <a href="http://finkcommander.sourceforge.net/help/install.php">here</a><br>
+and there is also a <a href="http://fink.sourceforge.net/doc/index.php">Fink<br>
+documentation</a> page which should contain all the info I need when<br>
+I’m going to install some packages (soon).</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/subscribe-to-my-brain/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-fink-project/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-237 post type-post status-publish format-standard hentry category-imath tag-foaf tag-wordpress entry">
+	</div><div class="post-94 post type-post status-publish format-standard hentry category-imath tag-games tag-mac entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/foaf/">FoaF</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/what-to-do-with-those-mac-classics/">what to do with those mac classics?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 25, 2006 by lieven	</p>
+		Published January 2, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Speaking<br>
-about work done behind the curtains, here another tiny addition to this<br>
-site. If you ever looked at the source of this page, you will notice<br>
-that as of today there is one line added near the end of the<br>
-_head_-tag</p>
-<p> <code> &lt; link rel="meta"<br>
-href="https://lievenlebruyn.github.io/neverendingbooks/lieven.rdf"<br>
-type="application/rdf+xml" title="FOAF" / &gt; </code></p>
-<p> which will point<br>
-spiders and suitable aggregators to the (first installment of) my own<br>
-_foaf-file_. According to the <a href="http://www.foaf-project.org/">Friends of a Friend (FOAF)<br>
-Project</a> its intended purpose is   </p>
-<blockquote><p> FOAF is a way to<br>
-describe people and relationships to computers. FOAF stands for Friend<br>
-Of A Friend. Technically, it is an RDF/XML Semantic Web vocabulary.<br>
-Because of this, FOAF data is easy to process and merge.<br>  Home<br>
-pages typically say things such as:<br>  “My name<br>
-is…”<br> “I work for…”<br> “I’m<br>
-interested in…”<br> “I live near…”<br>
-“My blog is…”<br> “I write in this<br>
-weblog…”<br> “You can see me in this<br>
-picture…”<br> FOAF is a way to say all those things, but<br>
-so that computers can interpret it. Computers can’t understand English<br>
-yet, so we have to be a little more precise in how we say these things.<br>
-FOAF is a way of saying these things for computers.<br>  What would<br>
-computers do with this information? We experiment all the time, but here<br>
-are some questions that computers can answer using FOAF data:<br>
-“Show me pictures of bloggers interested in (foo) who live near<br>
-me.”<br> “Show me recent articles written by people at<br>
-this meeting.”<br> “Is this person vegetarian?”<br> FOAF is a SemanticWeb project. The Semantic Web is an effort to make<br>
-it easier for computers to get useful information from the Internet.
-</p></blockquote>
-<p>   Sounds intruiging doesn’t it? But how do they go about<br>
-realizing some of this? Well, by encoding all relevant information which<br>
-you are willing to share about yourself, people you know, your work etc.<br>
-in an <a href="http://www.w3.org/RDF/">RDF (Resource Description<br>
-Framework)</a> file. The source file can be bit scary at first but<br>
-fortunetely you do not have to type these tags yourself. To begin with<br>
-your own core-FoaF file, you can use the excellent on-line <a href="http://www.ldodds.com/foaf/foaf-a-matic.html">foaf-a-matic</a> or<br>
-the Java-desktop version <a href="http://www.ldodds.com/blog/archives/000087.html">foaf-a-matic mark<br>
-2 beta-2</a>. Just fill out the data you want to include and these<br>
-programs will turn this info into proper FoaF-code.     There is one<br>
-important thing to consider. These two programs allow you to keep<br>
-email-data out of the FoaF-file (for obvious spam-reasons). However, the<br>
-whole FoaF-strategy is based on linking various FoaF-files together into<br>
-one semantic net and for this reason one has to be able to identify a<br>
-person which may occur in different FoaF-files under different nicks or<br>
-slightly different names. FoaF takes as its Unique Person Identifier the<br>
-email address, so removing this data from your file makes it entirely<br>
-useless. Fortunately, the FoaF-community came up with an alternative<br>
-keeping the email-address as the UPI but scrambling it to make it<br>
-useless to spam-bots. That is the whole purpose of tags such as</p>
-<pre><code> mbox_sha1sum ac5cefa7e1e7df92f7257ea663dfd06a4a4be212
-</code></pre>
-<p>   which gives the result of applying the _SHA1_<br>
-function to a ‘mailto:’ address. I haven’t checked the online<br>
-foaf-a-matic, but the desktop version manages to give the sha1 of your<br>
-own email address, but doesn’t give those of the people you know. So, I<br>
-had to use the online <a href="http://www.ideaspace.net/misc/hash/">sha1<br>
-generator</a> and paste the result into the file.    Still, all of this<br>
-is just scratching the surface. Later on, I will extend my FoaF-file by<br>
-adding more people, together with additional information about them and<br>
-myself. To get an idea of what information you can encode have a look at<br>
-the <a href="http://xmlns.com/foaf/0.1/">FOAF Vocabulary<br>
-Specification</a>. You can at all times check on the progress looking at<br>
-the source file reference. This last bit was achieved by the <a href="http://www.cozy.org/wordpress/foaf-header.html">FoaF header plugin<br>
-for WordPress</a>.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/classic.jpg" style="float:left;margin-right:10px;">   We<br>
+have two old <i>Macintosh Classic</i>s in perfect condition : one is the<br>
+first Mac-computer I bought back then and the other is one i adopted<br>
+when the mathematics department moved from UIA to our present place and<br>
+the secretary wanted to throw it away. But what can we do with them???<br>
+Well there seems to be a lot of potential : for instance you can turn<br>
+them into a <a href="http://www.mac.linux-m68k.org/" target="_blank" rel="noopener">linux-box</a> of sorts, or you can get them to <a href="http://www.jagshouse.com/classicinternet.html" target="_blank" rel="noopener">access the internet</a>, some even claim they can be<br>
+turned into a <a href="http://www.jagshouse.com/macservers.html" target="_blank" rel="noopener">webserver</a>. And I think I once saw a page telling<br>
+how one could run OS X on a MacClassic (in fact really using it as an<br>
+external terminal to a working iMac) but I can\’t find the URL right<br>
+now. To me all this seems to be a bit pathetic, why use these nice<br>
+little boxes for something they can hardly handle and for which we do<br>
+have better equipmet around? So, what shall we do with those two<br>
+boxes?</p>
+<p> Why not just do the things we used to do with<br>
+them back then : playing games (who did not play lemmings on a Classic?<br>
+or gnuChess), HyperCard applications, I even wrote a fair number of<br>
+TeX-files on a Classic. But as they have a harddisk of only 80Mb we have<br>
+to make choices, or dont we? Well, not really as I still have an old<br>
+SCSI 2Gig harddrive laying around (at the time 2 gigabytes seemed to be<br>
+an enormous amount of space and admit it, compared to 80Mb it <i>is</i><br>
+enormous). So here is the plan : connect these two Classics via a<br>
+SCSI-cable to the externed 2 GB harddisk and load the disk with all<br>
+interesting stuff one can still find for 68k Macs.</p>
+<p> Luckily there is a marvelous place for all these programs on the<br>
+web : the <a href="http://www.umich.edu/~archive/mac/" target="_blank" rel="noopener">UMICH Archive</a>! I will download whatever I find<br>
+interesting via normal means (that is an ordinary iMac) and dump it onto<br>
+the external HD so we can use the two Classic-boxes mainly to play games<br>
+(and there is a huge number of them on the archive). If you have better<br>
+uses for them, please let me know…   </p>
+<div class="text11">Some interesting URLs for low-end Macs :<br> – The<br>
+pure-mac <a href="http://www.pure-mac.com/olden.html" target="_blank" rel="noopener">Olden</a> section<br> – Jag\’s house where <a href="http://www.jagshouse.com/" target="_blank" rel="noopener">older macs still<br>
+rock</a><br> – The Kids domain <a href="http://www.kidsdomain.com/down/oldmac.html" target="_blank" rel="noopener">Black and White Mac Shareware</a> page<br> and<br>
+all links contained in them.
+<p> (Added january 6th) I<br>
+found the URL for turning a MacClassic into an extra terminal <a href="http://jagshouse.com/macterminal.html" target="_blank" rel="noopener">Controlling Mac OS X With A Mac Plus (or other Classic<br>
+Mac)</a></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/foaf/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/what-to-do-with-those-mac-classics/#respond">Leave a Comment</a></span>		</div>
+	</div></article>
+	</div><div class="post-93 post type-post status-publish format-standard hentry category-imath tag-apple tag-blogging tag-mac entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/ihome-a-long-way-to-go/">iHome – a long way to go</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 1, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/airportextreme.jpg" style="float:left;margin-right:10px;"> Our<br>
+situation at home is not that atypical : 2 adults and 2 children, each<br>
+having their own (Mac) computer but living in a relatively old house<br>
+(end ’50ties) with all electricity recently redone but without any<br>
+ethernet-cables. Fortunately for Macintosh users there is for years the<br>
+wireless Airport network and that is how we can connect to the net all<br>
+at the same time : a first generation Airport basestation<br>
+(<i>graphite</i>) connected via a router to the cablemodem together with<br>
+Airport cards in most computers. But surely we should be able to get<br>
+more out of this network than that, (or can’t we?) and that will be one<br>
+of my main projects this year, to see just how far one can stretch it<br>
+with minimal investments and using OS 10.3 (<i>Panther</i>) and open<br>
+source software.</p>
+<p> Surely, a major reason for our poor<br>
+use of possibilities is ignorance. Up till recently this was the way one<br>
+would go about to get a file printed (we only have one USB-printer<br>
+connected to the eMac in the living room) : take a Sony-memory stick<br>
+(called <i>the lipstick</i> here) and get the file on it, go to the<br>
+living room, start-up the eMac, tansfer the file via the stick to your<br>
+homedirectory and print it…  Only recently I found the obvious bypass<br>
+to select ‘printer-sharing’ (in <i>System Preferences/Sharing</i>) on<br>
+the eMac so that one can print directly from any computer provided the<br>
+eMac and the printer are both turned on. <br>
+  Can one do better? Yes, one can provided one is willing to buy a<br>
+new <b>Airport Extreme</b> basestation which has a USB-port. Connecting<br>
+the USB-printer directly to the basestation, the printer becomes a<br>
+<i>network-printer</i> of sorts. As the eMac and a recent G4iBook needed<br>
+already an Airport extreme-card I bought a new station hoping to recycle<br>
+the old graphite-basestation as a wireless bridge which can be used to<br>
+extend the range of the basestation (again in the living room) so that<br>
+the full garden gets covered (which may come in handy this summer) and<br>
+Apple-documentation certainly gave the impression that this might be<br>
+possible. However, Airport-extreme stations (third generation) and<br>
+graphite Airport stations (first generation) seem not to be that<br>
+compatible. In fact, it is impossible to connect them either wireless<br>
+(which should be the only choice given our house) or via <i>roaming</i>.<br>
+So whereas I upgraded the network substantially (at least in principle<br>
+for as long as there are still (normal)Airport-card computers using it<br>
+one cannot make use of the increased dataspeed nor of the increased<br>
+security) at the cost of a perfectly working basestation for which I<br>
+have no immediate use (maybe I found a way out but I’ll check it out<br>
+first).</p>
+<p> So, there is a lot of work to be done this<br>
+year and much to my surprise there doesnt seem to be a good book about<br>
+this type of problem (so what do other people do with their networks<br>
+???) so maybe there is a point in blogging my (slow) progress<br>
+here.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/ihome-a-long-way-to-go/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -425,11 +396,7 @@ for WordPress</a>.</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/37/">37</a>
-<span aria-current="page" class="page-numbers current">38</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/39/">39</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/63/">63</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/39/">Next</a></div>
+<span aria-current="page" class="page-numbers current">38</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -444,7 +411,7 @@ for WordPress</a>.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">237</span>
+        <span class="ssp-id" style="display:none">93</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

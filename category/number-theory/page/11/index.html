@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,193 +147,169 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>number theory</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7160 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+	<div class="post-457 post type-post status-publish format-standard hentry category-geometry category-number-theory category-stories tag-connes tag-galois tag-kapranov tag-riemann tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/">How to dismantle scheme theory?</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/andre-weil-on-the-riemann-hypothesis/">Andre Weil on the Riemann hypothesis</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 24, 2017 by lieven	</p>
+		Published October 15, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In several of his <a href="http://www.kurims.kyoto-u.ac.jp/~motizuki/travel-english.html">talks</a> on <strong>#IUTeich</strong>, Mochizuki argues that usual scheme theory over $\mathbb{Z}$ is not suited to tackle problems such as the <a href="https://en.wikipedia.org/wiki/Abc_conjecture">ABC-conjecture</a>.</p>
-<p>The idea appears to be that ABC involves both the additive and multiplicative nature of integers, making rings into ‘2-dimensional objects’ (and clearly we use both ‘dimensions’ in the theory of schemes).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch1.jpg" class="alignnone size-full wp-image-7161"></p>
-<p>So, perhaps we should try to ‘dismantle’ scheme theory, and replace it with something like geometry over the <a href="https://en.wikipedia.org/wiki/Field_with_one_element">field with one element $\mathbb{F}_1$</a>.</p>
-<p>The usual $\mathbb{F}_1$ mantra being: ‘forget all about the additive structure and only retain the multiplicative monoid’.</p>
-<p>So perhaps there is yet another geometry out there, forgetting about the multiplicative structure, and retaining just the addition…</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch2.jpg" class="alignnone size-full wp-image-7163"></p>
-<p>This made me wonder.</p>
-<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/forgetting-cant-be-that-hard-can-it">forgetting can’t be that hard, can it?</a>-post we have seen that the forgetful functor</p>
-<p>\[<br>
-F_{+,\times}~:~\mathbf{rings} \rightarrow \mathbf{sets} \]</p>
-<p>(that is, forgetting both multiplicative and additive information of the ring) is representable by the polynomial ring $\mathbb{Z}[x]$.</p>
-<p>So, what about our ‘dismantling functors’ in which we selectively forget just one of these structures:</p>
-<p>\[<br>
-F_+~:~\mathbf{rings} \rightarrow \mathbf{monoids} \quad \text{and} \quad F_{\times}~:~\mathbf{rings} \rightarrow \mathbf{abelian~groups} \]</p>
-<p>Are these functors representable too?</p>
-<p>Clearly, ring maps from $\mathbb{Z}[x]$ to our ring $R$ give us again the elements of $R$. But now, we want to encode the way two of these elements add (or multiply).</p>
-<p>This can be done by adding extra structure to the ring $\mathbb{Z}[x]$, namely a comultiplication $\Delta$ and a counit $\epsilon$</p>
-<p>\[<br>
-\Delta~:~\mathbb{Z}[x] \rightarrow \mathbb{Z}[x] \otimes \mathbb{Z}[x] \quad \text{and} \quad \epsilon~:~\mathbb{Z}[x] \rightarrow \mathbb{Z} \]</p>
-<p>The idea of the comultiplication being that if we have two elements $r,s \in R$ with corresponding ring maps $f_r~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto r$ and $f_s~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto s$, composing their tensorproduct with the comultiplication</p>
-<p>\[<br>
-f_v~:~\mathbb{Z}[x] \rightarrow^{\Delta}  \mathbb{Z}[x] \otimes \mathbb{Z}[x] \rightarrow^{f_r \otimes f_s} R<br>
- \]</p>
-<p>determines another element $v \in R$ which we can take either the product $v=r.s$ or sum $v=r+s$, depending on the comultiplication map $\Delta$.</p>
-<p>The role of the counit is merely sending $x$ to the identity element of the operation.</p>
-<p>Thus, if we want to represent the functor forgetting the addition, and retaining the multiplication we have to put on $\mathbb{Z}[x]$ the structure of a <strong>biring</strong></p>
-<p>\[<br>
-\Delta(x) = x \otimes x \quad \text{and} \quad \epsilon(x) = 1 \]</p>
-<p>(making $x$ into a ‘group-like’ element for Hopf-ists).</p>
-<p>The functor $F_{\times}$ forgetting the multiplication but retaining the addition is represented by the <strong>Hopf-ring</strong> $\mathbb{Z}[x]$, this time with</p>
-<p>\[<br>
-\Delta(x) = x \otimes 1 + 1 \otimes x \quad \text{and} \quad \epsilon(x) = 0 \]</p>
-<p>(that is, this time $x$ becomes a ‘primitive’ element).</p>
-<p>Perhaps this adds another feather of weight to the proposal in which one defines algebras over the field with one element $\mathbb{F}_1$ to be birings over $\mathbb{Z}$, with the co-ring structure playing the role of descent data from $\mathbb{Z}$ to $\mathbb{F}_1$.</p>
-<p>As, for example, in my note <a href="https://arxiv.org/abs/1509.00749">The coordinate biring of $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$.</a></p>
+			<p>Don’t be fooled by introductory remarks to the effect that ‘the field with one element was conceived by Jacques Tits half a century ago, etc. etc.’</p>
+<p>While this is a historic fact, and, Jacques Tits cannot be given enough credit for bringing a touch of surrealism into mathematics, but this is not the main drive for people getting into F_un, today.</p>
+<p>There is a much deeper and older motivation behind most papers published recently on  $\mathbb{F}_1 $. Few of the authors will be willing to let you in on the secret, though, because if they did, it would sound much too presumptuous…</p>
+<p>So, let’s have it out into the open : <strong>F_un mathematics’ goal is no less than proving the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann Hypothesis</a></strong>.</p>
+<p>And even then, authors hide behind a smoke screen. The ‘official’ explanation being “we would like to copy Weil’s proof of the Riemann hypothesis in the case of function fields of curves over finite fields, by considering spec(Z) as a ‘curve’ over an algebra ‘dessous’ Z namely $\mathbb{F}_1 $”. Alas, at this moment, none of the geometric approaches over the field with one element can make this stick.</p>
+<p>Believe me for once, the main <a href="http://planetmath.org/encyclopedia/KroneckersJugendtraum.html">Jugendtraum</a> of most authors is to get a grip on cyclotomy over $\mathbb{F}_1 $. It is no accident that Connes makes a dramatic pauze in his <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-on-youtube.html">YouTubeVideo</a> to let the viewer see this equation on the backboard</p>
+<p>$\mathbb{F}_{1^n} \otimes_{\mathbb{F}_1} \mathbb{Z} = \mathbb{Z}[x]/(x^n-1) $</p>
+<p>But, what is the basis of all this childlike enthusiasm? A somewhat concealed clue is given in the introduction of the <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/kapranovsmirnov.html">Kapranov-Smirnov paper</a>. They write :</p>
+<p>“In [?] the affine line over $\mathbb{F}_1 $ was considered; it consists formally of 0 and all the roots of unity. Put slightly differently, this leads to the consideration of “algebraic extensions” of $\mathbb{F}_1 $. By analogy with genuine finite fields we would like to think that there is exactly one such extension of any given degree n, denote it by $\mathbb{F}_{1^n} $.</p>
+<p>Of course, $\mathbb{F}_{1^n} $ does not exist in a rigorous sense, but we can think if a scheme $X $ contains n-th roots of unity, then it is defined over $\mathbb{F}_{1^n} $, so that there is a morphism</p>
+<p>$p_X~:~X \rightarrow spec(\mathbb{F}_{1^n} $</p>
+<p><strong>The point of view that adjoining roots of unity is analogous to the extension of the base field goes back, at least to Weil (Lettre a Artin, Ouvres, vol 1) and Iwasawa…</strong>“</p>
+<p>Okay, so rush down to your library, pick out the first of three volumes of Andre Weil’s collected works, look up his letter to Emil Artin written on July 10th 1942 (19 printed pages!), and head for the final section. Weil writes :</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/andreweil1.jpg" style="float:right;margin-left:10px;"> “Our proof of the Riemann hypothesis (in the function field case, red.) depended upon the extension of the function-fields by roots of unity, i.e. by constants; the way in which the Galois group of such extensions operates on the classes of divisors in the original field and its extensions gives a linear operator, the characteristic roots (i.e. the eigenvalues) of which are the roots of the zeta-function.</p>
+<p>On a number field, the nearest we can get to this is by adjunction of $l^n $-th roots of unity, $l $ being fixed; the Galois group of this infinite extension is cyclic, and defines a linear operator on the projective limit of the (absolute) class groups of those successive finite extensions; <strong>this should have something to do with the roots of the zeta-function of the field</strong>. However, our extensions are ramified (but only at a finite number of places, viz. the prime divisors of $l $). Thus a preliminary study of similar problems in function-fields might enable one to guess what will happen in number-fields.”</p>
+<p>A few years later, in 1947, he makes this a bit more explicit in his marvelous essay “L’avenir des mathematiques” (The future of mathematics). Weil is still in shell-shock after the events of the second WW, and writes in beautiful archaic French sentences lasting forever :</p>
+<p>“L’hypothèse de Riemann, après qu’on eu perdu l’espoir de la démontrer par les méthodes de la théorie des fonctions, nous apparaît aujourd’hui sous un jour nouveau, qui la montre inséparable de la conjecture d’Artin sur les fonctions L, ces deux problèmes étant deux aspects d’une même question arithmético-algébrique, <strong>où l’étude simultanée de toutes les extensions cyclotomiques d’un corps de nombres donné jouera sans doute le rôle décisif</strong>.</p>
+<p>L’arithmétique gausienne gravitait autour de la loi de réciprocité quadratique; nous savons maintenant que celle-ci n’est qu’un premier example, ou pour mieux dire le paradigme, des lois dites “du corps de classe”, qui gouvernent les extensions abéliennes des corps de nobres algébriques; nous savons formuler ces lois de manière à leur donner l’aspect d’un ensemble cohérent; mais, si plaisante à l’œil que soit cette façade, nous ne savons si elle ne masque pas des symmétries plus cachées.</p>
+<p>Les automorphismes induits sur les groupes de classes par les automorphismes du corps, les propriétés des restes de normes dans les cas non cycliques, le passage à la limite (inductive ou projective) <strong>quand on remplace le corps de base par des extensions, par example cyclotomiques, de degré indéfiniment croissant, sont autant de questions sur lesquelles notre ignorance est à peu près complète, et dont l’étude contient peut-être la clef de l’hypothese de Riemann</strong>; étroitement liée à celles-ci est l’étude du conducteur d’Artin, et en particulier, dans le cas local, la recherche de la représentation dont la trace s’exprime au moyen des caractères simples avec des coefficients égaux aux exposants de leurs conducteurs.</p>
+<p>Ce sont là quelques-unes des directions qu’on peut et qu’on doit songer à suivre afin de pénétrer dans le mystère des extensions non abéliennes; il n’est pas impossible que nous touchions là à des principes d’une fécondité extraordinaire, et que le premier pas décisif une fois fait dans cette voie doive nous ouvrir l’accès à de vastes domaines dont nous soupçonnons à peine l’existence; car jusqu’ici, pour amples que soient nos généralisations des résultats de Gauss, on ne peut dire que nus les ayons vraiment dépassés.”</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/andre-weil-on-the-riemann-hypothesis/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7114 post type-post status-publish format-standard hentry category-groups category-number-theory category-representations entry">
+	</div><div class="post-436 post type-post status-publish format-standard hentry category-geometry category-groups category-number-theory tag-galois tag-geometry tag-groups tag-hyperbolic tag-klein tag-modular tag-riemann tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshine-for-everyone/">Moonshine for everyone</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-buckyball-curve/">the buckyball curve</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 18, 2017 by lieven	</p>
+		Published July 2, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Today, Samuel Dehority, Xavier Gonzalez, Neekon Vafa and Roger Van Peski arXived their paper <a href="https://arxiv.org/abs/1707.05249">Moonshine for all finite groups</a>.</p>
-<p>Originally, <a href="https://lievenlebruyn.github.io/neverendingbooks/the-mckay-thompson-series">Moonshine</a> was thought to be connected to the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a>. McKay and Thompson observed that the first coefficients of the normalized elliptic modular invariant</p>
-<p>\[<br>
-J(\tau) = q^{-1} + 196884 q + 21493760 q^2 + 864229970 q^3 + \ldots<br>
-\]</p>
-<p>could be written as sums of dimensions of the first few irreducible representations of the monster group:</p>
-<p>\[<br>
-1=1,~\quad 196884=196883+1,~\quad 21493760=1+196883+21296876,~\quad … \]</p>
-<p>Soon it transpired that there ought to be an infinite dimensional graded vectorspace, the moonshine module</p>
-<p>\[<br>
-V^{\sharp} = \bigoplus_{n=-1}^{\infty}~V^{\sharp}_n \]</p>
-<p>with every component $V^{\sharp}_n$ being a representation of the monster group $\mathbb{M}$ of which the dimension coincides with the coefficient of $q^n$ in $J(\tau)$.</p>
-<p>It only got better, for any conjugacy class $[ g ]$ of the monster, if you took the character series</p>
-<p>\[<br>
-T_g(\tau) = \sum_{n=-1}^{\infty} Tr(g | V^{\sharp}_n) q^n \]</p>
-<p>you get a function invariant under the action of the subgroup</p>
-<p>\[<br>
-\Gamma_0(n) = \{ \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}~:~c = 0~mod~n \} \]</p>
-<p>acting via transformations $\tau \mapsto \frac{a \tau + b}{c \tau + d}$ on the upper half plane where $n$ is the order of $g$ (or, for the experts, almost).</p>
-<p>Soon, further instances of ‘moonshine’ were discovered for other simple groups, the unifying feature being that one associates to a group $G$ a graded representation $V$ such that the character series of this representation for an element $g \in G$ is an invariant modular function with respect to the subgroup $\Gamma_0(n)$ of the modular group, with $n$ being the order of $g$.</p>
-<p>Today, this group of people proved that there is ‘moonshine’ for any finite group whatsoever.</p>
-<p>They changed the definition of moonshine slightly to introduce the notion of moonshine of depth $d$ which meant that they want the dimension sequence of their graded module to be equal to $J(\tau)$ under the action of the normalized $d$-th Hecke operator, which means equal to</p>
-<p>\[<br>
-\sum_{ac=d,0 \leq b &lt; c} J(\frac{a \tau + b}{c}) \]<br>
-as they are interested in the asymptotic behaviour of the components $V_n$ with respect to the regular representation of $G$.</p>
-<p><break></break></p>
-<p>What baffled me was their much weaker observation (remark 2) saying that you get ‘moonshine’ in the form described above, that is, a graded representation $V$ such that for every $g \in G$ you get a character series which is invariant under $\Gamma_0(n)$ with $n=ord(g)$ (and no smaller divisor of $n$), for every finite group $G$.</p>
-<p>And, more importantly, you can explain this to any student taking a first course in group theory as all you need is <a href="https://en.wikipedia.org/wiki/Cayley%27s_theorem">Cayley’s theorem</a> stating that any finite group is a subgroup of some symmetric group $S_n$.</p>
-<p>Here’s the idea: take the original monster-moonshine module $V^{\sharp}$ but forget all about the action of $\mathbb{M}$ (that is, consider it as a plain vectorspace) and consider the graded representation</p>
-<p>\[<br>
-V = (V^{\sharp})^{\otimes n} \]</p>
-<p>with the natural action of $S_n$ on the tensor product.</p>
-<p>Now, embed a la Cayley $G$ into $S_n$ then you know that the order of $g \in G$ is the least common multiple of the cycle lengths of the permutation it it send to. Now, it is fairly trivial to see that the character series of $V$ with respect to $g$ (having cycle lengths $(k_1,k_2,\dots,k_l)$, including cycles of length one) is equal to the product</p>
-<p>\[<br>
-J(k_1 \tau) J(k_2 \tau) \dots J(k_l \tau) \]</p>
-<p>which is invariant under $\Gamma_0(n)$ with $n = lcm(k_i)$ (but no $\Gamma_0(m)$ with $m$ a proper divisor of $n$).</p>
-<p>For example, for $G=S_4$ we have as character series of $(V^{\sharp})^{\otimes 4}$</p>
-<p>\[<br>
-(1)(2)(3)(4) \mapsto J(\tau)^4 \]</p>
-<p>\[<br>
-(12)(3)(4) \mapsto J(2 \tau) J(\tau)^2 \]</p>
-<p>\[<br>
-(12)(34) \mapsto J(2 \tau)^2 \]</p>
-<p>\[<br>
-(123)(4) \mapsto J(3 \tau) J(\tau) \]</p>
-<p>\[<br>
-(1234) \mapsto J(4 \tau) \]</p>
-<p>Clearly, the main results of the paper are much more subtle, but I’m already happy with this version of ‘moonshine for everyone’!</p>
+			<p>We are after the geometric trinity corresponding to the trinity of exceptional Galois groups</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/buckybb1.jpg" width="100%"></p>
+<p>The surfaces on the right have the corresponding group on the left as their group of automorphisms. But, there is a lot more group-theoretic info hidden in the geometry. Before we sketch the $L_2(11) $ case, let us recall the simpler situation of $L_2(7) $.</p>
+<p>There are some excellent web-page on the Klein quartic and it would be too hard to try to improve on them, so we refer to <a href="http://math.ucr.edu/home/baez/klein.html">John Baez’ page</a> and <a href="http://gregegan.customer.netspace.net.au/SCIENCE/KleinQuartic/KleinQuartic.html">Greg Egan’s page</a> for more details.</p>
+<p>The Klein quartic is the degree 4 projective plane curve defined by the equation $x^3y+y^3z+z^3x=0 $. It can be tiled with a set of 24 regular heptagons, or alternatively with a set of 56 equilateral triangles and these two tilings are dual to each other</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/klein73.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/klein37.jpg"><br>
+</center>
+<p>In the triangular tiling, there are 56 triangles, 84 edges and 24 vertices. The 56 triangles come in 7 bunches of 8 each and we give the 7 bunches of triangles each a different color as in the pictures below made by Greg Egan. Observe that in the hyperbolic tiling all triangles look alike, but in the picture on the left most of them get warped as we try to embed the quartic in 3-space (which is impossible to do properly). The non-warped triangles (the red ones) come into pairs, the top and bottom triangles of a triangular prism, one prism at each of the four ‘vertices’ of a tetrahedron.</p>
+<p>The automorphism group $L_2(7) $ acts on these triangles as $S_4 $ acts on the triangles in a <a href="http://en.wikipedia.org/wiki/Truncated_cube">truncated cube</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleincolor.jpg" width="350"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/KleinFigures.gif" width="350"><br>
+</center>
+<p>The buckyball construction from a conjugacy class of order 11 elements from $L_2(11) $ recalled <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/kleins-dessins-denfant-and-the-buckyball.html">last time</a>, has an analogon $L_2(7) $, leading to the truncated cube.</p>
+<p>In $L_2(7) $ there are two conjugacy classes of subgroups isomorphic to $S_4 $ (the rotation-symmetry group of the cube) as well as two conjugacy classes of order 7 elements, each consisting of precisely 24 elements, say C and D. The normalizer subgroup of C has order 21, so there is a cyclic group of order 3 acting non-trivially on the conjugacy class C with 8 orbits consisting of three elements each. These are the eight triangles of the truncated cube identified above as the red triangles.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fanocolor.jpg" style="float:left;margin-right:10px;"> Shifting perspective, we can repeat this for each of the seven different colors. That is, we have seven truncated cubes in the Klein quartic. On each of them a copy of $S_4 $ acts and these subgroups form one of the two conjugacy classes of $S_4 $ in the group $L_2(7) $. The colors of the triangles of these seven truncated cubes are indicated by bullets in the picture above on the right. The other conjugacy class of $S_4 $’s act on ‘truncated anti-cubes’ which also come in seven bunches of which the color is indicated by a square in that picture.</p>
+<p>If you spend enough time on it you will see that each (truncated) cube is completely disjoint from precisely 3 (truncated) anti-cubes. This reminds us of the Fano-plane (picture on the left) : it has 7 points (our seven truncated cubes), 7 lines (the truncated anti-cubes) and the incidence relation of points and lines corresponds to the disjointness of (truncated) cubes and anti-cubes! This is the geometric interpretation of the group-theoretic realization that $L_2(7) \simeq PGL_3(\mathbb{F}_2) $ is the isomorphism group of the projective plane over the finite field $\mathbb{F}_2 $ on two elements, that is, the <a href="http://en.wikipedia.org/wiki/Fano_plane">Fano plane</a>. The colors of the picture on the left indicate the colors of cubes (points) and anti-cubes (lines) consistent with Egan’s picture above.</p>
+<p>Further, the 24 vertices correspond to the 24 cusps of the modular group $\Gamma(7) $. Recall that a modular interpretation of the Klein quartic is as $\mathbb{H}/\Gamma(7) $ where $\mathbb{H} $ is the upper half-plane on which the modular group $\Gamma = PSL_2(\mathbb{Z}) $ acts via Moebius transformations, that is, to a 2×2 matrix corresponds the transformation</p>
+<p>[tex]\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}[/tex]  $ z \mapsto \frac{az+b}{cz+d} $</p>
+<p>Okay, now let’s briefly sketch the exciting results found by Pablo Martin and <a href="http://www.personal.soton.ac.uk/ds1/">David Singerman</a> in the paper <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/biplanesingerman.pdf">From biplanes to the Klein quartic and the buckyball</a>, extending the above to the group $L_2(11) $.</p>
+<p>There is one important modification to be made. Recall that the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-buckyball-symmetries.html">Cayley-graph</a> to get the truncated cube comes from taking as generators of the group $S_4 $ the set ${ (3,4),(1,2,3) } $, that is, an order two and an order three element, defining an epimorphism from the modular group $\Gamma= C_2 \ast C_3 \rightarrow S_4 $.</p>
+<p>We have also <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-buckyball-symmetries.html">seen</a> that in order to get the buckyball as a Cayley-graph for $A_5 $ we need to take the generating set ${ (2,3)(4,5),(1,2,3,4,5) } $, so a degree two and a <strong>degree five</strong> element.</p>
+<p>Hence, if we want to have a corresponding Riemann surface we’d better not start from the action of the modular group on the upper half-plane, but rather the action via Moebius transformations of the<br>
+<strong>Hecke group</strong></p>
+<p>$H^5 \simeq C_2 \ast C_5 = \langle z \mapsto -\frac{1}{z}, z \mapsto z+ \phi \rangle $</p>
+<p>where $\phi = \frac{1 + \sqrt{5}}{2} $ is the <a href="http://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a>.</p>
+<p>But then, there is an epimorphism $H^5 \rightarrow L_2(11) $ (as this group is generated by one element of degree 2 and one of degree 5) and let $\Lambda $ denote its kernel. Observe that $\Lambda $ is the analogon of the modular subgroup $\Gamma(7) $ used above to define the Klein quartic.</p>
+<p>Hence, Martin and Singerman  define the <strong>buckyball curve</strong> as the modular quotient $X=\mathbb{H}/\Lambda $ which is a Riemann surface of genus 70.</p>
+<p>The terminlogy is motivated by the fact that, precisely as we got 7 truncated cubes in the Klein quartic, we now get 11 truncated icosahedra (that is, buckyballs) in $X $. The 11 coming, analogous to the Klein case, from thefact that there are precisely two conjugacy classes of subgroups of $L_2(11) $ isomorphic to $A_5 $, each class containing precisely eleven elements!<br>
+The 60 vertices of the buckyball again correspond to the fact that there are 60 cusps in this case.</p>
+<p>So, what is the analogon of the Fano plane in this case? Well, observe that the Fano-plane is a <strong>biplane of order two</strong>. That is, if we take as ‘points’ the points of the Fano plane and as ‘lines’ the complements of lines in the Fano plane then this defines a biplane structure. This means that any two distinct ‘points’ are contained in two distinct ‘lines’ and that two distinct ‘lines’ intersect in two distinct ‘points’. A biplane is said to be of order k is each ‘line’ consist of k-2 ‘points’. As the complement of a line in the Fano plane consists of 4 points, the Fano plane is therefore a biplane of order 2. The intersection pattern of cubes and anti-cubes in the Klein quartic is this biplane structure on the Fano plane.</p>
+<p>In a similar way, Martin and Singerman show that the two conjugacy classes of subgroups isomorphic to $A_5 $ in $L_2(11) $, each containing exactly 11 elements, correspond to 11 embedded buckyballs (and 11 anti-buckyballs) in the buckyball-curve $X $ and that the intersection relations among them describe the combinatorial structure of a biplane of order three if we view the 11 buckys as ‘points’ and the anti-buckys as ‘lines’.</p>
+<p>That is, the buckyball curve is a perfect geometric counterpart of the Klein quartic for the two trinities</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/buckybb1.jpg" width="100%"></p>
+<p>At the Arcadian Functor, Kea also <a href="http://kea-monad.blogspot.com/2008/07/carbon-beauty.html">has a post</a> on this in which she conjectures that the Kac-Moody algebra of E11 may be related to the buckyball curve.</p>
+<p><strong>References :</strong></p>
+<p>David Singerman, “Klein’s Riemann surface of genus 3 and regular embeddings of finite projective planes” Bull. London Math. Soc. 18 (1986) 364-370.</p>
+<p>Pablo Martin and David Singerman, <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/biplanesingerman.pdf">“From biplanes to the Klein quartic and the Buckyball”</a> (note that this is a preliminary version, please contact <a href="http://www.personal.soton.ac.uk/ds1/">David Singerman</a> for the latest version).</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshine-for-everyone/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-buckyball-curve/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-6555 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory entry">
+	</div><div class="post-430 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-brain tag-conway tag-differential tag-galois tag-geometry tag-groups tag-hexagonal tag-hyperbolic tag-klein tag-manin tag-mathieu tag-modular tag-monster tag-symmetry tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/">Toposes alive and kicking at IHES</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/">Arnold’s trinities</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 8, 2016 by lieven	</p>
+		Published June 17, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p> After 50 years, vivid interest in topos theory seems to have returned to one of the most prestigious research institutes, the <a href="http://www.ihes.fr/jsp/site/Portal.jsp?page_id=218">IHES</a>. Last november, there was the meeting <a href="https://indico.math.cnrs.fr/event/747/">Topos a l’IHES</a>.</p>
-<p>At the meeting, <a href="http://fr.viadeo.com/fr/profile/c%C3%A9line.loozen">Celine Loozen</a> filmed a documentary which is supposed to have as its title “Unifying Worlds”. Its very classy trailer is now on YouTube (via <a href="https://plus.google.com/+DavidRoberts/posts/X5vDFScbA1S">+David Roberts</a>).</p>
-<p><iframe width="640" height="360" src="https://www.youtube.com/embed/pO7dQ48mshU" frameborder="0" allowfullscreen></iframe></p>
-<p>How did topos theory, a topic considered by most to be far too abstract to be useful to main stream mathematics, suddenly return in such force?</p>
-<p>It always helps when a couple of world-class mathematicians become interest in the topic, for their own particular reasons. Clearly, the topic gathers considerable momentum if these people are all permanent members of the IHES.</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/AlainConnes.jpg" width="100%"></p>
-<p>A lot of geometric information is contained in the category of all sheaves on the geometric object. Topos theory offers a way to construct ‘geometries’ out of nothing, that is, out of arbitrary categories.</p>
-<p>Take your favourite category $\mathbf{C}$, then “presheaves” on $\mathbf{C}$ are defined to be contravariant functors $\mathbf{C} \rightarrow \mathbf{Sets}$. For any <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topology</a> on $\mathbf{C}$ one can then restrict to the sub-category of “sheaves” for this topology, and that’s your typical topos.</p>
-<p>Alain Connes got interested in topos theory because he observed that even for the most trivial of categories, such as the monoid category with just one object and endomorphisms the multiplicative semigroup $\mathbb{N}_{\geq 1}^{\times}$, and taking the coarsest of all Grothendieck topologies, one gets interesting objects of baffling complexity.</p>
-<p>One of the ‘invariants’ one can associate to a topos is its collection of “points”. Together with Katia Consani, Connes computed in <a href="https://arxiv.org/abs/1502.05580">Geometry of the Arithmetic Site</a> that the collection of points of this simple presheaf topos is exactly the set of adele classes $\mathbb{Q}^{\ast}_+ \backslash \mathbb{A}^f_{\mathbb{Q}} / \hat{\mathbb{Z}}^{\ast}$.</p>
-<p>Here’s what Connes himself said about this revelation (followed by an attempted translation):</p>
-<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
-<p>——————————————————</p>
-<p>(50.36)</p>
-<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
-<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
-<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
-<p>This is really remarkable, because what does it mean?</p>
-<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
-<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
-<p><strong>But in fact, reality is completely different!</strong></p>
-<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
-<p>It relies only on the natural numbers, viewed multiplicatively.</p>
-<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
-<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
-<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
-<p>(52.27)</p>
-<p>——————————————————-</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/PierreCartier.jpg" width="100%"></p>
-<p>Pierre Cartier has a very wide interest in mathematical theories, the wilder the better: Witt rings, motifs, cosmic Galois groups, toposes…</p>
-<p>He must have been one of the first people to speak about toposes at the Bourbaki seminar. In february 1978 he gave the talk <a href="http://archive.numdam.org/ARCHIVE/SB/SB_1977-1978__20_/SB_1977-1978__20__123_0/SB_1977-1978__20__123_0.pdf">Logique, categories et faisceaux, d’apres F. Lawvere et M. Tierney</a> (and dedicated to Grothendieck’s 50th birthday).</p>
-<p>He also gave the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">opening lecture of the Topos a l’IHES conference</a>.</p>
-<p>In this fragment of an interview with Stephane Dugowson and Anatole Khelif in 2014 he plays down his own role in the development of topos theory, compared to his contributions in other fields, such as motifs.</p>
-<p><iframe width="640" height="360" src="//www.youtube.com/embed/eZ85Fyl8jrk?rel=0&amp;start=2784&amp;end=2869" frameborder="0" allowfullscreen></iframe></p>
-<p>——————————————————-</p>
-<p>(46:24)</p>
-<p>Well, I didn’t invest much time in topos theory.</p>
-<p>Except, I once gave a talk at the Bourbaki seminar on the use of topos theory in logic, such as the independence of the axiom of choice, that is, on the idea of forcing.</p>
-<p>But, it was just this talk, I didn’t do anything original in it.</p>
-<p>Then there is nonstandard analysis, where one can formulate certain things in terms of topos theory. When I got interested in nonstandard analysis, I had this possible application of topos theory in mind.</p>
-<p>At the moment when you have a nonstandard model of the integers or more generally of set theory, then one has two models of set theory, that is two different toposes, and then one obviously tries to compare them.</p>
-<p>In that sense, I was completely aware of the fact that everything I was doing could be expressed in the language of toposes,or at least in the philosophy of toposes.</p>
-<p>I haven’t made any important contributions in that theory, for me it merely remained a tool.</p>
-<p>(47:49)</p>
-<p>——————————————————-</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/LaurantLafforgue.jpg" width="100%"></p>
-<p>Laurent Lafforgue says he spend hundredths and hundredths of hours talking to Olivia Caramello about topos theory.</p>
-<p>She must have been quite convincing. The last couple of years Lafforgue is a fierce advocate of Caramello’s work.</p>
-<p>Her basic idea is that the same topos can arise from two very different mathematical settings (that is, two different categories with Grothendieck topologies can have equivalent categories of sheaves).</p>
-<p>The hope then is to translate results from one theory to the other, or as she expresses it, toposes can be used as “bridges” between different mathematical topics.</p>
-<p>At the moment though, is seems a bit far fetched for this idea to be relevant to the Langlands programme.</p>
-<p>Caramello and Lafforgue have just a paper out: <a href="http://preprints.ihes.fr/2016/M/M-16-26.pdf">Sur la dualit´e des topos et de leurs pr´esentations et ses applications : une introduction</a>.</p>
-<p>The paper is based on a lecture Lafforgue gave in April in Nantes. Here’s the video:</p>
-<p><iframe loading="lazy" width="640" height="360" src="//videos.univ-nantes.fr/player/index.php?f=http://videos.univ-nantes.fr/medias/2016/04/91b0f14c5f4c72c1872f9a57ce2af5c2.mp4&amp;w=480&amp;h=270&amp;i=&amp;extrah=0&amp;live=&amp;alt=&amp;noshare=" frameborder="0" allowfullscreen></iframe></p>
-<p>In the introduction they write:</p>
-<p>“It is our conviction that the theory of toposes and their representations, with its essential and structural ambiguity, is destined to have an impact on mathematics comparable to the impact group theory has had from the moment, some decades after its discovery by Galois, the mathematical community began to understand it.”</p>
+			<p><img decoding="async" src="http://www.fields.utoronto.ca/programs/scientific/96-97/arnold/arnold.jpg" hspace="10" style="float:left;margin-right:10px;">Referring to the triple of exceptional Galois groups $L_2(5),L_2(7),L_2(11) $ and its connection to the Platonic solids I <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">wrote</a> : “It sure seems that surprises often come in triples…”. Briefly I considered replacing triples by trinities, but then, I didnt want to sound too mystic…</p>
+<p>David Corfield of the <a href="http://golem.ph.utexas.edu/category/2008/06/the_mathematical_sublime.html">n-category cafe</a> and <a href="http://dialinf.wordpress.com/2008/06/11/the-sublime/">a dialogue on infinity</a> (and perhaps other blogs I’m unaware of) pointed me to the paper <a href="http://www.pdmi.ras.ru/~arnsem/Arnold/arnlect2.ps.gz">Symplectization, complexification and mathematical trinities</a> by <a href="http://en.wikipedia.org/wiki/Vladimir_Arnold">Vladimir I. Arnold</a>. (Update : <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/ArnoldTrinities.pdf">here</a> is a PDF-conversion of the paper)</p>
+<p>The paper is a write-up of the second in a series of three lectures Arnold gave in june 1997 at the meeting in the <a href="http://www.fields.utoronto.ca/">Fields Institute</a> dedicated to his 60th birthday. The goal of that lecture was to explain some mathematical dreams he had.</p>
+<blockquote><p>The next dream I want to present is an even more fantastic set of theorems and conjectures. Here I also have no theory and actually the ideas form a kind of religion rather than mathematics.<br>
+The key observation is that in mathematics one encounters many trinities. I shall present a list of examples. The main dream (or conjecture) is that all these trinities are united by some rectangular “commutative diagrams”.<br>
+I mean the existence of some “functorial” constructions connecting different trinities. The knowledge of the existence of these diagrams provides some new conjectures which might turn to be true theorems.
+</p></blockquote>
+<p>Follows a list of 12 trinities, many taken from Arnold’s field of expertise being differential geometry. I’ll restrict to the more algebraically inclined ones.</p>
+<p><strong>1 :</strong> “The first trinity everyone knows is”</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity3.jpg"></p>
+<p>where $\mathbb{H} $ are the Hamiltonian <a href="http://en.wikipedia.org/wiki/Quaternion">quaternions</a>. The trinity on the left may be natural to differential geometers who see real and complex and hyper-Kaehler manifolds as distinct but related beasts, but I’m willing to bet that most algebraists would settle for the trinity on the right where $\mathbb{O} $ are the <a href="http://en.wikipedia.org/wiki/Octonion">octonions</a>.</p>
+<p><strong>2 :</strong> The next trinity is that of the exceptional Lie algebras <a href="http://en.wikipedia.org/wiki/E6_(mathematics)">E6</a>, <a href="http://en.wikipedia.org/wiki/E7_(mathematics)">E7</a> and <a href="http://en.wikipedia.org/wiki/E8_(mathematics)">E8</a>.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity4.jpg"></p>
+<p>with corresponding Dynkin-Coxeter diagrams</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/dynkins.jpg"></p>
+<p>Arnold has this to say about the apparent ubiquity of Dynkin diagrams in mathematics.</p>
+<blockquote><p>Manin told me once that the reason why we always encounter this list in many different mathematical classifications is its presence in the hardware of our brain (which is thus unable to discover a more complicated scheme). <br>
+I still hope there exists a better reason that once should be discovered.</p></blockquote>
+<p>Amen to that. I’m quite hopeful human evolution will overcome the limitations of Manin’s brain…</p>
+<p><strong>3 :</strong> Next comes the Platonic trinity of the <a href="http://en.wikipedia.org/wiki/Tetrahedron">tetrahedron</a>, <a href="http://en.wikipedia.org/wiki/Cube">cube</a> and <a href="http://en.wikipedia.org/wiki/Dodecahedron">dodecahedron</a></p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity5.jpg"></p>
+<p></p><center><br>
+<img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/240px-Tetrahedron.svg.png" width="200"> <img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/240px-Hexahedron.svg.png" width="200"><img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/6/66/POV-Ray-Dodecahedron.svg/240px-POV-Ray-Dodecahedron.svg.png" width="200"><br>
+</center>
+<p>Clearly one can argue against this trinity as follows : a tetrahedron is a bunch of triangles such that there are exactly 3 of them meeting in each vertex, a cube is a bunch of squares, again 3 meeting in every vertex, a dodecahedron is a bunch of pentagons 3 meeting in every vertex… and we can continue the pattern. What should be a bunch a hexagons such that in each vertex exactly 3 of them meet? Well, only one possibility : it must be the <a href="http://en.wikipedia.org/wiki/Hexagonal_tiling">hexagonal tiling</a> (on the left below). And in normal Euclidian space we cannot have a bunch of septagons such that three of them meet in every vertex, but in hyperbolic geometry this is still possible and leads to the <a href="http://math.ucr.edu/home/baez/klein.html">Klein quartic</a> (on the right). Check out this wonderful post by John Baez for more on this.</p>
+<p></p><center><br>
+<img decoding="async" src="http://math.ucr.edu/home/baez/KleinDualInsideOut.gif" width="300"><br>
+</center>
+<p><strong>4 :</strong> The trinity of the rotation symmetry groups of the three Platonics</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity6.jpg"></p>
+<p>where $A_n $ is the <a href="http://en.wikipedia.org/wiki/Alternating_group">alternating group</a> on n letters and $S_n $ is the <a href="http://en.wikipedia.org/wiki/Symmetric_group">symmetric group</a>.</p>
+<p>Clearly, any rotation of a Platonic solid takes vertices to vertices, edges to edges and faces to faces. For the tetrahedron we can easily see the 4 of the group $A_4 $, say the 4 vertices. But what is the 4 of $S_4 $ in the case of a cube? Well, a cube has 4 body-diagonals and they are permuted under the rotational symmetries. The most difficult case is to see the $5 $ of $A_5 $ in the dodecahedron. Well, here’s the solution to this riddle</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cubedode.jpg"><br>
+</center>
+<p>there are exactly 5 inscribed cubes in a dodecahedron and they are permuted by the rotations in the same way as $A_5 $.</p>
+<p><strong>7 :</strong> The seventh trinity involves complex polynomials in one variable</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity7.jpg"></p>
+<p>the Laurant polynomials and the <strong>modular polynomials</strong> (that is, rational functions with three poles at 0,1 and $\infty $.</p>
+<p><strong>8 :</strong> The eight one is another beauty</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity8.jpg"></p>
+<p>Here ‘numbers’ are the ordinary complex numbers $\mathbb{C} $, the ‘trigonometric numbers’ are the quantum version of those (aka q-numbers) which is a one-parameter deformation and finally, the ‘elliptic numbers’ are a two-dimensional deformation. If you ever encountered a Sklyanin algebra this will sound familiar.</p>
+<p>This trinity is based on a paper of Turaev and Frenkel and I must come back to it some time…</p>
+<p>The paper has some other nice trinities (such as those among Whitney, Chern and Pontryagin classes) but as I cannot add anything sensible to it, let us include a few more algebraic trinities. The first one attributed by Arnold to <a href="http://en.wikipedia.org/wiki/John_McKay_(mathematics)">John McKay</a></p>
+<p><strong>13 :</strong> A trinity parallel to the exceptional Lie algebra one is</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity9.jpg"></p>
+<p>between the 27 straight lines on a cubic surface, the 28 bitangents on a quartic plane curve and the 120 tritangent planes of a canonic sextic curve of genus 4.</p>
+<p><strong>14 :</strong> The exceptional Galois groups</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity10.jpg"></p>
+<p>explained <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">last time</a>.</p>
+<p><strong>15 :</strong> The associated curves with these groups as symmetry groups (as in the previous post)</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity11.jpg"></p>
+<p>where the ? refers to the mysterious genus 70 curve. I’ll check with one of the authors whether there is still an embargo on the content of this paper and if not come back to it in full detail.</p>
+<p><strong>16 :</strong> The three generations of <a href="http://en.wikipedia.org/wiki/Sporadic_group">sporadic groups</a></p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity12.jpg"></p>
+<p><strong>Do you have other trinities you’d like to worship?</strong></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -344,11 +320,7 @@ J(k_1 \tau) J(k_2 \tau) \dots J(k_l \tau) \]</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/10/">10</a>
-<span aria-current="page" class="page-numbers current">11</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/12/">12</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/18/">18</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/number-theory/page/12/">Next</a></div>
+<span aria-current="page" class="page-numbers current">11</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -363,7 +335,7 @@ J(k_1 \tau) J(k_2 \tau) \dots J(k_l \tau) \]</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">6555</span>
+        <span class="ssp-id" style="display:none">430</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
