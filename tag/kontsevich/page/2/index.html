@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,82 +147,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Kontsevich</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-459 post type-post status-publish format-standard hentry category-geometry category-noncommutative tag-arxiv tag-coalgebras tag-connes tag-dedekind tag-geometry tag-google tag-grothendieck tag-kontsevich tag-modular tag-noncommutative tag-permutation-representation tag-representations entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-2/">noncommutative F_un geometry (2)</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published October 17, 2008 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/towards-noncommutative-f_un-geometry.html">Last time</a> we tried to generalize the <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">Connes-Consani</a> approach to commutative algebraic geometry over the field with one element $\mathbb{F}_1 $ to the noncommutative world by considering covariant functors</p>
-<p>$N~:~\mathbf{groups} \rightarrow \mathbf{sets} $</p>
-<p>which over $\mathbb{C} $ resp. $\mathbb{Z} $ become visible by a complex (resp. integral) algebra having suitable universal properties.</p>
-<p>However, we didn’t specify what we meant by a complex noncommutative variety (resp. an integral noncommutative scheme). In particular, we claimed that the $\mathbb{F}_1 $-‘points’ associated to the functor</p>
-<p>$D~:~\mathbf{groups} \rightarrow \mathbf{sets} \qquad G \mapsto G_2 \times G_3 $ (here $G_n $ denotes all elements of order $n $ of $G $)</p>
-<p>were precisely the modular dessins d’enfants of Grothendieck, but didn’t give details. We’ll try to do this now.</p>
-<p>For algebras over a field we follow the definition, due to <a href="http://arxiv.org/abs/math/0606241">Kontsevich and Soibelman</a>, of so called “noncommutative <strong>thin</strong> schemes”. Actually, the <strong>thinness</strong>-condition is implicit in both Soule’s-approach as that of Connes and Consani : we do not consider R-points in general, but only those of rings R which are finite and flat over our basering (or field).</p>
-<p>So, what is a <strong>noncommutative thin scheme</strong> anyway? Well, its a covariant functor (commuting with finite projective limits)</p>
-<p>$\mathbb{X}~:~\mathbf{Alg}^{fd}_k \rightarrow \mathbf{sets} $</p>
-<p>from finite-dimensional (possibly noncommutative) $k $-algebras to sets. Now, the usual dual-space operator gives an anti-equivalence of categories</p>
-<p>$\mathbf{Alg}^{fd}_k \leftrightarrow \mathbf{Coalg}^{fd}_k \qquad A=C^* \leftrightarrow C=A^* $</p>
-<p>so a thin scheme can also be viewed as a contra-variant functor (commuting with finite direct limits)</p>
-<p>$\mathbb{X}~:~\mathbf{Coalg}^{fd}_k \rightarrow \mathbf{Sets} $</p>
-<p>In particular, we are interested to associated to any {tex]k $-algebra $A $ its <strong>representation functor</strong> :</p>
-<p>$\mathbf{rep}(A)~:~\mathbf{Coalg}^{fd}_k \rightarrow \mathbf{Sets} \qquad C \mapsto Alg_k(A,C^*) $</p>
-<p>This may look strange at first sight, but $C^* $ is a finite dimensional algebra and any $n $-dimensional representation of $A $ is an algebra map $A \rightarrow M_n(k) $ and we take $C $ to be the dual coalgebra of this image.</p>
-<p>Kontsevich and Soibelman proved that every noncommutative thin scheme $\mathbb{X} $ is representable by a $k $-coalgebra. That is, there exists a unique coalgebra $C_{\mathbb{X}} $ (which they call the coalgebra of ‘distributions’ of $\mathbb{X} $) such that for every finite dimensional $k $-algebra $B $ we have</p>
-<p>$\mathbb{X}(B) = Coalg_k(B^*,C_{\mathbb{X}}) $</p>
-<p>In the case of interest to us, that is for the functor $\mathbf{rep}(A) $ the coalgebra of distributions is <strong>Kostant’s dual coalgebra</strong> $A^o $. This is the not the full linear dual of $A $ but contains only those linear functionals on $A $ which factor through a finite dimensional quotient.</p>
-<p>So? You’ve exchanged an algebra $A $ for some coalgebra $A^o $, but where’s the geometry in all this? Well, let’s look at the commutative case. Suppose $A= \mathbb{C}[X] $ is the coordinate ring of a smooth affine variety $X $, then its dual coalgebra looks like</p>
-<p>$\mathbb{C}[X]^o = \oplus_{x \in X} U(T_x(X)) $</p>
-<p>the direct sum of all universal (co)algebras of tangent spaces at points $x \in X $. But how do we get the variety out of this? Well, any coalgebra has a <strong>coradical</strong> (being the sun of all simple subcoalgebras) and in the case just mentioned we have</p>
-<p>$corad(\mathbb{C}[X]^o) = \oplus_{x \in X} \mathbb{C} e_x $</p>
-<p>so every point corresponds to a unique simple component of the coradical. In the general case, the coradical of the dual coalgebra $A^o $ is the direct sum of all simple finite dimensional representations of $A $. That is, the direct summands of the coalgebra give us a noncommutative variety whose points are the simple representations, and the remainder of the coalgebra of distributions accounts for infinitesimal information on these points (as do the tangent spaces in the commutative case).</p>
-<p>In fact, it was a surprise to me that one can describe the dual coalgebra quite explicitly, and that $A_{\infty} $-structures make their appearance quite naturally. See <a href="http://arxiv.org/abs/0805.2377">this paper</a> if you’re in for the details on this.</p>
-<p>That settles the problem of what we mean by the noncommutative variety associated to a complex algebra. But what about the integral case? In the above, we used extensively the theory of Kostant-duality which works only for algebras over fields…</p>
-<p>Well, not quite. In the case of $\mathbb{Z} $ (or more general, of Dedekind domains) one can repeat Kostant’s proof word for word provided one takes as the definition of the dual $\mathbb{Z} $-coalgebra<br>
-of an algebra (which is $\mathbb{Z} $-torsion free)</p>
-<p>$A^o = { f~:~A \rightarrow \mathbb{Z}~:~A/Ker(f)~\text{is finitely generated and torsion free}~} $</p>
-<p>(over general rings there may be also variants of this duality, as in <a href="http://books.google.com/books?hl=en&amp;id=u0slIpdBjYUC&amp;dq=Joyal+Street+Quantum+groups+current+algebra&amp;printsec=frontcover&amp;source=web&amp;ots=YnWkAV4k9k&amp;sig=p9DpIEr7Ya4ssfjXlWWFDI3GndE&amp;sa=X&amp;oi=book_result&amp;resnum=4&amp;ct=result">Street’s book an Quantum groups</a>). Probably lots of people have come up with this, but the only explicit reference I have is to the <a href="http://www.math.ua.ac.be/~lebruyn/LeBruyn1981a.pdf">first paper I’ve ever written</a>. So, also for algebras over $\mathbb{Z} $ we can define a suitable noncommutative integral scheme (the coradical approach accounts only for the maximal ideals rather than all primes, but somehow this is implicit in all approaches as we consider only <strong>thin</strong> schemes).</p>
-<p>Fine! So, we can make sense of the noncommutative geometrical objects corresponding to the group-algebras $\mathbb{C} \Gamma $ and $\mathbb{Z} \Gamma $ where $\Gamma = PSL_2(\mathbb{Z}) $ is the modular group (the algebras corresponding to the $G \mapsto G_2 \times G_3 $-functor). But, what might be the points of the noncommutative scheme corresponding to $\mathbb{F}_1 \Gamma $???</p>
-<p>Well, let’s continue the path cut out before. “Points” should correspond to finite dimensional “simple representations”. Hence, what are the finite dimensional simple $\mathbb{F}_1 $-representations of $\Gamma $? (Or, for that matter, of any group $G $)</p>
-<p>Here we come back to <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/f_un-and-group-representations.html">Javier’s post on this</a> : a finite dimensional $\mathbb{F}_1 $-vectorspace is a finite set. A $\Gamma $-representation on this set (of n-elements) is a group-morphism</p>
-<p>$\Gamma \rightarrow GL_n(\mathbb{F}_1) = S_n $</p>
-<p>hence it gives a permutation representation of $\Gamma $ on this set. But then, if finite dimensional $\mathbb{F}_1 $-representations of $\Gamma $ are the finite permutation representations, then the <strong>simple</strong> ones are the <strong>transitive</strong> permutation representations. That is, the points of the noncommutative scheme corresponding to $\mathbb{F}_1 \Gamma $ are the conjugacy classes of subgroups $H \subset \Gamma $ such that $\Gamma/H $ is finite. But these are exactly the modular dessins d’enfants introduced by Grothendieck as I explained a while back elsewhere (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/modular-quilts-and-cuboid-tree-diagrams.html">this post</a> and others in the same series).</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-2/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-446 post type-post status-publish format-standard hentry category-absolute category-geometry category-stories tag-arxiv tag-coalgebras tag-geometry tag-kontsevich tag-manin tag-non-commutative tag-noncommutative entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-with-manin/">F_un with Manin</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published September 10, 2008 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/manin.jpg" style="float:left;margin-right:10px;" hspace="10"> Amidst all LHC-noise, <a href="http://en.wikipedia.org/wiki/Yuri_Manin">Yuri I. Manin</a> arXived today an interesting paper <a href="http://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1 $</a>.</p>
-<p>The paper gives a nice survey of the existent literature and focusses on the crucial role of roots of unity in the algebraic geometry over the non-existent field with one element $\mathbb{F}_1 $ (in French called ‘F-un’). I have tried to do a couple of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-f_un-folklore.html">posts</a> on F-un some time ago but now realize, reading Manin’s paper, I may have given up way too soon…</p>
-<p>At several places in the paper, Manin hints at a possible <strong>noncommutative geometry</strong> over $\mathbb{F}_1 $ :</p>
-<blockquote><p>This is the appropriate place to stress that in a wider context of <a href="http://arxiv.org/abs/math.AG/0509684">Toen-Vaqui ‘Au-dessous de Spec Z’</a>, or eventually in noncommutative $\mathbb{F}_1 $-geometry, teh spectrum of $\mathbb{F}_1 $ loses its privileged position as a final object of a geometric category. For example, in noncommutative geometry, or in an appropriate category of stacks, the quotient of this spectrum modulo the trivial action of a group must lie below this spectrum. </p>
-<p>Soule’s algebras $\mathcal{A}_X $ are a very important element of the structure, in particular, because they form a bridge to Arakelov geometry. Soule uses concrete choices of them in order to produce ‘just right’ supply of morphisms, without a priori constraining these choices formally. In this work, we use these algebras and their version also to pave a way to the analytic (and possibly non-commutative) geometry over $\mathbb{F}_1 $.</p></blockquote>
-<p>Back when I was writing the first batch of F-un posts, I briefly contemplated the possibility of a noncommutative geometry over $\mathbb{F}_1 $, but quickly forgot about it because I thought it would be forced to reduce to commutative geometry.</p>
-<p>Here is the quick argument : noncommutative geometry is really the study of coalgebras (see for example <a href="http://arxiv.org/abs/0805.2377">my paper</a> or if you prefer more trustworthy sources the <a href="http://arxiv.org/abs/math/0606241v2">Kontsevich-Soibelman paper</a>). Now, unless I made a mistake, I think all coalgebras over $\mathbb{F}_1 $ must be co-commutative (even group-like), so reducing to commutative geometry.</p>
-<p>Surely, I’m missing something…</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-with-manin/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-440 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-brauer tag-cuntz tag-geometry tag-hyperbolic tag-klein tag-kontsevich tag-modular tag-monster tag-noncommutative tag-permutation-representation tag-quillen tag-quivers tag-representations tag-riemann entry">
+	<div class="post-440 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-brauer tag-cuntz tag-geometry tag-hyperbolic tag-klein tag-kontsevich tag-modular tag-monster tag-noncommutative tag-permutation-representation tag-quillen tag-quivers tag-representations tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
@@ -311,6 +236,207 @@ $\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/what-does-the-monster-see/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-297 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-groups tag-kontsevich tag-mathieu tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-quivers tag-representations tag-riemann tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/">recap and outlook</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 7, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>After a lengthy spring-break, let us continue with our course on noncommutative geometry and $SL_2(\mathbb{Z}) $-representations. Last time, we have explained Grothendiecks mantra that <strong>all algebraic curves defined over number fields are contained in the profinite compactification<br>
+$\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of the modular group $SL_2(\mathbb{Z}) $ and in the knowledge of a certain subgroup G of its group of outer automorphisms</strong>. In particular we have seen that many curves defined over the algebraic numbers $\overline{\mathbb{Q}} $ correspond to permutation representations of $SL_2(\mathbb{Z}) $. The profinite compactification $\widehat{SL_2}=\widehat{SL_2(\mathbb{Z})} $ is a continuous group, so it makes sense to consider its <strong>continuous</strong> n-dimensional representations $\mathbf{rep}_n^c~\widehat{SL_2} $ Such representations are known to have a finite image in $GL_n(\mathbb{C}) $ and therefore we get an embedding $\mathbf{rep}_n^c~\widehat{SL_2} \hookrightarrow \mathbf{rep}_n^{ss}~SL_n(\mathbb{C}) $ into all n-dimensional (semi-simple) representations of $SL_2(\mathbb{Z}) $. We consider such semi-simple points as <strong>classical objects</strong> as they are determined by – curves defined over $\overline{Q} $ – representations of (sporadic) finite groups – modlart data of fusion rings in RCTF – etc… To get a feel for the distinction between these continuous representations of the cofinite completion and all representations, consider the case of $\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n \mathbb{Z} $. Its one-dimensional continuous representations are determined by roots of unity, whereas all one-dimensional (necessarily simple) representations of $\mathbb{Z}=C_{\infty} $ are determined by all elements of $\mathbb{C} $. Hence, the image of $\mathbf{rep}_1^c~\hat{\mathbb{Z}} \hookrightarrow \mathbf{rep}_1~C_{\infty} $ is contained in the unit circle</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/unitcircle.jpg" alt=""></p>
+<p>and though these points are very special there are enough of them (technically, they form a Zariski dense subset of all representations). Our aim will be twofold : (1) when viewing a classical object as a representation of $SL_2(\mathbb{Z}) $ we can define its <strong>modular content</strong> (which will be the noncommutative tangent space in this classical point to the noncommutative manifold of $SL_2(\mathbb{Z}) $). In this way we will associate noncommutative gadgets to our classical object (such as orders in central simple algebras, infinite dimensional Lie algebras, noncommutative potentials etc. etc.) which give us new tools to study these objects. (2) conversely, as we control the tangentspaces in these special points, they will allow us to determine other $SL_2(\mathbb{Z}) $-representations and as we vary over all classical objects, we hope to get ALL finite dimensional modular representations. I agree this may all sound rather vague, so let me give one example we will work out in full detail later on. <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=297">Remember</a> that one can reconstruct the sporadic simple Mathieu group $M_{24} $ from the dessin d’enfant</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg" alt=""></p>
+<dl>
+<dt>This</dt>
+<dt>dessin determines a 24-dimensional permutation representation (of</dt>
+<dt>$M_{24} $ as well of $SL_2(\mathbb{Z}) $) which</dt>
+<dt>decomposes as the direct sum of the trivial representation and a simple</dt>
+<dt>23-dimensional representation. We will see that the noncommutative</dt>
+<dt>tangent space in a semi-simple representation of</dt>
+<dt>$SL_2(\mathbb{Z}) $ is determined by a <strong>quiver</strong> (that is, an</dt>
+<dt>oriented graph) on as many vertices as there are non-isomorphic simple</dt>
+<dt>components. In this special case we get the quiver on two points</dt>
+<dt>$\xymatrix{\vtx{} \ar@/^2ex/[rr] &amp; &amp; \vtx{} \ar@/^2ex/[ll]</dt>
+<dt>\ar@{=&gt;}@(ur,dr)^{96} } $ with just one arrow in each direction</dt>
+<dt>between the vertices and 96 loops in the second vertex. To the</dt>
+<dt>experienced tangent space-reader this picture (and in particular that</dt>
+<dt>there is a unique cycle between the two vertices) tells the remarkable</dt>
+<dt>fact that there is **a distinguished one-parameter family of</dt>
+<dt>24-dimensional simple modular representations degenerating to the</dt>
+<dt>permutation representation of the largest Mathieu-group**. Phrased</dt>
+<dt>differently, there is a specific noncommutative modular Riemann surface</dt>
+<dt>associated to $M_{24} $, which is a new object (at least as far</dt>
+<dt>as I’m aware) associated to this most remarkable of sporadic groups.</dt>
+<dt>Conversely, from the matrix-representation of the 24-dimensional</dt>
+<dt>permutation representation of $M_{24} $ we obtain representants</dt>
+<dt>of all of this one-parameter family of simple</dt>
+<dt>$SL_2(\mathbb{Z}) $-representations to which we can then perform</dt>
+<dt>noncommutative flow-tricks to get a Zariski dense set of all</dt>
+<dt>24-dimensional simples lying in the same component. (Btw. there are</dt>
+<dt>also such noncommutative Riemann surfaces associated to the other</dt>
+<dt>sporadic Mathieu groups, though not to the other sporadics…) So this</dt>
+<dt>is what we will be doing in the upcoming posts (10) : explain what a</dt>
+<dt>noncommutative tangent space is and what it has to do with quivers (11)</dt>
+<dd>what is the noncommutative manifold of $SL_2(\mathbb{Z}) $? and what is its connection with the Kontsevich-Soibelman coalgebra? (12)</dd>
+<dd>is there a noncommutative compactification of $SL_2(\mathbb{Z}) $? (and other arithmetical groups) (13) : how does one calculate the noncommutative curves associated to the Mathieu groups? (14) : whatever comes next… (if anything).</dd>
+</dl>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-203 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-connes tag-geometry tag-kontsevich tag-marcolli tag-noncommutative tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science/">noncommutative geometry : a medieval science?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 28, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>According to a science article in the <a href="http://www.nytimes.com/2007/02/27/science/27math.html?_r=1&amp;oref=slogin">New York Times</a>, archeologists have discovered “signs of advanced math” in medieval mosaics. An example of a quasi-crystalline Penrose pattern was found at the Darb-i Imam shrine in Isfahan, Iran.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/penrose.jpg"></p>
+<p>“A new study shows that the Islamic pattern-making process, far more intricate than the laying of one‚Äôs bathroom floor, appears to have involved an advanced math of quasi crystals, which was not understood by modern scientists until three decades ago.  Two years ago, Peter J. Lu, a doctoral student in physics at Harvard University, was transfixed by the geometric pattern on a wall in Uzbekistan. It reminded him of what mathematicians call quasi-crystalline designs. These were demonstrated in the early 1970s by Roger Penrose, a mathematician and cosmologist at the University of Oxford.  Mr. Lu set about examining pictures of other tile mosaics from Afghanistan, Iran, Iraq and Turkey, working with Paul J. Steinhardt, a Princeton cosmologist who is an authority on quasi crystals and had been Mr. Lu’s undergraduate adviser. ”</p>
+<p>Penrose tilings are one of the motivating examples of Alain Connes’ <a href="ftp://ftp.alainconnes.org/book94bigpdf.pdf">book</a> as there is a $C^* $-algebra associated to it. In fact, the algebra is AF ( a limit of semi-simple finite dimensional algebras) so is even a formally smooth algebra in Kontsevichian noncommutative geometry (it is remarkable how quickly one gets used to silly terminology…). However, the Penrose algebra is simple, so rather useless from the point of view of finite dimensional representations… Still, Connesian noncommutative geometry may be a recent incarnation of the medieval Tehran program (pun intended).  Thanks to <a href="http://easwaran.livejournal.com/431416.html">easwaran</a> for the link (via Technorati).</p>
+<p>Added, March 1 : I haven’t looked at the Connes-Marcolli paper <a href="http://www.arxiv.org/abs/math.QA/0601054">A walk in the noncommutative garden</a> for a while but now that I do, I see that they mentioned the above already at the end of their section on Tilings (page 32). They also include clearer pictures.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ConnesMarcolli1.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ConnesMarcolli2.jpg"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-202 post type-post status-publish format-standard hentry category-imath tag-anabelian tag-connes tag-differential tag-geometry tag-kontsevich tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-bookmarks/">noncommutative bookmarks</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 27, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>At<br>
+last, some excitement about noncommutative geometry in the blogosphere.
+</p>
+
+<p>From what I deduce from reading the first posts, <a href="http://www.isid.ac.in/~arup/">Arup Pal</a> set up a new blog<br>
+called <a href="http://noncommutativegeometry.blogspot.com/">Noncommutative<br>
+Geometry</a> and subsequently handed it over to <a href="http://www.math.uwo.ca/~masoud/cv/">Masoud Khalkhali</a> who then<br>
+got Alain Connes to post on it who, in turn, is asking people to submit<br>
+posts, such as todays post by <a href="http://www.math.ohio-state.edu/~goss/">David Goss</a>. </p>
+<p>Somehow, most people refer to the Noncommutative Geometry blog as<br>
+“Alain Connes’ blog” (for example  <a href="http://doctorgero.livejournal.com/32369.html">Doctor Gero</a>, <a href="http://www.math.columbia.edu/~woit/wordpress/?p=526">Not Even<br>
+Wrong</a>, <a href="http://golem.ph.utexas.edu/category/2007/02/how_to_write_mathematics_badly.html">the n-category cafe</a> and<br>
+possibly many others). </p>
+<p>David Corfield <a href="http://golem.ph.utexas.edu/category/2007/02/noncommutative_geometry_blog.html">over at the n-category cafe</a> stops<br>
+short of suggesting to rename (by analogy) NeverEndingBooks into<br>
+Kontsevich’s blog</p>
+<blockquote><p>A new blog Noncommutative Geometry<br>
+has begun, which appears to be of the Connesian variety. (Connes himself<br>
+has already commented there.) We mentioned a couple of weeks ago that<br>
+there are different flavours of noncommutative geometry. The<br>
+Kontsevichian variety, nongeometry, finds its blog voice in Lieven Le<br>
+Bruyn‚Äôs NeverEndingBooks. It would be interesting to see some<br>
+interaction.</p></blockquote>
+<p>I don’t think I will opt for a dialectic<br>
+response to the <a href="http://noncommutativegeometry.blogspot.com/index.html">Noncommutative Geometry Blog</a>, although I realize this would result<br>
+in more enjoyable reading for some of you…</p>
+<p>For starters,<br>
+I’ve signed up to another flagship of noncommutative<br>
+_differential_ geometry : <a href="http://www.noncommutativegeometry.net/">noncommutativegeometry.net</a>, though it is unclear to me what action (if any) is<br>
+going on over there.</p>
+<p>Further, I plan to move my talks at the <a href="http://www.math.ua.ac.be/algebra/seminar.php">master class<br>
+noncommutative geometry</a> to the virtual lecture room of this blog,<br>
+hoping to get the desired interaction. We’ll start later this week and<br>
+the pace will be pretty easy going.  A tentative title might be<br>
+“Anabelian versus Noncommutative Geometry”.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-bookmarks/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-227 post type-post status-publish format-standard hentry category-imath tag-calabi-yau tag-galois tag-geometry tag-grothendieck tag-kontsevich tag-moduli tag-non-commutative tag-noncommutative tag-riemann tag-superpotential entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/2006-paper-nominees/">2006 paper nominees</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 29, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here are<br>
+my nominees for the 2006 paper of the year award in mathematics &amp;<br>
+mathematical physics :    <strong>in math.RA : math.RA/0606241</strong><br>
+: <a href="http://www.arxiv.org/abs/math.RA/0606241">Notes on A-infinity<br>
+algebras, A-infinity categories and non-commutative geometry. I</a> by<br>
+<a href="http://www.arxiv.org/find/math/1/au:+Kontsevich_M/0/1/0/all/0/1"><br>
+Maxim Kontsevich</a> and <a href="http://www.arxiv.org/find/math/1/au:+Soibelman_Y/0/1/0/all/0/1"><br>
+Yan Soibelman</a>. Here is the abstract :   </p>
+<blockquote><p> We develop<br>
+geometric approach to A-infinity algebras and A-infinity categories<br>
+based on the notion of formal scheme in the category of graded vector<br>
+spaces. Geometric approach clarifies several questions, e.g. the notion<br>
+of homological unit or A-infinity structure on A-infinity functors. We<br>
+discuss Hochschild complexes of A-infinity algebras from geometric point<br>
+of view. The paper contains homological versions of the notions of<br>
+properness and smoothness of projective varieties as well as the<br>
+non-commutative version of Hodge-to-de Rham degeneration conjecture. We<br>
+also discuss a generalization of Deligne’s conjecture which includes<br>
+both Hochschild chains and cochains. We conclude the paper with the<br>
+description of an action of the PROP of singular chains of the<br>
+topological PROP of 2-dimensional surfaces on the Hochschild chain<br>
+complex of an A-infinity algebra with the scalar product (this action is<br>
+more or less equivalent to the structure of 2-dimensional Topological<br>
+Field Theory associated with an “abstract” Calabi-Yau<br>
+manifold). </p></blockquote>
+<p>   <strong>why ?</strong> : Because this paper<br>
+probably gives the correct geometric object associated to a<br>
+non-commutative algebra (a huge coalgebra) and consequently the right<br>
+definition of a map between noncommutative affine schemes. In a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/2006/09/11/coalgebras-and-non-geometry-3/">previous post </a> (and its predecessors) I’ve<br>
+tried to explain how this links up with my own interpretation and since<br>
+then I’ve thought more about this, but that will have to wait for<br>
+another time.    <strong>in hep-th : hep-th/0611082</strong> : <a href="http://www.arxiv.org/abs/hep-th/0611082">Children’s Drawings From<br>
+Seiberg-Witten Curves</a> by  Sujay K. Ashok, Freddy Cachazo, Eleonora<br>
+Dell’Aquila. Here is the abstract :   </p>
+<blockquote><p> We consider N=2<br>
+supersymmetric gauge theories perturbed by tree level superpotential<br>
+terms near isolated singular points in the Coulomb moduli space. We<br>
+identify the Seiberg-Witten curve at these points with polynomial<br>
+equations used to construct what Grothendieck called “dessins<br>
+d’enfants” or “children’s drawings” on the Riemann<br>
+sphere. From a mathematical point of view, the dessins are important<br>
+because the absolute Galois group Gal(\bar{Q}/Q) acts faithfully on<br>
+them. We argue that the relation between the dessins and Seiberg-Witten<br>
+theory is useful because gauge theory criteria used to distinguish<br>
+branches of N=1 vacua can lead to mathematical invariants that help to<br>
+distinguish dessins belonging to different Galois orbits. For instance,<br>
+we show that the confinement index defined in hep-th/0301006 is a Galois<br>
+invariant. We further make some conjectures on the relation between<br>
+Grothendieck’s programme of classifying dessins into Galois orbits and<br>
+the physics problem of classifying phases of N=1 gauge theories.
+</p></blockquote>
+<p>   <strong>why ?</strong> : Because this paper gives the<br>
+best introduction I’ve seen to Grothendieck’s dessins d’enfants<br>
+(slightly overdoing it by giving a crash course on elementary Galois<br>
+theory in appendix A) and kept me thinking about dessins and their<br>
+Galois invariants ever since (again, I’ll come back to this later). </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/2006-paper-nominees/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -321,7 +447,7 @@ $\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $
 <span aria-current="page" class="page-numbers current">2</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kontsevich/page/3/">3</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kontsevich/page/10/">10</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kontsevich/page/6/">6</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kontsevich/page/3/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -337,7 +463,7 @@ $\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">440</span>
+        <span class="ssp-id" style="display:none">227</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
