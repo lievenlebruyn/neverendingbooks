@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,109 +147,57 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Riemann</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-61 post type-post status-publish format-standard hentry category-featured tag-arty tag-arxiv tag-calabi-yau tag-dedekind tag-hyperbolic tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-quivers tag-riemann tag-simples tag-superpotential entry">
+	<div class="post-349 post type-post status-publish format-standard hentry category-featured tag-geometry tag-moduli tag-non-commutative tag-representations tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/">Superpotentials and Calabi-Yaus</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/representation-spaces/">representation spaces</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 22, 2007 by lieven	</p>
+		Published September 6, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Yesterday, <a href="http://www.math.uu.nl/people/stienstra/">Jan Stienstra</a> gave a talk at <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a> entitled “Quivers, superpotentials and Dimer Models”. He started off by telling that the talk was based on a paper he put on the arXiv <a href="http://arxiv.org/abs/0711.0464">Hypergeometric Systems in two Variables, Quivers, Dimers and Dessins d’Enfants</a> but that he was not going to say a thing about dessins but would rather focuss on the connection with superpotentials instead…pleasing some members of the public, while driving others to utter despair.</p>
-<p>Anyway, it gave me the opportunity to figure out for myself what dessins might have to do with <strong>dimers</strong>, whathever these beasts are. Soon enough he put on a slide containing the definition of a dimer and from that moment on I was lost in my own thoughts… realizing that a <strong>dessin d’enfant had to be a dimer for the Dedekind tessellation of its associated Riemann surface!</strong><br>
-and a few minutes later I could slap myself on the head for not having thought of this before :</p>
-<blockquote><p>There is a natural way to associate to a Farey symbol (aka a permutation representation of the modular group) a quiver and a superpotential (aka a necklace) defining (conjecturally) a Calabi-Yau algebra! Moreover, different embeddings of the cuboid tree diagrams in the hyperbolic plane may (again conjecturally) give rise to all sorts of arty-farty fanshi-wanshi dualities…</p></blockquote>
-<p>I’ll give here the details of the simplest example I worked out during the talk and will come back to general procedure later, when I’ve done a reference check. I don’t claim any originality here and probably all of this is contained in Stienstra’s paper or in some physics-paper, so if you know of a reference, please leave a comment. Okay, remember the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> ?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif"></p>
-<p>So, all hyperbolic triangles we will encounter below are colored black or white. Now, take a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> and consider its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> in the hyperbolic plane. If we start with the Farey symbol</p>
-<p>[tex]\xymatrix{\infty \ar@{-}_{(1)}[r] &amp; 0 \ar@{-}_{\bullet}[r] &amp; 1 \ar@{-}_{(1)}[r] &amp; \infty} [/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimer.jpg" style="float:left;margin-right:10px;"> we get the special polygonal region bounded by the thick edges, the vertical edges are identified as are the two bottom edges. Hence, this fundamental domain has 6 vertices (the 5 blue dots and the point at $i \infty $) and 8 hyperbolic triangles (4 colored black, indicated by a black dot, and 4 white ones).</p>
-<p>Right, now let us associate a <strong>quiver</strong> to this triangulation (which embeds the quiver in the corresponding Riemann surface). The vertices of the triangulation are also the vertices of the quiver (so in our case we are going for a quiver with 6 vertices). Every hyperbolic edge in the triangulation gives one arrow in the quiver between the corresponding vertices. The orientation of the arrow is determined by the color of a triangle of which it is an edge : if the triangle is black, we run around its edges counter-clockwise and if the triangle is white we run over its edges clockwise (that is, the orientation of the arrow is independent of the choice of triangles to determine it). In our example, there is one arrows directed from the vertex at $i $ to the vertex at $0 $, whether you use the black triangle on the left to determine the orientation or the white triangle on the right. If we do this for all edges in the triangulation we arrive at the quiver below</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimerquiver.jpg" width="500"></p>
-<p>where x,y and z are the three finite vertices on the $\frac{1}{2} $-axis from bottom to top and where I’ve used the physics-convention for double arrows, that is there are two F-arrows, two G-arrows and two H-arrows. Observe that the quiver is of <strong>Calabi-Yau type</strong> meaning that there are as much arrows coming into a vertex as there are arrows leaving the vertex.</p>
-<p>Now that we have our quiver we determine the <strong>superpotential</strong> as follows. Fix an orientation on the Riemann surface (for example counter-clockwise) and sum over all black triangles the product of the edge-arrows counterclockwise <strong>MINUS</strong> sum over all white triangles<br>
-the product of the edge arrows counterclockwise. So, in our example we have the cubic superpotential</p>
-<p>$IH’B+HAG+G’DF+FEC-BHI-H’G’A-GFD-CEF’ $</p>
-<p>From this we get the associated noncommutative algebra, which is the quotient of the path algebra of the above quiver modulo the following ‘commutativity relations’</p>
-<p>$\begin{cases} GH &amp;=G’H’ \\ IH’ &amp;= IH \\ FE &amp;= F’E \\ F’G’ &amp;= FG \\ CF &amp;= CF’ \\ EC &amp;= GD \\ G’D &amp;= EC \\ HA &amp;= DF \\ DF’ &amp;= H’A \\ AG &amp;= BI \\ BI &amp;= AG’ \end{cases} $</p>
-<p>and <strong>morally</strong> this should be a Calabi-Yau algebra (( can someone who knows more about CYs verify this? )). This concludes the walk through of the procedure. Summarizing : <strong>to every Farey-symbol one associates a Calabi-Yau quiver and superpotential, possibly giving a Calabi-Yau algebra!</strong></p>
+			<p>The<br>
+previous part of this sequence was [quiver representations][1]. When $A$<br>
+is a formally smooth algebra, we have an infinite family of smooth<br>
+affine varieties $\mathbf{rep}_n~A$, the varieties of finite dimensional<br>
+representations. On $\mathbf{rep}_n~A$ there is a basechange action of<br>
+$GL_n$ and we are really interested in _isomorphism classes_ of<br>
+representations, that is, orbits under this action. Mind you, an orbit<br>
+space does not always exist due to the erxistence of non-closed orbits<br>
+so one often has to restrict to suitable representations of $A$ for<br>
+which it _is_ possible to construct an orbit-space.   But first, let us<br>
+give a motivating example to illustrate the fact that many interesting<br>
+classification problems can be translated into the setting of this<br>
+non-commutative algebraic geometry.   Let $X$ be a smooth projective<br>
+curve of genus $g$ (that is, a Riemann surface with $g$ holes). A<br>
+classical object of study is   $M = M_X^{ss}(0,n)$   the _moduli space<br>
+of semi-stable vectorbundles on $X$ of rank $n$ and degree $0$_. This<br>
+space has an open subset (corresponding to the _stable_ vectorbundles)<br>
+which classify the isomorphism classes of unitary simple representations<br>
+  $\pi_1(X) = \frac{\langle x_1,\ldots,x_g,y_1,\ldots,y_g<br>
+\rangle}{([x_1,y_1] \ldots [x_g,y_g])} \rightarrow U_n(\mathbb{C})$   of the<br>
+fundamental group of $X$.   Let $Y$ be an affine open subset of the<br>
+projective curve $X$, then we have the formally smooth algebra   $A =<br>
+\begin{bmatrix} \mathbb{C} &amp; 0 \\ \mathbb{C}[Y] &amp; \mathbb{C}[Y] \end{bmatrix}$   As $A$ has two<br>
+orthogonal idempotents, its representation varieties decompose into<br>
+connected components according to dimension vectors   $\mathbf{rep}_m~A<br>
+= \bigsqcup_{p+q=m} \mathbf{rep}_{(p,q)}~A$   all of which are smooth<br>
+varieties.    As mentioned before it is not possible to construct a<br>
+variety classifying the orbits in one of these components, but there are<br>
+two methods to approximate the orbit space. The first one is the<br>
+_algebraic quotient variety_ of which the coordinate ring is the ring of<br>
+invariant functions. In this case one merely recovers for this quotient<br>
+ $\mathbf{rep}_{(p,q)}~A // GL_{p+q} = S^q(Y)$   the symmetric product<br>
+of $Y$. A better approximation is the _moduli space of semi-stable<br>
+representations_ which is an algebraic quotient of the open subset of<br>
+all representations having no subrepresentation of dimension vector<br>
+$(u,v)$ such that $-uq+vp 
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-42 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-riemann entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/">the iguanodon dissected</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published November 9, 2007 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Here the details of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=41">iguanodon series</a>. Start with the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequence</a> $F(n) $of order n which is the sequence of completely reduced fractions between 0 and 1 which, when in lowest terms, have denominators less than or equal to n, arranged in order of increasing size. Here are the first eight Fareys</p>
-<p>F(1) = {0⁄1, 1⁄1} <br>
-F(2) = {0⁄1, 1⁄2, 1⁄1} <br>
-F(3) = {0⁄1, 1⁄3, 1⁄2, 2⁄3, 1⁄1} <br>
-F(4) = {0⁄1, 1⁄4, 1⁄3, 1⁄2, 2⁄3, 3⁄4, 1⁄1}<br>
-F(5) = {0⁄1, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 1⁄1}<br>
-F(6) = {0⁄1, 1⁄6, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 5⁄6, 1⁄1}<br>
-F(7) = {0⁄1, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 1⁄1}<br>
-F(8) = {0⁄1, 1⁄8, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 3⁄8, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 5⁄8, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 7⁄8, 1⁄1}</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/landau.jpg" style="float:left;margin-right:10px;"> Farey sequences have plenty of mysterious properties. For example, in 1924 J. Franel and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Landau.html">Edmund Landau</a> proved that an asymptotic density result about Farey sequences is equivalent to the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis</a>.<br>
-More precisely, let a(n) be the number of terms in the Farey sequence F(n) (that is, a(1)=2,a(2)=3,…,a(8)=23 etc. This is sequence <a href="http://www.research.att.com/~njas/sequences/A005728">A005728</a> in the online integer sequences catalog).<br>
-Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equivalent to the Riemann hypothesis</p>
-<p>For every $\epsilon &gt; 0 $ there is a constant C depending on $\epsilon $ such that</p>
-<p>$\sum_{j=1}^{a(n)} | F(n)_j – \frac{j}{a(n)} | &lt; C n^{\frac{1}{2}+\epsilon} $</p>
-<p>when n goes to infinity. Anyway, let us continue our construction. Farey sequences are clearly symmetric around 1/2 so let us just take half of them, so we jump to 1 when we have reached 1/2. Let us extend this halved Farey on both sides with $\infty $ and call it the <strong>modified Farey sequence</strong> f(n). For example,</p>
-<p>$f(3) = {~\infty,0,\frac{1}{3},\frac{1}{2},1,\infty } $</p>
-<p>Now consider the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> in which we identify the two sides connected to $\infty $ and mark two consecutive Farey numbers as</p>
-<p>[tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex]</p>
-<p>That is, the Farey code associated to the modified sequence f(3) is</p>
-<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">earlier</a> that to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics for the sequence f(3)).</p>
-<p>Next, we can associate to this special polygon a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">cuboid tree diagram</a> by considering all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the left picture below. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. The obtained cuboid tree diagram is depicted on the right below.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif"></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuquilt.gif" style="float:left;margin-right:10px;"> Finally, identifying the red points (as they lie on geodesics connected to $\infty $ which are identified in the Farey code), adding even points on the remaining geodesics and numbering the obtained half-lines we obtain the dessin d’enfant given on the left hand side. To such a dessin we can associate its monodromy group which is a permutation group on the half-lines generated by an order two element indicating which half-lines make up a line and an order three element indicating which half-lines one encounters by walking counter-clockwise around a three-valent vertex. For the dessin on the left the group is therefore the subgroup of $S_{12} $ generated by the elements</p>
-<p>$\alpha = (1,2)(3,4)(5,6)(7,8)(9,10)(11,12) $</p>
-<p>$\beta = (1,2,3)(4,5,7)(8,9,11) $</p>
-<p>and a verification with GAP tells us that this group is the sporadic Mathieu group $M_{12} $. This concludes the description of the second member of the Iguanodon series. If you like to check that the first 8 iguanodons are indeed the simple groups</p>
-<p>$L_2(7), M_{12}, A_{16}, M_{24}, A_{28}, A_{40}, A_{48}, A_{60}, \ldots $</p>
-<p>the following dissection of the Iguanodon may prove useful</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo2.gif"></p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-30 post type-post status-publish format-standard hentry category-stories tag-conway tag-differential tag-galois tag-geometry tag-modular tag-representations tag-riemann tag-symmetry entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/vacation-reading/">Vacation reading</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published July 26, 2007 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Im in the process of writing/revising/extending the course notes for next year and will therefore pack more math-books than normal.</p>
-<p><a href="http://www.amazon.co.uk/gp/reader/0521423538/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Kirwan.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0521658179/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/McKeanMoll.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/052145901X/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Moreno.gif"></a></p>
-<p>These are for a 3rd year Bachelor course on Algebraic Geometry and a 1st year Master course on Algebraic and Differential Geometry. The bachelor course was based this year partly on Miles Reid’s <a href="http://www.amazon.co.uk/Undergraduate-Algebraic-Geometry-Mathematical-Society/dp/0521356628">Undergraduate Algebraic Geometry</a> and partly on David Mumford’s <a href="http://www.amazon.co.uk/Red-Book-Varieties-Schemes-Mathematics/dp/354063293X/">Red Book</a>, but this turned out to be too heavy going. Next year I’ll be happy if they know enough on algebraic curves. The backbone of these two courses will be Fulton’s old but excellent <a href="http://www.amazon.co.uk/Algebraic-Curves-Introduction-Geometry-Advanced/dp/0201510103/">Algebraic curves</a>. It’s self contained (unlike Hartshorne’s book that assumes a prior course on commutative algebra), contains a lot of exercises and goes on to the Brill-Noether proof of Riemann-Roch. Still, Id like to extend it with the introductory chapter and the chapters on Riemann surfaces from <a href="http://www.amazon.co.uk/Complex-Algebraic-Mathematical-Society-Student/dp/0521423538/">Complex Algebraic Curves</a> by Frances Kirwan, a bit on elliptic and modular functions from <a href="http://www.amazon.co.uk/Elliptic-Curves-Function-Geometry-Arithmetic/dp/0521658179/">Elliptic curves</a> by Henry McKean and Victor Moll and the adelic proof of Riemann-Roch and applications of it to the construction of algebraic codes from <a href="http://www.amazon.co.uk/Algebraic-Curves-Over-Finite-Fields/dp/052145901X/">Algebraic curves over finite fields</a> by Carlos Moreno. If time allows Id love to include also the chapter on <a href="http://kea-monad.blogspot.com/2007/07/riemann-rocks.html">zeta functions</a> but I fear this will be difficult.</p>
-<p><a href="http://www.amazon.co.uk/gp/reader/0691124922/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/AshGross.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0123392519/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Hellegouarch.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0471062618/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/VanderPoorten.gif"></a></p>
-<p>These are to spice up a 2nd year Bachelor course on Representations of Finite Groups with a tiny bit of Galois representations, both as motivation and to wet their appetite for elliptic curves and algebraic geometry. Ive received <a href="http://www.amazon.co.uk/Fearless-Symmetry-Exposing-Patterns-Numbers/dp/0691124922/">Fearless Symmetry</a> by Avner Ash and Robert Gross only yesterday and find it hard to stop reading. It attempts to explain Galois representations and generalized reciprocity laws to a general audience and from what I read so far, they really do a terrific job. Another excellent elementary introduction to elliptic curves and Galois representations is in <a href="http://www.amazon.co.uk/Invitation-Mathematics-Fermat-Wiles-Yves-Hellegouarch/dp/0123392519/">Invitation to the Mathematics of Fermat-Wiles</a> by Yves Hellegouarch. On a gossipy note, the appendix “The origin of the elliptic approach to Fermat’s last theorem” is fun reading. Finally, Ill also take <a href="http://www.amazon.co.uk/Fermats-Canadian-Mathematical-Monographs-Advanced/dp/0471062618/">Introduction to Fermat’s Last Theorem</a> by Alf van der Poorten along simply because I love his writing style.</p>
-<p><a href="http://www.amazon.co.uk/gp/reader/1846140129/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/OShea.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0465082319/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Stewart.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0883850303/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Conwaysensual.gif"></a></p>
-<p>These are included just for fun. <a href="http://www.amazon.co.uk/Poincare-Conjecture-Search-Shape-Universe/dp/1846140129/">The Poincare Conjecture</a> by Donal O’Shea because I know far too little about it, <a href="http://www.amazon.co.uk/Letters-Young-Mathematician-Art-Mentoring/dp/0465082327/">Letters to a Young Mathematician</a> by Ian Stewart because I like the concept of the book and finally <a href="http://www.amazon.co.uk/Sensual-Quadratic-Carus-Mathematical-Monographs/dp/0883850303/">The sensual (quadratic) form</a> by John Conway because I need to have at all times at least one Conway-book nearby.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/vacation-reading/">Continue reading<span class="screen-reader-text">Vacation reading</span></a></div>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/vacation-reading/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/representation-spaces/#respond">Leave a Comment</a></span>		</p></div>
 	</article>
 	</div></div>
 
@@ -260,11 +208,7 @@ Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equ
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/riemann/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/riemann/page/9/">9</a>
-<span aria-current="page" class="page-numbers current">10</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/riemann/page/11/">11</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/riemann/page/16/">16</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/riemann/page/11/">Next</a></div>
+<span aria-current="page" class="page-numbers current">10</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -279,7 +223,7 @@ Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equ
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">30</span>
+        <span class="ssp-id" style="display:none">349</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

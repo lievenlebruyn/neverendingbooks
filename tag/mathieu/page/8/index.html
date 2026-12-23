@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,131 +147,163 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Mathieu</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-25 post type-post status-publish format-standard hentry category-featured tag-blackjack tag-conway tag-mac tag-mathieu tag-puzzle entry">
+	<div class="post-306 post type-post status-publish format-standard hentry category-stories tag-borcherds tag-conway tag-galois tag-mathieu tag-modular tag-monster tag-moonshine tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-1/">Mathieu’s blackjack (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/symmetry-and-the-monster/">symmetry and the monster</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 16, 2007 by lieven	</p>
+		Published June 2, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><strong>Mathieu’s blackjack</strong> is a two-person combinatorial game played with 12 cards of values 0,1,2,…,11. For example take from any deck the numbered cards together with the jack (value 11) and the queen (value 0) (btw. if you find this <a href="http://backreaction.blogspot.com/2007/07/potentially-insane.html">PI</a> by all means replace the queen by a zero-valued king). Shuffle the cards and divide them into two piles of 6 cards (all of them face up on the table) : the <strong>main-pile</strong> and the <strong>other-pile</strong>. The rules of the game are</p>
-<ul>
-<li>players alternate moves  </li>
-<li>a move consists of exchanging a card of the main-pile with a lower-valued card from the other-pile  </li>
-<li>the player whose move makes the sum of all cards in the main-pile under 21 looses the game  </li>
-</ul>
-<p>For example, the starting main-pile might consist of the six cards</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cthree.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cfour.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cseven.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Ceigth.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cnine.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cjack.gif" alt=""></p>
-<p>
-This pile has total value 3+4+7+8+9+11=42. A move replaces one of these cards with a lowever vlued one not in the pile. So for example, replacing 8 with 5 or 1 or 2 or the queen are all valid moves. A winning move from this situation is for example replacing 8 by the queen (value 0) decreasing the value from 42 to 34</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cthree.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cfour.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cseven.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cqueen.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cnine.gif" alt=""><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Cjack.gif" alt=""></p>
-<p>But there are otthers, such as replacing 11 by 5, 9 by 1 or 4 by 2. To win this game you need to know the secrets of the <strong>tetracode</strong> and the <strong>MINIMOG</strong>.</p>
-<p>The <a href="http://cs.dgtu.donetsk.ua/~anoprien/Publ/1997/imacs97.htm">tetracode</a> is a one-error correcting code consisting of the following nine words of length four over $\mathbb{F}_3 = { 0,+,- } $</p>
-<p>$~\begin{matrix} 0~0 0 0 &amp; 0~+ + + &amp; 0~- – – \\ +~0 + – &amp; +~+ – 0 &amp; +~- 0 + \\ -~0 – + &amp; -~+ 0 – &amp; -~- + 0 \end{matrix} $</p>
-<p>The first element (which is slightly offset from the rest) is the <strong>slope</strong> s of the words, and the other three digits cyclically increase by s (in the field $\mathbb{F}_3 $). Because the Hamming-distance is 3 (the minimal number of different digits between two codewords), the tetracode can correct one error, meaning that if at most one of the four digits gets distorted by the channel one can detect and correct this. For example, if you would receive the word $+~++- $ (which is not a codeword) and if you would know that at most one digits went wrong, you can deduce that the word $+~0+- $ was sent. Thus, one can solve the <strong>4-problem</strong> for the tetracode : correctt a tetracodeword given all 4 of its digits, one of which may be mistaken.</p>
-<p>Another easy puzzle is the <strong>2-problem</strong> for the tertracode : complete a tetracodeword from any 2 of its digits. For example, given the incomplete word $?~?0+ $ you can decide that the slope should be + and hence that the complete word must be $+~-0+ $.</p>
-<p>We will use the MINIMOG here as a way to record the blackjack-position. It is a $4 \times 3 $ array where the 12 boxes correspond to the card-values by the following scheme</p>
-<p>$\begin{array}{|c|ccc|} \hline 6 &amp; 3 &amp; 0 &amp; 9 \\ 5 &amp; 2 &amp; 7 &amp; 10 \\ 4 &amp; 1 &amp; 8 &amp; 11 \\ \hline \end{array} $</p>
-<p>and given a blackjack-position we place a star in the corresponding box, so the above start-position (resp. after the first move) corresponds to</p>
-<p>$~\begin{array}{|c|ccc|} \hline  &amp; \ast &amp;  &amp; \ast \\  &amp;  &amp; \ast &amp;  \\ \ast &amp;  &amp; \ast &amp; \ast \\ \hline – &amp; 0 &amp; 0 &amp; + \end{array}~ $  respectively $\begin{array}{|c|ccc|} \hline  &amp; \ast &amp; \ast &amp; \ast \\  &amp;  &amp; \ast &amp;  \\ \ast &amp;  &amp;  &amp; \ast \\ \hline – &amp; 0 &amp; – &amp; + \end{array} $</p>
-<p>In the final row we have added elements of $\mathbb{F}_3 $ indicating wher ethe stars are placed in that column (if there is just one star, we write the row-number of the star (ordered 0,+,- from top to bottom), if there are two stars we record the row-number of the empty spot. If we would have three or no stars in a column we would record a wild-card character : ?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/steiner.gif" style="float:left;margin-right:10px;"> Observe that the final row of the start position is $-~00+ $ which is NOT a tetracodeword, whereas that of the winning position $-~0-+ $ IS a tetracodeword! This is the essence of the _Conway-Ryba winning strategy_ for Mathieu’s blackjack. There are precisely 132 winning positions forming the <a href="http://www-history.mcs.st-andrews.ac.uk/Biographies/Steiner.html">Steiner</a>-system S(5,6,12). By an S(5,6,12) we mean a collection of 6-element subsets (our card-piles) from a 12-element set (the deck minus the king) having the amazing property that for EVERY 5-tuple from the 12-set there is a UNIQUE 6-element set containing this 5-tuple. Hence, there are exactly $\begin{pmatrix} 12 \\\ 5 \end{pmatrix}/6 = 132 $ elements in a Steiner S(5,6,12) system. The winning positions are exactly those MINOMOGs having 6 stars such that the final row is a tetracodeword (or can be extended to a tetracodeword replacing the wildcards ? by suitable digits) and such that the distribution of the stars over the columns is NOT (3,2,1,0) in any order.</p>
-<p>Provided the given blackjack-position is not in this Steiner-system (and there is only a 1/7 chance that it is), the strategy is clear : remove one of the stars to get a 5-tuple and determine the unique 6-set of the Steiner-system containing this 5-tuple. If the required extra star corresponds to a value less than the removed star you have a legal and winning move (if not, repeat this for another star). Finding these winning positions means solving 2- and 4-problems for the tetracode. _Another time_ we will say more about this Steiner system and indicate the relation with the Mathieu group $M_{12} $.</p>
-<p><strong>References</strong></p>
-<p>J.H. Conway and N.J.A. Sloane, ‘The Golay codes and the Mathieu groups’, chp. 10 of “<a href="http://www.amazon.co.uk/Sphere-Packings-Lattices-Groups-Wissenschaften/dp/0387985859">Sphere Packings, Lattices and Groups</a>“</p>
-<p>David Joyner and Ann Casey-Luers, ‘<a href="http://sage.math.washington.edu/home/wdj/expository/hexads_sage.pdf">Kittens, S(5,6,12) and Mathematical blackjack in SAGE</a>‘</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-1/">Continue reading<span class="screen-reader-text">Mathieu’s blackjack (1)</span></a></div>
+			<p><a href="http://www.math.uic.edu/scripts/profile.php?pid=RonM721">Mark<br>
+Ronan</a> has written a beautiful book intended for the general public<br>
+on <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0192807226/qid%3D1149227688/202-0873516-4896645">Symmetry and the Monster</a>.      The<br>
+book’s main theme is the classification of the finite simple groups. It<br>
+starts off with the introduction of groups by Galois, gives the<br>
+classifivcation of the finite Lie groups, the Feit-Thompson theorem and<br>
+the construction of several of the sporadic groups (including the<br>
+Mathieu groups, the Fischer and Conway groups and clearly the<br>
+(Baby)Monster), explains the Leech lattice and the Monstrous Moonshine<br>
+conjectures and ends with Richard Borcherds proof of them using vertex<br>
+operator algebras.     As in the case of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=257">Music of the<br>
+Primes</a> it is (too) easy to be critical about notation. For example,<br>
+whereas groups are just called symmetry groups, I don’t see the point of<br>
+calling simple groups ‘atoms of symmetry’. But, unlike du Sautoy,<br>
+Mark Ronan stays close to mathematical notation, lattices are just<br>
+lattices, characer-tables are just that, j-function is what it is etc.<br>
+And even when he simplifies established teminology, for example<br>
+‘cyclic arithmetic’ for modular arithmetic, ‘cross-section’<br>
+for involution centralizer, ‘mini j-functions’ for Hauptmoduln<br>
+etc. there are footnotes (as well as a glossary) mentioning the genuine<br>
+terms.     Group theory is a topic with several colourful people<br>
+including the three Johns <a href="http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Leech.html">John Leech</a>, <a href="http://math.ucr.edu/home/baez/ADE.html">John<br>
+McKay</a> and <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a><br>
+and several of the historical accounts in the book are a good read. For<br>
+example, I’ve never known that the three Conway groups were essentially<br>
+discovered in just one afternoon and a few telephone exchanges between<br>
+Thompson and Conway.     This year I’ve tried to explain some of<br>
+monstrous moonshine to an exceptionally good second year of<br>
+undergraduates but failed miserably. Whereas I somehow managed to give<br>
+the construction and proof of simplicity of Mathieu 24, elliptic and<br>
+modular functions were way too difficult for them. Perhaps I’ll give it<br>
+another (downkeyed) try using ‘Symmetry and the Monster’ as<br>
+reading material. Let’s hope Oxford University Press will soon release a<br>
+paperback (and cheaper) version. </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/symmetry-and-the-monster/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-23 post type-post status-publish format-standard hentry category-featured tag-groups tag-mathieu tag-modular entry">
+	</div><div class="post-321 post type-post status-publish format-standard hentry category-featured tag-klein tag-mathieu tag-non-commutative tag-quivers tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/">Generators of modular subgroups</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/sexing-up-curves/">sexing up curves</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 12, 2007 by lieven	</p>
+		Published June 10, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In older NeverEndingBooks-<a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS/299.pdf">posts</a> (and <a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS/302.pdf">here</a>) proofs were given that the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is the group free product $C_2 \ast C_3 $, so let’s just skim over details here. First one observes that $\Gamma $ is generated by (the images of) the invertible 2×2 matrices</p>
-<p>$U= \begin{bmatrix} 0 &amp; -1 \\\ 1 &amp; 0 \end{bmatrix} $ and $V= \begin{bmatrix} 0 &amp; 1 \\\ -1 &amp; 1 \end{bmatrix} $</p>
-<p>A way to see this is to consider X=U.V and Y=V.U and notice that multiplying with powers of X adds multiples of the second row to the first (multiply on the left) or multiples of the first column to the second (multiply on the right) and the other cases are handled by taking multiples with powers of Y. Use this together with the fact that matrices in $GL_2(\mathbb{Z}) $ have their rows and columns made of coprime numbers to get any such matrix by multiplication on the left or right by powers of X and Y into the form</p>
-<p>$\begin{bmatrix} \pm 1 &amp; 0 \\\ 0 &amp; \pm 1 \end{bmatrix} $ and because $U^2=V^3=\begin{bmatrix} -1 &amp; 0 \\\ 0 &amp; -1 \end{bmatrix} $</p>
-<p>we see that $\Gamma $ is an epimorphic image of $C_2 \ast C_3 $. To prove isomorphism one can use the elegant argument due to <a href="http://www.math.sjsu.edu/~alperin/">Roger Alperin</a> considering the action of the Moebius transformations $u(z) = -\frac{1}{z} $ and $v(z) = \frac{1}{1-z} $ (with $v^{-1}(z) = 1-\frac{1}{z} $) induced by the generators U and V on the sets $\mathcal{P} $ and $\mathcal{N} $ of all positive (resp. negative) irrational real numbers. Observe that</p>
-<p>$u(\mathcal{P}) \subset \mathcal{N} $ and $v^{\pm}(\mathcal{N}) \subset \mathcal{P} $</p>
-<p>Hence, if $w $ is a word in $u $ and $v^{\pm} $ of off length we either have $w(\mathcal{P}) \subset \mathcal{N} $ or $w(\mathcal{N}) \subset \mathcal{P} $ so $w $ can never be the identity. If the length is even we can conjugate $w $ such that it starts with $v^{\pm} $. If it starts with $v $ then $w(\mathcal{P}) \subset v(\mathcal{N}) $ is a subset of positive rationals less than 1 whereas if it starts with $v^{-1} $ then $w(\mathcal{P}) \subset v^{-1}(\mathcal{N}) $ is a subset of positive rationals greater than 1, so again it cannot be the identity. Done!</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Kurosh.gif" hspace="10" style="float:left;margin-right:10px;"> By a result of <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Kurosh.html">Aleksandr Kurosh</a> it follows that every modular subgroup is the group free product op copies of $C_2, C_3 $ or $C_{\infty} $ and we would like to determine the free generators explicitly for a cofinite subgroup starting from its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> associated to a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">special polygon</a> corresponding to <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">the subgroup</a>.</p>
-<p>To every even interval [tex]\xymatrix{x_i = \frac{a_i}{b_i} \ar@{-}[r]_{\circ} &amp; x_{i+1}= \frac{a_{i+1}}{b_{i+1}}}[/tex] in the Farey code one associates the generator of a $C_2 $ component</p>
-<p>$A_i = \begin{bmatrix} a_{i+1}b_{i+1}+ a_ib_i &amp; -a_i^2-a_{i+1}^2 \\\ b_i^2+b_{i+1}^2 &amp; -a_{i+1}b_{i+1}-a_ib_i \end{bmatrix} $</p>
-<p>to every odd interval [tex]\xymatrix{x_i = \frac{a_i}{b_i} \ar@{-}[r]_{\bullet} &amp; x_{i+1} = \frac{a_{i+1}}{b_{i+1}}}[/tex] in the Farey code we associate the generator of a $C_3 $ component</p>
-<p>$B_i = \begin{bmatrix} a_{i+1}b_{i+1}+a_ib_{i+1}+a_ib_i &amp; -a_i^2-a_ia_{i+1}-a_{i+1}^2 \\\ b_i^2+b_ib_{i+1} + b_{i+1}^2 &amp; -a_{i+1}b_{i+1} – a_{i+1}b_i – a_i b_i \end{bmatrix} $</p>
-<p>and finally, to every pair of free intervals [tex]\xymatrix{x_k \ar@{-}[r]_{a} &amp; x_{k+1}} \ldots \xymatrix{x_l \ar@{-}[r]_{a} &amp; x_{l+1}}[/tex] we associate the generator of a $C_{\infty} $ component</p>
-<p>$C_{k,l} = \begin{bmatrix} a_l &amp; -a_{l+1} \\\ b_l &amp; – b_{l+1} \end{bmatrix} \begin{bmatrix} a_{k+1} &amp; a_k \\\ b_{k+1} &amp; b_k \end{bmatrix}^{-1} $</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Kulkarni’s result states that these matrices are free generators of the cofiniite modular subgroup determined by the Farey code.  For example, for the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">M(12) special polygon</a> on the left (bounded by the thick black geodesics),  the Farey-code for this Mathieu polygon is</p>
-<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
-<p>Therefore, the structure of the subgroup must be $C_{\infty} \ast C_3 \ast C_3 \ast C_3 $ with the generator of the infinite factor being</p>
-<p>$\begin{bmatrix} -1 &amp; 1 \\\ -1 &amp; 0 \end{bmatrix} $ and those of the cyclic factors of order three</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fundi.gif" style="float:left;margin-right:10px;"><br>
-$\begin{bmatrix} 3 &amp; -1 \\\ 13 &amp; -4 \end{bmatrix}, \begin{bmatrix} 7 &amp; -3 \\\ 19 &amp; 8 \end{bmatrix} $ and $\begin{bmatrix} 4 &amp; -3 \\\ 7 &amp; -5 \end{bmatrix} $</p>
-<p>This approach also gives another proof of the fact that $\Gamma = C_2 \ast C_3 $ because the Farey code to the subgroup of index 1 is [tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] corresponding to the fundamental domain on the left. This finishes (for now) this thread on Kulkarni’s paper (or rather, part of it). On the <a href="https://lievenlebruyn.github.io/neverendingbooks/?page_id=4">Lost?</a> page I will try to list threads in a logical ordering when they materialize.</p>
-<p><strong>Reference</strong></p>
-<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1133</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/">Continue reading<span class="screen-reader-text">Generators of modular subgroups</span></a></div>
+			<p>Here the<br>
+story of an idea to construct new examples of non-commutative compact<br>
+manifolds, the computational difficulties one runs into and, when they<br>
+are solved, the white noise one gets. But, perhaps, someone else can<br>
+spot a gem among all gibberish…<br>
+[Qurves](https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=/TheLibrary/papers/qaq.pdf) (aka quasi-free algebras, aka formally smooth<br>
+algebras) are the \’affine\’ pieces of non-commutative manifolds. Basic<br>
+examples of qurves are : semi-simple algebras (e.g. group algebras of<br>
+finite groups), [path algebras of<br>
+quivers](http://www.lns.cornell.edu/spr/2001-06/msg0033251.html) and<br>
+coordinate rings of affine smooth curves.      So, let us start with an<br>
+affine smooth curve $X$ and spice it up to get a very non-commutative<br>
+qurve. First, we bring in finite groups. Let $G$ be a finite group<br>
+acting on $X$, then we can form the skew-group algebra $A = \mathbfk[X]<br>
+\bigstar G$. These are examples of prime Noetherian qurves (aka<br>
+hereditary orders). A more pompous way to phrase this is that these are<br>
+precisely the [one-dimensional smooth Deligne-Mumford<br>
+stacks](http://www.math.lsa.umich.edu/~danielch/paper/stacks.pdf).<br>
+As the 21-st century will turn out to be the time we discovered the<br>
+importance of non-Noetherian algebras, let us make a jump into the<br>
+wilderness and consider the amalgamated free algebra product      $A =<br>
+(\mathbf k[X] \bigstar G) \ast_{\mathbf k G} \mathbfk H$      where $G<br>
+\subset H$ is an interesting extension of finite groups. Then, $A$ is<br>
+again a qurve on which $H$ acts in a way compatible with the $G$-action<br>
+on $X$ and $A$ is hugely non-commutative…      A very basic example :<br>
+let $\mathbb{Z}/2\mathbb{Z}$ act on the affine line $\mathbfk[x]$ by<br>
+sending $x \mapsto -x$ and consider a finite [simple<br>
+group](http://mathworld.wolfram.com/SimpleGroup.html) $M$. As every<br>
+simple group has an involution, we have an embedding<br>
+$\mathbb{Z}/2\mathbb{Z} \subset M$ and can construct the qurve<br>
+$A=(\mathbfk[x] \bigstar \mathbb{Z}/2\mathbb{Z}) \ast_{\mathbfk<br>
+\mathbb{Z}/2\mathbb{Z}} \mathbfk M$ on which the simple group $M$ acts<br>
+compatible with the involution on the affine line. To study the<br>
+corresponding non-commutative manifold, that is the Abelian category<br>
+$\mathbf{rep}~A$ of all finite dimensional representations of $A$ we have<br>
+to compute the [one quiver to rule them<br>
+all](https://lievenlebruyn.github.io/neverendingbooks/master/coursenotes/onequiver.pdf) for<br>
+$A$.      Because $A$ is a qurve, all its representation varieties<br>
+$\mathbf{rep}_n~A$ are smooth affine varieties, but they may have several<br>
+connected components. The direct sum of representations turns the set of<br>
+all these components into an Abelian semigroup and the vertices of the<br>
+\’one quiver\’ correspond to the generators of this semigroup whereas<br>
+the number of arrows between two such generators is given by the<br>
+dimension of $Ext^1_A(S_i,S_j)$ where $S_i,S_j$ are simple<br>
+$A$-representations lying in the respective components.      All this<br>
+may seem hard to compute but it can be reduced to the study of another<br>
+quiver, the Zariski quiver associated to $A$ which is a bipartite quiver<br>
+with on the left the \’one quiver\’ for $\mathbfk[x] \bigstar<br>
+\mathbb{Z}/2\mathbb{Z}$ which is just      $\xymatrix{\vtx{}<br>
+\ar@/^/[rr] &amp; &amp; \vtx{} \ar@/^/[ll]} $      (where the two vertices<br>
+correspond to the two simples of $\mathbb{Z}/2\mathbb{Z}$) and on the<br>
+right the \’one quiver\’ for $\mathbf k M$ (which just consists of as<br>
+many verticers as there are simple representations for $M$) and where<br>
+the number of arrows from a left- to a right-vertex is the number of<br>
+$\mathbb{Z}/2\mathbb{Z}$-morphisms between the respective simples. To<br>
+make matters even more concrete, let us consider the easiest example<br>
+when $M = A_5$ the alternating group on $5$ letters. The corresponding<br>
+Zariski quiver then turns out to be      $\xymatrix{&amp; &amp; \vtx{1} \\\<br>
+\vtx{}\ar[urr] \ar@{=&gt;}[rr] \ar@3[drr] \ar[ddrr] \ar[dddrr] \ar@/^/[dd]<br>
+&amp; &amp; \vtx{4} \\\ &amp; &amp; \vtx{5} \\\ \vtx{} \ar@{=&gt;}[uurr] \ar@{=&gt;}[urr]<br>
+\ar@{=&gt;}[rr] \ar@{=&gt;}[drr] \ar@/^/[uu] &amp; &amp; \vtx{3} \\\ &amp; &amp;<br>
+\vtx{3}} $      The Euler-form of this quiver can then be used to<br>
+calculate the dimensions of the EXt-spaces giving the number of arrows<br>
+in the \’one quiver\’ for $A$. To find the vertices, that is, the<br>
+generators of the component semigroup we have to find the minimal<br>
+integral solutions to the pair of equations saying that the number of<br>
+simple $\mathbb{Z}/2\mathbb{Z}$ components based on the left-vertices is<br>
+equal to that one the right-vertices. In this case it is easy to see<br>
+that there are as many generators as simple $M$ representations. For<br>
+$A_5$ they correspond to the dimension vectors (for the Zariski quiver<br>
+having the first two components on the left)      $\begin{cases}<br>
+(1,2,0,0,0,0,1) \\   (1,2,0,0,0,1,0) \\   (3,2,0,0,1,0,0) \\<br>
+(2,2,0,1,0,0,0) \\   (1,0,1,0,0,0,0)   \end{cases}$      We now have all<br>
+info to determine the \’one quiver\’ for $A$ and one would expect a nice<br>
+result. Instead one obtains a complete graph on all vertices with plenty<br>
+of arrows. More precisely one obtains as the one quiver for $A_5$<br>
+$\xymatrix{&amp; &amp; \vtx{} \ar@{=}[dll] \ar@{=}[dddl] \ar@{=}[dddr]<br>
+\ar@{=}[drr] &amp; &amp; \\\ \vtx{} \ar@(ul,dl)|{4} \ar@{=}[rrrr]|{6}<br>
+\ar@{=}[ddrrr]|{8} \ar@{=}[ddr]|{4} &amp; &amp; &amp; &amp; \vtx{} \ar@(ur,dr)|{8}<br>
+\ar@{=}[ddlll]|{6} \ar@{=}[ddl]|{10} \\\ &amp; &amp; &amp; &amp; &amp; \\\ &amp; \vtx{}<br>
+\ar@(dr,dl)|{4} \ar@{=}[rr]|{8} &amp; &amp; \vtx{} \ar@(dr,dl)|{11} &amp; } $<br>
+  with the number of arrows (in each direction) indicated. Not very<br>
+illuminating, I find. Still, as the one quiver is symmetric it follows<br>
+that all quotient varieties $\mathbf{iss}_n~A$ have a local Poisson<br>
+structure. Clearly, the above method can be generalized easily and all<br>
+examples I did compute so far have this \’nearly complete graph\’<br>
+feature.      One might hope that if one would start with very special<br>
+curves and groups, one might obtain something more interesting. Another<br>
+time I\’ll tell what I got starting from Klein\’s quartic (on which the<br>
+simple group $PSL_2(\mathbb{F}_7)$ acts) when the situation was sexed-up<br>
+to the sporadic simple Mathieu group $M_{24}$ (of which<br>
+$PSL_2(\mathbb{F}_7)$ is a maximal subgroup).</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-21 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-modular entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes/">Farey codes</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published July 1, 2007 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stern.gif" style="float:left;margin-right:10px;"> <a href="http://en.wikipedia.org/wiki/John_Farey,_Sr.">John Farey</a> (1766-1826) was a geologist of sorts. Eyles, quoted on the <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Farey.html">math-biographies site</a> described his geological work as</p>
-<p>“As a geologist Farey is entitled to respect for the work which he carried out himself, although it has scarcely been noticed in the standard histories of geology.”</p>
-<p>That we still remember his name after 200 years is due to a short letter he wrote in 1816 to the editor of the Philosophical Magazine</p>
-<p>“On a curious Property of vulgar Fractions.<br>
-By Mr. J. Farey, Sen. To Mr. Tilloch</p>
-<p>Sir. – On examining lately, some very curious and elaborate Tables of “Complete decimal Quotients,” calculated by Henry Goodwyn, Esq. of Blackheath, of which he has printed a copious specimen, for private circulation among curious and practical calculators, preparatory to the printing of the whole of these useful Tables, if sufficient encouragement, either public or individual, should appear to warrant such a step: I was fortunate while so doing, to deduce from them the following general property; viz.</p>
-<p>If all the possible vulgar fractions of different values, whose greatest denominator (when in their lowest terms) does not exceed any given number, be arranged in the order of their values, or quotients; then if both the numerator and the denominator of any fraction therein, be added to the numerator and the denominator, respectively, of the fraction next but one to it (on either side), the sums will give the fraction next to it; although, perhaps, not in its lowest terms.</p>
-<p>For example, if 5 be the greatest denominator given; then are all the possible fractions, when arranged, 1/5, 1/4, 1/3, 2/5, 1/2, 3/5, 2/3, 3/4, and 4/5; taking 1/3, as the given fraction, we have (1+1)/(5+3) = 2/8 = 1/4 the next smaller fraction than 1/3; or (1+1)/(3+2) = 2/5, the next larger fraction to 1/3. Again, if 99 be the largest denominator, then, in a part of the arranged Table, we should have 15/52, 28/97, 13/45, 24/83, 11/38, &amp;c.; and if the third of these fractions be given, we have (15+13)/(52+45) = 28/97 the second: or (13+11)/(45+38) = 24/83 the fourth of them: and so in all the other cases.</p>
-<p>I am not acquainted, whether this curious property of vulgar fractions has been before pointed out?; or whether it may admit of any easy or general demonstration?; which are points on which I should be glad to learn the sentiments of some of your mathematical readers; and am</p>
-<p>Sir, Your obedient humble servant,<br>
-J. Farey. Howland-street.”</p>
-<p>So, if we interpolate “childish addition of fractions” $\frac{a}{b} \oplus \frac{c}{d} = \frac{a+c}{b+d} $ and start with the numbers $0 = \frac{0}{1} $ and $\infty = \frac{1}{0} $ we get the binary Farey-tree above. For a fixed natural number n, if we stop the interpolation whenever the denominator of the fraction would become larger than n and order the obtained fractions (smaller or equal to one) we get the <a href="http://www.cut-the-knot.org/blue/Farey.shtml">Farey sequence</a> F(n). For example, if n=3 we start with the sequence $ \frac{0}{1},\frac{1}{1} $. The next step we get $\frac{0}{1},\frac{1}{2},\frac{1}{1} $ and the next step gives</p>
-<p>$\frac{0}{1},\frac{1}{3},\frac{1}{2},\frac{2}{3},\frac{1}{1} $</p>
-<p>and as all the denomnators of childish addition on two consecutive fractions will be larger than 3, the above sequence is F(3). A remarkable feature of the series F(n) is that if $\frac{a}{b} $ and $\frac{c}{d} $ are consecutive terms in F(n), then</p>
-<p>$det \begin{bmatrix} a &amp; c \\\ b &amp; d \end{bmatrix} = -1 $</p>
-<p>and so these two fractions are the endpoints of an even geodesic in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a>.</p>
-<p>A <strong>generalized Farey series</strong> is an ordered collection of fractions $\infty,x_0,x_1,\cdots,x_n,\infty $ such that $x_0 $ and $x_n $ are integers and some $x_i=0 $. Moreover, writing $x_i = \frac{a_i}{b_i} $ we have that</p>
-<p>$det \begin{bmatrix} a_i &amp; a_{i+1} \\\ b_i &amp; b_{i+1} \end{bmatrix} = -1 $</p>
-<p>A <strong>Farey code</strong> is a generalized Farey sequence consisting of all the vertices of a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> that lie in $\mathbb{R} \cup \{ \infty \} $ together with side-pairing information. If two consecutive terms are such that the complete geodesic between $x_i $ and $x_{i+1} $ consists of two sides of the polygon which are paired we denote this fact by<br>
-[tex]\xymatrix{x_i \ar@{-}[r]_{\circ}  &amp; x_{i+1}}[/tex]. If they are the endpoints of two odd sides of the polygon which are paired we denote this by [tex]\xymatrix{x_i \ar@{-}[r]_{\bullet}  &amp; x_{i+1}}[/tex]. Finally, if they are the endpoints of a free side which is paired to another free side determined by $x_j $ and $x_{j+1} $ we denote this fact by marking both edges [tex]\xymatrix{x_i \ar@{-}[r]_{k}  &amp; x_{i+1}}[/tex] and [tex]\xymatrix{x_j \ar@{-}[r]_{k}  &amp; x_{j+1}}[/tex] with the same number.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> For example, for the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">M(12) special polygon</a> on the left (bounded by the thick black geodesics), the only vertices in $\mathbb{R} \cup \{ \infty \} $ are $\infty,0,\frac{1}{3},\frac{1}{2},1 $. The two vertical lines are free sides and are paired, whereas all other sides of the polygon are odd. Therefore the Farey-code for this Mathieu polygon is</p>
-<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
-<p>Conversely, to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{x_i \ar@{-}[r]_{\bullet}  &amp; x_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics). Again, the side-pairing of the obained special polygon can be obtained from that of the Farey-code.</p>
-<p>This correspondence gives a natural one-to-one correspondence <strong>special polygons  Farey-codes</strong> . _Later_ we will see how the Farey-code determines the group structure of the corresponding finite index subgroup of the modular group $\Gamma = PSL_2(\mathbb{Z}) $.</p>
-<p><strong>Reference</strong></p>
-<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1133</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes/">Continue reading<span class="screen-reader-text">Farey codes</span></a></div>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/sexing-up-curves/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -282,11 +314,7 @@ J. Farey. Howland-street.”</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/7/">7</a>
-<span aria-current="page" class="page-numbers current">8</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/9/">9</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/13/">13</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/9/">Next</a></div>
+<span aria-current="page" class="page-numbers current">8</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -301,7 +329,7 @@ J. Farey. Howland-street.”</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">21</span>
+        <span class="ssp-id" style="display:none">321</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

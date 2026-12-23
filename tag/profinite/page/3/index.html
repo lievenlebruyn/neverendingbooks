@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,117 +147,243 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>profinite</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-367 post type-post status-publish format-standard hentry category-featured tag-connes tag-profinite entry">
+	<div class="post-297 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-groups tag-kontsevich tag-mathieu tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-quivers tag-representations tag-riemann tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/bost-connes-for-ringtheorists/">Bost-Connes for ringtheorists</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/">recap and outlook</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 23, 2008 by lieven	</p>
+		Published May 7, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Over the last days I’ve been staring at the Bost-Connes algebra to find a ringtheoretic way into it. Ive had some chats about it with the resident graded-guru but all we came up with so far is that it seems to be an extension of Fred’s definition of a ‘crystalline’ graded algebra. Knowing that several excellent ringtheorists keep an eye on my stumblings here, let me launch an appeal for help :</p>
-<p><strong>What is the most elegant ringtheoretic framework in which the Bost-Connes Hecke algebra is a motivating example?</strong></p>
-<p>Let us review what we know so far and extend upon it with a couple of observations that may (or may not) be helpful to you. The algebra $\mathcal{H} $ is the algebra of $\mathbb{Q} $-valued functions (under the convolution product) on the double coset-space $\Gamma_0 \backslash \Gamma / \Gamma_0 $ where</p>
-<p>$\Gamma = { \begin{bmatrix} 1 &amp; b \\ 0 &amp; a \end{bmatrix}~:~a,b \in \mathbb{Q}, a &gt; 0 } $ and $\Gamma_0 = { \begin{bmatrix} 1 &amp; n \\ 0 &amp; 1 \end{bmatrix}~:~n \in \mathbb{N}_+ } $</p>
-<p>We have seen that a $\mathbb{Q} $-basis is given by the characteristic functions $X_{\gamma} $ (that is, such that $X_{\gamma}(\gamma’) = \delta_{\gamma,\gamma’} $) with $\gamma $ a rational point represented by the couple $~(a,b) $ (the entries in the matrix definition of a representant of $\gamma $ in $\Gamma $) lying in the fractal comb</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/bostconnesspace.jpg" width="500"></p>
-<p>defined by the rule that $b &lt; \frac{1}{n} $ if $a = \frac{m}{n} $ with $m,n \in \mathbb{N}, (m,n)=1 $. Last time we have seen that the algebra $\mathcal{H} $ is generated as a $\mathbb{Q} $-algebra by the following elements (changing notation)</p>
-<p>$\begin{cases}X_m=X_{\alpha_m} &amp; \text{with } \alpha_m = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; m \end{bmatrix}~\forall m \in \mathbb{N}_+ \\<br>
-X_n^*=X_{\beta_n} &amp; \text{with } \beta_n = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; \frac{1}{n} \end{bmatrix}~\forall n \in \mathbb{N}_+ \\<br>
-Y_{\gamma} = X_{\gamma} &amp; \text{with } \gamma = \begin{bmatrix} 1 &amp; \gamma \\ 0 &amp; 1 \end{bmatrix}~\forall \lambda \in \mathbb{Q}/\mathbb{Z} \end{cases} $</p>
-<p>Using the tricks of last time (that is, figuring out what functions convolution products represent, knowing all double-cosets) it is not too difficult to prove the <strong>defining relations among these generators</strong> to be the following (( if someone wants the details, tell me and I’ll include a ‘technical post’ or consult the <a href="http://www.alainconnes.org/docs/bostconnesscan.pdf">Bost-Connes original paper</a> but note that this scanned version needs 26.8Mb ))</p>
-<p>(1) : $X_n^* X_n = 1, \forall n \in \mathbb{N}_+$</p>
-<p>(2) : $X_n X_m = X_{nm}, \forall m,n \in \mathbb{N}_+$</p>
-<p>(3) : $X_n X_m^* = X_m^* X_n, \text{whenever } (m,n)=1$</p>
-<p>(4) : $Y_{\gamma} Y_{\mu} = Y_{\gamma+\mu}, \forall \gamma,mu \in \mathbb{Q}/\mathbb{Z}$</p>
-<p>(5) : $Y_{\gamma}X_n = X_n Y_{n \gamma},~\forall n \in \mathbb{N}_+, \gamma \in \mathbb{Q}/\mathbb{Z}$</p>
-<p>(6) : $X_n Y_{\lambda} X_n^* = \frac{1}{n} \sum_{n \delta = \gamma} Y_{\delta},~\forall n \in \mathbb{N}_+, \gamma \in \mathbb{Q}/\mathbb{Z}$</p>
-<p>Simple as these equations may seem, they bring us into rather uncharted ringtheoretic territories. Here a few fairly obvious ringtheoretic ingredients of the Bost-Connes Hecke algebra $\mathcal{H} $</p>
-<p><strong>the group-algebra of $\mathbb{Q}/\mathbb{Z} $</strong></p>
-<p>The equations (4) can be rephrased by saying that the subalgebra generated by the $Y_{\gamma} $ is the rational groupalgebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ of the (additive) group $\mathbb{Q}/\mathbb{Z} $. Note however that $\mathbb{Q}/\mathbb{Z} $ is a torsion group (that is, for all $\gamma = \frac{m}{n} $ we have that $n.\gamma = (\gamma+\gamma+ \ldots + \gamma) = 0 $). Hence, the groupalgebra has LOTS of zero-divisors. In fact, this group-algebra doesn’t have any good ringtheoretic properties except for the fact that it can be realized as a limit of finite groupalgebras (semi-simple algebras)</p>
-<p>$\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] = \underset{\rightarrow}{lim}~\mathbb{Q}[\mathbb{Z}/n \mathbb{Z}] $</p>
-<p>and hence is a quasi-free (or formally smooth) algebra, BUT far from being finitely generated…</p>
-<p><strong>the grading group $\mathbb{Q}^+_{\times} $</strong></p>
-<p>The multiplicative group of all positive rational numbers $\mathbb{Q}^+_{\times} $ is a torsion-free Abelian ordered group and it follows from the above defining relations that $\mathcal{H} $ is graded by this group if we give</p>
-<p>$deg(Y_{\gamma})=1,~deg(X_m)=m,~deg(X_n^*) = \frac{1}{n} $</p>
-<p>Now, graded algebras have been studied extensively in case the grading group is torsion-free abelian ordered AND finitely generated, HOWEVER $\mathbb{Q}^+_{\times} $ is infinitely generated and not much is known about such graded algebras. Still, the ordering should allow us to use some tricks such as taking leading coefficients etc.</p>
-<p><strong>the endomorphisms of $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $</strong></p>
-<p>We would like to view the equations (5) and (6) (the latter after multiplying both sides on the left with $X_n^* $ and using (1)) as saying that $X_n $ and $X_n^* $ are normalizing elements. Unfortunately, the algebra morphisms they induce on the group algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ are NOT isomorphisms, BUT endomorphisms. One source of algebra morphisms on the group-algebra comes from group-morphisms from $\mathbb{Q}/\mathbb{Z} $ to itself. Now, it is known that</p>
-<p>$Hom_{grp}(\mathbb{Q}/\mathbb{Z},\mathbb{Q}/\mathbb{Z}) \simeq \hat{\mathbb{Z}} $, the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/profinite-groups-survival-guide.html">profinite completion</a> of $\mathbb{Z} $. A class of group-morphisms of interest to us are the maps given by multiplication by n on $\mathbb{Q}/\mathbb{Z} $. Observe that these maps are <strong>epimorphisms</strong> with a cyclic order n kernel. On the group-algebra level they give us the epimorphisms</p>
-<p>$\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] \longrightarrow^{\phi_n} \mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ such that $\phi_n(Y_{\lambda}) = Y_{n \lambda} $ whence equation (5) can be rewritten as $Y_{\lambda} X_n = X_n \phi_n(Y_{\lambda}) $, which looks good until you think that $\phi_n $ is not an automorphism…</p>
-<p>There are even other (non-unital) algebra endomorphisms such as the map $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] \rightarrow^{\psi_n} R_n $ defined by $\psi_n(Y_{\lambda}) = \frac{1}{n}(Y_{\frac{\lambda}{n}} + Y_{\frac{\lambda + 1}{n}} + \ldots + Y_{\frac{\lambda + n-1}{n}}) $ and then, we can rewrite equation (6) as $Y_{\lambda} X_n^* = X_n^* \psi_n(Y_{\lambda}) $, but again, note that $\psi_n $ is NOT an automorphism.</p>
-<p><strong>almost strongly graded, but not quite…</strong></p>
-<p>Recall from  last time that the characteristic function $X_a $ for any double-coset-class $a \in \Gamma_0 \backslash \Gamma / \Gamma_0 $ represented by the matrix $a=\begin{bmatrix} 1 &amp; \lambda \\ 0 &amp; \frac{m}{n} \end{bmatrix} $ could be written in the Hecke algebra as $X_a = n X_m Y_{n \lambda} X_n^* = n Y_{\lambda} X_m X_n^* $. That is, we can write the Bost-Connes Hecke algebra as</p>
-<p>$\mathcal{H} = \oplus_{\frac{m}{n} \in \mathbb{Q}^+_{\times}}~\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] X_mX_n^* $</p>
-<p>Hence, if only the morphisms $\phi_n $ and $\psi_m $ would be automorphisms, this would say that $\mathcal{H} $ is a strongly $\mathbb{Q}^+_{\times} $-algebra with part of degree one the groupalgebra of $\mathbb{Q}/\mathbb{Z} $.</p>
-<p>However, they are not. But there is an extension of the notion of strongly graded algebras which Fred has dubbed <strong>crystalline graded algebras</strong> in which it is sufficient that the algebra maps are all epimorphisms. (maybe I’ll post about these algebras, another time). However, this is not the case for the $\psi_m $…</p>
-<p>So, what is the most elegant ringtheoretic framework in which the algebra $\mathcal{H} $ fits??? Surely, you can do better than <strong>generalized crystalline graded algebra</strong>…</p>
+			<p>After a lengthy spring-break, let us continue with our course on noncommutative geometry and $SL_2(\mathbb{Z}) $-representations. Last time, we have explained Grothendiecks mantra that <strong>all algebraic curves defined over number fields are contained in the profinite compactification<br>
+$\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of the modular group $SL_2(\mathbb{Z}) $ and in the knowledge of a certain subgroup G of its group of outer automorphisms</strong>. In particular we have seen that many curves defined over the algebraic numbers $\overline{\mathbb{Q}} $ correspond to permutation representations of $SL_2(\mathbb{Z}) $. The profinite compactification $\widehat{SL_2}=\widehat{SL_2(\mathbb{Z})} $ is a continuous group, so it makes sense to consider its <strong>continuous</strong> n-dimensional representations $\mathbf{rep}_n^c~\widehat{SL_2} $ Such representations are known to have a finite image in $GL_n(\mathbb{C}) $ and therefore we get an embedding $\mathbf{rep}_n^c~\widehat{SL_2} \hookrightarrow \mathbf{rep}_n^{ss}~SL_n(\mathbb{C}) $ into all n-dimensional (semi-simple) representations of $SL_2(\mathbb{Z}) $. We consider such semi-simple points as <strong>classical objects</strong> as they are determined by – curves defined over $\overline{Q} $ – representations of (sporadic) finite groups – modlart data of fusion rings in RCTF – etc… To get a feel for the distinction between these continuous representations of the cofinite completion and all representations, consider the case of $\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n \mathbb{Z} $. Its one-dimensional continuous representations are determined by roots of unity, whereas all one-dimensional (necessarily simple) representations of $\mathbb{Z}=C_{\infty} $ are determined by all elements of $\mathbb{C} $. Hence, the image of $\mathbf{rep}_1^c~\hat{\mathbb{Z}} \hookrightarrow \mathbf{rep}_1~C_{\infty} $ is contained in the unit circle</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/unitcircle.jpg" alt=""></p>
+<p>and though these points are very special there are enough of them (technically, they form a Zariski dense subset of all representations). Our aim will be twofold : (1) when viewing a classical object as a representation of $SL_2(\mathbb{Z}) $ we can define its <strong>modular content</strong> (which will be the noncommutative tangent space in this classical point to the noncommutative manifold of $SL_2(\mathbb{Z}) $). In this way we will associate noncommutative gadgets to our classical object (such as orders in central simple algebras, infinite dimensional Lie algebras, noncommutative potentials etc. etc.) which give us new tools to study these objects. (2) conversely, as we control the tangentspaces in these special points, they will allow us to determine other $SL_2(\mathbb{Z}) $-representations and as we vary over all classical objects, we hope to get ALL finite dimensional modular representations. I agree this may all sound rather vague, so let me give one example we will work out in full detail later on. <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=297">Remember</a> that one can reconstruct the sporadic simple Mathieu group $M_{24} $ from the dessin d’enfant</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg" alt=""></p>
+<dl>
+<dt>This</dt>
+<dt>dessin determines a 24-dimensional permutation representation (of</dt>
+<dt>$M_{24} $ as well of $SL_2(\mathbb{Z}) $) which</dt>
+<dt>decomposes as the direct sum of the trivial representation and a simple</dt>
+<dt>23-dimensional representation. We will see that the noncommutative</dt>
+<dt>tangent space in a semi-simple representation of</dt>
+<dt>$SL_2(\mathbb{Z}) $ is determined by a <strong>quiver</strong> (that is, an</dt>
+<dt>oriented graph) on as many vertices as there are non-isomorphic simple</dt>
+<dt>components. In this special case we get the quiver on two points</dt>
+<dt>$\xymatrix{\vtx{} \ar@/^2ex/[rr] &amp; &amp; \vtx{} \ar@/^2ex/[ll]</dt>
+<dt>\ar@{=&gt;}@(ur,dr)^{96} } $ with just one arrow in each direction</dt>
+<dt>between the vertices and 96 loops in the second vertex. To the</dt>
+<dt>experienced tangent space-reader this picture (and in particular that</dt>
+<dt>there is a unique cycle between the two vertices) tells the remarkable</dt>
+<dt>fact that there is **a distinguished one-parameter family of</dt>
+<dt>24-dimensional simple modular representations degenerating to the</dt>
+<dt>permutation representation of the largest Mathieu-group**. Phrased</dt>
+<dt>differently, there is a specific noncommutative modular Riemann surface</dt>
+<dt>associated to $M_{24} $, which is a new object (at least as far</dt>
+<dt>as I’m aware) associated to this most remarkable of sporadic groups.</dt>
+<dt>Conversely, from the matrix-representation of the 24-dimensional</dt>
+<dt>permutation representation of $M_{24} $ we obtain representants</dt>
+<dt>of all of this one-parameter family of simple</dt>
+<dt>$SL_2(\mathbb{Z}) $-representations to which we can then perform</dt>
+<dt>noncommutative flow-tricks to get a Zariski dense set of all</dt>
+<dt>24-dimensional simples lying in the same component. (Btw. there are</dt>
+<dt>also such noncommutative Riemann surfaces associated to the other</dt>
+<dt>sporadic Mathieu groups, though not to the other sporadics…) So this</dt>
+<dt>is what we will be doing in the upcoming posts (10) : explain what a</dt>
+<dt>noncommutative tangent space is and what it has to do with quivers (11)</dt>
+<dd>what is the noncommutative manifold of $SL_2(\mathbb{Z}) $? and what is its connection with the Kontsevich-Soibelman coalgebra? (12)</dd>
+<dd>is there a noncommutative compactification of $SL_2(\mathbb{Z}) $? (and other arithmetical groups) (13) : how does one calculate the noncommutative curves associated to the Mathieu groups? (14) : whatever comes next… (if anything).</dd>
+</dl>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/bost-connes-for-ringtheorists/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-56 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-geometry tag-m-geometry tag-modular tag-noncommutative tag-permutation-representation tag-procesi tag-profinite tag-representations tag-simples tag-topology entry">
+	</div><div class="post-75 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-arxiv tag-brauer tag-galois tag-geometry tag-grothendieck tag-mathieu tag-modular tag-monster tag-moonshine tag-permutation-representation tag-profinite tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-noncommutative-geometry-2/">Anabelian &amp; Noncommutative Geometry 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-geometry/">anabelian geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 19, 2007 by lieven	</p>
+		Published March 22, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=53">Last time</a> (possibly with help from the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=54">survival guide</a>) we have seen that the universal map from the modular group $\Gamma = PSL_2(\mathbb{Z}) $ to its profinite completion $\hat{\Gamma} = \underset{\leftarrow}{lim}~PSL_2(\mathbb{Z})/N $ (limit over all finite index normal subgroups $N $) gives an embedding of the sets of (continuous) simple finite dimensional representations</p>
-<p>$\mathbf{simp}_c~\hat{\Gamma} \subset \mathbf{simp}~\Gamma $</p>
-<p>and based on the example $\mu_{\infty} = \mathbf{simp}_c~\hat{\mathbb{Z}} \subset \mathbf{simp}~\mathbb{Z} = \mathbb{C}^{\ast} $ we would like the above embedding to be dense in some kind of noncommutative analogon of the <a href="http://en.wikipedia.org/wiki/Zariski_topology">Zariski topology</a> on $\mathbf{simp}~\Gamma $.</p>
-<p>We use the Zariski topology on $\mathbf{simp}~\mathbb{C} \Gamma $ as in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=38">these</a> <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=39">two</a> <strong>M-geometry</strong> posts (( already, I regret terminology, I should have just called it noncommutative geometry )). So, what’s this idea in this special case? Let $\mathfrak{g} $ be the vectorspace with basis the conjugacy classes of elements of $\Gamma $ (that is, the space of class functions). As explained <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=39">here</a> it is a consequence of the Artin-Procesi theorem that the linear functions $\mathfrak{g}^{\ast} $ separate finite dimensional (semi)simple representations of $\Gamma $. That is we have an embedding</p>
-<p>$\mathbf{simp}~\Gamma \subset \mathfrak{g}^{\ast} $</p>
-<p>and we can define <strong>closed</strong> subsets of $\mathbf{simp}~\Gamma $ as subsets of simple representations on which a set of class-functions vanish. With this definition of Zariski topology it is immediately clear that the image of $\mathbf{simp}_c~\hat{\Gamma} $ is dense. For, suppose it would be contained in a proper closed subset then there would be a class-function vanishing on all simples of $\hat{\Gamma} $ so, in particular, there should be a bound on the number of simples of finite quotients $\Gamma/N $ which clearly is not the case (just look at the quotients $PSL_2(\mathbb{F}_p) $).</p>
-<p>But then, the same holds if we replace ‘simples of $\hat{\Gamma} $’ by ‘simple components of permutation representations of $\Gamma $’. This is the importance of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbols</a> to the representation problem of the modular group. They give us a manageable subset of simples which is nevertheless dense in the whole space. To utilize this a natural idea might be to ask what such a permutation representation <strong>can see</strong> of the modular group, or in geometric terms, what the <strong>tangent space</strong> is to $\mathbf{simp}~\Gamma $ in a permutation representation (( more precisely, in the ‘cluster’ of points making up the simple components of the representation representation )). We will call this the <strong>modular content</strong> of the permutation representation and to understand it we will have to compute the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=37">tangent quiver</a> $\vec{t}~\mathbb{C} \Gamma $.</p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=64">Last time</a> we saw<br>
+that a curve defined over $\overline{\mathbb{Q}} $ gives rise<br>
+to a permutation representation of $PSL_2(\mathbb{Z}) $ or one<br>
+of its subgroups $\Gamma_0(2) $ (of index 2) or<br>
+$\Gamma(2) $ (of index 6).  As the corresponding<br>
+monodromy group is finite, this representation factors through a normal<br>
+subgroup of finite index, so it makes sense to look at the <strong>profinite<br>
+completion</strong> of $SL_2(\mathbb{Z}) $, which is the inverse limit<br>
+of finite<br>
+groups  $\underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $<br>
+where N ranges over all normalsubgroups of finite index. These<br>
+profinte completions are horrible beasts even for easy groups such as<br>
+$\mathbb{Z} $. Its profinite completion<br>
+is</p>
+<p>$\underset{\leftarrow}{lim}~\mathbb{Z}/n\mathbb{Z} =<br>
+\prod_p \hat{\mathbb{Z}}_p $</p>
+<p>where the right hand side<br>
+product of p-adic integers ranges over all prime numbers!  The<br>
+_absolute Galois group_<br>
+$G=Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ acts on all curves<br>
+defined over $\overline{\mathbb{Q}} $ and hence (via the Belyi<br>
+maps ans the corresponding monodromy permutation representation) there<br>
+is an action of $G $ on the profinite completions of the<br>
+carthographic groups.</p>
+<p>This is what Grothendieck calls <strong>anabelian<br>
+algebraic geometry</strong></p>
+<blockquote><p> Returning to the general<br>
+case, since finite maps can be interpreted as  coverings over<br>
+$\overline{\mathbb{Q}} $ of an algebraic curve defined over<br>
+the prime field $~\mathbb{Q} $ itself,  it follows that the<br>
+Galois group $G $ of $\overline{\mathbb{Q}} $ over<br>
+$~\mathbb{Q} $ acts on the category of these  maps in a<br>
+natural way. <br> For instance, the operation of an automorphism<br>
+ $~\gamma \in G $ on a spherical map given by the rational<br>
+function above is obtained  by applying $~\gamma $ to the<br>
+coefficients of the polynomials P , Q. Here, then, is  that<br>
+mysterious group $G $ intervening as a transforming agent on<br>
+topologico-  combinatorial forms of the most elementary possible<br>
+nature, leading us to  ask questions like: are such and such oriented<br>
+maps ‚conjugate or: exactly  which are the conjugates of a given<br>
+oriented map? (Visibly, there is only a  finite number of these). <br> I considered some concrete cases (for coverings of low degree) by<br>
+various methods, J. Malgoire considered some others ‚ I doubt that<br>
+there is  a uniform method for solving the problem by computer. My<br>
+reflection  quickly took a more conceptual path, attempting to<br>
+apprehend the nature of this action of G. <br> One sees immediately<br>
+that roughly speaking, this  action is expressed by a certain<br>
+outer action of G on the profinite com-  pactification of the<br>
+oriented cartographic group $C_+^2 = \Gamma_0(2) $ , and this<br>
+action in its  turn is deduced by passage to the quotient of the<br>
+canonical outer action of  G on the profinite fundamental group<br>
+$\hat{\pi}_{0,3} $ of <br> $(U_{0,3})_{\overline{\mathbb{Q}}} $  where<br>
+$U_{0,3} $ denotes  the typical curve of genus 0 over the<br>
+prime field Q, with three points re-  moved. <br> This is how my<br>
+attention was drawn to what I have since termed  <strong>anabelian<br>
+algebraic geometry</strong>, whose starting point was exactly a study<br>
+ (limited for the moment to characteristic zero) of the action of<br>
+absolute  Galois groups (particularly the groups Gal(K/K),<br>
+where K is an extension of finite type of the prime field) on<br>
+(profinite) geometric fundamental  groups of algebraic varieties<br>
+(defined over K), and more particularly (break-  ing with a<br>
+well-established tradition) fundamental groups which are very far<br>
+ from abelian groups (and which for this reason I call<br>
+anabelian). <br> Among  these groups, and very close to<br>
+the group $\hat{\pi}_{0,3} $ , there is the profinite<br>
+compactification of the modular group $Sl_2(\mathbb{Z}) $,<br>
+whose quotient by its centre  ±1 contains the former as congruence<br>
+subgroup mod 2, and can also be  interpreted as an oriented<br>
+cartographic group, namely the one classifying triangulated<br>
+oriented maps (i.e. those whose faces are all triangles or<br>
+ monogons).  </p></blockquote>
+<p>and a bit further, on page<br>
+250</p>
+<blockquote><p> I would like to conclude this rapid outline<br>
+with a few words of commentary on the truly unimaginable richness<br>
+of a typical anabelian group such  as $SL_2(\mathbb{Z}) $<br>
+ doubtless the most remarkable discrete infinite group ever<br>
+encountered, which appears in a multiplicity of avatars (of which<br>
+certain have been briefly touched on in the present report), and which<br>
+from the  point of view of Galois-Teichmuller theory can be<br>
+considered as the fundamental ‚building block‚ of the<br>
+Teichmuller tower <br> The element of the  structure of<br>
+$Sl_2(\mathbb{Z}) $ which fascinates me above all is of course<br>
+the outer  action of G on its profinite compactification. By<br>
+Bielyi’s theorem, taking the profinite compactifications of subgroups<br>
+of finite index of $Sl_2(\mathbb{Z}) $,  and the induced<br>
+outer action (up to also passing to an open subgroup of  G), we<br>
+essentially find the fundamental groups of all algebraic curves (not<br>
+ necessarily compact) defined over number fields K, and the outer<br>
+action of  $Gal(\overline{K}/K) $ on them  at least it is<br>
+true that every such fundamental group  appears as a quotient of one<br>
+of the first groups. <br> Taking the anabelian  yoga<br>
+(which remains conjectural) into account, which says that an anabelian<br>
+algebraic curve over a number field K (finite extension of Q) is<br>
+ known up to isomorphism when we know its mixed fundamental group (or<br>
+ what comes to the same thing, the outer action of<br>
+$Gal(\overline{K}/K) $ on its profinite geometric<br>
+fundamental group), we can thus say that <br> <strong>all algebraic<br>
+curves defined over number fields are contained in the profinite<br>
+compactification  $\widehat{SL_2(\mathbb{Z})} $ and in the<br>
+knowledge of a certain subgroup G of its group of outer<br>
+automorphisms!</strong> </p></blockquote>
+<p>To study the absolute<br>
+Galois group $Gal(\overline{\mathbb{\mathbb{Q}}}/\mathbb{Q}) $ one<br>
+investigates its action on dessins denfants. Each dessin will be part of<br>
+a finite family of dessins which form one orbit under the Galois action<br>
+and one needs to find invarians to see whether two dessins might belong<br>
+to the same orbit. Such invariants are called _Galois invariants_ and<br>
+quite a few of them are known.</p>
+<p>Among these the easiest to compute<br>
+are</p>
+<ul>
+<li>the valency list of a dessin : that is the valencies of all<br>
+vertices of the same type in a dessin   </li>
+<li>the monodromy group of a dessin : the subgroup of the symmetric group $S_d $ where d is<br>
+the number of edges in the dessin  generated by the partitions $\tau_0 $<br>
+and $\tau_1 $    For example, we have <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=62">seen<br>
+before</a> that the two<br>
+Mathieu-dessins  </li>
+</ul>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/twomathieus.jpg"></p>
+<p>form a Galois orbit. As graphs (remeber we have to devide each<br>
+of the edges into two and the midpoints of these halfedges form one type<br>
+of vertex, the other type are the black vertices in the graphs) these<br>
+are isomorphic, but NOT as dessins as we have to take the embedding of<br>
+them on the curve into account. However, for both dessins the valency<br>
+lists are  (white) : (2,2,2,2,2,2) and (black) :<br>
+(3,3,3,1,1,1)  and one verifies that both monodromy groups are<br>
+isomorphic to the Mathieu simple group $M_{12} $ though they are<br>
+not conjugated as subgroups of $S_{12} $.</p>
+<p>Recently, new<br>
+Galois invariants were obtained from physics. In <a href="http://www.arxiv.org/abs/hep-th/0611082/">Children’s drawings<br>
+from Seiberg-Witten curves</a><br>
+the authors argue that there is a close connection between Grothendiecks<br>
+programme of classifying dessins into Galois orbits and the physics<br>
+problem of classifying phases of N=1 gauge theories…</p>
+<p>Apart<br>
+from curves defined over $\overline{\mathbb{Q}} $ there are<br>
+other sources of semi-simple $SL_2(\mathbb{Z}) $<br>
+representations. We will just mention two of them and may return to them<br>
+in more detail later in the course.</p>
+<p><strong>Sporadic simple groups and<br>
+their representations</strong> There are 26 exceptional finite simple groups<br>
+and as all of them are generated by two elements, there are epimorphisms<br>
+$\Gamma(2) \rightarrow S $ and hence all their representations<br>
+are also semi-simple $\Gamma(2) $-representations. In fact,<br>
+looking at the list of ‘standard generators’ of the sporadic<br>
+simples</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/gensporadics.jpg" alt=""></p>
+<p>(here the conjugacy classes of the generators follow the<br>
+notation of the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/">Atlas project</a>) we see that all but<br>
+possibly one are epimorphic images of $\Gamma_0(2) = C_2 \ast<br>
+C_{\infty} $ and that at least 12 of then are epimorphic images<br>
+of $PSL_2(\mathbb{Z}) = C_2 \ast<br>
+C_3 $.</p>
+<p><strong>Rational conformal field theories</strong>  Another<br>
+source of $SL_2(\mathbb{Z}) $ representations is given by the<br>
+modular data associated to rational conformal field theories.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/moonshinebeyond.jpg" style="float:left;margin-right:10px;"> These<br>
+representations also factor through a quotient by a finite index normal<br>
+subgroup and are therefore again semi-simple<br>
+$SL_2(\mathbb{Z}) $-representations. For a readable<br>
+introduction to all of this see chapter 6 \”Modular group<br>
+representations throughout the realm\” of the<br>
+book   <a href="http://www.amazon.co.uk/Moonshine-Beyond-Monster-Connecting-Mathematical/dp/0521835313">Moonshine beyond the monster  the bridge connecting algebra, modular forms and physics</a> by <a href="http://www.math.ualberta.ca/~tgannon/">Terry<br>
+Gannon</a>. In fact, the whole book<br>
+is a good read. It introduces a completely new type of scientific text,<br>
+that of a neverending survey paper…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-noncommutative-geometry-2/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-54 post type-post status-publish format-standard hentry category-featured tag-galois tag-grothendieck tag-groups tag-modular tag-profinite tag-representations tag-topology entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/profinite-groups-survival-guide/">profinite groups survival guide</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published December 14, 2007 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galois2.jpg" style="float:left;margin-right:10px;"> Even if you don’t know the formal definition of a profinte group, you know at least one example which explains the concept : the <a href="http://en.wikipedia.org/wiki/%C3%89variste_Galois">Galois</a> group of the algebraic numbers $Gal = Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ aka the absolute Galois group. By definition it is the group of all $\mathbb{Q} $-isomorphisms of the algebraic closure $\overline{\mathbb{Q}} $. Clearly, it is an object of fundamental importance for mathematics but in spite of this very little is known about it. For example, it obviously is an infinite group but, apart from the complex conjugation, try to give one (1!) other nontrivial element… On the other hand we know lots of finite <strong>quotients</strong> of $Gal $. For, take any finite Galois extension $\mathbb{Q} \subset K $, then its Galois group $G_K = Gal(K/\mathbb{Q}) $ is a finite group and there is a natural onto morphism $\pi_K~:~Gal \rightarrow G_K $ obtained by dividing out all $K $-automorphisms of $\overline{\mathbb{Q}} $. Moreover, all these projections fit together nicely. If we take a larger Galois extension $K \subset L $ then classical Galois theory tells us that there is a projection $\pi_{LK}~:~G_L \rightarrow G_K $ by dividing out the normal subgroup of all $K $-automorphisms of $L $ and these finite maps are compatible with those from the absolute Galois group, that is, for all such finite Galois extensions, the diagram below is commutative</p>
-<p>[tex]\xymatrix{Gal \ar[rr]^{\pi_L} \ar[rd]_{\pi_K} &amp; &amp; G_L \ar[ld]^{\pi_{LK}} \\<br>
-&amp; G_K &amp;}[/tex]</p>
-<p>By going to larger and larger finite Galois extensions $L $ we get closer and closer to the algebraic closure $\overline{Q} $ and hence a better and better finite approximation $G_L $ of the absolute Galois group $Gal $. Still with me? Congratulations, you just rediscovered the notion of a profinite group! Indeed, the Galois group is the projective limit</p>
-<p>$Gal = \underset{\leftarrow}{lim}~G_L $</p>
-<p>over all finite Galois extensions $L/\mathbb{Q} $. If the term ‘projective limit’ scares you off, it just means that all the projections $\pi_{KL} $ coming from finite Galois theory are compatible with those coming from the big Galois group as before. That’s it : profinite groups are just <strong>pro</strong>jective limits of <strong>finite</strong> groups.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/krull.jpg" style="float:right;margin-left:10px;"> These groups come equipped with a natural topology : the <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Krull.html">Krull</a> topology. Again, this notion is best clarified by considering the absolute Galois group. Now that we have $Gal $ we would like to extend the classical Galois correspondence between subgroups and subfields $\mathbb{Q} \subset K \subset \overline{\mathbb{Q}} $ and between normal subgroups and Galois subfields. For each finite Galois extension $K/\mathbb{Q} $ we have a normal subgroup of finite index, the kernel  $U_K=Ker(\pi_K) $ of the projection map above. Let us take the set of all $U_K $ as a fundamental system of neighborhoods of the identity element in $Gal $.  This defines a topology on $Gal $ and this is the Krull topology. As every open subgroup has finite index it is clear that this turns $Gal $ into a compact topological group. Its purpose is that we can now extend the finite Galois correspondence to <strong>Krull’s Galois theorem</strong> :</p>
-<blockquote><p>There is a bijective lattice inverting Galois correspondence between the set of all <strong>closed</strong> subgroups of $Gal $ and the set of all subfields $\mathbb{Q} \subset F \subset \overline{\mathbb{Q}} $. Finite field extensions correspond in this bijection to <strong>open</strong> subgroups and the usual normal subgroup and factor group correspondences hold!</p></blockquote>
-<p>So far we had a mysterious group such as $Gal $ and reconstructed it from all its finite quotients as a projective limit. Now we can reverse the situation : suppose we have a wellknown group such as the modular group $\Gamma = PSL_2(\mathbb{Z}) $, then we can look at the set of all its normal subgroups $U $ of finite index. For each of those we have a quotient map to a finite group $\pi_U~:~\Gamma \rightarrow G_U $ and clearly if $U \subset V $ we have a quotient map of finite groups $\pi_{UV}~:~G_U \rightarrow G_V $ compatible with the quotient maps from $\Gamma $</p>
-<p>[tex]\xymatrix{\Gamma \ar[rr]^{\pi_U} \ar[rd]_{\pi_V} &amp; &amp; G_U \ar[ld]^{\pi_{UV}} \\<br>
-&amp; G_V &amp;}[/tex]</p>
-<p>For the family of finite groups $G_U $ and groupmorphisms $\pi_{UV} $ we can ask for the ‘best’ group mapping to each of the $G_U $ compatible with the groupmaps $G_{UV} $. By ‘best’ we mean that any other group with this property will have a morphism to the best-one such that all quotient maps are compatible. This ‘best-one’ is called the projective limit</p>
-<p>$\hat{\Gamma} = \underset{\leftarrow}{lim}~G_U $</p>
-<p>and as a profinite group it has again a Krull topology making it into a compact group. Because the modular group $\Gamma $ had quotient maps to all the $G_U $ we know that there must be a groupmorphism to the best-one<br>
-$\phi~:~\Gamma \rightarrow \hat{\Gamma} $ and therefore we call $\hat{\Gamma} $ the <strong>profinite compactification</strong> (or profinite completion) of the modular group.</p>
-<p>A final remark about finite dimensional representations. Every <strong>continuous</strong> complex representation of a profinite group like the absolute Galois group $Gal \rightarrow GL_n(\mathbb{C}) $ has finite image and this is why they are of little use for people studying the Galois group as it conjecturally reduces the study of these representations to ‘just’ all representations of all finite groups. Instead they consider representations to other topological fields such as p-adic numbers $Gal \rightarrow GL_n(\mathbb{Q}_p) $ and call these <strong>Galois representations</strong>.</p>
-<p>For people interested in Grothendieck’s dessins d’enfants, however, continuous complex representations of the profinite compactification $\hat{\Gamma} $ is exactly their object of study and via the universal map $\phi~:~\Gamma \rightarrow \hat{\Gamma} $ above we have an embedding</p>
-<p>$\mathbf{rep}_c~\hat{\Gamma} \rightarrow \mathbf{rep}~\Gamma $</p>
-<p>of them in all finite dimensional representations of the modular group (<br>
-and we have a similar map restricted to simple representations). I hope this clarifies a bit obscure terms in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=53">previous post</a>. If not, drop a comment.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/profinite-groups-survival-guide/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -267,9 +393,7 @@ and we have a similar map restricted to simple representations). I hope this cla
 		<div class="nav-links"><a class="prev page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/2/">Previous</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/">1</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/2/">2</a>
-<span aria-current="page" class="page-numbers current">3</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/4/">4</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/4/">Next</a></div>
+<span aria-current="page" class="page-numbers current">3</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -284,7 +408,7 @@ and we have a similar map restricted to simple representations). I hope this cla
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">54</span>
+        <span class="ssp-id" style="display:none">75</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
