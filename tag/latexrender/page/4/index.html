@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,304 +147,336 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>latexrender</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-204 post type-post status-publish format-standard hentry category-imath tag-dvonn tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-sudoku tag-wordpress entry">
+	<div class="post-211 post type-post status-publish format-standard hentry category-stories tag-games tag-geometry tag-latex tag-latexrender tag-mac tag-noncommutative tag-quivers entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-and-work-ahead/">mathML and work ahead</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/changes/">changes</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 8, 2007 by lieven	</p>
+		Published December 13, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It has<br>
-been a difficult design decision, but I‚Äôm going to replace the <a href="http://www.sixthform.info/steve/wordpress/">LaTeXRender WordPress<br>
-Plugin</a> for <a href="http://www.w3.org/Math/">mathML</a> as the<br>
-default TeX-interface for NeverEndingBooks. I will keep LaTeXRender on<br>
-standby as I may have to use exotic packages or commands that iTeX does<br>
-not deliver, but for most math-related posts, MathML will do the job<br>
-nicely (as <a href="http://golem.ph.utexas.edu/category/">the n-category<br>
-cafe</a> shows every day (or even more often)). Not that I stopped being<br>
-a dilettante but I’m going to do most of my writings (including<br>
-blog-posts) using <a href="http://www.literatureandlatte.com/">Scrivener</a> (more on this<br>
-another time) and Scrivener supports <a href="http://fletcher.freeshell.org/wiki/MultiMarkdown">MultiMarkdown</a> and allows exporting to LaTeX and XHTML (using MathML).</p>
-
-<p>I could never have pulled this off in such a short time without <a href="http://golem.ph.utexas.edu/~distler/blog/">Jacques Distler</a><br>
-more or less on constant stand-by (thanks Jacques!). Looking at the<br>
-times his emails were send I have no idea in which time zone he lives<br>
-(let alone sleeps…). So, here a walk-through the changes :</p>
-<p>As<br>
-I’m on WP 2.0.5 I’ll start with Frederick’ <a href="http://www.ibiblio.org/litlfred/mathBlog/projects/itextomml">post</a>. He tells me I have to install first the itex2MML binary as<br>
-explained <a href="http://golem.ph.utexas.edu/~distler/blog/archives/000367.html">by<br>
-Jacques</a> but I find that there is more recent <a href="http://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html"><br>
-material</a> and therefore download the most recent imath2MML-package<br>
-and follow the readme. There is a Mac OSX binary but it’s not clear<br>
-for what processor (PPC/Intel/Binary) but a quick mail to Jacques learns<br>
-me that it’s PPC which is fine by me but on the spot he puts a<br>
-universal binary online, so whatever your Mac is you can just download<br>
-the binary, copy it to /usr/local/bin and make sure its chmodded<br>
-755.</p>
-<p>Back to Frederick’s <a href="http://www.ibiblio.org/litlfred/mathBlog/projects/itextomml">post</a>, download and install the plugin itexToMML.php in the usual way<br>
-(fortunately I spot just in time that I have to change one line saying<br>
-where my itex2MML binary is (in Frederick’s file it is NOT the default<br>
-location)). You can verify whether the plugin and itex2MML do what they<br>
-are supposed to do by typing a LaTeX-command in a post and save it. The<br>
-output will not produce the desired formula but have a look at the<br>
-source file and see whether there is some mathML code in it. If so,<br>
-fine! If not, go back and check everything.</p>
-<p>If this works, it is<br>
-“merely” a problem of getting your mathML served. Frederick suggests<br>
-to unpack wordpress_mathML.zip in the wp-includes directory (but you<br>
-better make sure you have made a copy of the original class.php and<br>
-functions-formatting.php files. In the end I decided against this<br>
-approach (that is, to replace only the functions-formatting.php but NOT<br>
-the class.php file). If you have two or more themes you want to<br>
-maintain, it is probably better to change the headers (because this is<br>
-what we have to do to get mathML served) only in those themes which are<br>
-XML-sound. In my case, the Command Line Interface theme most certainly is NOT!!!).</p>
-<p>Go to your<br>
-theme-files and look for the header.php (or similar) file and replace<br>
-the default header by the code in the addendum to <a href="http://golem.ph.utexas.edu/~distler/blog/archives/000367.html"><br>
-this post</a> within php-tags. If you can go to your blog-page then you<br>
-are in good shape and things should work well (apart possibly from<br>
-layout considerations, see below). Of course, in my case i was greeted<br>
-by ” XML “yellow screen of death” (as Jacques calls<br>
-it) and I was convinced I did something wrong, so I tried out several<br>
-useless things for a couple of hours before it dawned on me that the<br>
-reason might just be that my blog-files were not valid XHTML (and the<br>
-new headers are very demanding on serving only well-form XHTML). I had<br>
-to modify all changes I made to sidebars etc. as well as rewrite parts<br>
-of my first posts (I used to take a rather liberal view on writing<br>
-blog-posts, writing a mixture between Markdown and improvised HTML and<br>
-in the process was very lax about closing IMG-tags and the likes).<br>
-But after some time and numerous corrections to the files I got the<br>
-main-page up and running (and even had the mathML served as a readable<br>
-formula) apart from the fact that I barely recognized my own site.</p>
-<p>I printed out source files of the page with and without changed<br>
-headers and couldn‚Äôt find a difference. So, it had to do with the<br>
-CSS-style files, but why on earth would the new headers be picky about<br>
-CSS? But as a last resort, after narrowing the search down to one<br>
-CSS-line, I asked Jacques whether he had an idea what went on. His reply<br>
-will be remembered for quite some time :</p>
-<blockquote><p>A fascinating<br>
-question.  The answer is that it *is* following the CSS directive, but<br>
-in XHTML, ‘body’ is not what you think it is.  ‘body’ is just big enough<br>
-to contain its content. It does not fill the viewport. ‘html’ fills the<br>
-viewport.  The solution (a solution) is described in<br>
-http://golem.ph.utexas.edu/~distler/blog/archives/000203.html
-</p></blockquote>
-<p>Many hours later, I still haven‚Äôt got a clue what<br>
-this is all about, but I blindly followed the hint and surely all<br>
-problems vanished. In short, another day wasted in front of a<br>
-computer-screen.</p>
-<p>At the moment I’m back to old headers and<br>
-will not be writing mathML for some time as I have the vast job ahead to<br>
-validate all my previous posts to XHTML-standards (if not you would see<br>
-more yellows screens of death than anything else. So, here‚Äôs the<br>
-strategy I’ll be taking in the weeks ahead (I’ll sleep on it tonight<br>
-so if any of you think there is a better way, reply quickly)</p>
+			<p>Tomorrow<br>
+I’ll give my last class of the semester (year?) so it is about time to<br>
+think about things to do (such as preparing the courses for the<br>
+“master program on noncommutative geometry”) and changes to make to<br>
+this weblog (now that it passed the 25000 mark it is time for something<br>
+different). In the sidebar I’ve added a little poll to let you guess<br>
+what changes 2005 will bring to this blog (if I find the time over<br>
+Christmas to implement it). In short, <strong>@matrix</strong> will<br>
+become the portal of a little company I’ll start up (seems<br>
+_the_ thing to do now). Here are some possible names/goals. Which<br>
+one will it be? Vote and find out after Christmas.</p>
+<p><strong>WebMathNess</strong> is a Web-service company helping lazy<br>
+mathematicians to set up their website and make it <a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXRender</a> savvy<br>
+(free restyling every 6 months).</p>
+<p><strong>iHomeEntertaining</strong> is a<br>
+Tech-company helping Mac-families to get most out of their valuable<br>
+computers focussing on Audio-Photo-Video streaming along their <a href="http://www.apple.com/airportextreme/">Airport-network</a>.</p>
+<p><strong>SnortGipfGames</strong> is a Game-company focussing on the<br>
+mathematical side of the <a href="http://www.gipf.com/">Gipf project<br>
+games</a> by distributing Snort-versions of them.</p>
+<p><strong>NeverendingBooks</strong> is a Publishing-company specializing<br>
+in neverending mathematical course- and book-projects offering their<br>
+hopeless authors print on demand and eprint services.</p>
+<p><strong>QuiverMerch</strong> is a Merchandising-company specializing in<br>
+quivers. For example, T-shirts with the tame quiver classification,<br>
+Calogero-Moser coffee mugs, Lego-boxes to construct local quivers<br>
+etc.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/changes/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-182 post type-post status-publish format-standard hentry category-stories tag-apple tag-azumaya tag-brauer tag-google tag-jacobian tag-latex tag-latexrender tag-procesi entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/jacobian-update/">Jacobian update</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published November 13, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/crossroads.jpg" alt="" style="float:left;margin-right:10px;"></p>
+<p>One way to increase the <a href="http://www.blogshares.com/blogs.php?blog=https://lievenlebruyn.github.io/neverendingbooks/">blogshare-value</a> of this site might be to<br>
+  give readers more of what they want. In fact, there is an excellent<br>
+  guide for those who really want to increase traffic on their site<br>
+  called <a href="http://www.searchengineworld.com/misc/guide.htm">26<br>
+  Steps to 15k a Day</a>. A somewhat sobering suggestion is rule S :
+  </p>
+<blockquote>
+<p>“Think about what people want. They<br>
+  aren&apos;t coming to your site to view “your content”,<br>
+  they are coming to your site looking for “their<br>
+  content”.”</p>
+</blockquote>
+<p>But how do we know what<br>
+  people want? Well, by paying attention to Google-referrals according<br>
+  to rule U :  </p>
+<blockquote>
+<p>“The search engines will<br>
+  tell you exactly what they want to be fed – listen closely, there is<br>
+  gold in referral logs, it&apos;s just a matter of panning for<br>
+  it.”  </p>
+</blockquote>
+<p>And what do these Google-referrals<br>
+  show over the last couple of days? Well, here are the top recent<br>
+  key-words given to Google to get here :  </p>
+<blockquote>
+<p>13 :<br>
+  carolyn dean jacobian conjecture <br>   11 : carolyn dean jacobian<br>
+  <br>   9 : brauer severi varieties <br>   7 : latexrender <br>
+  7 : brauer severi <br>   7 : spinor bundles <br>   7 : ingalls<br>
+  azumaya <br>   6 : [Unparseable or potentially dangerous latex<br>
+  formula Error 6 ] <br>   6 : jacobian conjecture carolyn dean  </p>
+</blockquote>
+<p>See a pattern? People love to hear right now about<br>
+  the solution of the Jacobian conjecture in the plane by Carolyn Dean.<br>
+  Fortunately, there are a couple of things more I can say about this<br>
+  and it may take a while before you know why there is a photo of Tracy<br>
+  Chapman next to this post…  </p>
+<p>First, it seems I only got<br>
+  part of the <a href="http://groups.google.com/groups?dq=&amp;hl=en&amp;lr=&amp;group=sci.math.research&amp;selm=d29cmre258j5%40legacy">Melvin Hochster<br>
+  email</a>. Here is the final part I was unaware of (thanks to <a href="http://www.math.columbia.edu/~woit/blog/">not even wrong</a>)
+  </p>
+<blockquote>
+<p>Earlier papers established the following: if<br>
+  there is <br>   a counterexample, the leading forms of $f$ and $g$<br>
+  may <br>   be assumed to have the form $(x^a y^b)^J$ and $(x^a<br>
+  y^b)^K$, <br>   where $a$ and $b$ are relatively prime and neither<br>
+  $J$ <br>   nor $K$ divides the other (Abhyankar, 1977). It is known<br>
+  that <br>   $a$ and $b$ cannot both be $1$ (Lang, 1991) and that one<br>
+  may <br>   assume that $C[f,g]$ does not contain a degree one<br>
+  polynomial <br>   in $x, y$ (Formanek, 1994).  </p>
+</blockquote>
+<p>Let $D_x$ and $D_y$ indicate partial differentiation with respect<br>
+  <br> to $x$ and $y$, respectively. A difficult result of Bass (1989)<br>
+  <br> asserts that if $D$ is a non-zero operator that is a polynomial<br>
+  <br> over $C$ in $x D_x$ and $y D_y$, $G$ is in $C[x,y]$ and $D(G)$<br>
+  <br> is in $C[f,g]$, then $G$ is in $C[f,g]$.  </p>
+<p>The proof<br>
+  proceeds by starting with $f$ and $g$ that give <br> a<br>
+  counterexample, and recursively constructing sequences of <br>
+  elements and derivations with remarkable, intricate and <br>
+  surprising relationships. Ultimately, a contradiction is <br>
+  obtained by studying a sequence of positive integers associated <br>
+  with the degrees of the elements constructed. One delicate <br>
+  argument shows that the sequence is bounded. Another delicate <br>
+  argument shows that it is not. Assuming the results described <br>
+  above, the proof, while complicated, is remarkably self-contained <br> and can be understood with minimal background in algebra.  </p>
 <ul>
-<li>rewrite each and every post in proper MultiMarkdown using iTeX for<br>
-the most common math and only resorting to LaTeXRender for exotic things<br>
-(such as Sudoku, Chess, Dvonn) and run these posts through Markdown<br>
-(to get basic HTML and all links in place).</li>
-<li>download these<br>
-files to the WP-database (so that in the CLI-interface you will be able<br>
-to follow all links, but will read all iTeX as TeX-commands (as the<br>
-command line intended after all).</li>
-<li>in the process change all<br>
-broken links to the default permalink-structure (with index.php?p=231 or<br>
-so).</li>
+<li>Mel Hochster</li>
 </ul>
-<p>Clearly, this is a work that will take a couple of<br>
-weeks but it may be fun to reread these old posts and possibly add new<br>
-information about the subjects. When I‚Äôm making these changes, I‚Äôll<br>
-use the new headers so if you are using a smart browser look out for the<br>
-yellow screens. When they happen, either use a dumb browser (such as<br>
-Safari) or go into CLI-interface mode where everything should still<br>
-work. I plan to start with the oldest posts as this seems more fun to<br>
-me.</p>
+<p>Speaking about the Jacobian<br>
+  conjecture-post at <a href="http://www.math.columbia.edu/~woit/blog/">not even wrong</a> and<br>
+  the discussion in the comments to it : there were a few instances I<br>
+  really wanted to join in but I&apos;ll do it here. To begin, I was a<br>
+  bit surprised of the implicit attack in the post  </p>
+<blockquote>
+<p>Dean hasn&apos;t published any papers in almost 15 years and is<br>
+  nominally a lecturer in mathematics education at Michigan.</p>
+</blockquote>
+<p>But this was immediately addressed and retracted in<br>
+  the comments :  </p>
+<blockquote>
+<p>Just curious. What exactly did<br>
+  you mean by “nominally a lecturer”? <br>   Posted by mm<br>
+  at November 10, 2004 10:54 PM  </p>
+</blockquote>
+<p>I don&apos;t know<br>
+  anything about Carolyn Dean personally, just that one place on the<br>
+  Michigan web-site refers to her as a “lecturer”, another<br>
+  as a “visiting lecturer”. As I&apos;m quite well aware from<br>
+  personal experience, these kinds of titles can refer to all sorts of<br>
+  different kinds of actual positions. So the title doesn&apos;t tell you<br>
+  much, which is what I was awkwardly expressing. <br> Posted by Peter<br>
+  at November 10, 2004 11:05 PM  </p>
+<p>Well, I know a few things<br>
+  about Carolyn Dean personally, the most relevant being that she is a<br>
+  very careful mathematician. I met her a while back (fall of 1985) at<br>
+  UCSD where she was finishing (or had finished) her Ph.D. If Lance<br>
+  Small&apos;s description of me would have been more reassuring, we<br>
+  might even have ended up sharing an apartment (quod non). Instead I<br>
+  ended up with <a href="http://venere.mat.uniroma1.it/people/procesi/">Claudio<br>
+  Procesi</a>… Anyway, it was a very enjoyable month with a group<br>
+  of young starting mathematicians and I fondly remember some<br>
+  dinner-parties we organized. The last news I heard about Carolyn was<br>
+  10 to 15 years ago in Oberwolfach when it was rumoured that she had<br>
+  solved the Jacobian conjecture in the plane… As far as I recall,<br>
+  the method sketched by Hochster in his email was also the one back<br>
+  then. Unfortunately, at the time she still didn&apos;t have all pieces<br>
+  in place and a gap was found (was it by Toby Stafford? or was it<br>
+  Hochster?, I forgot). Anyway, she promptly acknowledged that there was<br>
+  a gap. <br> At the time I was dubious about the approach (mostly<br>
+  because I was secretly trying to solve it myself) but today my gut<br>
+  feeling is that she really did solve it. In recent years there have<br>
+  been significant advances in polynomial automorphisms (in particular<br>
+  the tame-wild problem) and in the study of the Hilbert scheme of<br>
+  points in the plane (which I always thought might lead to a proof) so<br>
+  perhaps some of these recent results did give Carolyn clues to finish<br>
+  off her old approach? I haven&apos;t seen one letter of the proof so<br>
+  I&apos;m merely speculating here. Anyway, Hochster&apos;s assurance that<br>
+  the proof is correct is good enough for me right now. <br> Another<br>
+  discussion in the NotEvenWrong-comments was on the issue that several<br>
+  old problems were recently solved by people who devoted themselves for<br>
+  several years solely to that problem and didn&apos;t join the parade of<br>
+  dedicated follower of fashion-mathematicians.  </p>
+<blockquote>
+<p>It is remarkable that the last decade has seen great progress in<br>
+  math (Wiles proving Fermat&apos;s Last Theorem, Perelman proving the<br>
+  Poincare Conjecture, now Dean the Jacobian Conjecture), all achieved<br>
+  by people willing to spend 7 years or more focusing on a single<br>
+  problem. That&apos;s not the way academic research is generally<br>
+  structured, if you want grants, etc. you should be working on much<br>
+  shorter term projects. It&apos;s also remarkable that two out of three<br>
+  of these people didn&apos;t have a regular tenured position.  </p>
+</blockquote>
+<p>I think particle theory should learn from this. If<br>
+  some of the smarter people in the field would actually spend 7 years<br>
+  concentrating on one problem, the field might actually go somewhere<br>
+  instead of being dead in the water <br> Posted by Peter at November<br>
+  13, 2004 08:56 AM</p>
+<p>Here we come close to a major problem of<br>
+  today&apos;s mathematics. I have the feeling that far too few<br>
+  mathematicians dedicate themselves to problems in which they have a<br>
+  personal interest, independent of what the rest of the world might<br>
+  think about these problems. Far too many resort to doing trendy,<br>
+  technical mathematics merely because it is approved by so called<br>
+  &apos;better&apos; mathematicians. Mind you, I admit that I did fall in<br>
+  that trap myself several times but lately I feel quite relieved to be<br>
+  doing just the things I like to do no matter what the rest may think<br>
+  about it. Here is a little bit of advice to some colleagues : get<br>
+  yourself an <a href="http://www.apple.com/ipod/">iPod</a> and take<br>
+  some time to listen to songs like this one :  </p>
+<blockquote>
+<p>Don&apos;t be tempted by the shiny apple <br>   Don&apos;t you eat<br>
+  of a bitter fruit <br>   Hunger only for a taste of justice <br>
+  Hunger only for a world of truth <br>   &apos;Cause all that you have<br>
+  is your soul  </p>
+</blockquote>
+<p>from Tracy Chapman&apos;s <a href="http://www.lyricscafe.com/c/chapman_tracy/crossroads_10.htm">All<br>
+  that you have is your soul</a></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-and-work-ahead/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/jacobian-update/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-228 post type-post status-publish format-standard hentry category-imath tag-google tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-wordpress entry">
+	</div><div class="post-221 post type-post status-publish format-standard hentry category-imath tag-latex tag-latexrender tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/">command line interface</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-pictures-in-wordpress/">quiver pictures in wordpress</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 7, 2007 by lieven	</p>
+		Published August 31, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Way<br>
-back in 1999 I read Neal Stephenson’s pamphlet <a href="http://www.amazon.co.uk/Beginning-Was-Command-Line-Neal-Stephenson/dp/0380815931/sr=8-11/qid=1170864554/ref=pd_ka_11/203-3776750-7074362?ie=UTF8&amp;s=books">In the Beginning ! Was the Command Line</a> and<br>
-decided I should and would have Linux running on my clamshell iBook.<br>
-Needless to say this was (a) a foolish idea and (b) not entirely trivial<br>
-in those dark OS 9-days. Still, I somehow managed with the help op <a href="http://lowendmac.com/ppclinux/index.html">PPC Linux</a> and was<br>
-proudly wearing their T-shirt (at least for a couple of weeks in early<br>
-2000). Fortunately, as a <a href="http://www.kernelthread.com/mac/osx/history.html">brief OS X<br>
-history</a> recalls, OS X was released March 24, 2001 and put an end to<br>
-my Linux-folly and I’m pretty certain even Neal Stephenson is on Mac OSX<br>
-these days.</p>
-<p>Needless to say I couldn’t resist installing the <a href="http://themes.wordpress.net/columns/1-column/1418/cli-10/"><br>
-Wordpress CLI-theme</a> the moment I spotted it! A command line<br>
-interface to your blog! awesome! If you want to have a go at the<br>
-original version, take a look at <a href="http://blog.elinc.ca/rodcli/index.php">Rod McFarland’s blog</a>.<br>
-Just type ‘ls’ to the prompt and you’ll be hooked. Or you can have a<br>
-look at the command line interface of NeverEndingBooks by going to the<br>
-left sidebar and clicking CLI under the ‘Command Line Version’ header<br>
-(don’t be afraid you can always come back by clicking on the<br>
-GUI-interface over there). My design is black on a light-gray background<br>
-and is no where near as cool as the original theme but it was the only<br>
-quick way around some limitations of the CLI-theme.</p>
-<p>The<br>
-CLI-theme operates as a front-end via a small interpreter which draws<br>
-the information directly from the WordPress-database. As a result you<br>
-loose the effect of all post-processing by plugins such as <a href="http://www.michelf.com/projects/php-markdown/">Markdown</a> and <a href="http://www.sixthform.info/steve/wordpress/">LatexRender</a> two of<br>
-the plugins I use most! I could still live with the idea that pure LaTeX<br>
-was served to a CLI-environment between tex-tags, but surely I didn’t<br>
-want to loose all my links! The quick (and extremely dirty) way around<br>
-it was to resubmit the relevant part of the HTML-source files of the<br>
-GUI-frontend posts to the WP-database. And to serve the same LaTeX-gifs<br>
-to the GUI and CLI interface I needed the backgound to be rather light<br>
-gray (taking #BDBDBD gray would have been much nicer wrt. the cool<br>
-rasterized grayed-images but then some of the more recent LaTeX-gifs<br>
-became partially unreadable). Oh, and in the process I had to update the<br>
-permalink structure, thereby wrecking allmost all internal<br>
-reference-links (but I’ll sort them out soon, I promise). </p>
-<p>So, a<br>
-lot of work for a rather meagre result. What do I like about the<br>
-CLI-interface (apart from old time nostalgia)? I really like the<br>
-searching facility. Just type ‘search yourword’ to the prompt and it<br>
-will give you all posts containing that word (much quicker than in the<br>
-GUI-interface) and if you remember at least one word from a post-title,<br>
-feeding it to the prompt will give you the entire post (or a list of<br>
-posts if the same word appears in different posts). Try out typing<br>
-‘Perelman’ to see what I mean. Besides, bots don’t seem to know what to<br>
-do with the CLI-interface so for the few days I had this theme as my<br>
-default theme I was alone on NeverEndingBooks mast of the time (which<br>
-helped a lot having to change that many posts). So, whenever I want to<br>
-have the site to myself I’ll just change the default theme from now<br>
-on.</p>
-<p>Still, I did put back the old GUI as default because the<br>
-CLI-theme still has a few drawbacks. Such as, it is impossible to write<br>
-a sizable comment (not that too many of you do this, but anyway) and<br>
-some other quirks. Still Rod McFarland is working on a version 2 (and<br>
-even set up a <a href="http://code.google.com/p/wordpress-cli/">google-group</a> for<br>
-those who want to code along, and maybe I’ll join the effort) which<br>
-promises a great improvement and I’m rather confident that by version<br>
-3.14 it will be in a state that I’ll have the CLI-interface as my<br>
-default. Until then, I’ll keep up the two front-ends and allow you to<br>
-toggle as you like (your browser will remember your preference).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/commandline.jpg"></p>
-<p>I realize most of you are youngsters and not of my cpu2<br>
-generation so have a hard time imagining how exiting a command line<br>
-prompt is. Fortunately, Neal Stephenson has made the full text of ‚ÄúIn<br>
-the beginning ! was the command line‚Äù <a href="http://www.cryptonomicon.com/beginning.html">available</a> as a<br>
-free download. Print it out and enjoy!</p>
+			<p>Having<br>
+<a href="http:/www.mayer.dial.pipex.com/latexrender/latexrender.htm"><br>
+latexrender</a> available, one can edit the _class.latexrender.php_ file<br>
+to include additional LaTeX-packages. For example adding the lines</p>
+<pre>
+string .= '\usepackage{xy}\n';
+string .= '\xyoption{all}\n';
+string .= '\newcommand{\vtx}[1]{*+[o][F-]{\scriptscriptstyle #1}}\n';
+</pre>
+<p>makes it possible to include quiver-pictures in this weblog.<br>
+Observe the double blackslash before newcommand, a single backslash<br>
+would produce a new-line and fail to define something.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-pictures-in-wordpress/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-310 post type-post status-publish format-standard hentry category-imath tag-blogging tag-connes tag-dvonn tag-geometry tag-latex tag-latexrender entry">
+	</div><div class="post-220 post type-post status-publish format-standard hentry category-imath tag-latex tag-latexrender tag-mac tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/">Latexrender and dvonn boards</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-plugin-for-wordpress-under-panther/">LatexRender plugin for wordpress under Panther</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 9, 2006 by lieven	</p>
+		Published August 31, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In order<br>
-to blog a bit about Dvonn-strategy, I made myself a simple Dvonn<br>
-LaTeX-template which works very well on paper but which gets mutilated<br>
-by Latexrender, for example the first situation of the  looks<br>
-like</p>
-<p>$~\xymatrix@=.3cm @!C @R=.7cm{ &amp; &amp; \Black{2} \connS &amp; &amp;<br>
-\bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp;<br>
-\bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
-\connS &amp; &amp; \SWhite \conneS &amp; &amp;  \\ &amp; \bull{b}{4} \conn &amp; &amp; \SBlack<br>
-\connS &amp; &amp; \Black{6} \connS &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp;<br>
-&amp; \bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp;<br>
-\SWhite \connS &amp; &amp; \SWhite \conneS  &amp;  \\ \SBlack \connbeginS &amp; &amp;<br>
-\SBlack \connS &amp; &amp; \BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack<br>
-\connS &amp; &amp; \BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3}<br>
-\conn &amp; &amp; \Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS  \\ &amp;<br>
-\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
-\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
-\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
-\connendS &amp; \\ &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp; \Black{5}<br>
-\conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp; \bull{f}{1} \con &amp; &amp;<br>
-\bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2} &amp; &amp;} $</p>
-<p>The<br>
-reason behind this unwanted clipping is that Latexrender uses<br>
-**convert** to take the relevant part of a ps-page containing only the<br>
-TeXed formula on an empty page by performing clipping and then converts<br>
-it into a GIF-file (or any other format you desire). The obvious way<br>
-round this is to enlarge my template by adding two additional rows and<br>
-columns and putting visible nonsense there (such as dots) to enlarge the<br>
-relevant part so that no clipping is done of essential info. But then<br>
-(1) the picture generated becomes even larger than that above and (2) I<br>
-don’t want you to see the extra nonsensical dots…  The essential line<br>
-in the **class.latexrender.php** file is</p>
-<p><code>$command =<br>
-$this-&gt;_convert_path." -density ".$this-&gt;_formula_density.<br>
-    " -trim -transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
-             $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
-<p>             So<br>
-I needed to delve into the [manual pages for the convert command](http://amath.colorado.edu/computing/software/man/convert.html)<br>
-of the ImageMagick-package. To my surprise, the *-trim* option (which I<br>
-thought to adjust somewhat by adding parameters) doesn’t exist! Still, I<br>
-got around my second problem using the *crop* option and around the<br>
-first by using the very useful *geometry* option. The latter is also<br>
-useful if you find that the size of the output of Latexrender is not<br>
-compatible with the size of your regular text. Of course you can amend<br>
-this somewhat by using the *extarticle* documentclass (as suggested) but<br>
-if you want to further adjust it, use for example</p>
-<p><code> -geometry<br>
-86%</code></p>
-<p>to size the output to exactly 86% (or whatever you need).<br>
-So, whenever I want to do some Dvonn-blogging from now on I’ll change my<br>
-class.latexrender.php file as follows</p>
-<p><code>  $command =<br>
-$this-&gt;_convert_path." -crop 0x0-10% -crop 0x0+10% -density<br>
-".$this-&gt;_formula_density.                     " -geometry 80%<br>
--transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
-   $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
-<p>   which<br>
-produces the output</p>
-<p>$\xymatrix@=.3cm  @R=.7cm{.&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp;<br>
-&amp; &amp; &amp; \\ &amp;  &amp; &amp; \Black{2} \connS &amp; &amp; \bull{d}{5} \conn &amp; &amp; \bull{e}{5}<br>
-\conn &amp; &amp; \bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn<br>
-&amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \conneS &amp; &amp; &amp; \\ &amp; &amp;<br>
-\bull{b}{4} \conn &amp; &amp; \SBlack \connS &amp; &amp; \Black{6} \connS &amp; &amp;<br>
-\bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp; \bull{g}{4} \conn  &amp; &amp;<br>
-\bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
-\conneS  &amp;  &amp; \\ &amp; \SBlack \connbeginS &amp; &amp; \SBlack \connS &amp; &amp;<br>
-\BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
-\BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3} \conn &amp; &amp;<br>
-\Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; . \\ &amp;  &amp;<br>
-\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
-\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
-\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
-\connendS &amp; &amp; \\ &amp; &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
-\Black{5} \conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
-\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2}<br>
-&amp; &amp; &amp; \\ . &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; } $</p>
-<p>which (I hope) you will<br>
-find slightly better…</p>
+			<p>After<br>
+three days of desperate trial-and-error I seem to have managed to get <a href="http://www.mayer.dial.pipex.com/tex.htm#latexrender">latexrender</a> working for<br>
+<a href="http://wordpress.org/">wordpress</a> under Mac<br>
+OS X.<br> First things first : if you only want to include some<br>
+symbols in your blog-posts the easiest way to do so is to use <a href="http://www.forkosh.com/mimetex.html">mimetex</a> and the<br>
+corresponding <a href="http://sixthform.info/steve/wordpress/index.php?p=13&amp;page=2"><br>
+wordpress-plugin</a> written by <a href="http://sixthform.info/steve/">Steve Mayer</a>. Follow the<br>
+instructions and you will be able to include a limited subset of LaTeX<br>
+in your blog within 10 minutes.<br>  If you want more, you have to<br>
+work a lot harder. The starting point is to follow Steve’s<br>
+blog-entries on <a href="http://sixthform.info/steve/wordpress/index.php?cat=2">latexrender<br>
+</a>.<br> But then under Mac OS X you will probably get error messages<br>
+when you activate the plugin. The reason seems to be that most versions<br>
+of <a href="http://www.imagemagick.org/">imagemagick</a> available for<br>
+OS X require X-terminal support and PHP gets confused between the two<br>
+shells. A typical error message is</p>
+<p> Warning:<br>
+copy(70afbabac176169545d01f4bd91f3055.gif): failed to open <br>
+stream:<br>
+No such file or directory in <br>
+/Users/lieven/Sites/wordpress/latexrender/class.latexrender.php on<br>
+line<br>
+269  </p>
+<p>[Unparseable or potentially dangerous latex<br>
+formula. Error 6 ]</p>
+<p>As suggested by Steve Mayer there are<br>
+two roads to obtain more information on what goes wrong. The first is to<br>
+uncomment the _unlink commands _ at the end of the<br>
+_class.latexrender.php_ file and look in the _wordpress/latexrender/tmp_<br>
+directory for which conversions were done and which failed. The normal<br>
+latexrender-procedure is : tex-&gt;dvi-&gt;ps-&gt;gif. Probably you will<br>
+get all files but the gifs!</p>
+<p>Another (and more useful) source of<br>
+informations is to look in the _error-log_ of the Apache-WebServer and<br>
+see whether you get things like </p>
+<p>This is dvips(k) 5.94a<br>
+Copyright 2003 Radical Eye Software (www.radicaleye.com)<br> \\’<br>
+TeX output 2004.08.30:1433\\’ -&gt;<br>
+0d48700a5dde6d746813733d26dd8df8.ps  </p>
+<p>. [1]<br> sh: line 1:<br>
+gs: command not found<br> convert: no decode delegate for this image<br>
+format</p>
+<p>/Users/lieven/Sites/weblog/latexrender/tmp/<br>
+0d48700a5dde6d746813733d26dd8df8.ps\\’.</p>
+<p>convert: missing an image<br>
+filename/Users/lieven/Sites/weblog/latexrender/tmp/<br>
+0d48700a5dde6d746813733d26dd8df8.gif\\’.</p>
+<p> identify: unable to<br>
+open image <code>0d48700a5dde6d746813733d26dd8df8.gif\\': No such file<br>
+or directory.<br> identify: missing an image<br>
+filename</code>0d48700a5dde6d746813733d26dd8df8.gif\\’.<br>
+`</p>
+<p> Here the essential point is that the webserver doesn’t<br>
+seem to be able to find GhostScript (even if you have several versions<br>
+installed).  </p>
+<p>To bypass these problems I did two essential<br>
+things : (1) in the _class.latexrender.php_ file I rewrote the<br>
+conversions so as to use _pdflatex_ instead of tex (to get<br>
+immediately a pdf-file rather than the tex-&gt;dvi-&gt;ps process) and then<br>
+use _convert_ to translate this pdf-file into a gif-file. (2) the<br>
+version of _convert_ and _include_ (both part of the<br>
+ImageMagick package) are those provided by <a href="http://fink.sourceforge.net/">Fink</a> but you should be extremely<br>
+careful to install the <strong>imagemagick-nox</strong> package and not<br>
+the imagemagick package! After the command<br>  <code> sudo fink<br>
+install imagemagick-nox </code><br> you are presented with several<br>
+configuration choices. Do _not_ choose on auto-pilot the default<br>
+choices but look for options specifying that there is no X-support!<br> After this, everything should work. If you want to have a look at how<br>
+I changed the PHP files, <a href="mailto:lieven.lebruyn@ua.ac.be">mail<br>
+me</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-plugin-for-wordpress-under-panther/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -455,11 +487,7 @@ find slightly better…</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/3/">3</a>
-<span aria-current="page" class="page-numbers current">4</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/5/">5</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/7/">7</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/5/">Next</a></div>
+<span aria-current="page" class="page-numbers current">4</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -474,7 +502,7 @@ find slightly better…</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">310</span>
+        <span class="ssp-id" style="display:none">220</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,115 +147,628 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Mathieu</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-29 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-blackjack tag-conway tag-elkies tag-groups tag-mathieu tag-puzzle entry">
+	<div class="post-297 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-groups tag-kontsevich tag-mathieu tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-quivers tag-representations tag-riemann tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/">The M(13)-groupoid (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/">recap and outlook</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 30, 2007 by lieven	</p>
+		Published May 7, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m13alpha.gif" style="float:left;margin-right:10px;"> Conway’s puzzle M(13) involves the 13 points and 13 lines of $\mathbb{P}^2(\mathbb{F}_3) $. On all but one point numbered counters are placed holding the numbers 1,…,12 and a move involves interchanging one counter and the ‘hole’ (the unique point having no counter) and interchanging the counters on the two other points of the line determined by the first two points. In the picture on the left, the lines are respresented by dashes around the circle in between two counters and the points lying on this line are those that connect to the dash either via a direct line or directly via the circle. In the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=17">first part</a> we saw that the group of all reachable positions in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=13">Conway’s M(13) puzzle</a> having the hole at the top positions contains the sporadic simple Mathieu group $M_{12} $ as a subgroup. To see the reverse inclusion we have to recall the definition of the <a href="http://en.wikipedia.org/wiki/Ternary_Golay_code">ternary Golay code</a> named in honour of the Swiss engineer <a href="http://en.wikipedia.org/wiki/Marcel_J._E._Golay">Marcel Golay</a> who discovered in 1949 the <a href="http://en.wikipedia.org/wiki/Binary_Golay_code">binary Golay code</a> that we will encounter _later on_.</p>
-<p>The ternary Golay code $\mathcal{C}_{12} $ is a six-dimenional subspace in $\mathbb{F}_3^{\oplus 12} $ and is spanned by its codewords of weight six (the Hamming distance of $\mathcal{C}_{12} $ whence it is a two-error correcting code). There are $264 = 2 \times 132 $ weight six codewords and they can be obtained from the 132 <strong>hexads</strong>, we encountered before as the winning positions of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">Mathieu’s blackjack</a>, by replacing the stars by signs + or – using the following rules. By a <strong>tet</strong> (from tetracodeword) we mean a 3×4 array having 4 +-signs indicating the row-positions of a tetracodeword. For example</p>
-<p>$~\begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\   + &amp;  &amp; + &amp;  \\  &amp;   &amp;   &amp; + \\ \hline  + &amp; 0 &amp;  + &amp; – \end{array} $ is the tet corresponding to the bottom-tetracodeword. $\begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\    &amp;  + &amp;  &amp;  \\  &amp;  + &amp;   &amp;  \\ \hline   &amp;  &amp;   &amp;  \end{array} $ A <strong>col</strong> is an array having +-signs along one of the four columns. The <strong>signed hexads</strong> will now be the hexads that can be written as $\mathbb{F}_3 $ vectors as (depending on the column-distributions of the stars in the hexad indicated between brackets)</p>
-<p>$col-col~(3^20^2)\qquad \pm(col+tet)~(31^3) \qquad tet-tet~(2^30) \qquad \pm(col+col-tet)~(2^21^2) $</p>
-<p>For example, the hexad on the right has column-distribution $2^30 $ so its signed versions are of the form tet-tet. The two tetracodewords must have the same digit (-) at place four (so that they cancel and leave an empty column). It is then easy to determine these two tetracodewords giving the signed hexad (together with its negative, obtained by replacing the order of the two codewords)</p>
-<p>$\begin{array}{|c|ccc|} \hline  \ast &amp; \ast &amp;  &amp;  \\   \ast &amp;  &amp; \ast &amp;  \\  &amp;  \ast  &amp;  \ast  &amp;  \\ \hline  – &amp; + &amp;  0 &amp; – \end{array} $ signed as<br>
-$\begin{array}{|c|ccc|} \hline  + &amp;  &amp;  &amp;  \\    &amp;  &amp;  &amp;  \\  &amp;  +  &amp;  +  &amp; + \\ \hline  0 &amp; – &amp;  – &amp; – \end{array} – \begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\   + &amp;  &amp; + &amp;  \\  &amp;    &amp;    &amp; + \\ \hline  + &amp; 0 &amp;  + &amp; – \end{array} = \begin{array}{|c|ccc|} \hline  + &amp; – &amp;  &amp;  \\   – &amp;  &amp; – &amp;  \\  &amp;  +  &amp;  +  &amp;  \\ \hline  – &amp; + &amp;  0 &amp; – \end{array}  $</p>
-<p>and similarly for the other cases. As Conway&amp;Sloane remark ‘This is one of many cases when the process is easier performed than described’.</p>
-<p>We have an order two operation mapping a signed hexad to its negative and as these codewords span the Golay code, this determines an order two automorphism of $\mathcal{C}_{12} $. Further, forgetting about signs, we get the Steiner-system S(5,6,12) of hexads for which the automorphism group is $M_{12} $ hence the automorphism group op the ternary Golay code is $2.M_{12} $, the unique nonsplit central extension of $M_{12} $.</p>
-<p>Right, but what is the connection between the Golay code and Conway’s M(13)-puzzle which is played with points and lines in the projective plane $\mathbb{P}^2(\mathbb{F}_3) $? There are 13 points $\mathcal{P} $ so let us consider a 13-dimensional vectorspace $X=\mathbb{F}_3^{\oplus 13} $ with basis $x_p~:~p \in \mathcal{P} $. That is a vector in X is of the form $\vec{v}=\sum_p v_px_p $ and consider the ‘usual’ scalar product $\vec{v}.\vec{w} = \sum_p v_pw_p $ on X. Next, we bring in the lines in $\mathbb{P}^2(\mathbb{F}_3) $.</p>
-<p>For each of the 13 lines  l consider the vector $\vec{l} = \sum_{p \in l} x_p $ with support the four points lying on l and let $\mathcal{C} $ be the subspace (code) of X spanned by the thirteen vectors $\vec{l} $. Vectors $\vec{c},\vec{d} \in \mathcal{C} $ satisfy the remarkable identity $\vec{c}.\vec{d} = (\sum_p c_p)(\sum_p d_p) $. Indeed, both sides are bilinear in $\vec{c},\vec{d} $ so it suffices to check teh identity for two line-vectors $\vec{l},\vec{m} $. The right hand side is then 4.4=16=1 mod 3 which equals the left hand side as two lines either intersect in one point or are equal (and hence have 4 points in common). The identity applied to $\vec{c}=\vec{d} $ gives us (note that the squares in $\mathbb{F}_3 $ are {0,1}) information about the <strong>weight</strong> (that is, the number of non-zero digits) of codewords in $\mathcal{C} $</p>
-<p>$wt(\vec{c})~mod(3) = \sum_p c_p^2 = (\sum_p c_p)^2 \in \{ 0,1 \} $</p>
-<p>Let $\mathcal{C}’ $ be the collection of $\vec{c} \in \mathcal{C} $ of weight zero (modulo 3) then one can verify that $\mathcal{C}’ $ is the orthogonal complement of $\mathcal{C} $ with respect to the scalar product and that the dimension of $\mathcal{C} $ is seven whereas that of $\mathcal{C}’ $ is six.<br>
-Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
-<p>$\mathcal{C}_p = \{ c \in \mathcal{C}~|~c_p = – \sum_{q \in \mathcal{P}} c_q \} $</p>
-<p>to the coordinates of $\mathcal{P} – \{ p \} $, then $\mathcal{G}_p $ is clearly a six dimensional code in a 12-dimensional space. A bit more work shows that $\mathcal{G}_p $ is a self-dual code with minimal weight greater or equal to six, whence it must be the ternary Golay code! Now we are nearly done. _Next time_ we will introduce a <a href="http://en.wikipedia.org/wiki/Reversi">reversi</a>-version of M(13) and use the above facts to deduce that the basic group of the Mathieu-groupoid indeed is the sporadic simple group $M_{12} $.</p>
-<p><strong>References</strong></p>
-<p>Robert L. Griess, “<a href="http://www.amazon.co.uk/Twelve-Sporadic-Springer-Monographs-Mathematics/dp/3540627782/">Twelve sporadic groups</a>” chp. 7 ‘The ternary Golay code and $2.M_{12} $’</p>
-<p>John H. Conway and N. J.A. Sloane, “<a href="http://www.amazon.co.uk/Sphere-Packings-Lattices-Groups-Wissenschaften/dp/0387985859/">Sphere packings, lattices and groups</a>” chp 11 ‘The Golay codes and the Mathieu groups’</p>
-<p>John H. Conway, Noam D. Elkies and Jeremy L. Martin, ‘The Mathieu group $M_{12} $ and its pseudogroup extension $M_{13} $’ <a href="http://arxiv.org/abs/math.GR/0508630">arXiv:math.GR/0508630</a></p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/">Continue reading<span class="screen-reader-text">The M(13)-groupoid (2)</span></a></div>
+			<p>After a lengthy spring-break, let us continue with our course on noncommutative geometry and $SL_2(\mathbb{Z}) $-representations. Last time, we have explained Grothendiecks mantra that <strong>all algebraic curves defined over number fields are contained in the profinite compactification<br>
+$\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of the modular group $SL_2(\mathbb{Z}) $ and in the knowledge of a certain subgroup G of its group of outer automorphisms</strong>. In particular we have seen that many curves defined over the algebraic numbers $\overline{\mathbb{Q}} $ correspond to permutation representations of $SL_2(\mathbb{Z}) $. The profinite compactification $\widehat{SL_2}=\widehat{SL_2(\mathbb{Z})} $ is a continuous group, so it makes sense to consider its <strong>continuous</strong> n-dimensional representations $\mathbf{rep}_n^c~\widehat{SL_2} $ Such representations are known to have a finite image in $GL_n(\mathbb{C}) $ and therefore we get an embedding $\mathbf{rep}_n^c~\widehat{SL_2} \hookrightarrow \mathbf{rep}_n^{ss}~SL_n(\mathbb{C}) $ into all n-dimensional (semi-simple) representations of $SL_2(\mathbb{Z}) $. We consider such semi-simple points as <strong>classical objects</strong> as they are determined by – curves defined over $\overline{Q} $ – representations of (sporadic) finite groups – modlart data of fusion rings in RCTF – etc… To get a feel for the distinction between these continuous representations of the cofinite completion and all representations, consider the case of $\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n \mathbb{Z} $. Its one-dimensional continuous representations are determined by roots of unity, whereas all one-dimensional (necessarily simple) representations of $\mathbb{Z}=C_{\infty} $ are determined by all elements of $\mathbb{C} $. Hence, the image of $\mathbf{rep}_1^c~\hat{\mathbb{Z}} \hookrightarrow \mathbf{rep}_1~C_{\infty} $ is contained in the unit circle</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/unitcircle.jpg" alt=""></p>
+<p>and though these points are very special there are enough of them (technically, they form a Zariski dense subset of all representations). Our aim will be twofold : (1) when viewing a classical object as a representation of $SL_2(\mathbb{Z}) $ we can define its <strong>modular content</strong> (which will be the noncommutative tangent space in this classical point to the noncommutative manifold of $SL_2(\mathbb{Z}) $). In this way we will associate noncommutative gadgets to our classical object (such as orders in central simple algebras, infinite dimensional Lie algebras, noncommutative potentials etc. etc.) which give us new tools to study these objects. (2) conversely, as we control the tangentspaces in these special points, they will allow us to determine other $SL_2(\mathbb{Z}) $-representations and as we vary over all classical objects, we hope to get ALL finite dimensional modular representations. I agree this may all sound rather vague, so let me give one example we will work out in full detail later on. <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=297">Remember</a> that one can reconstruct the sporadic simple Mathieu group $M_{24} $ from the dessin d’enfant</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg" alt=""></p>
+<dl>
+<dt>This</dt>
+<dt>dessin determines a 24-dimensional permutation representation (of</dt>
+<dt>$M_{24} $ as well of $SL_2(\mathbb{Z}) $) which</dt>
+<dt>decomposes as the direct sum of the trivial representation and a simple</dt>
+<dt>23-dimensional representation. We will see that the noncommutative</dt>
+<dt>tangent space in a semi-simple representation of</dt>
+<dt>$SL_2(\mathbb{Z}) $ is determined by a <strong>quiver</strong> (that is, an</dt>
+<dt>oriented graph) on as many vertices as there are non-isomorphic simple</dt>
+<dt>components. In this special case we get the quiver on two points</dt>
+<dt>$\xymatrix{\vtx{} \ar@/^2ex/[rr] &amp; &amp; \vtx{} \ar@/^2ex/[ll]</dt>
+<dt>\ar@{=&gt;}@(ur,dr)^{96} } $ with just one arrow in each direction</dt>
+<dt>between the vertices and 96 loops in the second vertex. To the</dt>
+<dt>experienced tangent space-reader this picture (and in particular that</dt>
+<dt>there is a unique cycle between the two vertices) tells the remarkable</dt>
+<dt>fact that there is **a distinguished one-parameter family of</dt>
+<dt>24-dimensional simple modular representations degenerating to the</dt>
+<dt>permutation representation of the largest Mathieu-group**. Phrased</dt>
+<dt>differently, there is a specific noncommutative modular Riemann surface</dt>
+<dt>associated to $M_{24} $, which is a new object (at least as far</dt>
+<dt>as I’m aware) associated to this most remarkable of sporadic groups.</dt>
+<dt>Conversely, from the matrix-representation of the 24-dimensional</dt>
+<dt>permutation representation of $M_{24} $ we obtain representants</dt>
+<dt>of all of this one-parameter family of simple</dt>
+<dt>$SL_2(\mathbb{Z}) $-representations to which we can then perform</dt>
+<dt>noncommutative flow-tricks to get a Zariski dense set of all</dt>
+<dt>24-dimensional simples lying in the same component. (Btw. there are</dt>
+<dt>also such noncommutative Riemann surfaces associated to the other</dt>
+<dt>sporadic Mathieu groups, though not to the other sporadics…) So this</dt>
+<dt>is what we will be doing in the upcoming posts (10) : explain what a</dt>
+<dt>noncommutative tangent space is and what it has to do with quivers (11)</dt>
+<dd>what is the noncommutative manifold of $SL_2(\mathbb{Z}) $? and what is its connection with the Kontsevich-Soibelman coalgebra? (12)</dd>
+<dd>is there a noncommutative compactification of $SL_2(\mathbb{Z}) $? (and other arithmetical groups) (13) : how does one calculate the noncommutative curves associated to the Mathieu groups? (14) : whatever comes next… (if anything).</dd>
+</dl>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-27 post type-post status-publish format-standard hentry category-featured tag-blackjack tag-conway tag-geometry tag-hyperbolic tag-mathieu tag-symmetry entry">
+	</div><div class="post-75 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-arxiv tag-brauer tag-galois tag-geometry tag-grothendieck tag-mathieu tag-modular tag-monster tag-moonshine tag-permutation-representation tag-profinite tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-3/">Mathieu’s blackjack (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-geometry/">anabelian geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 17, 2007 by lieven	</p>
+		Published March 22, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>If you only tune in now, you might want to have a look at the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">definition</a> of Mathieu’s blackjack and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=26">the first part</a> of the proof of the Conway-Ryba winning strategy involving the Steiner system S(5,6,12) and the Mathieu sporadic group $M_{12} $.</p>
-<p>We’re trying to disprove the existence of <strong>misfits</strong>, that is, of non-hexad positions having a total value of at least 21 such that every move to a hexad would increase the total value. So far, we succeeded in showing that such a misfit must have the patern</p>
-<p>$\begin{array}{|c|ccc|} \hline  6 &amp; III  &amp; \ast &amp; 9 \\  5 &amp; II &amp; 7 &amp; . \\ IV &amp;  I &amp; 8 &amp; . \\ \hline  &amp;  &amp;  &amp;  \end{array} $</p>
-<p>That is, a misfit must contain the 0-card (queen) and cannot contain the 10 or 11(jack) and must contain 3 of the four Romans. Now we will see that a misfit also contains precisely one of {5,6} (and consequently also exactly one card from {7,8,9}). To start, it is clear that it cannot contain BOTH 5 and 6 (then its total value can be at most 20). So we have to disprove that a misfit can miss {5,6} entirely (and so the two remaining cards (apart from the zero and the three Romans) must all belong to {7,8,9}).</p>
-<p>Lets assume the misfit misses 5 and 6 and does not contain 9. Then, it must contain 4 (otherwise, its column-distribution would be (0,3,3,0) and it would be a hexad). There are just three such positions possible</p>
-<p>$\begin{array}{|c|ccc|} \hline  . &amp; \ast  &amp; \ast &amp; . \\  . &amp; \ast &amp; \ast &amp; . \\ \ast &amp;  . &amp; \ast &amp; . \\ \hline – &amp; – &amp; ? &amp; ?  \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; \ast  &amp; \ast &amp; . \\  . &amp; . &amp; \ast &amp; . \\ \ast &amp;  \ast &amp; \ast &amp; . \\ \hline – &amp; + &amp; ? &amp; ?  \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; .  &amp; \ast &amp; . \\  . &amp; \ast &amp; \ast &amp; . \\ \ast &amp;  \ast &amp; \ast &amp; . \\ \hline – &amp; 0 &amp; ? &amp; ?  \end{array} $</p>
-<p>Neither of these can be misfits though. In the first one, there is an 8-&gt;5 move to a hexad of smaller total value (in the second a 7-&gt;5 move and in the third a 7-&gt;6 move). Right, so the 9 card must belong to a misfit. Assume it does not contain the 4-card, then part of the misfit looks like (with either a 7- or an 8-card added)</p>
-<p>$\begin{array}{|c|ccc|} \hline  . &amp; \ast  &amp; \ast &amp; \ast \\  . &amp; \ast &amp; ? &amp; . \\ . &amp;  \ast &amp; ? &amp; . \\ \hline  &amp;  &amp;  &amp;   \end{array} $ contained in the unique hexad $\begin{array}{|c|ccc|} \hline  \ast &amp; \ast  &amp; \ast &amp; \ast \\  . &amp; \ast &amp;  &amp; . \\ . &amp;  \ast &amp;  &amp; . \\ \hline  &amp;  &amp;  &amp;   \end{array} $</p>
-<p>Either way the moves 7-&gt;6 or 8-&gt;6 decrease the total value, so it cannot be a misfit. Therefore, a misfit must contain both the 4- and 9-card. So it is of the form on the left below</p>
-<p>$\begin{array}{|c|ccc|} \hline  . &amp; ?  &amp; \ast &amp; \ast \\  . &amp; ? &amp; ? &amp; . \\ \ast &amp;  ? &amp; ? &amp; . \\ \hline  &amp;  &amp;  &amp;     \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; .  &amp; \ast &amp; . \\  . &amp; \ast &amp; \ast &amp; \ast \\ \ast &amp;  \ast &amp; . &amp; . \\ \hline  – &amp; 0 &amp;  – &amp;   +  \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; .  &amp; \ast &amp; \ast \\  . &amp; \ast &amp; \ast &amp; . \\ \ast &amp;  \ast &amp; . &amp; . \\ \hline  &amp;  &amp;  &amp;     \end{array} $</p>
-<p>If this is a genuine misfit only the move 9-&gt;10 to a hexad is possible (the move 9-&gt;11 is not possible as all BUT ONE of {0,1,2,3,4} is contained in the misfit). Now, the only hexad containing 0,4,10 and 2 from {1,2,3} is in the middle, giving us what the misfit must look like before the move, on the right. Finally, this cannot be a misfit as the move 7-&gt;5 decreases the total value.</p>
-<p>That is, we have proved the claim that a misfit must <strong>contain one of {5,6} and one of {7,8,9}</strong>. Right, now we can deliver the elegant finishing line of the Kahane-Ryba proof. A misfit must contain 0 and three among {1,2,3,4} (let us call the missing card s), one of $5+\epsilon $ with $0 \leq \epsilon \leq 1 $ and one of $7+\delta $ with $0 \leq \delta \leq 2 $. Then, the total value of the misfit is</p>
-<p>$~(0+1+2+3+4-s)+(5+\epsilon)+(7+\delta)=21+(1+\delta+\epsilon-s) $</p>
-<p>So, if this value is strictly greater than 21 (and we will see in a moment is has to be if it is at least 21) then we deduce that $s &lt; 1 + \delta + \epsilon \leq 4 $. Therefore $1+\delta+\epsilon $ belongs to the misfit. But then the move $1+\delta \epsilon \rightarrow s $ moves the misfit to a 6-tuple with total value 21 and hence (as we see in a moment) must be a hexad and hence this is a decreasing move! So, finally, there are no misfits!</p>
-<p>Hence, from every non-hexad pile of total value at least 21 we have a legal move to a hexad. Because the other player cannot move from an hexad to another hexad we are done with our strategy provided we can show (a) that the total value of any hexad is at least 21 and (b) that ALL 6-piles of total value 21 are hexads. As there are only 132 hexads it is easy enough to have their sum-distribution. Here it is</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/numberhexads.gif" align="center/"></p>
-<p>That is, (a) is proved by inspection and we see that there are 11 hexads of sum 21 (the <strong>light hexads</strong> in Conway-speak) and there are only 11 ways to get 21 as a sum of 6 distinct numbers from {0,1,..,11} so (b) follows. Btw. the obvious symmetry of the sum-distribution is another consequence of the duality t-&gt;11-t discussed briefly at the end of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=26">part 2</a>.</p>
-<p>Clearly, I’d rather have conceptual proofs for all these facts and briefly tried my hand. Luckily I did spot the following phrase on page 326 of Conway-Sloane (discussing the above distribution) :</p>
-<p>“It will not be easy to explain all the above observations. They are certainly connected with hyperbolic geometry and with the ‘hole’ structure of the Leech lattice.”</p>
-<p>So, I’d better leave it at this…</p>
-<p><strong>References</strong></p>
-<p>Joseph Kahane and Alexander J. Ryba, “<a href="http://www.combinatorics.org/Volume_8/PDF/v8i2r11.pdf">The hexad game</a>“</p>
-<p>John H. Conway and N. J.A. Sloane, “Sphere packings, Lattices and Groups” chp. 11 ‘The Golay codes and the Mathieu groups’</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-3/">Continue reading<span class="screen-reader-text">Mathieu’s blackjack (3)</span></a></div>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=64">Last time</a> we saw<br>
+that a curve defined over $\overline{\mathbb{Q}} $ gives rise<br>
+to a permutation representation of $PSL_2(\mathbb{Z}) $ or one<br>
+of its subgroups $\Gamma_0(2) $ (of index 2) or<br>
+$\Gamma(2) $ (of index 6).  As the corresponding<br>
+monodromy group is finite, this representation factors through a normal<br>
+subgroup of finite index, so it makes sense to look at the <strong>profinite<br>
+completion</strong> of $SL_2(\mathbb{Z}) $, which is the inverse limit<br>
+of finite<br>
+groups  $\underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $<br>
+where N ranges over all normalsubgroups of finite index. These<br>
+profinte completions are horrible beasts even for easy groups such as<br>
+$\mathbb{Z} $. Its profinite completion<br>
+is</p>
+<p>$\underset{\leftarrow}{lim}~\mathbb{Z}/n\mathbb{Z} =<br>
+\prod_p \hat{\mathbb{Z}}_p $</p>
+<p>where the right hand side<br>
+product of p-adic integers ranges over all prime numbers!  The<br>
+_absolute Galois group_<br>
+$G=Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ acts on all curves<br>
+defined over $\overline{\mathbb{Q}} $ and hence (via the Belyi<br>
+maps ans the corresponding monodromy permutation representation) there<br>
+is an action of $G $ on the profinite completions of the<br>
+carthographic groups.</p>
+<p>This is what Grothendieck calls <strong>anabelian<br>
+algebraic geometry</strong></p>
+<blockquote><p> Returning to the general<br>
+case, since finite maps can be interpreted as  coverings over<br>
+$\overline{\mathbb{Q}} $ of an algebraic curve defined over<br>
+the prime field $~\mathbb{Q} $ itself,  it follows that the<br>
+Galois group $G $ of $\overline{\mathbb{Q}} $ over<br>
+$~\mathbb{Q} $ acts on the category of these  maps in a<br>
+natural way. <br> For instance, the operation of an automorphism<br>
+ $~\gamma \in G $ on a spherical map given by the rational<br>
+function above is obtained  by applying $~\gamma $ to the<br>
+coefficients of the polynomials P , Q. Here, then, is  that<br>
+mysterious group $G $ intervening as a transforming agent on<br>
+topologico-  combinatorial forms of the most elementary possible<br>
+nature, leading us to  ask questions like: are such and such oriented<br>
+maps ‚conjugate or: exactly  which are the conjugates of a given<br>
+oriented map? (Visibly, there is only a  finite number of these). <br> I considered some concrete cases (for coverings of low degree) by<br>
+various methods, J. Malgoire considered some others ‚ I doubt that<br>
+there is  a uniform method for solving the problem by computer. My<br>
+reflection  quickly took a more conceptual path, attempting to<br>
+apprehend the nature of this action of G. <br> One sees immediately<br>
+that roughly speaking, this  action is expressed by a certain<br>
+outer action of G on the profinite com-  pactification of the<br>
+oriented cartographic group $C_+^2 = \Gamma_0(2) $ , and this<br>
+action in its  turn is deduced by passage to the quotient of the<br>
+canonical outer action of  G on the profinite fundamental group<br>
+$\hat{\pi}_{0,3} $ of <br> $(U_{0,3})_{\overline{\mathbb{Q}}} $  where<br>
+$U_{0,3} $ denotes  the typical curve of genus 0 over the<br>
+prime field Q, with three points re-  moved. <br> This is how my<br>
+attention was drawn to what I have since termed  <strong>anabelian<br>
+algebraic geometry</strong>, whose starting point was exactly a study<br>
+ (limited for the moment to characteristic zero) of the action of<br>
+absolute  Galois groups (particularly the groups Gal(K/K),<br>
+where K is an extension of finite type of the prime field) on<br>
+(profinite) geometric fundamental  groups of algebraic varieties<br>
+(defined over K), and more particularly (break-  ing with a<br>
+well-established tradition) fundamental groups which are very far<br>
+ from abelian groups (and which for this reason I call<br>
+anabelian). <br> Among  these groups, and very close to<br>
+the group $\hat{\pi}_{0,3} $ , there is the profinite<br>
+compactification of the modular group $Sl_2(\mathbb{Z}) $,<br>
+whose quotient by its centre  ±1 contains the former as congruence<br>
+subgroup mod 2, and can also be  interpreted as an oriented<br>
+cartographic group, namely the one classifying triangulated<br>
+oriented maps (i.e. those whose faces are all triangles or<br>
+ monogons).  </p></blockquote>
+<p>and a bit further, on page<br>
+250</p>
+<blockquote><p> I would like to conclude this rapid outline<br>
+with a few words of commentary on the truly unimaginable richness<br>
+of a typical anabelian group such  as $SL_2(\mathbb{Z}) $<br>
+ doubtless the most remarkable discrete infinite group ever<br>
+encountered, which appears in a multiplicity of avatars (of which<br>
+certain have been briefly touched on in the present report), and which<br>
+from the  point of view of Galois-Teichmuller theory can be<br>
+considered as the fundamental ‚building block‚ of the<br>
+Teichmuller tower <br> The element of the  structure of<br>
+$Sl_2(\mathbb{Z}) $ which fascinates me above all is of course<br>
+the outer  action of G on its profinite compactification. By<br>
+Bielyi’s theorem, taking the profinite compactifications of subgroups<br>
+of finite index of $Sl_2(\mathbb{Z}) $,  and the induced<br>
+outer action (up to also passing to an open subgroup of  G), we<br>
+essentially find the fundamental groups of all algebraic curves (not<br>
+ necessarily compact) defined over number fields K, and the outer<br>
+action of  $Gal(\overline{K}/K) $ on them  at least it is<br>
+true that every such fundamental group  appears as a quotient of one<br>
+of the first groups. <br> Taking the anabelian  yoga<br>
+(which remains conjectural) into account, which says that an anabelian<br>
+algebraic curve over a number field K (finite extension of Q) is<br>
+ known up to isomorphism when we know its mixed fundamental group (or<br>
+ what comes to the same thing, the outer action of<br>
+$Gal(\overline{K}/K) $ on its profinite geometric<br>
+fundamental group), we can thus say that <br> <strong>all algebraic<br>
+curves defined over number fields are contained in the profinite<br>
+compactification  $\widehat{SL_2(\mathbb{Z})} $ and in the<br>
+knowledge of a certain subgroup G of its group of outer<br>
+automorphisms!</strong> </p></blockquote>
+<p>To study the absolute<br>
+Galois group $Gal(\overline{\mathbb{\mathbb{Q}}}/\mathbb{Q}) $ one<br>
+investigates its action on dessins denfants. Each dessin will be part of<br>
+a finite family of dessins which form one orbit under the Galois action<br>
+and one needs to find invarians to see whether two dessins might belong<br>
+to the same orbit. Such invariants are called _Galois invariants_ and<br>
+quite a few of them are known.</p>
+<p>Among these the easiest to compute<br>
+are</p>
+<ul>
+<li>the valency list of a dessin : that is the valencies of all<br>
+vertices of the same type in a dessin   </li>
+<li>the monodromy group of a dessin : the subgroup of the symmetric group $S_d $ where d is<br>
+the number of edges in the dessin  generated by the partitions $\tau_0 $<br>
+and $\tau_1 $    For example, we have <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=62">seen<br>
+before</a> that the two<br>
+Mathieu-dessins  </li>
+</ul>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/twomathieus.jpg"></p>
+<p>form a Galois orbit. As graphs (remeber we have to devide each<br>
+of the edges into two and the midpoints of these halfedges form one type<br>
+of vertex, the other type are the black vertices in the graphs) these<br>
+are isomorphic, but NOT as dessins as we have to take the embedding of<br>
+them on the curve into account. However, for both dessins the valency<br>
+lists are  (white) : (2,2,2,2,2,2) and (black) :<br>
+(3,3,3,1,1,1)  and one verifies that both monodromy groups are<br>
+isomorphic to the Mathieu simple group $M_{12} $ though they are<br>
+not conjugated as subgroups of $S_{12} $.</p>
+<p>Recently, new<br>
+Galois invariants were obtained from physics. In <a href="http://www.arxiv.org/abs/hep-th/0611082/">Children’s drawings<br>
+from Seiberg-Witten curves</a><br>
+the authors argue that there is a close connection between Grothendiecks<br>
+programme of classifying dessins into Galois orbits and the physics<br>
+problem of classifying phases of N=1 gauge theories…</p>
+<p>Apart<br>
+from curves defined over $\overline{\mathbb{Q}} $ there are<br>
+other sources of semi-simple $SL_2(\mathbb{Z}) $<br>
+representations. We will just mention two of them and may return to them<br>
+in more detail later in the course.</p>
+<p><strong>Sporadic simple groups and<br>
+their representations</strong> There are 26 exceptional finite simple groups<br>
+and as all of them are generated by two elements, there are epimorphisms<br>
+$\Gamma(2) \rightarrow S $ and hence all their representations<br>
+are also semi-simple $\Gamma(2) $-representations. In fact,<br>
+looking at the list of ‘standard generators’ of the sporadic<br>
+simples</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/gensporadics.jpg" alt=""></p>
+<p>(here the conjugacy classes of the generators follow the<br>
+notation of the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/">Atlas project</a>) we see that all but<br>
+possibly one are epimorphic images of $\Gamma_0(2) = C_2 \ast<br>
+C_{\infty} $ and that at least 12 of then are epimorphic images<br>
+of $PSL_2(\mathbb{Z}) = C_2 \ast<br>
+C_3 $.</p>
+<p><strong>Rational conformal field theories</strong>  Another<br>
+source of $SL_2(\mathbb{Z}) $ representations is given by the<br>
+modular data associated to rational conformal field theories.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/moonshinebeyond.jpg" style="float:left;margin-right:10px;"> These<br>
+representations also factor through a quotient by a finite index normal<br>
+subgroup and are therefore again semi-simple<br>
+$SL_2(\mathbb{Z}) $-representations. For a readable<br>
+introduction to all of this see chapter 6 \”Modular group<br>
+representations throughout the realm\” of the<br>
+book   <a href="http://www.amazon.co.uk/Moonshine-Beyond-Monster-Connecting-Mathematical/dp/0521835313">Moonshine beyond the monster  the bridge connecting algebra, modular forms and physics</a> by <a href="http://www.math.ualberta.ca/~tgannon/">Terry<br>
+Gannon</a>. In fact, the whole book<br>
+is a good read. It introduces a completely new type of scientific text,<br>
+that of a neverending survey paper…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-3/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-26 post type-post status-publish format-standard hentry category-featured tag-blackjack tag-conway tag-games tag-mathieu tag-modular entry">
+	</div><div class="post-78 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-brauer tag-galois tag-grothendieck tag-klein tag-mathieu tag-permutation-representation tag-representations tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-2/">Mathieu’s blackjack (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/permutation-representations-of-monodromy-groups/">permutation representations of monodromy groups</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 17, 2007 by lieven	</p>
+		Published March 20, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>(continued from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">part one</a>). Take twelve cards and give them values 0,1,2,…,11 (for example, take the jack to have value 11 and the queen to have value 0). The <strong>hexads</strong> are 6-tuples of cards having the following properties. When we <strong>star</strong> their values by the scheme on the left below and <strong>write</strong> a 0 below a column if it has just one star at the first row or two stars on rows two and three (a + if the unique star is at the first row or two stars in the other columns, and a – if the unique star in on the second row or two stars in rows one and two) or a ? if the column has 3 or 0 stars, we <strong>get</strong> a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">tetracodeword</a> where we are allowed to replace a ? by any digit. Moreover, we want that the stars are NOT distributed over the four columns such that all of the possible outcomes 0,1,2,3 appear once. For example, the card-pile { queen, 3, 4, 7, 9, jack } is an hexad as is indicated on the right below and has column-distributions (1,1,2,2).</p>
-<p>$\begin{array}{|c|ccc|} \hline 6 &amp; 3 &amp; 0 &amp; 9 \\ 5 &amp; 2 &amp; 7 &amp; 10 \\ 4 &amp; 1 &amp; 8 &amp; 11 \\ \hline &amp; &amp; &amp; \end{array} $  $\begin{array}{|c|ccc|} \hline  &amp; \ast &amp; \ast &amp; \ast \\  &amp;  &amp; \ast &amp;  \\ \ast &amp;  &amp;  &amp; \ast \\ \hline – &amp; 0 &amp; – &amp; + \end{array} $</p>
-<p>The hexads form a Steiner-system S(5,6,12), meaning that every 5-pile of cards is part of a <strong>unique</strong> hexad. The permutations on these twelve cards, having the property that they send every hexad to another hexad, form the sporadic simple group $M_{12} $, the _Mathieu group_ of order 95040. For now, we assume these facts and deduce from them the <strong>Conway-Ryba winning strategy</strong> for <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">Mathieu’s blackjack</a> : the hexads are exactly the winning positions and from a non-hexad pile of total value at least 21 there is always a legal (that is, total value decreasing) move to an hexad by replacing one card in the pile by a card from the complement.</p>
-<p>It seems that the first proof of this strategy consisted in calculating the <a href="http://yucs.org/~gnivasch/cgames/spraguegrundy/index.html">Grundy values</a> of all 905 legal positions in Mathieu’s blackjack. Later <a href="http://www.combinatorics.org/Volume_8/PDF/v8i2r11.pdf">Joseph Kahane and Alex Ryba</a> gave a more conceptual proof, that we will try to understand.</p>
-<p>Take a non-hexad 6-pile such that the total value of its cards is at least 21, then removing any one of the six cards gives a 5-pile and is by the Steiner-property contained in a unique hexad. Hence we get 6 different hexads replacing one card from the non-hexad pile by a card not contained in it. We claim that at least one of these operations is a legal move, meaning that the total value of the cards decreases. Let us call a counterexample a <strong>misfit</strong> and record some of its properties until we can prove its non-existence.</p>
-<p><strong>A misfit is a non-hexad with total value at least 21 such that all 6 hexads, obtained from it by replacing one card by a card from its complement, have greater total value</strong></p>
-<p>A misfit <strong>must contain the queen-card</strong>. If not, we could get an hexad replacing one misfit-card (value &gt; 0) by the queen (value zero) so this would be a legal move. Further, the misfit <strong>cannot contain the jack-card</strong> for otherwise replacing it by a lower-valued card to obtain an hexad is a legal move.</p>
-<p>A misfit contains <strong>at least three cards from {queen,1,2,3,4}</strong>. If not, three of these cards are the replacements of misfit-cards to get an hexad, but then at least one of the replaced cards has a greater value than the replacement, giving a legal move to an hexad.</p>
-<p>A misfit contains <strong>more than three cards from {queen=0, 1,2,3,4}</strong>. Assume there are precisely three $\{ c_1,c_2,c_3 \} $ from this set, then the complement of the misfit in the hexad {queen,1,2,3,4,jack} consists of three elements $\{ d_1,d_2,d_3 \} $ (a misfit cannot contain the jack). The two leftmost columns of the value-scheme (left above) form the hexad {1,2,3,4,5,6} and because the Mathieu group acts 5-transitively there is an element of $M_{12} $ taking $\{ 0,1,2,3,4,11 \} \rightarrow \{ 1,2,3,4,5,6 \} $ and we may even assume that it takes $\{ c_1,c_2,c_3 \} \rightarrow \{ 4,5,6 \} $. But then, in the new value-scheme (determined by that $M_{12} $-element) the two leftmost columns of the misfit look like</p>
-<p>$\begin{array}{|c|ccc|} \hline  \ast &amp; . &amp; ? &amp; ? \\  \ast &amp; . &amp; ? &amp; ? \\ \ast &amp;  . &amp; ? &amp; ? \\ \hline ? &amp; ? &amp;  &amp;  \end{array} $</p>
-<p>and the column-distribution of the misfit must be either (3,0,2,1) or (3,0,1,2) (it cannot be (3,0,3,0) or (3,0,0,3) otherwise the (image of the) misfit would be an hexad). Let {i,j} be the two misfit-values in the 2-starred column. Replacing either of them to get an hexad must have the replacement lying in the second column (in order to get a valid column distribution (3,1,1,1)). Now, the second column consists of two small values (from {0,1,2,3,4}) and the large jack-value (11). So, at least one of {i,j} is replaced by a smaller valued card to get an hexad, which cannot happen by the misfit-property.</p>
-<p>Now, if the misfit shares four cards with {queen,1,2,3,4} then <strong>it cannot contain the 10-card</strong>. Otherwise, the replacement to get an hexad of the 10-card must be the 11-card (by the misfit-property) but then there would be another hexads containing five cards from {queen,0,1,2,3,jack} which cannot happen by the Steiner-property. Right, let’s summarize what we know so far about our misfit. Its value-scheme looks like</p>
-<p>$\begin{array}{|c|ccc|} \hline  6 &amp; III  &amp; \ast &amp; 9 \\  5 &amp; II &amp; 7 &amp; . \\ IV &amp;  I &amp; 8 &amp; . \\ \hline  &amp;  &amp;  &amp;  \end{array} $ and it must contain three of the four Romans. At this point Kahane and Ryba claim that the two remaining cards (apart from the queen and the three romans) must be such that there is <strong>exactly one from {5,6} and exactly one from {7,8,9}</strong>. They argue this follows from duality where the dual pile of a card-pile $\{ x_1,x_2,\ldots,x_6 \} $ is the pile $\{ 11-x_1,11-x_2,\ldots,11-x_6 \} $. This duality acts on the hexads as the permutation $~(0,11)(1,10)(2,9)(3,8)(4,7)(5,6) \in M_{12} $. Still, it is unclear to me how they deduce from it the above claim (lines 13-15 of page 4 of their paper). I’d better have some coffee and work <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=27">around this</a> (to be continued…)</p>
-<p>If you want to play around a bit with hexads and the blackjack game, you’d better first download <a href="http://modular.math.washington.edu/sage/">SAGE</a> (if you haven’t done so already) and then get David Joyner’s <a href="http://sage.math.washington.edu/home/wdj/expository/hexad.sage">hexad.sage</a> file and put it in a folder under your sage installation (David suggests ‘spam’ himself…). You can load the routines into sage by typing from the sage-prompt <strong>attach ‘spam/hexad.sage’</strong>. Now, you can find the hexad from a 5-pile via the command <strong>find_hexad([a1,a2,a3,a4,a5],minimog_shuffle)</strong> and you can get the winning move for a blackjack-position via <strong>blackjack_move([a1,a2,a3,a4,a5,a6],minimog_shuffle)</strong>. More details are in the Joyner-Casey(Luers) paper referenced <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">last time</a>.</p>
-<p><strong>Reference</strong></p>
-<p>Joseph Kahane and Alexander J. Ryba, ‘<a href="http://www.combinatorics.org/Volume_8/PDF/v8i2r11.pdf">The hexad game</a>‘</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-2/">Continue reading<span class="screen-reader-text">Mathieu’s blackjack (2)</span></a></div>
+			<p>Today we will explain how curves defined over<br>
+$\overline{\mathbb{Q}} $ determine permutation representations<br>
+of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=65">carthographic groups</a>.  We <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=64">have seen</a> that any smooth projective<br>
+curve $C $ (a Riemann surface) defined over the algebraic<br>
+closure $\overline{\mathbb{Q}} $ of the rationals, defines a<br>
+_Belyi map_  $\xymatrix{C \ar[rr]^{\pi} &amp; &amp; \mathbb{P}^1} $  which is only ramified over the three points<br>
+$\\{ 0,1,\infty \\} $. By this we mean that there are<br>
+exactly $d $ points of $C $ lying over any other point<br>
+of $\mathbb{P}^1 $ (we call $d $ the degree of<br>
+$\pi $) and that the number of points over $~0,1~ $ and<br>
+$~\infty $ is smaller than $~d $. To such a map we<br>
+associate a _dessin d\’enfant_, a drawing on $C $ linking the<br>
+pre-images of $~0 $ and $~1 $ with exactly $d $<br>
+edges (the preimages of the open unit-interval).  Next, we look at<br>
+the preimages of $~0 $ and associate a permutation<br>
+$\tau_0 $ of $~d $ letters to it by cycling<br>
+counter-clockwise around these preimages and recording the edges we<br>
+meet. We repeat this procedure for the preimages of $~1 $ and<br>
+get another permutation $~\tau_1 $. That is, we obtain a<br>
+subgroup of the symmetric group  $ \langle \tau_0,\tau_1<br>
+\rangle \subset S_d $  which is called the <strong>monodromy<br>
+group</strong> of the covering $\pi $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessinA8" style="float:left;margin-right:10px;"> For example, the<br>
+dessin  on the right  is<br>
+associated to a degree $8 $ map $\mathbb{P}^1 \rightarrow<br>
+\mathbb{P}^1 $ and if we let the black (resp. starred) vertices be<br>
+the preimages of $~0 $ (respectively of $~1 $), then the<br>
+corresponding partitions are  $\tau_0 = (2,3)(1,4,5,6) $<br>
+and $\tau_1 = (1,2,3)(5,7,8) $  and the monodromy group<br>
+is the alternating group $A_8 $ (use<br>
+<a href="http://www.gap-system.org/">GAP</a> ).</p>
+<p>But wait! The map is also<br>
+ramified in $\infty $ so why don\’t we record also a<br>
+permutation $\tau_{\infty} $ and are able to compute it from<br>
+the dessin? (Note that all three partitions are needed if we want to<br>
+reconstruct $C $ from the $~d $ sheets as they encode in<br>
+which order the sheets fit together around the preimages).   Well,<br>
+the monodromy group of a $\mathbb{P}^1 $ covering ramified only<br>
+in three points is an epimorphic image of the <a href="http://en.wikipedia.org/wiki/Fundamental_group">fundamental<br>
+group</a> of the sphere<br>
+minus three points  $\pi_1(\mathbb{P}^1 – { 0,1,\infty<br>
+}) $   That is, the group of all loops beginning and<br>
+ending in a basepoint upto homotopy (that is, two such loops are the<br>
+same if they can be transformed into each other in a continuous way<br>
+while avoiding the three points).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fund3sphere.jpg" style="float:right;margin-left:10px;"> This group is generated by loops<br>
+$\sigma_i $ running from the basepoint to nearby the i-th<br>
+point, doing a counter-clockwise walk around it and going back to be<br>
+basepoint $Q_0 $    and the epimorphism to the monodromy group is given by sending</p>
+<p>$\sigma_1 \mapsto \tau_0~\quad~\sigma_2 \mapsto<br>
+\tau_1~\quad~\sigma_3 \mapsto \tau_{\infty} $</p>
+<p>Now,<br>
+these three generators are not independent. In fact, this fundamental<br>
+group is</p>
+<p>$\pi_1(\mathbb{P}^1 – \\{ 0,1,\infty \\}) =<br>
+\langle \sigma_1,\sigma_2,\sigma_3~\mid~\sigma_1 \sigma_2<br>
+\sigma_3 = 1 \rangle $</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fund1sphere.jpg" style="float:left;margin-right:10px;"> To understand this, let us begin<br>
+with an easier case, that of the sphere minus one point.   The fundamental group of the plane minus one point is<br>
+$~\mathbb{Z} $ as it encodes how many times we walk around the<br>
+point. However, on the sphere the situation is different as we can make<br>
+our walk around the point longer and longer until the whole walk is done<br>
+at the backside of the sphere and then we can just contract our walk to<br>
+the basepoint. So, there is just one type of walk on a sphere minus one<br>
+point (upto homotopy) whence this fundamental group is trivial. Next,<br>
+let us consider the sphere minus two points</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fund2sphere.jpg" style="float:right;margin-left:10px;"><br>
+Repeat the foregoing to the walk $\sigma_2 $, that<br>
+is, strech the upper part of the circular tour all over the backside of<br>
+the sphere and then we see that we can move it to fit with the walk<br>
+$\sigma_1$ BUT for the orientation of the walk! That is, if we do this<br>
+modified walk $\sigma_1 \sigma_2^{\’} $ we just made the<br>
+trivial walk. So, this fundamental group is  $\langle<br>
+\sigma_1,\sigma_2~\mid~\sigma_1 \sigma_2 = 1 \rangle =<br>
+\mathbb{Z} $  This is also the proof of the above claim. For,<br>
+we can modify the third walk $\sigma_3 $ continuously so that<br>
+it becomes the walk   $\sigma_1 \sigma_2 $   but<br>
+with the <strong>reversed orientation</strong> !  As $\sigma_3 =<br>
+(\sigma_1 \sigma_2)^{-1} $ this allows us to compute the<br>
+\’missing\’ permutation  $\tau_{\infty} = (\tau_0<br>
+\tau_1)^{-1} $  In the example above, we obtain<br>
+$\tau_{\infty}= (1,2,6,5,8,7,4)(3) $ so it has two cycles<br>
+corresponding to the fact that the dessin has two regions (remember we<br>
+should draw ths on the sphere) : the head and the outer-region. Hence,<br>
+the pre-images of $\infty$ correspond to the different regions of the<br>
+dessin on the curve $C $.   For another example,<br>
+consider the degree 168 map</p>
+<p>$K \rightarrow \mathbb{P}^1 $</p>
+<p>which is the modified orbit map for the action of<br>
+  $PSL_2(\mathbb{F}_7) $   on the Klein quartic.<br>
+The corresponding dessin is the heptagonal construction of the Klein<br>
+quartic</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleinhepto.jpg"></p>
+<p>Here, the pre-images of 1 correspond to the midpoints of the<br>
+84 edges of the polytope whereas the pre-images of 0 correspond to the<br>
+56 vertices. We can label the 168 half-edges by numbers such that<br>
+$\tau_0 $ and $\tau_1 $ are the standard generators b<br>
+resp. a of the 168-dimensional regular representation (see the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/permrep/L27G1-p168B0">atlas<br>
+page</a> ).<br>
+Calculating with GAP the element  $\tau_{\infty} = (\tau_0<br>
+\tau_1)^{-1} = (ba)^{-1} $  one finds that this permutation<br>
+consists of  24 cycles of length 7, so again, the pre-images of<br>
+$\infty $ lie one in each of the 24 heptagonal regions of the<br>
+Klein quartic.  Now, we are in a position to relate curves defined<br>
+over $\overline{Q} $ via their Belyi-maps and corresponding<br>
+dessins to   Grothendiecks carthographic groups $\Gamma(2) $,<br>
+$\Gamma_0(2) $ and $SL_2(\mathbb{Z}) $.  The<br>
+dessin gives a permutation representation of the monodromy group and<br>
+because the fundamental group of the sphere minus three<br>
+points  $\pi_1(\mathbb{P}^1 – \\{ 0,1,\infty \\}) =<br>
+\langle \sigma_1,\sigma_2,\sigma_3~\mid~\sigma_1 \sigma_2<br>
+\sigma_3 = 1 \rangle = \langle \sigma_1,\sigma_2<br>
+\rangle $  is the free group op two generators, we see that<br>
+any dessin determines a permutation representation of the congruence<br>
+subgroup $\Gamma(2) $ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=302">this<br>
+post</a> where we proved that this<br>
+group is free).  A <strong>clean dessin</strong> is one for which one type of<br>
+vertex has all its valancies (the number of edges in the dessin meeting<br>
+the vertex) equal to one or two. (for example, the pre-images of 1 in<br>
+the Klein quartic-dessin or the pre-images of 1 in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=297">monsieur Mathieu<br>
+example</a> ) The corresponding<br>
+permutation $\tau_1 $ then consists of 2-cycles and hence the<br>
+monodromy group gives a permutation representation of the free<br>
+product  $C_{\infty} \ast C_2 =<br>
+\Gamma_0(2) $  Finally, a clean dessin is said to be a<br>
+<strong>quilt dessin</strong> if also the other type of vertex has all its valancies<br>
+equal to one or three (as in the Klein quartic or Mathieu examples).<br>
+Then, the corresponding permutation has order 3 and for these<br>
+quilt-dessins the monodromy group gives a permutation representation of<br>
+the free product  $C_2 \ast C_3 =<br>
+PSL_2(\mathbb{Z}) $   Next time we will see how this lead<br>
+Grothendieck to his anabelian geometric approach to the absolute Galois<br>
+group.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/permutation-representations-of-monodromy-groups/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-64 post type-post status-publish format-standard hentry category-stories tag-dessin-denfants tag-elkies tag-galois tag-geometry tag-grothendieck tag-hyperbolic tag-klein tag-mathieu tag-modular tag-permutation-representation tag-riemann entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-rejected-proposal-ever/">The best rejected proposal ever</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 7, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/grothendieck.jpg" style="float:left;margin-right:10px;"><br>
+The Oscar in<br>
+the category <strong>The Best Rejected Research Proposal in Mathematics<br>
+(ever)</strong>     goes to … <a href="http://www-history.mcs.st-andrews.ac.uk/Biographies/Grothendieck.html">Alexander Grothendieck</a><br>
+for his proposal <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseFr.pdf">Esquisse d’un Programme</a>, Grothendieck\’s research program from 1983, written as<br>
+part of his application for a position at the CNRS, the French<br>
+equivalent of the NSF.  An English translation is<br>
+<a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseEng.pdf">available</a>.</p>
+<p>Here is one of the problems discussed :<br>
+  <strong>Give TWO non-trivial elements of<br>
+$Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $</strong>  the _absolute_<br>
+Galois group of the algebraic closure of the rational numbers<br>
+$\overline{\mathbb{Q}} $, that is the group of all<br>
+$\mathbb{Q} $-automorphisms of $\overline{\mathbb{Q}} $. One element<br>
+most of us can give (complex-conjugation) but to find any other<br>
+element turns out to be an extremely difficult task.</p>
+<p>To get a handle on<br>
+this problem, Grothendieck introduced his _’Dessins d’enfants’_<br>
+(Children’s drawings).  Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=62">last session</a> the pictures of the<br>
+left and right handed Monsieur Mathieu</p>
+<p><img src="https://lievenlebruyn.github.io/neverendingbooks/DATA/twomathieus.jpg"></p>
+<p>The left hand side drawing was associated to a map<br>
+$\mathbb{P}^1_{\mathbb{C}} \rightarrow \mathbb{P}^1_{\mathbb{C}} $ which was<br>
+defined over the field $\mathbb{Q} \sqrt{-11} $ whereas the right side<br>
+drawing was associated to the map given when one applies to all<br>
+coefficients the unique non-trivial automorphism in  the Galois group<br>
+$Gal(\mathbb{Q}\sqrt{-11}/\mathbb{Q}) $ (which is<br>
+complex-conjugation). Hence, the Galois group<br>
+$Gal(\mathbb{Q}\sqrt{-11}/\mathbb{Q}) $ acts _faithfully_ on the<br>
+drawings associated to maps $\mathbb{P}^1_{\mathbb{Q}\sqrt{-11}} \rightarrow<br>
+\mathbb{P}^1_{\mathbb{Q}\sqrt{-11}} $ which are ramified only over<br>
+the points ${ 0,1,\infty } $.</p>
+<p>Grothendieck’s idea was to<br>
+extend this to more general maps. Assume that a projective smooth curve<br>
+(a Riemann surface) X is defined over the algebraic numbers<br>
+$\overline{\mathbb{Q}} $ and <strong>assume</strong> that there is a map  $X<br>
+\rightarrow \mathbb{P}^1_{\mathbb{C}} $  ramified only over the points<br>
+${ 0,1,\infty } $, then we can repeat the procedure of last time and<br>
+draw a picture on X consisting of d edges (where d is the degree<br>
+of the map, that is the number of points lying over another point of<br>
+$\mathbb{P}^1_{\mathbb{C}} $) between white resp. black points (the<br>
+points of X lying over 1 (resp. over 0)).</p>
+<p>Call such a drawing a<br>
+<strong>‘dessin d\’enfant’</strong> and look at the collection of ALL dessins<br>
+d’enfants associated to ALL such maps where X runs over ALL curves<br>
+defined over $\overline{\mathbb{Q}} $. On this set, there is an action<br>
+of the <strong>absolute Galois group</strong><br>
+$Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ and if this action would be<br>
+faithful, then this would give us insight into this<br>
+group.  However, at that time even the existence of a map $X \rightarrow<br>
+\mathbb{P}^1 $ ramified in the three points ${ 0,1,\infty } $<br>
+seemed troublesome to prove, as Grothendieck recalls in his proposal</p>
+<blockquote><p> In more erudite terms, could it be true that<br>
+every projective  non-singular algebraic curve defined over a number<br>
+field occurs as a possible ‚ modular curve‚ parametrising<br>
+elliptic curves equipped with a suitable  rigidification? Such a<br>
+supposition seemed so crazy that I was almost embarrassed to submit<br>
+it to the competent people in the domain. Deligne  when I consulted<br>
+him found it crazy indeed, but didn’t have any counterexample up<br>
+his sleeve. Less than a year later, at the International Congress  in<br>
+Helsinki, the Soviet mathematician Bielyi announced exactly that result,<br>
+ with a proof of disconcerting simplicity which fit into two little<br>
+pages of a  letter of Deligne ‚ never, without a doubt, was such a<br>
+deep and disconcerting  result proved in so few lines! <br>
+In<br>
+the form in which Bielyi states it, his result essentially says that<br>
+ every algebraic curve defined over a number field can be obtained as<br>
+a  covering of the projective line ramified only over the points 0,<br>
+1 and infinity. This result seems to have remained more or less<br>
+unobserved. Yet, it appears  to me to have considerable importance. To<br>
+me, its essential message is  that there is a profound identity<br>
+between the combinatorics of finite maps  on the one hand, and the<br>
+geometry of algebraic curves defined over number fields on the<br>
+other. This deep result, together with the algebraic-  geometric<br>
+interpretation of maps, opens the door onto a new, unexplored  world within reach of all, who pass by without seeing it.
+ </p></blockquote>
+<p>Belyi’s proof is indeed relatively easy<br>
+(full details can be found in the paper <a href="http://www.math.jussieu.fr/~leila/Fschneps.pdf">Dessins d’enfants on the<br>
+Riemann sphere</a> by Leila<br>
+Schneps). Roughly it goes as follows : as both X and the map are<br>
+defined over $\overline{\mathbb{Q}} $ the map is only ramified over<br>
+(finitely many) $\overline{\mathbb{Q}} $-points. Let S be the finite<br>
+set of all Galois-conjugates of these points and consider the polynomial</p>
+<p>$f_0(z_0) = \prod_{s \in S} (z_0 -s) \in<br>
+\mathbb{Q}[z_0] $</p>
+<p>Now, do a<br>
+<a href="http://en.wikipedia.org/wiki/Resultant">resultant</a> trick. Consider the<br>
+polynomial  $f_1(z_1) = Res_{z_0}(\frac{d f_0}{d<br>
+z_0},f_0(z_0)-z_1) $  then the roots of $f_1(z_1) $ are exactly the<br>
+finite critical values of $f_0 $, $f_1 $ is again defined over<br>
+$\mathbb{Q} $ and has lower degree (in $z_1 $) than $f_0 $ in $z_1 $.<br>
+Continue this trick a finite number of times untill you have constructed<br>
+a polynomial $f_n(z_n) \in \mathbb{Q}[z_n] $ of degree zero.</p>
+<p>Composing<br>
+the original map with the maps $f_j $ in succession yields that all<br>
+ramified points of this composition are<br>
+$\mathbb{Q} $-points!  Now, we only have to limit the number of<br>
+these ramified $\mathbb{Q} $-points (let us call this set T) to three.</p>
+<p>Take any three elements of T, then there always exist integers $m,n<br>
+\in \mathbb{Z} $ such that the three points go under a linear<br>
+fractional transformation (a Moebius-function associated to a matrix in<br>
+$PGL_2(\mathbb{Q}) $) to ${ 0,\frac{m}{m+n},1 } $. Under the<br>
+transformation  $z \rightarrow \frac{(m+n)^{m+n}}{m^m<br>
+n^n}z^m(1-z)^n $  the points 0 and 1 go to 0 and<br>
+$\frac{m}{m+n} $ goes to 1 whence the ramified points of the<br>
+composition are one less in number than T. Continuing in this way we<br>
+can get the set of ramified $\mathbb{Q} $-points of a composition at<br>
+most having three elements and then a final Moebius transformation gets<br>
+them to ${ 0,1,\infty } $, done!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleincolour.jpg" style="float:left;margin-right:10px;"> As a tribute for this clever<br>
+argument, maps $X \rightarrow \mathbb{P}^1 $ ramified only in 0,1 and<br>
+$\infty $ are now called <strong>Belyi morphisms</strong>.  Here is an example of<br>
+a Belyi-morphism (and the corresponding dessin d’enfants) associated to<br>
+one of the most famous higher genus curves around : the <a href="http://math.ucr.edu/home/baez/klein.html">Klein<br>
+quartic</a> (if you haven’t done<br>
+so yet, take your time to go through this marvelous pre-blog post by<br>
+John Baez).</p>
+<p>One can define the Klein quartic as the plane projective<br>
+curve K with defining equation in<br>
+$\mathbb{P}^2_{\\mathbb{C}} $ given by   $X^3Y+Y^3Z+Z^3X = 0 $  K has<br>
+a large group of automorphism, namely the simple group of order<br>
+168  $G = PSL_2(\mathbb{F}_7) =<br>
+SL_3(\mathbb{F}_2) $  It is a classical fact (see for example<br>
+the excellent paper by Noam Elkies <a href="http://www.msri.org/publications/books/Book35/files/elkies.pdf">The Klein quartic in number theory</a>) that the quotient map  $K \rightarrow K/G =<br>
+\mathbb{P}^1_{\mathbb{C}} $  is ramified only in the points<br>
+0,1728 and $\infty $ and the number of points of K lying over them<br>
+are resp. 56, 84 and 24. Now, compose this map with the Moebius<br>
+transormation taking ${ 0,1728,\infty } \rightarrow { 0,1,\infty } $<br>
+then the resulting map is a Belyi-map for the Klein quartic.  A<br>
+topological construction of the Klein quartic is fitting 24 heptagons<br>
+together so that three meet in each vertex, see below for the gluing<br>
+data-picture in the hyperbolic plane : the different heptagons are given<br>
+a number but they appear several times telling how they must fit<br>
+together)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleinhepto.jpg"></p>
+<p>The resulting figure has exactly $\frac{7 \times 24}{2} =<br>
+84 $ edges and the 84 points of K lying over 1 (the white points in<br>
+the dessin) correspond to the midpoints of the edges. There are exactly<br>
+$\frac{7 \times 24}{3}=56 $ vertices corresponding to the 56 points<br>
+lying over 0 (the black points in the dessin). Hence, the dessin<br>
+d\’enfant associated to the Klein quartic is the figure traced out by<br>
+the edges on K.   Giving each of the 168 half-edges a<br>
+different number one assigns to the white points a permutation of order<br>
+two and to the three-valent black-points a permutation of order three,<br>
+whence to the Belyi map of the Klein quartic corresponds a<br>
+168-dimensional permutation representation of $SL_2(\mathbb{Z}) $,<br>
+which is not so surprising as the group of automorphisms is<br>
+$PSL_2(\mathbb{F}_7) $ and the permutation representation is just the<br>
+regular representation of this group.</p>
+<p>Next time we will see how<br>
+one can always associate to a curve defined over<br>
+$\overline{\mathbb{Q}} $ a permutation representation (via the Belyi<br>
+map and its dessin) of one of the congruence subgroups $\Gamma(2) $ or<br>
+$\Gamma_0(2) $ or of $SL_2(\mathbb{Z}) $ itself.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-rejected-proposal-ever/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-62 post type-post status-publish format-standard hentry category-featured tag-galois tag-grothendieck tag-mathieu tag-monster tag-permutation-representation tag-representations tag-riemann tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monsieur-mathieu/">Monsieur Mathieu</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 1, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Even a virtual course needs an opening line, so here it is :  <strong>Take your favourite $SL_2(\mathbb{Z}) $-representation</strong>  Here is mine : the permutation presentation of the Mathieu group(s). <a href="http://www-groups.dcs.st%20and.ac.uk/~history/Biographies/Mathieu_Emile.html">Emile Leonard Mathieu</a> is remembered especially for his discovery (in 1861 and 1873) of five sporadic simple groups named after him, the Mathieu groups $M_{11},M_{12},M_{22},M_{23} $ and $M_{24} $. These were studied in his thesis on transitive functions. He had a refreshingly direct style<br>
+of writing. I’m not sure what Cauchy would have thought (Cauchy died in 1857) about this ‘acknowledgement’ in his 1861-paper in which Mathieu describes $M_{12} $ and claims the construction of $M_{24} $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieu1861.jpg"></p>
+<p>Also the opening sentenses of his 1873 paper are nice, something along the lines of “if no expert was able to fill in the details of my claims made twelve years ago, I’d better do it myself”.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieu1873.jpg"></p>
+<p>However, even after this paper opinions remained divided on the issue whether or not he did really achieve his goal, and the matter was settled decisively by Ernst Witt connecting the Mathieu groups to Steiner systems (if I recall well from Mark Ronan’s book <a href="http://www.amazon.co.uk/Symmetry-Monster-Greatest-Quests%20Mathematics/dp/0192807226/">Symmetry and the monster</a>)</p>
+<p>As Mathieu observed, the quickest way to describe these groups would be to give generators, but as these groups are generated by two permutations on 12 respectively 24 elements, we need to have a mnemotechnic approach to be able to reconstruct them whenever needed.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieu.jpg" style="float:left;margin-right:10px;"></p>
+<p>Here is a nice approach, due to Gunther Malle in a Luminy talk in 1993 on “Dessins d’enfants” (more about them later). Consider the drawing of “Monsieur Mathieu” on the left.  That is, draw the left-handed bandit picture on 6 edges and vertices, divide each edge into two and give numbers to both parts (the actual numbering is up to you, but for definiteness let us choose the one on the left). Then, $M_{12} $ is generated by the order two permutation describing the labeling of both parts of the edges</p>
+<p>$s=(1,2)(3,4)(5,8)(7,6)(9,12)(11,10) $</p>
+<p>together with the order three permutation obtained from cycling counterclockwise<br>
+around a trivalent vertex and calling out the labels one encounters. For example, the three cycle corresponding to the ‘neck vertex’ is $~(1,2,3) $ and the total permutation<br>
+is</p>
+<p>$t=(1,2,3)(4,5,6)(8,9,10) $</p>
+<p>A quick verification using GAP tells that these elements do indeed generate a simple group of order 95040.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg"></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ETmathieu.jpg" style="float:left;margin-right:10px;"></p>
+<p>Similarly, if you have to reconstruct the largest Mathieu group from scratch, apply the same method to the the picture above or to “ET Mathieu” drawing  on the left.  This picture I copied from <a href="http://www.labri.fr/perso/zvonkin/">Alexander Zvonkin</a>‘s paper <a href="http://www.labri.fr/perso/zvonkin/Research/drawgroup.ps.gz">How to draw a group</a> as well as the computational details below.</p>
+<p>This is all very nice and well but what do these drawings have to do with Grothendieck’s “dessins d’enfants”? Consider the map from the projective line  onto itself</p>
+<p>$\mathbb{P}^1_{\mathbb{C}} \rightarrow \mathbb{P}^1_{\mathbb{C}}$</p>
+<p>defined by the rational map</p>
+<p>$f(z) = \frac{(z^3-z^2+az+b)^3(z^3+cz^2+dz+e)}{Kz} $</p>
+<p>where N. Magot calculated that</p>
+<p>$a=\frac{107+7 \sqrt{-11}}{486},<br>
+b=-\frac{13}{567}a+\frac{5}{1701}, c=-\frac{17}{9},<br>
+d=\frac{23}{7}a+\frac{256}{567},<br>
+e=-\frac{1573}{567}a+\frac{605}{1701} $</p>
+<p>and finally</p>
+<p>$K =<br>
+-\frac{16192}{301327047}a+\frac{10880}{903981141} $</p>
+<p>One verifies that this map is 12 to 1 everywhere except over the points ${<br>
+0,1,\infty } $ (that is, there are precisely 12 points mapping under f to a given point of $\mathbb{P}^1_{\mathbb{C}} – { 0,1,\infty } $. From the expression of f(z) it is clear that over 0 there lie 6 points (3 of which with multiplicity three, the others of multiplicity one). Over $\infty $ there are two points, one with multiplicity 11 and one with multiplicity one. The difficult part is to compute the points lying over 1. The miraculous fact of the given values is that</p>
+<p>$f(z)-1 = \frac{-B(z)^2}{Kz} $</p>
+<p>where</p>
+<p>$B(z)=z^6+\frac{1}{11}(10c-8)z^5+(5a+9d-7c)z^4+(2b+4ac+8e-6d)z^3+$<br>
+$(3ad+bc-5e)z^2+2aez-be) $</p>
+<p>and hence there are 6 points lying over 1 each with mutiplicity two.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/RiemannSphere.jpg" style="float:left;margin-right:10px;"></p>
+<p>Right, now consider the complex projective line $\mathbb{P}^1_{\mathbb{C}} $ as the Riemann sphere $S^2 $     and mark the six points lying over 1 by a white vertex and the six points lying over 0 with a black vertex (in the source sphere). Now, lift the real interval $[0,1] $ in the target sphere $\mathbb{P}^1_{\mathbb{C}} = S^2 $ to its inverse image on the source sphere.  As there are exactly 12 points lying over each real<br>
+number $0 \lneq r \lneq 1 $, this inverse image will consist of 12 edges which are noncrossing and each end in one black and one white vertex. The obtained graph will look like the \”Monsieur Mathieu\” drawing above with the vertices corresponding to the black vertices and the three points over 1 of multiplicity three corresponding to the<br>
+trivalent vertices, those of multiplicity one to the three end-vertices. The white vertices correspond to mid-points of the six edges, so that we do get a drawing with twelve edges, one corresponding to each number.  From the explicit description of f(z) it is clear that this map is defined over $\mathbb{Q}\sqrt{-11} $ which is also the<br>
+smallest field containing all character-values of the Mathieu group $M_{12} $. Further, the Galois group of the extension $Gal(\mathbb{Q}\sqrt{-11}/\mathbb{Q}) =<br>
+\mathbb{Z}/2\mathbb{Z} $ and is generated by complex conjugation.  So, one might wonder what would happen if we replaced in the definition of the rational map f(z) the value of a by  $a = \frac{107-\sqrt{-11}}{486} $.  It turns out that this modified map has the same properties as $f(z) $ so again one can draw on the source sphere a picture consisting of twelve edges each ending in a white and black vertex.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuR.jpg" style="float:left;margin-right:10px;"></p>
+<p>If we consider the white vertices (which incidentally each lie on two edges as all points lying over 0 are of multiplicity two) as mid-points of longer edges connecting the<br>
+black vertices we obtain a drawing on the sphere which looks like \”Monsieur Mathieu\” but this time as a right handed bandit,  and applying our mnemotechnic rule we obtain _another_ (non conjugated) embedding of $M_{12} $ in the full symmetric group on 12 vertices.</p>
+<p>What is the connection with $SL_2(\mathbb{Z}) $-representations? Well, the permutation generators s and t of $M_{12} $ (or $M_{24} $ for that matter) have orders two and three, whence there is a projection from the free group product $C_2 \star C_3 $ (here $C_n $ is just the cyclic group of order n) onto $M_{12} $ (respectively $M_{24} $). Next<br>
+time we will say more about such free group products and show (among other things) that  $PSL_2(\mathbb{Z}) \simeq C_2 \star C_3 $  whence the connection with $SL_2(\mathbb{Z}) $. In a following lecture we will extend the Monsieur Mathieu example to<br>
+arbitrary dessins d\’enfants which will allow us to assign to curves defined over $\overline{\mathbb{Q}} $ permutation representations of $SL_2(\mathbb{Z}) $ and other _cartographic groups_ such as the congruence subgroups $\Gamma_0(2) $ and<br>
+$\Gamma(2) $.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monsieur-mathieu/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -268,8 +781,6 @@ Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/6/">6</a>
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/8/">8</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/13/">13</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mathieu/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -285,7 +796,7 @@ Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">26</span>
+        <span class="ssp-id" style="display:none">62</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
