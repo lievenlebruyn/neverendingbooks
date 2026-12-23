@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -290,15 +290,59 @@ M \frac{1}{4} &amp; M \frac{7}{12} &amp; M \frac{11}{12} &amp; &amp; M \frac{1}{
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-non-commutative-jack-daniels-problem/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-7649 post type-post status-publish format-standard hentry category-geometry category-groups category-noncommutative tag-bost tag-connes tag-conway tag-marcolli tag-plazas entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/">nc-geometry and moonshine?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 12, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A well-known link between <a href="https://www.google.be/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwinqpa61NLYAhUKK1AKHdfyDoYQFggsMAA&amp;url=https%3A%2F%2Flievenlebruyn.github.io%2Fneverendingbooks%2Fconways-big-picture&amp;usg=AOvVaw1KUQS1klcoUcUa9xlKd7YP">Conway’s Big Picture</a> and non-commutative geometry is given by the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a>.</p>
+<p>This quantum statistical mechanical system encodes the arithmetic properties of cyclotomic extensions of $\mathbb{Q}$.</p>
+<p>The corresponding Bost-Connes algebra encodes the action by the power-maps on the roots of unity.</p>
+<p>It has generators $e_n$ and $e_n^*$ for every natural number $n$ and additional generators $e(\frac{g}{h})$ for every element in the additive group $\mathbb{Q}/\mathbb{Z}$ (which is of course isomorphic to the multiplicative group of roots of unity).</p>
+<p>The defining equations are<br>
+\[<br>
+\begin{cases}<br>
+e_n.e(\frac{g}{h}).e_n^* = \rho_n(e(\frac{g}{h})) \\<br>
+e_n^*.e(\frac{g}{h}) = \Psi^n(e(\frac{g}{h}).e_n^* \\<br>
+e(\frac{g}{h}).e_n = e_n.\Psi^n(e(\frac{g}{h})) \\<br>
+e_n.e_m=e_{nm} \\<br>
+e_n^*.e_m^* = e_{nm}^* \\<br>
+e_n.e_m^* = e_m^*.e_n~\quad~\text{if $(m,n)=1$}<br>
+\end{cases}<br>
+\]</p>
+<p>Here $\Psi^n$ are the power-maps, that is $\Psi^n(e(\frac{g}{h})) = e(\frac{ng}{h}~mod~1)$, and the maps $\rho_n$ are given by<br>
+\[<br>
+\rho_n(e(\frac{g}{h})) = \sum e(\frac{i}{j}) \]<br>
+where the sum is taken over all $\frac{i}{j} \in \mathbb{Q}/\mathbb{Z}$ such that $n.\frac{i}{j}=\frac{g}{h}$.</p>
+<p>Conway’s Big Picture has as its vertices the (equivalence classes of) lattices $M,\frac{g}{h}$ with $M \in \mathbb{Q}_+$ and $\frac{g}{h} \in \mathbb{Q}/\mathbb{Z}$.</p>
+<p>The Bost-Connes algebra acts on the vector-space with basis the vertices of the Big Picture. The action is given by:<br>
+\[<br>
+\begin{cases}<br>
+e_n \ast \frac{c}{d},\frac{g}{h} = \frac{nc}{d},\rho^m(\frac{g}{h})~\quad~\text{with $m=(n,d)$} \\<br>
+e_n^* \ast \frac{c}{d},\frac{g}{h} = (n,c) \times \frac{c}{nd},\Psi^{\frac{n}{m}}(\frac{g}{h})~\quad~\text{with $m=(n,c)$} \\<br>
+e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \frac{g}{h}<br>
+\end{cases}<br>
+\]</p>
+<p>This connection makes one wonder whether non-commutative geometry can shed a new light on monstrous moonshine?</p>
+<p>This question is taken up by <a href="http://scienti.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001544588">Jorge Plazas</a> in his paper <a href="https://arxiv.org/abs/1303.5168">Non-commutative geometry of groups like $\Gamma_0(N)$</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/JorgePlazas.jpeg" width="100%"></p>
+<p>Plazas shows that the bigger Connes-Marcolli $GL_2$-system also acts on the Big Picture. An intriguing quote:</p>
+<p>“Our interest in the $GL_2$-system comes from the fact that its thermodynamic properties encode the arithmetic theory of modular functions to an extend which makes it possible for us to capture aspects of moonshine theory.”</p>
+<p>Looks like the right kind of paper to take along when I disappear next week for some time in the French mountains…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
-
-	<nav class="navigation pagination" aria-label="Posts pagination">
-		<h2 class="screen-reader-text">Posts pagination</h2>
-		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/plazas/page/2/">2</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/plazas/page/2/">Next</a></div>
-	</nav></section><!-- .main -->
+</section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
 		<span>
@@ -312,7 +356,7 @@ M \frac{1}{4} &amp; M \frac{7}{12} &amp; M \frac{11}{12} &amp; &amp; M \frac{1}{
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7776</span>
+        <span class="ssp-id" style="display:none">7649</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
