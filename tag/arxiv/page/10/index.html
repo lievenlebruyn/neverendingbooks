@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,118 +147,428 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>arxiv</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-336 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-braid-group tag-calabi-yau tag-dedekind tag-differential tag-geometry tag-ginzburg tag-groups tag-hyperbolic tag-m-geometry tag-mathieu tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-procesi tag-quivers tag-representations tag-superpotential entry">
+	<div class="post-207 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-connes tag-geometry tag-latex tag-latexrender tag-leopard tag-mac tag-noncommutative tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-superpotentials/">Quiver-superpotentials</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/">mathML versus LaTeXRender</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 14, 2008 by lieven	</p>
+		Published March 21, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It’s been a while, so let’s include a recap : a (transitive) permutation representation of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is determined by the conjugacy class of a cofinite subgroup $\Lambda \subset \Gamma $, or equivalently, to a dessin d’enfant. We have introduced a <strong>quiver</strong> (aka an oriented graph) which comes from a triangulation of the compactification of $\mathbb{H} / \Lambda $ where $\mathbb{H} $ is the hyperbolic upper half-plane. This quiver is independent of the chosen embedding of the dessin in the Dedeking tessellation. (For more on these terms and constructions, please consult the series <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-dedekind-tessellation.html">Modular subgroups</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/monsieur-mathieu.html">Dessins d’enfants</a>).</p>
-<p>Why are quivers useful? To start, any quiver $Q $ defines a noncommutative algebra, the <strong>path algebra</strong> $\mathbb{C} Q $, which has as a $\mathbb{C} $-basis all oriented paths in the quiver and multiplication is induced by concatenation of paths (when possible, or zero otherwise). Usually, it is quite hard to make actual computations in noncommutative algebras, but in the case of path algebras you can just <strong>see</strong> what happens.</p>
-<p>Moreover, we can also <strong>see</strong> the finite dimensional representations of this algebra $\mathbb{C} Q $. Up to isomorphism they are all of the following form : at each vertex $v_i $ of the quiver one places a finite dimensional vectorspace $\mathbb{C}^{d_i} $ and any arrow in the quiver<br>
-[tex]\xymatrix{\vtx{v_i} \ar[r]^a &amp; \vtx{v_j}}[/tex] determines a linear map between these vertex spaces, that is, to $a $ corresponds a matrix in $M_{d_j \times d_i}(\mathbb{C}) $. These matrices determine how the paths of length one act on the representation, longer paths act via multiplcation of matrices along the oriented path.</p>
-<p>A <strong>necklace</strong> in the quiver is a closed oriented path in the quiver <strong>up to cyclic permutation</strong> of the arrows making up the cycle. That is, we are free to choose the start (and end) point of the cycle. For example, in the one-cycle quiver</p>
-<p>[tex]\xymatrix{\vtx{} \ar[rr]^a &amp; &amp; \vtx{} \ar[ld]^b \\ &amp; \vtx{} \ar[lu]^c &amp;}[/tex]</p>
-<p>the basic necklace can be represented as $abc $ or $bca $ or $cab $. How does a necklace act on a representation? Well, the matrix-multiplication of the matrices corresponding to the arrows gives a square matrix in each of the vertices in the cycle. Though the dimensions of this matrix may vary from vertex to vertex, what does not change (and hence is a property of the necklace rather than of the particular choice of cycle) is the <strong>trace</strong> of this matrix. That is, necklaces give complex-valued functions on representations of $\mathbb{C} Q $ and by a result of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/m-geometry-3.html">Artin and Procesi</a> there are enough of them to distinguish isoclasses of (semi)simple representations! That is, linear combinations a necklaces (aka <strong>super-potentials</strong>) can be viewed, after taking traces, as complex-valued functions on all representations (similar to character-functions).</p>
-<p>In physics, one views these functions as potentials and it then interested in the points (representations) where this function is extremal (minimal) : the <strong>vacua</strong>. Clearly, this does not make much sense in the complex-case but is relevant when we look at the real-case (where we look at skew-Hermitian matrices rather than all matrices). A motivating example (the <strong>Yang-Mills potential</strong>) is given in Example 2.3.2 of Victor Ginzburg’s paper <a href="http://arxiv.org/abs/math/0612139">Calabi-Yau algebras</a>.</p>
-<p>Let $\Phi $ be a super-potential (again, a linear combination of necklaces) then our commutative intuition tells us that extrema correspond to zeroes of all partial differentials $\frac{\partial \Phi}{\partial a} $ where $a $ runs over all coordinates (in our case, the arrows of the quiver). One can make sense of differentials of necklaces (and super-potentials) as follows : the partial differential with respect to an arrow $a $ occurring in a term of $\Phi $ is defined to be the <strong>path</strong> in the quiver one obtains by removing all 1-occurrences of $a $ in the necklaces (defining $\Phi $) and rearranging terms to get a maximal broken necklace (using the cyclic property of necklaces). An example, for the cyclic quiver above let us take as super-potential $abcabc $ (2 cyclic turns), then for example</p>
-<p>$\frac{\partial \Phi}{\partial b} = cabca+cabca = 2 cabca $</p>
-<p>(the first term corresponds to the first occurrence of $b $, the second to the second). Okay, but then the vacua-representations will be the representations of the quotient-algebra (which I like to call the <strong>vacualgebra</strong>)</p>
-<p>$\mathcal{U}(Q,\Phi) = \frac{\mathbb{C} Q}{(\partial \Phi/\partial a, \forall a)} $</p>
-<p>which in ‘physical relevant settings’ (whatever that means…) turn out to be <strong>Calabi-Yau algebras</strong>.</p>
-<p>But, let us return to the case of subgroups of the modular group and their quivers. Do we have a natural <strong>super-potential</strong> in this case? Well yes, the quiver encoded a triangulation of the compactification of $\mathbb{H}/\Lambda $ and if we choose an orientation it turns out that all ‘black’ triangles (with respect to the Dedekind tessellation) have their arrow-sides defining a necklace, whereas for the ‘white’ triangles the <strong>reverse</strong> orientation makes the arrow-sides into a necklace. Hence, it makes sense to look at the <strong>cubic</strong> superpotential $\Phi $ being the sum over all triangle-sides-necklaces with a +1-coefficient for the black triangles and a -1-coefficient for the white ones. Let’s consider an index three example from a previous post</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver3.jpg" style="float:left;margin-right:10px;"><br>
-[tex]\xymatrix{&amp; &amp; \rho \ar[lld]_d \ar[ld]^f \ar[rd]^e &amp; \\<br>
-i \ar[rrd]_a &amp; i+1 \ar[rd]^b &amp; &amp; \omega \ar[ld]^c \\<br>
-&amp; &amp; 0 \ar[uu]^h \ar@/^/[uu]^g \ar@/_/[uu]_i &amp;}[/tex]</p>
-<p>In this case the super-potential coming from the triangulation is</p>
-<p>$\Phi = -aid+agd-cge+che-bhf+bif $</p>
-<p>and therefore we have a noncommutative algebra $\mathcal{U}(Q,\Phi) $ associated to this index 3 subgroup. Contrary to what I believed at the start of this series, the algebras one obtains in this way from dessins d’enfants are <strong>far from being Calabi-Yau</strong> (in whatever definition). For example, using a GAP-program written by <a href="http://www.win.ua.ac.be/~rbockl/research/">Raf Bocklandt</a> Ive checked that the growth rate of the above algebra is similar to that of $\mathbb{C}[x] $, so in this case $\mathcal{U}(Q,\Phi) $ can be viewed as a noncommutative curve (with singularities).</p>
-<p>However, this is not the case for all such algebras. For example, the vacualgebra associated to the second index three subgroup (whose fundamental domain and quiver were depicted at the end of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-modular-group-and-superpotentials-2.html">this post</a>) has growth rate similar to that of $\mathbb{C} \langle x,y \rangle $…</p>
-<p>I have an outlandish conjecture about the growth-behavior of all algebras $\mathcal{U}(Q,\Phi) $ coming from dessins d’enfants : <strong>the algebra sees what the monodromy representation of the dessin sees of the modular group (or of the third braid group)</strong>.<br>
-I can make this more precise, but perhaps it is wiser to calculate one or two further examples…</p>
+			<dl>
+<dt>No math</dt>
+<dt>today. If you’re interested in the latest on noncommutative geometry,</dt>
+<dt>head over to the NCG-blog where Alain Connes has a post on</dt>
+<dt><a href="http://noncommutativegeometry.blogspot.com/2007/03/time.html">Time</a>.</dt>
+<dt>Still, Alain’s post is a good illustration of what Ill be rambling about</dt>
+<dd>TeX and how to use it in a blog.</dd>
+</dl>
+<p>If you’re running a math-blog,<br>
+sooner or later you want to say something more than new-age speak like<br>
+‘points talking to each other’ and get to the essence of it. In short,<br>
+you want to talk math and it’s a regrettable fact that math doesnt go<br>
+well with ASCII. In everyday life we found a way around this : we all<br>
+use TeX to write papers and even email-wise (among mathematicians) we<br>
+write plain TeX-commands as this language is more common to us than<br>
+English. But, plain TeX and the blogosphere don’t mix well. If you’re<br>
+expecting only professional mathematicians to read what you write, you<br>
+might as well arXiv your thoughts. Im convinced the majority of people<br>
+coming here (for whatever reason) dont speak plain-TeX.  Fortunately,<br>
+there is technology to display TeX-symbols on a blog. Personally, I was<br>
+an early adapter to<br>
+<a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXRender</a> and even today a<br>
+fair share of page-views relates to the few<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/?s=latexrender">posts</a> I did on<br>
+how to get latexrender working on a mac. Some time ago I<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/?p=204">switched</a> to mathML and now I’m<br>
+regretting I ever did…</p>
+<p>Mind you, I’m convinced that mathML is the<br>
+‘proper’ way to get TeX to the internet but there are at the moment some<br>
+serious drawbacks. For starters, it is highly user-unfriendly. You<br>
+simply cannot expect people to switch browsers (as well as installing<br>
+extra fonts) just because they come to your site (or you have to be a<br>
+pretty arrogant git). Speaking for myself, Im still having (against my<br>
+better judgment) Safari as my default browser, so when I come to a site<br>
+like the <a href="http://golem.ph.utexas.edu/category/">n-category cafe</a> I just<br>
+skim the plain-text in between and if (and only if) the topic interests<br>
+me tremendously I’ll allow myself to switch to Flock or Firefox to read<br>
+the post in detail. I’m convinced most of you have a similar<br>
+surfing-attitude.  MathML also has serious consequences on the<br>
+server-side. If you want to serve mathML you have to emit headers which<br>
+expect everything to follow to be purified XHTML. If I ever forget a<br>
+closing tag in a post, this is enough to break down NeverEndingBooks to<br>
+all Firefox-users. I’ve been writing HTML since the times when the best<br>
+browser around was something called <a href="http://en.wikipedia.org/wiki/Mosaic_(web_browser%5C%5C)">NCSA Mosaic</a> so Ive a<br>
+pretty lax attitude to end-tags (especially in IMG-tags) and Im just<br>
+getting too old to change these bad habbits now…  It seems I’m not the<br>
+only one. Many developers of WordPress-plugins write bad XHTML-code, so<br>
+the last couple of weeks I’ve been spending more time fixing up code<br>
+than writing posts. If you want to run a mathML-wordpress site you might<br>
+find the following hints helpfull.   If you get a ‘yellow screen of<br>
+death’ when viewing your site with Firefox, chances are that one of your<br>
+plugin-authors missed a closing tag in the HTML-rendering of his/her<br>
+plugin. As a rule of thumb : go for the IMG-tags first!   I’m sorry to<br>
+say, but <a href="http://www.sixthform.info/steve/wordpress/">Latexrender-Steve</a><br>
+is among the XHTML-offenders. (On a marginal note, LaTeXrender also has<br>
+its drawbacks : to mathematicians this may seem incredible but what<br>
+Latexrender does to get one expression displayed is to TeX an entire<br>
+file, get the image from the ps-file turn it into a gif and display it,<br>
+so one gets a GIF-folder of enrmous proportions. Hence, use Latexrender<br>
+only if you have your own server and dont have to care about memory<br>
+constraints. Another disadvantedge was that the GIFs were displayed with<br>
+a vertical offset, but this has been solved recently (use the ‘offset<br>
+beta’ files in the distribution)). Wrt. to that offset-beta version, use<br>
+this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/latex.php.txt">latex.php file</a> instead (I<br>
+changed the IMG-line).  Some plugins may not serve the correct headers<br>
+to display mathML. So, if you want to allow readers to have a<br>
+printer-friendly version of your mathML-post, get the <a href="http://www.lesterchan.net/wordpress/readme/wp-print.html">WP-print plugin</a> BUT<br>
+change to this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/wp-print.php.txt">wp-print.php file</a> in order to<br>
+send the proper headers.  Sometimes there are just forgotten lines/tags<br>
+in the code, such as in the [future calendar plugin](http://anthologyoi.com/wordpress/plugins/future-posts-calendar-<br>
+plugin.html). So, please use <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/future_calendar.php.txt">this version</a><br>
+of the future.calendar.php file.   And so on, and so on. The joys of<br>
+trying to maintain a mathML-based blog… So, no surprise I’m seriously<br>
+considering to ditch mathML and change to normal headers soon. One of<br>
+the things I like about LaTeXRender is that it can be extended, meaning<br>
+that you can get your own definitions and packages loaded whereas with<br>
+mathML you’re bound to write iTeX, which Ill never manage.  But, again,<br>
+mathML will be the correct technology once all major browsers are mathML<br>
+capable and the font-problem is resolved. Does anyone know whether<br>
+Safari 3 (in Leopard, that is Mac OS 10.5 to the rest of you) will be<br>
+mathML-able?</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-superpotentials/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-335 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-blogging tag-borcherds tag-games tag-geometry tag-google tag-itouch tag-latex tag-latexrender tag-noncommutative tag-wordpress entry">
+	</div><div class="post-203 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-connes tag-geometry tag-kontsevich tag-marcolli tag-noncommutative tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-for-linking/">thanks for linking</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science/">noncommutative geometry : a medieval science?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 11, 2008 by lieven	</p>
+		Published February 28, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/google-referrals.jpg" width="500"></p>
-<p>I’ve re-installed the <a href="http://www.semiologic.com/software/marketing/google-analytics/">Google analytics plugin</a> on december 22nd, so it is harvesting data for three weeks only. Still, it is an interesting tool to gain insight in the social networking aspect of math-blogging, something I’m still very bad at…</p>
-<p>Below the list of all blogs referring at least 10 times over this last three weeks. In brackets are the <strong>number of referrals</strong> and included are the <strong>average time Avg.</strong> they spend on this site, as well as the <strong>bounce back rate BB</strong>. It gives me the opportunity to link back to some of their posts, as a small token of gratitude. I may repeat this  in the future, so please keep on linking…</p>
-<p><a href="http://www.math.columbia.edu/~woit/wordpress/">Not Even Wrong (69)</a> : Avg (1.05 min) BB (52.94%)</p>
-<p>The most recent post of Peter is an update on the <a href="http://www.math.columbia.edu/~woit/wordpress/?p=638">plagiarism scandal</a> on the arXiv.</p>
-<p><a href="http://golem.ph.utexas.edu/category/">The n-category cafe (63)</a> : Avg (2.13 min) BB (50%)</p>
-<p>The one series I followed at the cafe lately was the <a href="http://golem.ph.utexas.edu/category/2008/01/geometric_representation_theor_18.html">Geometric Representation Theory course</a> run by John Baez and James Dolan. They provide downloadable movies as well as notes.</p>
-<p><a href="http://borcherds.wordpress.com/">Richard Borcherd’s blog (47)</a> : Avg (1.53 min) BB (53.19%)</p>
-<p>It is great to see that Borcherds has taken up blogging again, with a post on the <a href="http://borcherds.wordpress.com/">uselessness of set theory</a>.</p>
-<p><a href="http://kea-monad.blogspot.com/">The Arcadian functor (32)</a> : Avg (3.45 min) BB (34.38 %)</p>
-<p>It is clear from the low bounce-back rate and the high average time spend on this site, that Kea’s readers and mine have common interests. Often I feel that Kea and I are talking about the same topics, but that our language is so different, that it is difficult for me to spot the precise connection. I definitely should start (for myself) a translation-project of her <a href="http://arcadianfunctor.wordpress.com/category/m-theory/">M-theory posts</a>.</p>
-<p><a href="http://rupertgee.wordpress.com/">RupertGee’s iBlog (23)</a> : Avg (6.48 min) BB (34.7 %)</p>
-<p>Surprisingly, and contrasting to my <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/sobering-up.html">previous rant</a> iTouch-people (or at least those coming here from Rupert Gee’s blog) sure take time to read the posts and look for more.</p>
-<p><a href="http://www.arsmathematica.net/">Ars Mathematica (22)</a> : Avg (0:01 min) BB (77,2 %)</p>
-<p>Well, the average time and bounce back rate say it all : people coming here from Ars Mathematica are not interested in longer posts…</p>
-<p><a href="http://www.ipodtouchfans.com/forums/showthread.php">iTouch Fans Forum (14)</a> : Avg (2:07 min) BB (42.86 %)</p>
-<p>Again, better statistics than I would have expected.</p>
-<p><a href="http://vivatsgasse7.wordpress.com/">Vivatsgasse 7 (13)</a> : Avg (1:51 min) BB (38.46 %)</p>
-<p>I hope these guys haven’t completely given up on blogging as it is one of my favourites.</p>
-<p><a href="http://www.sixthform.info/maths/">Sixth form mathematics (12)</a> : Avg (1:40 min) BB (25 %)</p>
-<p>My few old posts on LaTeXrender still draw referrals…</p>
-<p><a href="http://strategicboard.com/index.php">Strategic Boards (12)</a> : Avg (0:01 min) BB (91.67 %)</p>
-<p>People in strategic board games are not really in my game-posts it seems…</p>
-<p><a href="http://cornellmath.wordpress.com/">The Everything Seminar (11)</a> : Avg (2:04 min) BB (72.73 %)</p>
-<p>Greg Muller has been posting a couple of nice posts on chord diagrams, starting <a href="http://cornellmath.wordpress.com/2007/12/13/chord-diagrams/">here</a>.</p>
-<p><a href="http://noncommutativegeometry.blogspot.com/">Noncommutative Geometry (11)</a> : Avg (3:36 min) BB (27.27 %)</p>
-<p>Well, we are interested in the same thing viewed from different angles, so good average times and a low bounce back rate. Maybe, I should make another attempt to have cross-interaction between the two blogs.</p>
+			<p>According to a science article in the <a href="http://www.nytimes.com/2007/02/27/science/27math.html?_r=1&amp;oref=slogin">New York Times</a>, archeologists have discovered “signs of advanced math” in medieval mosaics. An example of a quasi-crystalline Penrose pattern was found at the Darb-i Imam shrine in Isfahan, Iran.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/penrose.jpg"></p>
+<p>“A new study shows that the Islamic pattern-making process, far more intricate than the laying of one‚Äôs bathroom floor, appears to have involved an advanced math of quasi crystals, which was not understood by modern scientists until three decades ago.  Two years ago, Peter J. Lu, a doctoral student in physics at Harvard University, was transfixed by the geometric pattern on a wall in Uzbekistan. It reminded him of what mathematicians call quasi-crystalline designs. These were demonstrated in the early 1970s by Roger Penrose, a mathematician and cosmologist at the University of Oxford.  Mr. Lu set about examining pictures of other tile mosaics from Afghanistan, Iran, Iraq and Turkey, working with Paul J. Steinhardt, a Princeton cosmologist who is an authority on quasi crystals and had been Mr. Lu’s undergraduate adviser. ”</p>
+<p>Penrose tilings are one of the motivating examples of Alain Connes’ <a href="ftp://ftp.alainconnes.org/book94bigpdf.pdf">book</a> as there is a $C^* $-algebra associated to it. In fact, the algebra is AF ( a limit of semi-simple finite dimensional algebras) so is even a formally smooth algebra in Kontsevichian noncommutative geometry (it is remarkable how quickly one gets used to silly terminology…). However, the Penrose algebra is simple, so rather useless from the point of view of finite dimensional representations… Still, Connesian noncommutative geometry may be a recent incarnation of the medieval Tehran program (pun intended).  Thanks to <a href="http://easwaran.livejournal.com/431416.html">easwaran</a> for the link (via Technorati).</p>
+<p>Added, March 1 : I haven’t looked at the Connes-Marcolli paper <a href="http://www.arxiv.org/abs/math.QA/0601054">A walk in the noncommutative garden</a> for a while but now that I do, I see that they mentioned the above already at the end of their section on Tilings (page 32). They also include clearer pictures.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ConnesMarcolli1.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ConnesMarcolli2.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-for-linking/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-334 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-geometry tag-paintings entry">
+	</div><div class="post-320 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-coalgebras tag-cuntz tag-geometry tag-non-commutative tag-noncommutative tag-quillen tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/doodles-worth-millions-or-not/">Doodles worth millions (or not)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry-2/">coalgebras and non-geometry 2</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 10, 2008 by lieven	</p>
+		Published September 7, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Via <a href="http://www.gittte.be/">PD1</a>, who told me the story on her 23rd birthday, yesterday.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/doodles.jpg" width="500"></p>
-<p>The story starts with Alex Matter, whose father, Herbert, and mother, Mercedes, were artists and friends of <a href="http://en.wikipedia.org/wiki/Jackson_Pollock">Jackson Pollock</a>, famous for his drip-paintings. He discovered a group of small drip paintings in a storage locker in Wainscott, N.Y. which he believed to be authentic Pollocks, and if he is proved right, they would be worth millions of dollars.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/pollock.jpg" style="float:left;margin-right:10px;"> Usually such discoveries lead to heated debates among art-critics and Pollock-experts whether one finds proof to authenticate the paintings. Not this time. In steps a mathematician who claims that he can authenticate a Pollock drip-painting by calculating its fractal dimension (??!!)… and claims that these drippings cannot be Pollocks because their dimension is too small… LOL!</p>
-<p>This madmatician is <a href="http://www.uoregon.edu/~msiuo/taylor/art/info.html">Richard Taylor</a> from the University of Oregon in Corvallis.</p>
-<blockquote><p>Taylor took a digital image of a Pollock painting into his lab, broke the image into its separate colors, and computed the fractal dimension of the lines in each color. Each time, he got a number between 1 and 2, confirming his notion that Pollock’s paintings are fractal. “Rather than mimicking nature,” Taylor says, Pollock “adopted its language of fractals to build his own patterns.”</p>
-<p>In 1999, Taylor reported that the fractal dimension of Pollock’s paintings increased during his life. His early drip paintings have a loose web of lines, mostly at the same scale. Because these paintings show no fractal qualities, their dimension is near 1. But Pollock’s later paintings have a dense network of overlapping lines, ranging from large, bold strokes to delicate threads, Taylor calculated a fractal dimension of 1.72 for these works.
-</p></blockquote>
-<p>His paper on this “Authenticating Pollock Paintings Using Fractal Geometry” can be found <a href="http://materialscience.uoregon.edu/taylor/art/TaylorSubmission.pdf">here</a>. Luckily, the story doesn’t end here. In steps a graduate student in astrophysics at Case Western, <a href="http://front.math.ucdavis.edu/author/L.Krauss">Katherine Jones-Smith</a> who had to give a seminar talk to her fellow students.</p>
-<blockquote><p> “I was sort of bored with particle astrophysics,” Jones-Smith says, so she looked around for something different. She came across an account of Taylor’s work, and “it sounded really cool,” she recalls.</p>
-<p>“The obvious check to me was to make sure that not any old scribble would appear to be fractal,” she says. “So, I made some scribbles.” Much to her surprise, when she computed the fractal dimension of her scribbles, they turned out to be greater than 1.</p></blockquote>
-<p>Recently, she arXived her findings in the paper <a href="http://arxiv.org/abs/0710.4917">Drip Paintings and Fractal Analysis</a> from which the above doodles are taken, called appropriately “Gross pebbles” and “Mixed stars”.</p>
-<blockquote><p>When Katherine Jones-Smith made some doodles on a page “”pretty ugly” ones, she says”she found that they shared the qualities of a Pollock, according to an analysis that follows Taylor’s approach. <strong>“Either Taylor is wrong, or Kate’s drawings are worth $40 million,” says Jones-Smith’s collaborator Harsh Mathur. “We’d be happy either way.</strong>“</p></blockquote>
-<p>More on this hilarious story can be found in <a href="http://www.sciencenews.org/articles/20070224/bob9.asp">this science news article</a>, this <a href="http://www.sciencenews.org/articles/20070224/bob9.asp">New-York times story</a> or the <a href="http://bioephemera.com/2007/02/07/pollocks-bollocks/">Pollocks-bollocks blog entry</a> over at <a href="http://bioephemera.com/">biophemera</a>.</p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=319">Last time</a> we<br>
+have seen that the _coalgebra of distributions_ of an affine smooth<br>
+variety is the direct sum (over all points) of the dual to the etale<br>
+local algebras which are all of the form $\mathbb{C}[[<br>
+x_1,\ldots,x_d ]] $ where $d $ is the dimension of the<br>
+variety.  Generalizing this to _non-commutative_ manifolds, the first<br>
+questions are : “What is the analogon of the power-series algebra?” and<br>
+do all ‘points’ of our non-commutative manifold do have such local<br>
+algebras?  Surely, we no longer expect the variables to commute, so a<br>
+non-commutative version of the power series algebra should be<br>
+$\mathbb{C} \langle \langle x_1,\ldots,x_d \rangle \rangle $,<br>
+the ring of formal power series in non-commuting variables. However,<br>
+there is still another way to add non-commutativity and that is to go<br>
+from an algebra to matrices over the algebra. So, in all we would expect<br>
+to be our _local algebras_ at points of our non-commutative manifold to<br>
+be isomorphic to  $M_n(\mathbb{C} \langle \langle x_1,\ldots,x_d<br>
+\rangle \rangle) $  As to the second question : _qurves_ (that is,<br>
+the coordinate rings of non-commutative manifolds) do have such algebras<br>
+as local rings provided we take as the ‘points’ of the non-commutative<br>
+variety the set of all _simple_ finite dimensional representations of<br>
+the qurve. This is a consequence of the _tubular neighborhood theorem_<br>
+due to [Cuntz](http://wwwmath.uni-muenster.de/u/cuntz/cuntz.html) and<br>
+[Quillen](http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Quillen.html). In more details :  If A is a qurve, then a simple<br>
+$n $-dimensional representation corresponds to an epimorphism<br>
+$\pi~:~A \rightarrow S = M_n(\mathbb{C}) $ and if we take<br>
+$\mathfrak{m}=Ker(\pi) $, then<br>
+$M=\mathfrak{m}/\mathfrak{m}^2 $ is an $S $-bimodule and<br>
+the $\mathfrak{m} $-adic completion of A is isomorphic to the<br>
+completed tensor-algebra   $\hat{T}_S(M) \simeq M_n(\mathbb{C}<br>
+\langle \langle x_1,\ldots,x_d \rangle \rangle) $  In contrast with<br>
+the commutative case however where the dimension remains constant over<br>
+all points, here the numbers n and d can change from simple to simple.<br>
+For n this is clear as it gives the dimension of the simple<br>
+representation, but also d changes (it is the local dimension of the<br>
+variety classifying simple representations of the same dimension). Here<br>
+an easy example :  Consider the skew group algebra $A =<br>
+\mathbb{C}[x] \star C_2 $ with the action given by sending $x<br>
+\mapsto -x $. Then A is a qurve and its center is<br>
+$\mathbb{C}[y] $ with $y=x^2 $. Over any point $y<br>
+\not= 0 $ there is a unique simple 2-dimensional representation of A<br>
+giving the local algebra $M_2(\mathbb{C}[[y]]) $. If<br>
+$y=0 $ the situation is more complicated as the local structure<br>
+of A is given by the algebra  $\begin{bmatrix} \mathbb{C}[[y]] &amp;<br>
+\mathbb{C}[[y]] \\ (y) &amp; \mathbb{C}[[y]] \end{bmatrix} $  So, over<br>
+this point there are precisely 2 one-dimensional simple representations<br>
+corresponding to the maximal ideals  $\mathfrak{m}_1 =<br>
+\begin{bmatrix} (y) &amp; \mathbb{C}[[y]] \\ (y) &amp; \mathbb{C}[[y]]<br>
+\end{bmatrix}~\qquad \text{and}~\qquad \mathfrak{m}_2 = \begin{bmatrix}<br>
+\mathbb{C}[[y]] &amp; \mathbb{C}[[y]] \\ (y) &amp; (y) \end{bmatrix} $  and<br>
+both ideals are idempotent, that is $\mathfrak{m}_i^2 =<br>
+\mathfrak{m}_i $ whence the corresponding bimodule $M_i =<br>
+0 $ so the local algebra in either of these two points is just<br>
+$\mathbb{C} $.  Ok, so the comleted local algebra at each point<br>
+is of the form $M_n(\mathbb{C}\langle \langle x_1,\ldots,x_d \rangle<br>
+\rangle) $, but what is the corresponding dual coalgebra. Well,<br>
+$\mathbb{C} \langle \langle x_1,\ldots,x_d \rangle \rangle $ is<br>
+the algebra dual to the _cofree coalgebra_ on $V = \mathbb{C} x_1 +<br>
+\ldots + \mathbb{C}x_d $. As a vectorspace this is the<br>
+tensor-algebra $T(V) = \mathbb{C} \langle x_1,\ldots,x_d<br>
+\rangle $ with the coalgebra structure induced by the bialgebra<br>
+structure defined by taking all varaibales to be primitives, that is<br>
+$\Delta(x_i) = x_i \otimes 1 + 1 \otimes x_i $. That is, the<br>
+coproduct on a monomial gives all different expressions $m_1 \otimes<br>
+m_2 $ such that $m_1m_2 = m $. For example,<br>
+$\Delta(x_1x_2) = x_1x_2 \otimes 1 + x_1 \otimes x_2 + 1 \otimes<br>
+x_1x_2 $.  On the other hand, the dual coalgebra of<br>
+$M_n(\mathbb{C}) $ is the _matrix coalgebra_ which is the<br>
+$n^2 $-dimensional vectorspace $\mathbb{C}e_{11} + \ldots +<br>
+\mathbb{C}e_{nn} $ with comultiplication  $\Delta(e_{ij}) =<br>
+\sum_k e_{ik} \otimes e_{kj} $  The coalgebra corresponding to the<br>
+local algebra $M_n(\mathbb{C}\langle \langle x_1,\ldots,x_d \rangle<br>
+\rangle) $ is then the tensor-coalgebra of the matrix coalgebra and<br>
+the cofree coalgebra.  Having obtained the coalgebra at each point<br>
+(=simple representation) of our noncommutative manifold one might think<br>
+that the _coalgebra of non-commutative distributions_ should be the<br>
+direct sum of all this coalgebras, summed over all points, as in the<br>
+commutative case. But then we would forget about a major difference<br>
+between the commutative and the non-commutative world : distinct simples<br>
+can have non-trivial extensions!  The mental picture one might have<br>
+about simples having non-trivial extensions is that these points lie<br>
+‘infinitesimally close’ together. In the $\mathbb{C}[x] \star<br>
+C_2 $ example above, the two one-dimensional simples have<br>
+non-trivial extensions so they should be thought of as a cluster of two<br>
+infinitesimally close points corresponding to the point $y=0 $<br>
+(that is, this commutative points splits into two non-commutative<br>
+points). Btw. this is the reason why non-commutative algebras can be<br>
+used to resolve commutative singularities (excessive tangents can be<br>
+split over several non-commutative points).  While this is still pretty<br>
+harmless when the algebra is finite over its center (as in the above<br>
+example where only the two one-dimensionals have extensions), the<br>
+situation becomes weird over general qurves as ‘usually’ distinct<br>
+simples have non-trivial extensions. For example, for the free algebra<br>
+$\mathbb{C}\langle x,y \rangle $ this is true for all simples…<br>
+So, if we want to continue using this image of points lying closely<br>
+together this immediately means that non-commutative ‘affine’ manifolds<br>
+behave like compact ones (in fact, it turns out to be pretty difficult<br>
+to ‘glue’ together qurves into ‘bigger’ non-commutative manifolds, apart<br>
+from the quiver examples of [this old<br>
+paper](http://www.arxiv.org/abs/math.AG/9907136)).  So, how to bring<br>
+this new information into our coalgebra of distributions? Well, let’s<br>
+repeat the previous argument not with just one point but with a set of<br>
+finitely many points. Then we have a _semi-simple algebra_ quotient<br>
+$\pi~:~A \rightarrow S = M_{n_1}(\mathbb{C}) \oplus \ldots \oplus<br>
+M_{n_k}(\mathb{C}) $  and taking again<br>
+$\mathfrak{m}=Ker(\pi) $ and<br>
+$M=\mathfrak{m}/\mathfrak{m}^2 $, then $M $ is again an<br>
+S-bimodule. Now, any S-bimodule can be encoded into a _quiver_  Q on k<br>
+points, the number of arrows from vertex i to vertex j being the number<br>
+of components in M of the form $M_{n_i \times<br>
+n_j}(\mathbb{C}) $. Again, it follows from the tubular neighborhood<br>
+theorem that the $\mathfrak{m} $-adic completion of A is<br>
+isomorphic to the completion of an algebra Morita equivalent to the<br>
+_path algebra_  $\mathbb{C} Q $ (being the tensor algebra<br>
+$T_S(M) $).  As all the local algebras of the points are<br>
+quotients of this quiver-like completion, on the coalgebra level our<br>
+local coalgebras will be sub coalgebras of the coalgebra which is<br>
+co-Morita equivalent (and believe it or not but coalgebraists have a<br>
+name for this : _Takeuchi equivalence_) to the _quiver coalgebra_ which<br>
+is the vectorspace of the path algebra $\mathbb{C} Q $ with<br>
+multiplication induced by making all arrows from i to j skew-primitives,<br>
+that is, $\Delta(a) = e_i \otimes a + a \otimes e_j $ where the<br>
+$e_i $ are group-likes corresponding to the vertices.  If all of<br>
+ths is a bit too much co to take in at once, I suggest the paper by Bill<br>
+Chin [A brief introduction to coalgebra representation<br>
+theory](http://condor.depaul.edu/~wchin/crt.pdf#search=%22%22A%20brief%20introduction%20to%20coalgebra%20representation%20theory%22%22).  The<br>
+_coalgebra of noncommutative distributions_ we are after at is now the<br>
+union of all these Takeuchi-equivalent quiver coalgebras. In easy<br>
+examples such as the $\mathbb{C}[x] \star C_2 $-example this<br>
+coalgebra is still pretty small (the sum of the local coalgebras<br>
+corresponding to the local algebras $M_2(\mathbb{C}[[x]]) $<br>
+summed over all points $y \not= 0 $ summed with the quiver<br>
+coalgebra of the quiver  $\xymatrix{\vtx{} \ar@/^/[rr] &amp; &amp; \vtx{}<br>
+\ar@/^/[ll]} $  In general though this is a huge object and we would<br>
+like to have a recipe to construct it from a manageable _blue-print_ and<br>
+that is what we will do next time. </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/doodles-worth-millions-or-not/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-319 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-coalgebras tag-cuntz tag-geometry tag-grothendieck tag-kontsevich tag-mac tag-modular tag-noncommutative tag-quillen tag-quivers entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry/">coalgebras and non-geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 6, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In this<br>
+series of posts I’ll try to make at least part of the recent<br>
+[Kontsevich-Soibelman paper](http://www.arxiv.org/abs/math.RA/0606241) a<br>
+bit more accessible to algebraists.  In non-geometry, the algebras<br>
+corresponding to *smooth affine varieties* I’ll call **qurves** (note<br>
+that they are called **quasi-free algebras** by Cuntz &amp; Quillen and<br>
+**formally smooth** by Kontsevich). By definition, a qurve in an affine<br>
+$\mathbb{C} $-algebra A having the lifting property for algebra<br>
+maps through nilpotent ideals (extending Grothendieck’s characterization<br>
+of smooth affine algebras in the commutative case).  Examples of qurves<br>
+are : finite dimensional semi-simple algebras (for example, group<br>
+algebras $\mathbb{C} G $ of finite groups), coordinate rings of<br>
+smooth affine curves  or a noncommutative mixture of both, skew-group<br>
+algebras $\mathbb{C}[X] \ast G $ whenever G is a finite group of<br>
+automorphisms of the affine curve X. These are Noetherian examples but<br>
+in general a qurve is quite far from being Noetherian. More typical<br>
+examples of qurves are : free algebras $\mathbb{C} \langle<br>
+x_1,\ldots,x_k \rangle  $ and path algebras of finite quivers<br>
+$~\mathbb{C} Q $. Recall that a finite quiver Q s just a<br>
+directed graph and its path algebra is the vectorspace spanned by all<br>
+directed paths in Q with multiplication induced by concatenation of<br>
+paths.  Out of these building blocks one readily constructs more<br>
+involved qurves via universal algebra operations such as (amalgamated)<br>
+free products, universal localizations etc. In this way, the<br>
+groupalgebra of the modular group $SL_2(\mathbb{Z}) $ (as well<br>
+as that of a congruence subgroup) is a qurve and one can mix groups with<br>
+finite groupactions on curves to get qurves like  $ (\mathbb{C}[X]<br>
+\ast G) \ast_{\mathbb{C} H} \mathbb{C} M $  whenever H is a common<br>
+subgroup of the finite groups G and M. So we have a huge class of<br>
+qurve-examples obtained from mixing finite and arithmetic groups with<br>
+curves and quivers. Qurves can we used as *machines* generating<br>
+interesting $A_{\infty} $-categories.  Let us start by recalling<br>
+some facts about finite closed subschemes of an affine smooth variety Y<br>
+in the commutative case. Let **fdcom** be the category of all finite<br>
+dimensional commutative $\mathbb{C} $-algebras with morphisms<br>
+being onto algebra morphisms, then the study of finite closed subschemes<br>
+of Y is essentially the study of the covariant functor  **fdcom** –&gt;<br>
+**sets**  assigning to a f.d. commutative algebra S the set of all onto<br>
+algebra maps from $\mathbb{C}[Y] $ to S. S being a f.d.<br>
+commutative semilocal algebra is the direct sum of local factors  $S<br>
+\simeq S_1 \oplus \ldots \oplus S_k $  where each factor has a<br>
+unique maximal ideal (a unique point in Y). Hence, our study reduces to<br>
+f.d. commutative images with support in a fixed point p of Y. But all<br>
+such quotients are also quotients of the completion of the local ring of<br>
+Y at p which (because Y is a smooth variety, say of dimension n) is<br>
+isomorphic to formal power series<br>
+$~\mathbb{C}[[x_1,\ldots,x_n]] $. So the local question, at any<br>
+point p of Y,  reduces to finding all settings<br>
+$\mathbb{C}[[x_1,\ldots,x_n]] \twoheadrightarrow S<br>
+\twoheadrightarrow \mathbb{C} $  Now, we are going to do something<br>
+strange (at least to an algebraist), we’re going to take duals and<br>
+translate the above sequence into a coalgebra statement. Clearly, the<br>
+dual $S^{\ast} $ of any finite dimensional commutative algebra<br>
+is a finite dimensional cocommutative coalgebra. In particular<br>
+$\mathbb{C}^{\ast} \simeq \mathbb{C} $ where the<br>
+comultiplication makes 1 into a grouplike element, that is<br>
+$\Delta(1) = 1 \otimes 1 $.  As long as the (co)algebra is<br>
+finite dimensional this duality works as expected : onto maps correspond<br>
+to inclusions, an ideal corresponds to a sub-coalgebra a sub-algebra<br>
+corresponds to a co-ideal, so in particular a local commutative algebra<br>
+corresponds to an pointed irreducible cocommutative coalgebra (a<br>
+coalgebra is said to be irreducible if any two non-zero subcoalgebras<br>
+have non-zero intersection, it is called simple if it has no non-zero<br>
+proper subcoalgebras and is called pointed if all its simple<br>
+subcoalgebras are one-dimensional.  But what about infinite dimensional<br>
+algebras such as formal power series? Well, here the trick is not to<br>
+take all dual functions but only those linear functions whose kernel<br>
+contains a cofinite ideal (which brings us back to the good finite<br>
+dimensional setting). If one takes only those good linear functionals,<br>
+the ‘fancy’-dual $A^o $of an algebra A is indeed a coalgebra. On<br>
+the other hand, the full-dual of a coalgebra is always an algebra. So,<br>
+between commutative algebras and cocommutative coalgebras we have a<br>
+duality by associating to an algebra its fancy-dual and to a coalgebra<br>
+its full-dual (all this is explained in full detail in chapter VI of<br>
+Moss Sweedler’s book ‘Hopf algebras’). So, we can dualize the above pair<br>
+of onto maps to get coalgebra inclusions  $\mathbb{C} \subset<br>
+S^{\ast} \subset U(\mathfrak{a}) $  where the rightmost coalgebra is<br>
+the coalgebra structure on the enveloping algebra of the Abelian Lie<br>
+algebra of dimension n (in which all Lie-elements are primitive, that is<br>
+$\Delta(x) = x \otimes 1 + 1 \otimes x $ and indeed we have that<br>
+$U(\mathfrak{a})^{\ast} \simeq \mathbb{C}[[x_1,\ldots,x_n]] $.<br>
+We have translated our local problem to finding all f.d. subcoalgebras<br>
+(containing the unique simple) of the enveloping algebra. But what is<br>
+the point of this translation? Well, we are not interested in the local<br>
+problem, but in the global problem, so we somehow have to **sum over all<br>
+points**. Now, on the algebra level that is a problem because the sum of<br>
+all local power series rings over all points is no longer an algebra,<br>
+whereas the direct sum of all pointed irreducible coalgebras  $~B_Y<br>
+= \oplus_{p \in Y} U(\mathfrak{a}_p)  $  is again a coalgebra! That<br>
+is, we have found a huge coalgebra (which we call the coalgebra of<br>
+‘distributions’ on Y) such that for every f.d. commutative algebra S we<br>
+have  $Hom_{comm alg}(\mathbb{C}[Y],S) \simeq Hom_{cocomm<br>
+coalg}(S^{\ast},B_Y) $  Can we get Y back from this coalgebra of<br>
+districutions? Well, in a way, the points of Y correspond to the<br>
+group-like elements, and if g is the group-like corresponding to a point<br>
+p, we can recover the tangent-space at p back as the g-primitive<br>
+elements of the coalgebra of distributions, that is the elements such<br>
+that $\Delta(x) = x \otimes g + g \otimes x $. Observe that in<br>
+this commutative case, there are no **skew-primitives**, that is<br>
+elements such that $\Delta(x) = x \otimes g + h \otimes x $ for<br>
+different group-likes g and h. This is the coalgebra translation of the<br>
+fact that a f.d. semilocal commutative algebra is the direct sum of<br>
+local components.  This is something that will definitely change if we<br>
+try to extend the above to the case of qurves (to be continued).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-84 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-kontsevich entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/something-to-think-about/">something to think about</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 20, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>This is<br>
+not going to be the post I should be writing (this morning I found out<br>
+that the last post<br>
+must have been rather cryptic as I didnt manage to get it explained to<br>
+people who should know at least half of the picture, so at the moment<br>
+Im writing out a short note giving the dictionary between the <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+approach</a> and <a href="http://www.arxiv.org/abs/math.RA/0304196">my<br>
+own</a>. I’m still undecided whether this will make it here, or to<br>
+the arXiv or to my dustbin…).</p>
+<p>Instead I want to draw your<br>
+attention to one of the best posts I’ve read lately. It’s<br>
+called <a href="http://christinedantas.blogspot.com/2006/06/mans-character-is-his-fate.html">A man’s character is his fate</a> and it’s from<br>
+Christine C. Dantas’ blog <a href="http://christinedantas.blogspot.com/">Christine’s Background<br>
+Independence</a> and clearly has a history which you may know if you<br>
+somewhat followed (some) physics blogs this week or which you may<br>
+reconstruct from <a href="http://christinedantas.blogspot.com/2006/06/top-ten-results-removed-from-blog.html">this</a> and <a href="http://christinedantas.blogspot.com/2006/06/top-10-string-theory-results-again.html">this</a> from her site and <a href="http://motls.blogspot.com/2006/06/top-ten-results-in-loop-quantum.html">something else</a>. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/something-to-think-about/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -272,7 +582,7 @@ I can make this more precise, but perhaps it is wiser to calculate one or two fu
 <span aria-current="page" class="page-numbers current">10</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/11/">11</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/27/">27</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/11/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -288,7 +598,7 @@ I can make this more precise, but perhaps it is wiser to calculate one or two fu
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">334</span>
+        <span class="ssp-id" style="display:none">84</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

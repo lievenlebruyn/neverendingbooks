@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,84 +147,300 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-37 post type-post status-publish format-standard hentry category-featured tag-geometry tag-latex tag-m-geometry tag-noncommutative tag-quivers tag-representations tag-simples entry">
+	<div class="post-158 post type-post status-publish format-standard hentry category-featured tag-cryptography tag-geometry tag-puzzle tag-sudoku tag-symmetry tag-teaching entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/">M-geometry (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/micro-sudoku/">micro-sudoku</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published September 15, 2007 by lieven	</p>
+		Published October 9, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Take an affine $\mathbb{C} $-algebra A (not necessarily commutative). We will assign to it a strange object called the <strong>tangent-quiver</strong> $\vec{t}~A $, compute it in a few examples and later show how it connects with existing theory and how it can be used. This series of posts can be seen as the promised notes of my talks at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">GAMAP-workshop</a> but in reverse order… If some of the LaTeX-pictures are not in the desired spots, please size and resize your browser-window and they will find their intended positions.</p>
-<p>A <strong>vertex</strong> $v $ of $\vec{t}~A $ corresponds to the isomorphism class of a finite dimensional <strong>simple</strong> A-representations $S_v $ and between any two such vertices, say $v $ and $w $, the number of directed <strong>arrows</strong> from $v $ to $w $ is given by the dimension of the Ext-space</p>
-<p>$dim_{\mathbb{C}}~Ext^1_A(S_v,S_w) $</p>
-<p>Recall that this Ext-space counts the equivalence classes of short exact sequences of A-representations</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] &amp; V \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>where two such sequences (say with middle terms V resp. W) are equivalent if there is an A-isomorphism $V \rightarrow^{\phi} W $ making the diagram below commutative</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] \ar[d]^{id_{S_w}} &amp; V \ar[r] \ar[d]^{\phi} &amp; S_v \ar[r] \ar[d]^{id_{S_v}} &amp; 0 \\\<br>
-0 \ar[r] &amp; S_w \ar[r] &amp; W \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>The Ext-space measures how many non-split extensions there are between the two simples and is always a finite dimensional vectorspace. So the <strong>tangent quiver</strong> $\vec{t}~A $ has the property that in all vertices there are at most finitely many loops and between any two vertices there are a finite number of directed arrows, but in principle a vertex may be the origin of arrows connecting it to infinitely many other vertices.</p>
-<p>Right, now let us at least motivate the terminology. Let $X $ be a (commutative) affine variety with coordinate ring $A = \mathbb{C}[X] $ then what is $\vec{t}~A $ in this case? To begin, as $\mathbb{C}[X] $ is commutative, all its finite dimensional simple representations are one-dimensional and there is one such for every <strong>point</strong> $x \in X $. Therefore, the vertices of $\vec{t}~A $ correspond to the points of the affine variety $X $. The simple A-representation $S_x $ corresponding to a point $x $ is just evaluating polynomials in $x $. Moreover, if $x \not= y $ then there are no non-split extensions between $S_x $ and $S_y $ (a commutative semi-local algebra splits as a direct sum of locals), therefore in $\vec{t}~A $ there can only be loops and no genuine arrows between different vertices. Finally, the number of loops in the vertex corresponding to the point $x $ can be computed using the fact that the self-extensions can be identified with the <strong>tangent space</strong> at $x $, that is</p>
-<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C}[X]}(S_x,S_x) = dim_{\mathbb{C}}~T_x~X $</p>
-<p>That is, if $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety $X $, then the quiver $\vec{t}~A $ is the set of points of $X $ having in each point $x $ as many loops as the dimension of the tangent space $T_x~X $. So, in this case, the quiver $\vec{t}~A $ contains all information about tangent spaces to the variety and that’s why we call it the <strong>tangent quiver</strong>.</p>
-<p>Let’s go into the noncommutative wilderness. A first, quite trivial, example is the <strong>group algebra</strong> $A = \mathbb{C} G $ of a finite group $G $, then the simple A-representations are just the irreducible G-representations and as the group algebra is <strong>semi-simple</strong> every short exact sequence splits so all Ext-spaces are zero. That is, in this case the tangent quiver $\vec{t}~A $ in just a finite set of vertices (as many as there are irreducible G-representations) and no arrows nor loops.</p>
-<p>Now you may ask whether there are examples of tangent quivers having arrows apart from loops. So, take another easy finite dimensional example : the <strong>path algebra</strong> $A = \mathbb{C} Q $ of a finite quiver $Q $ <strong>without oriented cycles</strong>. Recall that the path algebra is the vectorspace having as basis all vertices and all oriented paths in the quiver Q (and as there are no cycles, this basis is finite) and multiplication is induced by concatenation of paths. Here an easy example. Suppose the quiver Q looks like</p>
-<p>[tex]\xymatrix{\vtx{} \ar[r] &amp; \vtx{} \ar[r] &amp; \vtx{}}[/tex]</p>
-<p>then the path algebra is 6 dimensional as there are 3 vertices, 2 paths of length one (the arrows) and one path of length two (going from the leftmost to the rightmost vertex). The concatenation rule shows that the three vertices will give three idempotents in A and one easily verifies that the path algebra can be identified with upper-triangular $3 \times 3 $ matrices</p>
-<p>$\mathbb{C} Q \simeq \begin{bmatrix} \mathbb{C} &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; 0 &amp; \mathbb{C} \end{bmatrix} $</p>
-<p>where the diagonal components correspond to the vertices, the first offdiagonal components to the two arrows and the corner component corresponds to the unique path of length two. Right, for a general finite quiver without oriented cycles is the quite easy to see that all finite dimensional simples are one-dimensional and correspond to the vertex-idempotents, that is every simple is of the form $S_v = e_v \mathbb{C} Q e_v $ where $e_v $ is the vertex idempotent. No doubt, you can guess what the <strong>tangent quiver</strong> $\vec{t}~A = \vec{t}~\mathbb{C} Q $ will be, can’t you?</p>
+			<p>One<br>
+cannot fight fashion… Following ones own research interest is a<br>
+pretty frustrating activity. Not only does it take forever to get a<br>
+paper refereed  but then you have to motivate why you do these things<br>
+and what their relevance is to other subjects. On the other hand,<br>
+following fashion seems to be motivation enough for most…<br>
+Sadly, the same begins to apply to teaching. In my Geometry 101 course I<br>
+have to give an introduction to graphs&amp;groups&amp;geometry. So,<br>
+rather than giving a standard intro to graph-theory I thought it would<br>
+be more fun to solve all sorts of classical graph-problems (<a href="http://www.contracosta.cc.ca.us/math/konig.htm">Konigsberger<br>
+bridges</a>, <a href="http://www.maa.org/mathland/mathtrek_8_9_99.html">Instant<br>
+Insanity</a>, <a href="http://www.cut-the-knot.org/do_you_know/3Utilities.shtml">Gas-<br>
+water-electricity</a>, and so on…)    Sure, these first year<br>
+students are (still) very polite, but I get the distinct feeling that<br>
+they think “Why on earth should we be interested in these old<br>
+problems when there are much more exciting subjects such as fractals,<br>
+cryptography or string theory?” Besides, already on the first day<br>
+they made it pretty clear that the only puzzle they are interested in is<br>
+<a href="http://en.wikipedia.org/wiki/Sudoku">Sudoku</a>.<br>
+Next week I’ll have to introduce groups and I was planning to do<br>
+this via the <a href="http://en.wikipedia.org/wiki/Sudoku">Rubik<br>
+cube</a> but I’ve learned my lesson. Instead, I’ll introduce<br>
+symmetry by considering <a href="http://www.cs.rpi.edu/~hollingd/eiw/hw/hw2/hw2.html">micro-<br>
+sudoku</a> that is the baby 4×4 version of the regular 9×9<br>
+Sudoku. The first thing I’ll do is work out the number of<br>
+different solutions to micro-Sudoku. Remember that in regular Sudoku<br>
+this number is 6,670,903,752,021,072,936,960 (by a computer search<br>
+performed by <a href="http://www.shef.ac.uk/~pm1afj/sudoku/">Bertram<br>
+Felgenhauer</a> ).    For micro-Sudoku there is an interesting<br>
+(but ratther confused) <a href="http://www.setbb.com/phpbb/viewtopic.php?t=27&amp;sid=%203c104443c62da4d68e2878a293341b3a&amp;mforum=sudoku">thread on the<br>
+Sudoku forum</a> and after a lot of guess-work the consensus seems to be<br>
+that there are precisely 288 distinct solutions to micro-Sudoku. In<br>
+fact, this is easy to see and uses symmetry. The symmetric group $S_4$<br>
+acts on the set of all solutions by permuting the four numbers, so one<br>
+may assume that a solution is in the form where the upper-left 2×2<br>
+block is 12 and 34 and the lower right 2×2 block consists of the<br>
+rows ab and cd.    One quickly sees that either this leeds to a<br>
+unique solution or so does the situation with the roles of b and c<br>
+changed. So in all there are $4! \\times \\frac{1}{2} 4!=24 \\times 12 =<br>
+288$ distinct solutions.    Next, one can ask for the number of<br>
+_essentially_ different solutions. That is, consider the action<br>
+of the _Sudoku-symmetry group_ (including things such as<br>
+permuting rows and columns, reflections and rotations of the grid). In<br>
+normal 9×9 Sudoku this number was computed by <a href="http://www.shef.ac.uk/~pm1afj/sudoku/sudgroup.html">Ed Russell<br>
+and Frazer Jarvis</a> to be 5,472,730,538 (again,heavily using the<br>
+computer). For micro-Sudoku the answer is that there are just 2<br>
+essentially different solutions and there is a short nice argument,<br>
+given by ‘Nick70′ at the end of the above mentioned <a href="http://www.setbb.com/phpbb/viewtopic.php?t=27&amp;mforum=sudoku">thread</a>.    Looking a bit closer one verifies easily that the<br>
+two Sudoku-group orbits have different sizes. One contains 96 solutions,<br>
+the other 192 solutions. It will be interesting to find out how these<br>
+calculations will be received in class next week…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/micro-sudoku/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-31 post type-post status-publish format-standard hentry category-imath tag-geometry tag-noncommutative entry">
+	</div><div class="post-283 post type-post status-publish format-standard hentry category-stories tag-geometry tag-lulu tag-non-commutative tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/">GAMAP and new Antwerp blog</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/work-in-progress/">work in progress</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 27, 2007 by lieven	</p>
+		Published August 22, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In recent years, Ive used this blog to post the programs of our summer-schools on noncommutative algebra and noncommutative geometry. As Ive promised to maintain a webpage for all announcements of the Antwerp Ring Theory Seminar (ARTS) and feel more comfortable with a blog-environment (compared to the straight MYSQL-coding of the present <a href="https://lievenlebruyn.github.io/neverendingbooks/algebra/seminar.php">Arts website</a> ), Ive set up a new blog for this purpose : <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/artsblog.jpg" align="center/"></p>
-<p>Clearly it would be a shame not to use the full power of this blog-environment. Hence, if you are somewhat connected to the ARTS (a present or former member, a visitor, a student or, as far as Im concerned, a partner of one of those) and like to blog at <strong>theARTS</strong>, just tell me and you will have authoring-privileges.</p>
-<p>If you are interested in the program of the 2007 summer-school <strong>“Geometric and Algebraic Methods with Applications in Physics”</strong> head over to the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">official website</a> also available from theARTS header-bar. Ive been told that there is still some money left if you want to attend this summer-school as a Socrates (meaning EU) student. Leave a comment at theARTS and someone will contact you.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/">Continue reading<span class="screen-reader-text">GAMAP and new Antwerp blog</span></a></div>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/geertbook.jpg" alt=""> </p>
+<p>The third volume in the NeverEndingBooks-series will be written by <a href="http://www.win.ua.ac.be/~gvdwey/">Geert Van de Weyer</a> and will<br>
+be about (double) Poisson structures in the noncommutative world. Volume<br>
+4&amp;5 are becoming clearer every day and if you think you have a<br>
+project fitting in this series, you can always email to<br>
+[info@neverenedingbooks.org][3].   </p>
+<p>As for the <a href="https://lievenlebruyn.github.io/neverendingbooks/">NeverEndingBooks-URL</a>, I will<br>
+probably close this blog by the end of the month (at its first<br>
+birthday). The main reason is that I found out that it takes several<br>
+people to maintain a mathematical blog for some time. So, if you want to<br>
+co-author a group-blog on noncommutative algebra and/or noncommutative<br>
+geometry, please [email me][5] (or even better, leave a comment here so<br>
+that other people may be willing to join in too) and if there is enough<br>
+critical mass to go ahead with the plan I will be happy to set up a<br>
+group-blog at <a href="http://www.noncommutative.org/">noncommutative.org</a>.</p>
+<p>At<br>
+this URL I’ll probably put a frontpage for the book-series we started<br>
+and which you can buy at all times via <a href="http://www.lulu.com/neverendingbooks/">lulu.com/neverendingbooks</a>. It will contain errata- and suggestions-pages for each volume and<br>
+details about forthcoming books, links etc… Btw. it would probably<br>
+be a good commercial move to delete TheLibrary links sooner, now that<br>
+even <strong>String Theorists</strong> are driven to this site via<br>
+Lazariou‚Äö√Ñ√¥s paper <a href="http://www.arxiv.org/hep-th/0507222">On<br>
+the non-commutative geometry of topological D-branes</a></p>
+<p>As my<br>
+main objective next year will be to write courses (from first year down<br>
+to post-doc level) I will set up (again) a <a href="http://www.moodle.org/">Moodle</a> site (mainly in English,<br>
+although UA-students will be free to add to it in Dutch). News about it<br>
+will be posted eventually at my <a href="http://www.math.ua.ac.be/~lebruyn/">regular, but forgotten<br>
+homepage</a> and perhaps here.</p>
+<p>Once again, if you are interested<br>
+to contribute at unregular intervals to a noncommutative group-blog,<br>
+please leave a comment!</p>
+<p>[3]: mailto: info@neverendingbooks.org<br>
+ [5]: mailto: lieven.lebruyn@ua.ac.be</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/work-in-progress/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-30 post type-post status-publish format-standard hentry category-stories tag-conway tag-differential tag-galois tag-geometry tag-modular tag-representations tag-riemann tag-symmetry entry">
+	</div><div class="post-282 post type-post status-publish format-standard hentry category-stories tag-games tag-geometry tag-latex tag-lulu tag-mac tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/vacation-reading/">Vacation reading</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/publish/">publish</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 26, 2007 by lieven	</p>
+		Published July 27, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Im in the process of writing/revising/extending the course notes for next year and will therefore pack more math-books than normal.</p>
-<p><a href="http://www.amazon.co.uk/gp/reader/0521423538/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Kirwan.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0521658179/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/McKeanMoll.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/052145901X/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Moreno.gif"></a></p>
-<p>These are for a 3rd year Bachelor course on Algebraic Geometry and a 1st year Master course on Algebraic and Differential Geometry. The bachelor course was based this year partly on Miles Reid’s <a href="http://www.amazon.co.uk/Undergraduate-Algebraic-Geometry-Mathematical-Society/dp/0521356628">Undergraduate Algebraic Geometry</a> and partly on David Mumford’s <a href="http://www.amazon.co.uk/Red-Book-Varieties-Schemes-Mathematics/dp/354063293X/">Red Book</a>, but this turned out to be too heavy going. Next year I’ll be happy if they know enough on algebraic curves. The backbone of these two courses will be Fulton’s old but excellent <a href="http://www.amazon.co.uk/Algebraic-Curves-Introduction-Geometry-Advanced/dp/0201510103/">Algebraic curves</a>. It’s self contained (unlike Hartshorne’s book that assumes a prior course on commutative algebra), contains a lot of exercises and goes on to the Brill-Noether proof of Riemann-Roch. Still, Id like to extend it with the introductory chapter and the chapters on Riemann surfaces from <a href="http://www.amazon.co.uk/Complex-Algebraic-Mathematical-Society-Student/dp/0521423538/">Complex Algebraic Curves</a> by Frances Kirwan, a bit on elliptic and modular functions from <a href="http://www.amazon.co.uk/Elliptic-Curves-Function-Geometry-Arithmetic/dp/0521658179/">Elliptic curves</a> by Henry McKean and Victor Moll and the adelic proof of Riemann-Roch and applications of it to the construction of algebraic codes from <a href="http://www.amazon.co.uk/Algebraic-Curves-Over-Finite-Fields/dp/052145901X/">Algebraic curves over finite fields</a> by Carlos Moreno. If time allows Id love to include also the chapter on <a href="http://kea-monad.blogspot.com/2007/07/riemann-rocks.html">zeta functions</a> but I fear this will be difficult.</p>
-<p><a href="http://www.amazon.co.uk/gp/reader/0691124922/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/AshGross.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0123392519/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Hellegouarch.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0471062618/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/VanderPoorten.gif"></a></p>
-<p>These are to spice up a 2nd year Bachelor course on Representations of Finite Groups with a tiny bit of Galois representations, both as motivation and to wet their appetite for elliptic curves and algebraic geometry. Ive received <a href="http://www.amazon.co.uk/Fearless-Symmetry-Exposing-Patterns-Numbers/dp/0691124922/">Fearless Symmetry</a> by Avner Ash and Robert Gross only yesterday and find it hard to stop reading. It attempts to explain Galois representations and generalized reciprocity laws to a general audience and from what I read so far, they really do a terrific job. Another excellent elementary introduction to elliptic curves and Galois representations is in <a href="http://www.amazon.co.uk/Invitation-Mathematics-Fermat-Wiles-Yves-Hellegouarch/dp/0123392519/">Invitation to the Mathematics of Fermat-Wiles</a> by Yves Hellegouarch. On a gossipy note, the appendix “The origin of the elliptic approach to Fermat’s last theorem” is fun reading. Finally, Ill also take <a href="http://www.amazon.co.uk/Fermats-Canadian-Mathematical-Monographs-Advanced/dp/0471062618/">Introduction to Fermat’s Last Theorem</a> by Alf van der Poorten along simply because I love his writing style.</p>
-<p><a href="http://www.amazon.co.uk/gp/reader/1846140129/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/OShea.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0465082319/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Stewart.gif"></a> <a href="http://www.amazon.co.uk/gp/reader/0883850303/ref=sib_dp_pt/202-4088950-4861437#reader-link"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Conwaysensual.gif"></a></p>
-<p>These are included just for fun. <a href="http://www.amazon.co.uk/Poincare-Conjecture-Search-Shape-Universe/dp/1846140129/">The Poincare Conjecture</a> by Donal O’Shea because I know far too little about it, <a href="http://www.amazon.co.uk/Letters-Young-Mathematician-Art-Mentoring/dp/0465082327/">Letters to a Young Mathematician</a> by Ian Stewart because I like the concept of the book and finally <a href="http://www.amazon.co.uk/Sensual-Quadratic-Carus-Mathematical-Monographs/dp/0883850303/">The sensual (quadratic) form</a> by John Conway because I need to have at all times at least one Conway-book nearby.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/vacation-reading/">Continue reading<span class="screen-reader-text">Vacation reading</span></a></div>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/lulu1.jpg" alt=""> </p>
+<p>A quick reply to some of the comments<br>
+to the lulu/neverendingbooks post.  </p>
+<p>_Are they also<br>
+responsible for the graphical design in your books ?_ No! In fact it<br>
+was one of the more pleasant experiences of the last couple of weeks to<br>
+develop our own format, LaTeX-style and covers. The usual gang had their<br>
+say in all of this but it is only fair to say that <a href="http://www.verbeeld.be/">Jan</a> did most of the work. We developed<br>
+the cover-concept (that is, macro shots of games in duotones and placing<br>
+of titles etc) by trial and error. Jan is responsible for the<br>
+photo-shoot, I did choose the shots to be used and did the initial<br>
+coloring and placing of titles and left the final tweaking to Jan, who<br>
+did some lay-out work before. We, at least, are happy with the<br>
+result… As mentioned before, the LaTeX-style sheets were made<br>
+using the <a href="http://www.ctan.org/tex-archive/macros/latex/contrib/memoir/"><br>
+memoir package</a>.</p>
+<p>_Who is responsible for trying to sell<br>
+the book, you or them?_ I dont think we are doing great efforts to<br>
+try to sell the books, yet. Up to now, you can only get to the<br>
+book-sites via this blog or via my <a href="http://www.math.ua.ac.be/~lebruyn">homepage</a>. <a href="http://www.lulu.com/">Lulu</a> claims that they will only make<br>
+money if we do… and as this is clearly sales-talk (they make money<br>
+on every book they print) it involves no (or a very small) financial<br>
+risk on our part. Anyone who wants to have a copy of one of our books,<br>
+orders them at Lulu, they print it and ship it to you. But beware! They<br>
+have several shipping options and for most of them it costs you more to<br>
+get them shipped than to buy the books… In fact, that was the main<br>
+reason why we didnt put the URL online before we had two volumes out.<br>
+The reason being that if you buy for over 25dollars you can have them<br>
+shipped via their “SuperSaver” option, that is, shipping is free (but<br>
+probably slow). But, based on my own experience it works well (I ordered<br>
+a few copies of book 1 via SuperSaver and another one via their<br>
+InternationalShipment and got the free SuperSaver package a day before<br>
+the costly other shipment…). Our real investment is that we have<br>
+bought ISBN-numbers for the books (at a price of 35dollars/book) and<br>
+hope to earn this back from a small royalty we get from each book (the<br>
+Lulu-rule is that they get 25% of any royalties you set). Even though we<br>
+are not entirely happy with the distribution process we opted for this<br>
+series for an unusual book-format making it handy and fun to use (the<br>
+square 7.5 x 7.5 inch format is very pleasing to read and the<br>
+coil-binding makes it extremely handy to lay flat on the table). So we<br>
+view this series as a student-edition of the books and we keep them as<br>
+cheap as possible. At a later stage it may happen that we will also have<br>
+a library-edition of the books which will have global distribution<br>
+(meaning that you can order them via Amazon or your local bookshop). For<br>
+this to work, you have not so much freedom in your book-format and can<br>
+only have regular binding. Besides, buying such a global-ISBN is more<br>
+costly and will make this edition (a lot) more expensive. But, as you<br>
+can see from the picture, the books get printed and shipped and look<br>
+VERY nice. In fact, of the few copies I ordered, I had to hand out<br>
+already two because some people just liked the feel and touch of it. I<br>
+think, people will only gradually be willing to buy their own copy when<br>
+(1) they have glanced through a copy at some meeting or seminar and (2)<br>
+if more volumes come out and they have a greater choice in bying 2<br>
+volumes to get free shipping. On this last issue : already three people<br>
+have expressed interest in writing a book in our series. My own hunch is<br>
+that the next book out will have to do with Poisson noncommutative<br>
+geometry and will have a macro shot of a war-game on its cover (authors<br>
+can give suggestions for which games they want on their cover), curious<br>
+how this will work out…</p>
+<p>_How many have you sold so<br>
+far?_ Well, not enough so far to get our ISBN-investment back…<br>
+But, once again, I think it will take some time for people to trust the<br>
+series enough to buy a volume or two. In the first week we made the URL<br>
+available we sold 16 books, so if you want to increase our sales-index<br>
+please do by going to <a href="http://www.lulu.com/content/137684">this<br>
+page</a> for the first volume and to <a href="http://www.lulu.com/content/144003">this page</a> for the second<br>
+volume. But perhaps it is easier to bookmark the <a href="http://www.lulu.com/neverendingbooks">lulu/neverendingbooks</a> if<br>
+you want the latest news on the series. I”ll keep you posted on our<br>
+sales via this page. If you buy a book and like the result, please tell<br>
+others about it (or even better, let them see and feel the copy.<br>
+Hopefully you will get it back…)</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/vacation-reading/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/publish/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-301 post type-post status-publish format-standard hentry category-stories tag-geometry tag-non-commutative tag-noncommutative tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/back/">back</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 9, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/backfromfrance.jpg" alt="" style="float:left;margin-right:10px;">
+</p>
+<p>If you recognize <a href="http://www.ad-valorem.fr/webcam/">where</a> this picture was<br>
+taken, you will know that I\’m back from France. If you look closer you<br>
+will see two bikes, my own <a href="http://www.kockenboxmeer.nl/atbbulls05.htm">Bulls mountainbike</a><br>
+in front and <a href="http://www.win.ua.ac.be/~ssymens/">Stijn\’s</a><br>
+lightweight bike behind.<br>  If you see the relative position of the<br>
+saddles, you will know that Stijn is at least 20 cm taller. Let me add<br>
+that he is also at least 20 yrs. younger and 20 kgs. stronger and it<br>
+will be clear that I had a hard (but fun) time trying to follow him<br>
+uphill. Btw. this picture (and the next dozen or so) was taken by <a href="http://www.verbeeld.be/">Jan</a> and I\’ll try to add the next<br>
+days a couple of shots he likes more.  </p>
+<p>Since then I\’ve been<br>
+writing up a paper which I hope will be ready to put online by<br>
+september. It\’s all about using non-commutative geometry to construct<br>
+representations of arithmetic groups, a bit like the <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fcourses%2Fgranada.pdf">Granada Notes</a> but with a dash of<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=277">Double Poisson<br>
+Algebras</a> to it.  </p>
+<p>A positive outcome of this short break is<br>
+a renewed interest in the NeverEndingBooks project, but more on this<br>
+later. For now, let me just add that <a href="http://www.math.ua.ac.be/algebra/member.php?who=raf.bocklandt">Raf<br>
+</a> decided to feed my <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fbooks%2FLeBruyn2.pdf">noncommutative geometry@n (version 2)</a><br>
+to a printing on demand publisher. So, if you want a perfect bound<br>
+paperback version of it (for 12 Euro approx.) you\’d better <a href="mailto::rafael.bocklandt@ua.ac.be">email him</a> at once (at the<br>
+moment he will order just 5 copies).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/back/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-231 post type-post status-publish format-standard hentry category-stories tag-geometry tag-moduli tag-non-commutative tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hectic-days/">hectic days</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 19, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Hectic<br>
+days ahead! Today, there is the Ph.D. defense of <a href="http://www.win.ua.ac.be/~ssymens/">Stijn Symens</a> and the<br>
+following two days there is a <a href="http://cage.ugent.be/bnlf/">meeting</a> in Ghent where Jacques<br>
+Alev and me organize a special session on non-commutative algebra. Here<br>
+is the programme of that section  </p>
+<p>Session 1 (Friday 20 May)<br>
+— chair : Jacques Alev (Univ. Reims)  </p>
+<p>15.30-16.25 : <a href="http://www.maths.gla.ac.uk/~ig/">Iain Gordon</a> (Glasgow, United<br>
+Kingdom) : “Rational Cherednik algebras and resolutions of<br>
+symplectic<br>  singularities”  </p>
+<p>16.25-16.35 : break
+</p>
+<p>16.35-17.30 : Olivier Schiffmann (ENS Paris, France) :<br>
+“Elliptic Hall algebras and spherical Cherednik algebras”
+</p>
+<p>Session 2 (Saturday 21 May) — chair : Lieven Le Bruyn<br>
+(Univ. Antwerp)  </p>
+<p>14.30-15.15 : <a href="http://www.math.uni-muenster.de/reine/u/reinekem/">Markus<br>
+Reineke</a> (Munster, Germany) : “Geometry of Quiver Moduli”
+ </p>
+<p>15.15-16.00 : <a href="http://www.win.ua.ac.be/~rbockl/research/">Raf Bocklandt</a> &amp;<br>
+<a href="http://www.win.ua.ac.be/~gvdwey/">Geert Van de Weyer</a><br>
+(Antwerp, Belgium) : “The power of slicing in noncommutative<br>
+geometry”  </p>
+<p>Afterwards it will be time to take a short<br>
+vacation (and do some cycling in the French mountains). Here is my<br>
+reading list for next week :  </p>
+<p><a href="http://www.amazon.co.uk/exec/obidos/ASIN/0755307046/qid=1116502339/sr=8-1/ref=sr_8_xs_ap_i1_xgl/026-0885688-5498805">The dark Eye – Ingrid<br>
+Black</a> : Simply because I read her previous novel <a href="http://www.amazon.co.uk/exec/obidos/ASIN/075530702X/qid=1116502339/sr=8-2/ref=sr_8_xs_ap_i2_xgl/026-0885688-5498805">The dead</a>…
+</p>
+<p><a href="http://www.amazon.co.uk/exec/obidos/ASIN/184195568X/qid=1116502421/sr=2-1/ref=sr_2_3_1/026-0885688-5498805">Brass – Helen Walsh</a> : I<br>
+read the first 3 or 4 pages in the shop and couldn\’t stop …  </p>
+<p><a href="http://www.amazon.co.uk/exec/obidos/ASIN/075286467X/qid=1116502475/sr=1-1/ref=sr_1_3_1/026-0885688-5498805">Fleshmarked Alley – Ian<br>
+Rankin</a> : Hey, it\’s vacation!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hectic-days/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -238,7 +454,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <span aria-current="page" class="page-numbers current">27</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/28/">28</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/61/">61</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/37/">37</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/28/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -254,7 +470,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">30</span>
+        <span class="ssp-id" style="display:none">231</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

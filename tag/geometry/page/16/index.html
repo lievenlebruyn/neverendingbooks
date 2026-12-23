@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,111 +147,156 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-456 post type-post status-publish format-standard hentry category-featured tag-connes tag-geometry tag-grothendieck tag-noncommutative tag-profinite entry">
+	<div class="post-53 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-braid-group tag-galois tag-geometry tag-grothendieck tag-groups tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-representations tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/">Connes-Consani for undergraduates (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-vs-noncommutative-geometry/">Anabelian vs. Noncommutative Geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 10, 2008 by lieven	</p>
+		Published December 12, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A quick recap of <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">last time</a>. We are trying to make sense of affine varieties over the elusive field with one element $\mathbb{F}_1 $, which by Grothendieck’s scheme-philosophy should determine a functor</p>
-<p>$\mathbf{nano}(N)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
-<p>from finite Abelian groups to sets, typically giving pretty small sets $N(A) $. Using the F_un mantra that $\mathbb{Z} $ should be an algebra over $\mathbb{F}_1 $ any $\mathbb{F}_1 $-variety determines an integral scheme by extension of scalars, as well as a complex variety (by extending further to $\mathbb{C} $). We have already connected the complex variety with the original functor into a <strong>gadget</strong> that is a couple $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $ where $R $ is the coordinate ring of a complex affine variety $X_R $ having the property that every element of $N(A) $ can be realized as a $\mathbb{C} A $-point of $X_R $. Ringtheoretically this simply means that to every element $x \in N(A) $ there is an algebra map $N_x~:~R \rightarrow \mathbb{C} A $.</p>
-<p>Today we will determine which gadgets determine an integral scheme, and do so uniquely, and call them the sought for affine schemes over $\mathbb{F}_1 $.</p>
-<p>Let’s begin with our example : $\mathbf{nano}(N) = \underline{\mathbb{G}}_m $ being the forgetful functor, that is $N(A)=A $ for every finite Abelian group, then the complex algebra $R= \mathbb{C}[x,x^{-1}] $ partners up to form a gadget because to every element $a \in N(A)=A $ there is a natural algebra map $N_a~:~\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A $ defined by sending $x \mapsto e_a $. Clearly, there is an obvious integral form of this complex algebra, namely $\mathbb{Z}[x,x^{-1}] $ but we have already seen that this algebra represents the mini-functor</p>
-<p>$\mathbf{min}(\mathbb{Z}[x,x^{-1}])~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto (\mathbb{Z} A)^* $</p>
-<p>and that the group of units $(\mathbb{Z} A)^* $ of the integral group ring $\mathbb{Z} A $ usually is a lot bigger than $N(A)=A $. So, perhaps there is another less obvious $\mathbb{Z} $-algebra $S $ doing a much better job at approximating $N $? That is, if we can formulate this more precisely…</p>
-<p>In general, every $\mathbb{Z} $-algebra $S $ defines a gadget $\mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $ with the obvious (that is, extension of scalars) evaluation map</p>
-<p>$\mathbf{mini}(S)(A) = Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \rightarrow Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A) = \mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})(A) $</p>
-<p>Right, so how might one express the fact that the integral affine scheme $X_T $ with integral algebra $T $ is the ‘best’ integral approximation of a gadget $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $. Well, to begin its representing functor should at least contain the information given by $N $, that is, $\mathbf{nano}(N) $ is a <strong>sub-functor</strong> of $\mathbf{mini}(T) $ (meaning that for every finite Abelian group $A $ we have a natural inclusion $N(A) \subset Hom_{\mathbb{Z}-alg}(T, \mathbb{Z} A) $). As to the “best”-part, we must express that all other candidates factor through $T $. That is, suppose we have an integral algebra $S $ and a morphism of gadgets (as defined last time)</p>
-<p>$f~:~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $</p>
-<p>then there ought to be $\mathbb{Z} $-algebra morphism $T \rightarrow S $ such that the above map $f $ factors through an induced gadget-map $\mathbf{gadget}(T) \rightarrow \mathbf{gadget}(S) $.</p>
-<p>Fine, but is this definition good enough in our trivial example? In other words, is the “obvious” integral ring $\mathbb{Z}[x,x^{-1}] $ the best integral choice for approximating the forgetful functor $N=\underline{\mathbb{G}}_m $? Well, take any finitely generated integral algebra $S $, then saying that there is a morphism of gadgets from $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) $ to $\mathbf{gadget}(S) $ means that there is a $\mathbb{C} $-algebra map $\psi~:~S \otimes_{\mathbb{Z}} \mathbb{C} \rightarrow \mathbb{C}[x,x^{-1}] $ such that for every finite Abelian group $A $ we have a commuting diagram</p>
-<p>$\xymatrix{A \ar[rr] \ar[d]_e &amp; &amp; Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \ar[d] \\<br>
-Hom_{\mathbb{C}-alg}(\mathbb{C}[x,x^{-1}],\mathbb{C} A) \ar[rr]^{- \circ \psi} &amp; &amp; Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A)} $</p>
-<p>Here, $e $ is the natural evaluation map defined before sending a group-element $a \in A $ to the algebra map defined by $x \mapsto e_a $ and the vertical map on the right-hand side is extensions by scalars. From this data we must be able to show that the image of the algebra map</p>
-<p>$\xymatrix{S \ar[r]^{i} &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}]} $</p>
-<p>is contained in the integral subalgebra $\mathbb{Z}[x,x^{-1}] $. So, take any generator $z $ of $S $ then its image $\psi(z) \in \mathbb{C}[x,x^{-1}] $ is a Laurent polynomial of degree say $d $ (that is, $\psi(z) = c_{-d} x^{-d} + \ldots c_{-1} x^{-1} + c_0 + c_1 x + \ldots + c_d x^d $ with all coefficients a priori in $\mathbb{C} $ and we need to talk them into $\mathbb{Z} $).</p>
-<p>Now comes the basic <strong>trick</strong> : take a cyclic group $A=C_N $ of order $N &gt; d $, then the above commuting diagram applied to the generator of $C_N $ (the evaluation of which is the natural projection map $\pi~:~\mathbb{C}[x.x^{-1}] \rightarrow \mathbb{C}[x,x^{-1}]/(x^N-1) = \mathbb{C} C_N $) gives us the commuting diagram</p>
-<p>$\xymatrix{S \ar[r] \ar[d] &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}] \ar[d]^{\pi} \\<br>
-\mathbb{Z} C_n = \frac{\mathbb{Z}[x,x^{-1}]}{(x^N-1)} \ar[rr]^j &amp; &amp; \frac{\mathbb{C}[x,x^{-1}]}{(x^N-1)}} $</p>
-<p>where the horizontal map $j $ is the natural inclusion map. Tracing $z \in S $ along the diagram we see that indeed all coefficients of $\psi(z) $ have to be integers! Applying the same argument to the other generators of $S $ (possibly for varying values of N) we see that , indeed, $\psi(S) \subset \mathbb{Z}[x,x^{-1}] $ and hence that $\mathbb{Z}[x,x^{-1}] $ is the best integral approximation for $\underline{\mathbb{G}}_m $.</p>
-<p>That is, we have our first example of an affine variety over the field with one element $\mathbb{F}_1 $ :  $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) \rightarrow \mathbf{gadget}(\mathbb{Z}[x,x^{-1}]) $.</p>
-<p>What makes this example work is that the infinite group $\mathbb{Z} $ (of which the complex group-algebra is the algebra $\mathbb{C}[x,x^{-1}] $) has enough finite Abelian group-quotients. In other words, $\mathbb{F}_1 $ doesn’t see $\mathbb{Z} $ but rather its profinite completion $\hat{\mathbb{Z}} = \underset{\leftarrow} \mathbb{Z}/N\mathbb{Z} $… (to be continued when we’ll consider noncommutative $\mathbb{F}_1 $-schemes)</p>
-<p>In general, an affine $\mathbb{F}_1 $-scheme is a gadget with morphism of gadgets<br>
-$~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided that the integral algebra $S $ is the best integral approximation in the sense made explicit before. This rounds up our first attempt to understand the Connes-Consani approach to define geometry over $\mathbb{F}_1 $ apart from one important omission : we have only considered functors to $\mathbf{sets} $, whereas it is crucial in the Connes-Consani paper to consider more generally functors to <strong>graded</strong> sets. In the final part of this series we’ll explain what that’s all about.</p>
+			<blockquote><p>This is how my attention was drawn to what I have since termed<br>
+<strong>anabelian algebraic geometry</strong>&#157;, whose starting point was exactly a study<br>
+(limited for the moment to characteristic zero) of the action of absolute<br>
+Galois groups (particularly the groups $Gal(\overline{K}/K) $, where K is an extension of fi&#129;nite type of the prime fi&#129;eld) on (profi&#129;nite) geometric fundamental<br>
+groups of algebraic varieties (defined over K), and more particularly (breaking with a well-established tradition) fundamental groups which are very far<br>
+from abelian groups (and which for this reason I call <strong>anabelian&#157;</strong>). Among<br>
+these groups, and very close to the group $\hat{\pi}_{0,3} $ , there is the profi&#129;nite compactifi&#129;cation of the modular group $SL_2(\mathbb{Z}) $, whose quotient by its centre<br>
+$\{ \pm 1 \} $ contains the former as congruence subgroup mod 2, and can also be<br>
+interpreted as an oriented cartographic&#157; group, namely the one classifying triangulated oriented maps (i.e. those whose faces are all triangles or<br>
+monogons).
+</p></blockquote>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/agzen.jpg" style="float:left;margin-right:10px;"> The above text is taken from <a href="http://en.wikipedia.org/wiki/Alexander_Grothendieck">Alexander Grothendieck</a>‘s visionary text <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseEng.pdf">Sketch of a Programme</a>. He was interested in the permutation representations of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ as they correspond via Belyi-maps and his own notion of <a href="http://en.wikipedia.org/wiki/Dessin_d'enfant">dessins d’enfants</a> to smooth projective curves defined over $\overline{\mathbb{Q}} $. One can now study the action of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ on these curves and their associated dessins. Because every permutation representation of $\Gamma $ factors over a finite quotient this gives an action of the absolute Galois group as automorphisms on the profinite compactification</p>
+<p>$\hat{\Gamma} = \underset{\leftarrow}{lim}~\Gamma/N $</p>
+<p>where the limit is taken over all finite index normal subgroups $N \triangleleft PSL_2(\mathbb{Z}) $. In this way one realizes the absolute Galois group as a subgroup of the outer automorphism group of the profinite group $\hat{\Gamma} $. As a profinite group is a compact topological group one should study its <strong>continuous</strong> finite dimensional representations which are precisely those factoring through a finite quotient. In the case of $\hat{\Gamma} $ the <strong>simple continuous representations</strong> $\mathbf{simp}_c~\hat{\Gamma} $ are precisely the components of the permutation representations of the modular group. So in a sense, anabelian geometry is the study of these continuous simples together wirth the action of the absolute Galois group on it.</p>
+<p>In <strong>noncommutative geometry</strong> we are interested in a related representation theoretic problem. We would love to know the simple finite dimensional representations $\mathbf{simp}~\Gamma $ of the modular group as this would give us all simples of the three string braid group $B_3 $. So a natural question presents itself : how are these two ‘geometrical’ objects $\mathbf{simp}_c~\hat{\Gamma} $ (anabelian) and $\mathbf{simp}~\Gamma $ (noncommutative) related and can we use one to get information about the other?</p>
+<p>This is all rather vague  so far, so let us work out a trivial case to get some intuition. Consider the profinite completion of the infinite Abelian group</p>
+<p>$\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n\mathbb{Z} = \prod_p \hat{\mathbb{Z}}_p $</p>
+<p>As all simple representations of an Abelian group are one-dimensional and because all continuous ones factor through a finite quotient $\mathbb{Z}/n\mathbb{Z} $ we see that in this case</p>
+<p>$\mathbf{simp}_c~\hat{\mathbb{Z}} = \mu_{\infty} $</p>
+<p>is the set of all roots of unity. On the other hand, the simple representations of $\mathbb{Z} $ are also one-dimensional and are determined by the image of the generator so</p>
+<p>$\mathbf{simp}~\mathbb{Z} = \mathbb{C} – { 0 } = \mathbb{C}^* $</p>
+<p>Clearly we have an embedding $\mu_{\infty} \subset \mathbb{C}^* $ and the roots of unity are even <strong>dense</strong> in the Zariski topology. This might look a bit strange at first because clearly all roots of unity lie on the unit circle which ‘should be’ their closure in the complex plane, but that’s because we have a real-analytic intuition. Remember that the Zariski topology of $\mathbb{C}^*$ is just the cofinite topology, so any closed set containing the infinitely many roots of unity should be the whole space!</p>
+<p>Let me give a pedantic alternative proof of this (but one which makes it almost trivial that a similar result should be true for most profinite completions…). If $c $ is the generator of $\mathbb{Z} $ then the different conjugacy classes are precisely the singletons $c^n $. Now suppose that there is a polynomial $a_0+a_1x+\ldots+a_mx^m $ vanishing on all the continuous simples of $\hat{\mathbb{Z}} $ then this means that the dimensions of the character-spaces of all finite quotients $\mathbb{Z}/n\mathbb{Z} $ should be bounded by $m $ (for consider $x $ as the character of $c $), which is clearly absurd.</p>
+<p>Hence, whenever we have a finitely generated group $G $ for which there is no bound on the number of irreducibles for finite quotients, then <strong>morally</strong> the continuous simple space for the profinite completion</p>
+<p>$\mathbf{simp}_c~\hat{G} \subset \mathbf{simp}~G $</p>
+<p>should be dense in the Zariski topology on the noncommutative space of simple finite dimensional representations of $G $. In particular, this should be the case for the modular group $PSL_2(\mathbb{Z}) $.</p>
+<p>There is just one tiny problem : unlike the case of $\mathbb{Z} $ for which this space is an ordinary (ie. commutative) affine variety $\mathbb{C}^* $, what do we mean by the “Zariski topology” on the noncommutative space $\mathbf{simp}~PSL_2(\mathbb{Z}) $ ? Next time we will clarify what this might be and show that indeed in this case the subset</p>
+<p>$\mathbf{simp}_c~\hat{\Gamma} \subset \mathbf{simp}~\Gamma $</p>
+<p>will be a Zariski closed subset!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-vs-noncommutative-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-455 post type-post status-publish format-standard hentry category-featured tag-connes tag-geometry entry">
+	</div><div class="post-39 post type-post status-publish format-standard hentry category-featured tag-azumaya tag-geometry tag-m-geometry tag-necklace tag-noncommutative tag-procesi tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-2/">Connes-Consani for undergraduates (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-3/">M-geometry (3)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 6, 2008 by lieven	</p>
+		Published September 18, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">Last time</a> we have seen how an affine $\mathbb{C} $-algebra R gives us a <strong>maxi-functor</strong> (because the associated sets are typically huge)</p>
-<p>$\mathbf{maxi}(R)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto Hom_{\mathbb{C}-alg}(R, \mathbb{C} A) $</p>
-<p>Substantially smaller sets are produced from  finitely generated $\mathbb{Z} $-algebras S (therefore called <strong>mini-functors</strong>)</p>
-<p>$\mathbf{mini}(S)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) $</p>
-<p>Both these functors are ‘represented’ by existing geometrical objects, for a maxi-functor by the complex affine variety $X_R = \mathbf{max}(R) $ (the set of maximal ideals of the algebra R) with complex coordinate ring R and for a mini-functor by the integral affine scheme $X_S = \mathbf{spec}(S) $ (the set of all prime ideals of the algebra S).</p>
-<p>The ‘philosophy’ of F_un mathematics is that an object over this virtual field with one element $\mathbb{F}_1 $ records the essence of possibly complicated complex- or integral- objects in a small combinatorial thing.</p>
-<p>For example, an n-dimensional complex vectorspace $\mathbb{C}^{n} $ has as its integral form a lattice of rank n $\mathbb{Z}^{\oplus n} $. The corresponding $\mathbb{F}_1 $-objects only records the dimension n, so it is a finite set consisting of n elements (think of them as the set of base-vectors of the vectorspace).</p>
-<p>Similarly, all base-changes of the complex vectorspace $\mathbb{C}^n $ are given by invertible matrices with complex coefficients $GL_n(\mathbb{C}) $. Of these base-changes, the only ones leaving the integral lattice $\mathbb{Z}^{\oplus n} $ intact are the matrices having all their entries integers and their determinant equal to $\pm 1 $, that is the group $GL_n(\mathbb{Z}) $. Of these integral matrices, the only ones that shuffle the base-vectors around are the permutation matrices, that is the group $S_n $ of all possible ways to permute the n base-vectors. In fact, this example also illustrates Tits’ original motivation to introduce $\mathbb{F}_1 $ : the finite group $S_n $ is the Weyl-group of the complex Lie group $GL_n(\mathbb{C}) $.</p>
-<p>So, we expect a geometric $\mathbb{F}_1 $-object to determine a much smaller functor from finite abelian groups to sets, and, therefore we call it a nano-functor</p>
-<p>$\mathbf{nano}(N)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
-<p>but as we do not know yet what the correct geometric object might be we will only assume for the moment that it is a subfunctor of some mini-functor $\mathbf{mini}(S) $. That is, for every finite abelian group A we have an inclusion of sets $N(A) \subset Hom_{\mathbb{Z}-alg}(S,\mathbb{Z} A) $ in such a way that these inclusions are compatible with morphisms. Again, take pen and paper and you are bound to discover the correct definition of what is called a <strong>natural transformation</strong>, that is, a ‘map’ between the two functors $\mathbf{nano}(N) \rightarrow \mathbf{mini}(S) $.</p>
-<p>Right, now to make sense of our virtual F_un geometrical object $\mathbf{nano}(N) $ we have to connect it to properly existing complex- and/or integral-geometrical objects.</p>
-<p>Let us define a <strong>gadget</strong> to be a couple $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $ consisting of a nano- and a maxi-functor together with a ‘map’ (that is, a natural transformation) between them</p>
-<p>$e~:~\mathbf{nano}(N) \rightarrow \mathbf{maxi}(R) $</p>
-<p>The idea of this map is that it visualizes the elements of the set $N(A) $ as $\mathbb{C} A $-points of the complex variety $X_R $ (that is, as a collection of $o(A) $ points of $X_R $, where $o(A) $ is the number of elements of $A $).</p>
-<p>In the example we used <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">last time</a> (the forgetful functor) with $N(A)=A $ any group-element $a \in A $ is mapped to the algebra map $\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A~,~x \mapsto e_a $ in $\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) $. On the geometry side, the points of the variety associated to $\mathbb{C} A $ are all algebra maps $\mathbb{C} A \rightarrow \mathbb{C} $, that is, the $o(A) $ <strong>characters</strong> ${ \chi_1,\ldots,\chi_{o(A)} } $. Therefore, a group-element $a \in A $ is mapped to the $\mathbb{C} A $-point of the complex variety $\mathbb{C}^* = X_{\mathbb{C}[x,x^{-1}]} $ consisting of all character-values at $a $ : ${ \chi_1(a),\ldots,\chi_{o(A)}(g) } $.</p>
-<p>In mathematics we do not merely consider objects (such as the gadgets defined just now), but also the morphisms between these objects. So, what might be a morphism between two gadgets</p>
-<p>$~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow (\mathbf{nano}(N’),\mathbf{maxi}(R’)) $</p>
-<p>Well, naturally it should be a ‘map’  (that is, a natural transformation) between the nano-functors $\phi~:~\mathbf{nano}(N) \rightarrow \mathbf{nano}(N’) $ together with a morphism between the complex varieties $X_R \rightarrow X_{R’} $ (or equivalently, an algebra morphism $\psi~:~R’ \rightarrow R $) such that the extra gadget-structure (the evaluation maps) are preserved.</p>
-<p>That is, for every finite Abelian group $A $ we should have a commuting diagram of maps</p>
-<p>$\xymatrix{N(A) \ar[rr]^{\phi(A)} \ar[d]^{e_N(A)} &amp; &amp; N'(A) \ar[d]^{e_{N’}(A)} \\ Hom_{\mathbb{C}-alg}(R,\mathbb{C} A) \ar[rr]^{- \circ \psi} &amp; &amp; Hom_{\mathbb{C}-alg}(R’,\mathbb{C} A)} $</p>
-<p>Not every gadget is a F_un variety though, for those should also have an integral form, that is, define a mini-functor. In fact, as we will see next time, an affine $\mathbb{F}_1 $-variety is a gadget determining a unique mini-functor $\mathbf{mini}(S) $.</p>
+			<p>For any finite dimensional A-representation S we <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=38">defined before</a> a <strong>character</strong> $\chi(S) $ which is an linear functional on the <strong>noncommutative functions</strong> $\mathfrak{g}_A = A/[A,A]_{vect} $ and defined via</p>
+<p>$\chi_a(S) = Tr(a | S) $ for all $a \in A $</p>
+<p>We would like to have enough such characters to separate simples, that is we would like to have an embedding</p>
+<p>$\mathbf{simp}~A \hookrightarrow \mathfrak{g}_A^* $</p>
+<p>from the set of all finite dimensional simple A-representations $\mathbf{simp}~A $ into the linear dual of $\mathfrak{g}_A^* $. This is a consequence of the celebrated <strong>Artin-Procesi theorem</strong>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/artin.jpg" style="float:left;margin-right:10px;" hspace="10"> <a href="http://en.wikipedia.org/wiki/Michael_Artin">Michael Artin</a> was the first person to approach representation theory via algebraic geometry and geometric invariant theory. In his 1969 classical paper “On Azumaya algebras and finite dimensional representations of rings” he introduced the affine scheme $\mathbf{rep}_n~A $ of all n-dimensional representations of A on which the group $GL_n $ acts via basechange, the orbits of which are exactly the isomorphism classes of representations. He went on to use the Hilbert criterium in invariant theory to prove that the closed orbits for this action are exactly the isomorphism classes of <strong>semi-simple</strong> -dimensional representations. Invariant theory tells us that there are enough invariant polynomials to separate closed orbits, so we would be done if the caracters would generate the ring of invariant polynmials, a statement first conjectured in this paper.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/procesi.jpg" style="float:right;margin-left:10px;" hspace="10"> <a href="http://www.mat.uniroma1.it/~procesi/">Claudio Procesi</a> was able to prove this conjecture in his 1976 paper “The invariant theory of $n \times n $ matrices” in which he reformulated the fundamental theorems on $GL_n $-invariants to show that the ring of invariant polynomials of m $n \times n $ matrices under simultaneous conjugation is generated by traces of words in the matrices (and even managed to limit the number of letters in the words required to $n^2+1 $). Using the properties of the Reynolds operator in invariant theory it then follows that the same applies to the $GL_n $-action on the representation schemes $\mathbf{rep}_n~A $.</p>
+<p>So, let us reformulate their result a bit. Assume the affine $\mathbb{C} $-algebra A is generated by the elements $a_1,\ldots,a_m $ then we define a <strong>necklace</strong> to be an equivalence class of words in the $a_i $, where two words are equivalent iff they are the same upto <strong>cyclic</strong> permutation of letters. For example $a_1a_2^2a_1a_3 $ and $a_2a_1a_3a_1a_2 $ determine the same necklace. Remark that traces of different words corresponding to the same necklace have the same value and that the noncommutative functions $\mathfrak{g}_A $ are spanned by necklaces.</p>
+<p>The <strong>Artin-Procesi theorem</strong> then asserts that if S and T are non-isomorphic simple A-representations, then $\chi(S) \not= \chi(T) $ as elements of $\mathfrak{g}_A^* $ and even that they differ on a necklace in the generators of A of length at most $n^2+1 $. Phrased differently, the array of characters of simples evaluated at necklaces is a substitute for the clasical character-table in finite group theory.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-3/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-448 post type-post status-publish format-standard hentry category-absolute category-imath tag-connes tag-geometry tag-manin tag-marcolli tag-noncommutative entry">
+	</div><div class="post-38 post type-post status-publish format-standard hentry category-featured tag-geometry tag-m-geometry tag-monster tag-noncommutative tag-representations tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-hype-resulting-in-new-blog/">F_un hype resulting in new blog</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-2/">M-geometry (2)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 3, 2008 by lieven	</p>
+		Published September 17, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>At the <a href="http://www.mpim-bonn.mpg.de/">Max-Planck Institute in Bonn</a> Yuri Manin gave a talk about the field of one element, $\mathbb{F}_1 $ earlier this week entitled “Algebraic and analytic geometry over the field F_1”.</p>
-<p>Moreover, Javier Lopez-Pena and Bram Mesland will organize a weekly “F_un Study Seminar” starting <a href="http://www.mpim-bonn.mpg.de/Events/Weekly+Program/">next tuesday</a>.</p>
-<p>Over at Noncommutative Geometry there is an <a href="http://noncommutativegeometry.blogspot.com/2008/10/update-on-field-with-one-element.html">Update on the field with one element</a> pointing us to a YouTube-clip featuring Alain Connes explaining his paper with Katia Consani and Matilde Marcolli entitled “Fun with F_un”. Here’s the clip</p>
-<p></p><center><br>
-<object width="425" height="344"><param name="movie" value="http://www.youtube.com/v/S6J9uyRKiRI&amp;hl=en&amp;fs=1"><param name="allowFullScreen" value="true"><embed src="http://www.youtube.com/v/S6J9uyRKiRI&amp;hl=en&amp;fs=1" type="application/x-shockwave-flash" allowfullscreen="true" width="425" height="344"></object><br>
-</center>
-<p>Finally, as I’ll be running a <a href="http://www.math.ua.ac.be/algeo/?page_id=11">seminar</a> here too on F_un, we’ve set up a group blog with the people from MPI (clearly, <strong>if you are interested to join us, just tell!</strong>). At the moment there are just a few of my old F_un posts and a library of F_un papers, but hopefully a lot will be added soon. So, have a look at <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/">F_un mathematics</a></p>
-<p></p><center><br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/fun"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/FunMath.jpg"></a><br>
-</center>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=37">Last time</a> we introduced the <strong>tangent quiver</strong> $\vec{t}~A $ of an affine algebra A to be a quiver on the isoclasses of simple finite dimensional representations. When $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety, these vertices are just the points of the variety $X $ and this set has the extra structure of being endowed with the <a href="http://en.wikipedia.org/wiki/Zariski_topology">Zariski topology</a>. For a general, possibly noncommutative algebra, we would like to equip the vertices of $\vec{t}~A $ also with a topology.</p>
+<p>In the commutative case, the Zariski topology has as its closed sets the common zeroes of a set of polynomials on $X $, so we need to generalize the notion of ‘functions’ the the noncommutative world. The NC-mantra states that we should view the algebra A as the ring of functions on a (usually virtual) noncommutative space. And, face it, for a commutative variety $X $ the algebra $A=\mathbb{C}[X] $ does indeed do the job. Still, this is a red herring.</p>
+<p>Let’s consider the easiest noncommutative case, that of the group algebra $\mathbb{C} G $ of a finite group $G $. In this case, the vertices of the tangent quiver $\vec{t}~A $ are the irreducible representations of $G $ and no sane person would consider the full group algebra to be the algebra of functions on this set. However, we do have a good alternative in this case : <a href="http://en.wikipedia.org/wiki/Character_theory">characters</a> which allow us to separate the irreducibles and are a lot more manageable than the full group algebra. For example, if $G $ is the <a href="http://en.wikipedia.org/wiki/Monster_group">monster group</a> then the group algebra has dimension approx $8 \times 10^{53} $ whereas there are just 194 characters to consider…</p>
+<p>But, can we extend characters to arbitrary noncommutative algebras? and, more important, are there enough of these to separate the simple representations? The first question is easy enough to answer, after all characters are just traces so we can define for every element $a \in A $ and any finite dimensional simple A-representation $S $ the <strong>character</strong></p>
+<p>$\chi_a(S) = Tr(a | S) $</p>
+<p>where $a | S $ is the matrix describing the action of a on S. But, you might say, characters are then just linear functionals on the algebra A so it is natural to view A as the function algebra, right? Wrong! Traces have the nice property that $Tr(ab)=Tr(ba) $ and so they vanish on all commutators $[a,b]=ab-ba $ of A, so characters only carry information of the quotient space</p>
+<p>$\mathfrak{g}_A = \frac{A}{[A,A]_{vect}} $</p>
+<p>where $[A,A]_{vect} $ is the <strong>vectorspace</strong> spanned by all commutators (and <strong>not</strong> the ideal…). If one is too focussed on commutative geometry one misses this essential simplification as clearly for $A=\mathbb{C}[X] $ being a commutative algebra,</p>
+<p>$[\mathbb{C}[X],\mathbb{C}[X]]_{vect}=0 $ and therefore in this case $\mathfrak{g}_{\mathbb{C}[X]} = \mathbb{C}[X] $</p>
+<p>Ok, but are there enough characters (that is, linear functionals on $\mathfrak{g}_A $, that is elements of the dual space $\mathfrak{g}_A^* $) to separate the simple representations? And, why do I (ab)use Lie-algebra notation $\mathfrak{g}_A $ to denote the vectorspace $A/[A,A]_{vect} $???</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-hype-resulting-in-new-blog/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-37 post type-post status-publish format-standard hentry category-featured tag-geometry tag-latex tag-m-geometry tag-noncommutative tag-quivers tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/">M-geometry (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 15, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Take an affine $\mathbb{C} $-algebra A (not necessarily commutative). We will assign to it a strange object called the <strong>tangent-quiver</strong> $\vec{t}~A $, compute it in a few examples and later show how it connects with existing theory and how it can be used. This series of posts can be seen as the promised notes of my talks at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">GAMAP-workshop</a> but in reverse order… If some of the LaTeX-pictures are not in the desired spots, please size and resize your browser-window and they will find their intended positions.</p>
+<p>A <strong>vertex</strong> $v $ of $\vec{t}~A $ corresponds to the isomorphism class of a finite dimensional <strong>simple</strong> A-representations $S_v $ and between any two such vertices, say $v $ and $w $, the number of directed <strong>arrows</strong> from $v $ to $w $ is given by the dimension of the Ext-space</p>
+<p>$dim_{\mathbb{C}}~Ext^1_A(S_v,S_w) $</p>
+<p>Recall that this Ext-space counts the equivalence classes of short exact sequences of A-representations</p>
+<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] &amp; V \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
+<p>where two such sequences (say with middle terms V resp. W) are equivalent if there is an A-isomorphism $V \rightarrow^{\phi} W $ making the diagram below commutative</p>
+<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] \ar[d]^{id_{S_w}} &amp; V \ar[r] \ar[d]^{\phi} &amp; S_v \ar[r] \ar[d]^{id_{S_v}} &amp; 0 \\\<br>
+0 \ar[r] &amp; S_w \ar[r] &amp; W \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
+<p>The Ext-space measures how many non-split extensions there are between the two simples and is always a finite dimensional vectorspace. So the <strong>tangent quiver</strong> $\vec{t}~A $ has the property that in all vertices there are at most finitely many loops and between any two vertices there are a finite number of directed arrows, but in principle a vertex may be the origin of arrows connecting it to infinitely many other vertices.</p>
+<p>Right, now let us at least motivate the terminology. Let $X $ be a (commutative) affine variety with coordinate ring $A = \mathbb{C}[X] $ then what is $\vec{t}~A $ in this case? To begin, as $\mathbb{C}[X] $ is commutative, all its finite dimensional simple representations are one-dimensional and there is one such for every <strong>point</strong> $x \in X $. Therefore, the vertices of $\vec{t}~A $ correspond to the points of the affine variety $X $. The simple A-representation $S_x $ corresponding to a point $x $ is just evaluating polynomials in $x $. Moreover, if $x \not= y $ then there are no non-split extensions between $S_x $ and $S_y $ (a commutative semi-local algebra splits as a direct sum of locals), therefore in $\vec{t}~A $ there can only be loops and no genuine arrows between different vertices. Finally, the number of loops in the vertex corresponding to the point $x $ can be computed using the fact that the self-extensions can be identified with the <strong>tangent space</strong> at $x $, that is</p>
+<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C}[X]}(S_x,S_x) = dim_{\mathbb{C}}~T_x~X $</p>
+<p>That is, if $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety $X $, then the quiver $\vec{t}~A $ is the set of points of $X $ having in each point $x $ as many loops as the dimension of the tangent space $T_x~X $. So, in this case, the quiver $\vec{t}~A $ contains all information about tangent spaces to the variety and that’s why we call it the <strong>tangent quiver</strong>.</p>
+<p>Let’s go into the noncommutative wilderness. A first, quite trivial, example is the <strong>group algebra</strong> $A = \mathbb{C} G $ of a finite group $G $, then the simple A-representations are just the irreducible G-representations and as the group algebra is <strong>semi-simple</strong> every short exact sequence splits so all Ext-spaces are zero. That is, in this case the tangent quiver $\vec{t}~A $ in just a finite set of vertices (as many as there are irreducible G-representations) and no arrows nor loops.</p>
+<p>Now you may ask whether there are examples of tangent quivers having arrows apart from loops. So, take another easy finite dimensional example : the <strong>path algebra</strong> $A = \mathbb{C} Q $ of a finite quiver $Q $ <strong>without oriented cycles</strong>. Recall that the path algebra is the vectorspace having as basis all vertices and all oriented paths in the quiver Q (and as there are no cycles, this basis is finite) and multiplication is induced by concatenation of paths. Here an easy example. Suppose the quiver Q looks like</p>
+<p>[tex]\xymatrix{\vtx{} \ar[r] &amp; \vtx{} \ar[r] &amp; \vtx{}}[/tex]</p>
+<p>then the path algebra is 6 dimensional as there are 3 vertices, 2 paths of length one (the arrows) and one path of length two (going from the leftmost to the rightmost vertex). The concatenation rule shows that the three vertices will give three idempotents in A and one easily verifies that the path algebra can be identified with upper-triangular $3 \times 3 $ matrices</p>
+<p>$\mathbb{C} Q \simeq \begin{bmatrix} \mathbb{C} &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; 0 &amp; \mathbb{C} \end{bmatrix} $</p>
+<p>where the diagonal components correspond to the vertices, the first offdiagonal components to the two arrows and the corner component corresponds to the unique path of length two. Right, for a general finite quiver without oriented cycles is the quite easy to see that all finite dimensional simples are one-dimensional and correspond to the vertex-idempotents, that is every simple is of the form $S_v = e_v \mathbb{C} Q e_v $ where $e_v $ is the vertex idempotent. No doubt, you can guess what the <strong>tangent quiver</strong> $\vec{t}~A = \vec{t}~\mathbb{C} Q $ will be, can’t you?</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-31 post type-post status-publish format-standard hentry category-imath tag-geometry tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/">GAMAP and new Antwerp blog</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 27, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In recent years, Ive used this blog to post the programs of our summer-schools on noncommutative algebra and noncommutative geometry. As Ive promised to maintain a webpage for all announcements of the Antwerp Ring Theory Seminar (ARTS) and feel more comfortable with a blog-environment (compared to the straight MYSQL-coding of the present <a href="https://lievenlebruyn.github.io/neverendingbooks/algebra/seminar.php">Arts website</a> ), Ive set up a new blog for this purpose : <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/artsblog.jpg" align="center/"></p>
+<p>Clearly it would be a shame not to use the full power of this blog-environment. Hence, if you are somewhat connected to the ARTS (a present or former member, a visitor, a student or, as far as Im concerned, a partner of one of those) and like to blog at <strong>theARTS</strong>, just tell me and you will have authoring-privileges.</p>
+<p>If you are interested in the program of the 2007 summer-school <strong>“Geometric and Algebraic Methods with Applications in Physics”</strong> head over to the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">official website</a> also available from theARTS header-bar. Ive been told that there is still some money left if you want to attend this summer-school as a Socrates (meaning EU) student. Leave a comment at theARTS and someone will contact you.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/">Continue reading<span class="screen-reader-text">GAMAP and new Antwerp blog</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -265,7 +310,7 @@ $~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided 
 <span aria-current="page" class="page-numbers current">16</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/17/">17</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/61/">61</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/37/">37</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/17/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -281,7 +326,7 @@ $~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided 
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">448</span>
+        <span class="ssp-id" style="display:none">31</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

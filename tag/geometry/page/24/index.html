@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,118 +147,326 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-336 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-braid-group tag-calabi-yau tag-dedekind tag-differential tag-geometry tag-ginzburg tag-groups tag-hyperbolic tag-m-geometry tag-mathieu tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-procesi tag-quivers tag-representations tag-superpotential entry">
+	<div class="post-83 post type-post status-publish format-standard hentry category-stories tag-blogging tag-geometry tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-superpotentials/">Quiver-superpotentials</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/writing-with-gloves-on/">writing with gloves on</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 14, 2008 by lieven	</p>
+		Published June 8, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It’s been a while, so let’s include a recap : a (transitive) permutation representation of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is determined by the conjugacy class of a cofinite subgroup $\Lambda \subset \Gamma $, or equivalently, to a dessin d’enfant. We have introduced a <strong>quiver</strong> (aka an oriented graph) which comes from a triangulation of the compactification of $\mathbb{H} / \Lambda $ where $\mathbb{H} $ is the hyperbolic upper half-plane. This quiver is independent of the chosen embedding of the dessin in the Dedeking tessellation. (For more on these terms and constructions, please consult the series <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-dedekind-tessellation.html">Modular subgroups</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/monsieur-mathieu.html">Dessins d’enfants</a>).</p>
-<p>Why are quivers useful? To start, any quiver $Q $ defines a noncommutative algebra, the <strong>path algebra</strong> $\mathbb{C} Q $, which has as a $\mathbb{C} $-basis all oriented paths in the quiver and multiplication is induced by concatenation of paths (when possible, or zero otherwise). Usually, it is quite hard to make actual computations in noncommutative algebras, but in the case of path algebras you can just <strong>see</strong> what happens.</p>
-<p>Moreover, we can also <strong>see</strong> the finite dimensional representations of this algebra $\mathbb{C} Q $. Up to isomorphism they are all of the following form : at each vertex $v_i $ of the quiver one places a finite dimensional vectorspace $\mathbb{C}^{d_i} $ and any arrow in the quiver<br>
-[tex]\xymatrix{\vtx{v_i} \ar[r]^a &amp; \vtx{v_j}}[/tex] determines a linear map between these vertex spaces, that is, to $a $ corresponds a matrix in $M_{d_j \times d_i}(\mathbb{C}) $. These matrices determine how the paths of length one act on the representation, longer paths act via multiplcation of matrices along the oriented path.</p>
-<p>A <strong>necklace</strong> in the quiver is a closed oriented path in the quiver <strong>up to cyclic permutation</strong> of the arrows making up the cycle. That is, we are free to choose the start (and end) point of the cycle. For example, in the one-cycle quiver</p>
-<p>[tex]\xymatrix{\vtx{} \ar[rr]^a &amp; &amp; \vtx{} \ar[ld]^b \\ &amp; \vtx{} \ar[lu]^c &amp;}[/tex]</p>
-<p>the basic necklace can be represented as $abc $ or $bca $ or $cab $. How does a necklace act on a representation? Well, the matrix-multiplication of the matrices corresponding to the arrows gives a square matrix in each of the vertices in the cycle. Though the dimensions of this matrix may vary from vertex to vertex, what does not change (and hence is a property of the necklace rather than of the particular choice of cycle) is the <strong>trace</strong> of this matrix. That is, necklaces give complex-valued functions on representations of $\mathbb{C} Q $ and by a result of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/m-geometry-3.html">Artin and Procesi</a> there are enough of them to distinguish isoclasses of (semi)simple representations! That is, linear combinations a necklaces (aka <strong>super-potentials</strong>) can be viewed, after taking traces, as complex-valued functions on all representations (similar to character-functions).</p>
-<p>In physics, one views these functions as potentials and it then interested in the points (representations) where this function is extremal (minimal) : the <strong>vacua</strong>. Clearly, this does not make much sense in the complex-case but is relevant when we look at the real-case (where we look at skew-Hermitian matrices rather than all matrices). A motivating example (the <strong>Yang-Mills potential</strong>) is given in Example 2.3.2 of Victor Ginzburg’s paper <a href="http://arxiv.org/abs/math/0612139">Calabi-Yau algebras</a>.</p>
-<p>Let $\Phi $ be a super-potential (again, a linear combination of necklaces) then our commutative intuition tells us that extrema correspond to zeroes of all partial differentials $\frac{\partial \Phi}{\partial a} $ where $a $ runs over all coordinates (in our case, the arrows of the quiver). One can make sense of differentials of necklaces (and super-potentials) as follows : the partial differential with respect to an arrow $a $ occurring in a term of $\Phi $ is defined to be the <strong>path</strong> in the quiver one obtains by removing all 1-occurrences of $a $ in the necklaces (defining $\Phi $) and rearranging terms to get a maximal broken necklace (using the cyclic property of necklaces). An example, for the cyclic quiver above let us take as super-potential $abcabc $ (2 cyclic turns), then for example</p>
-<p>$\frac{\partial \Phi}{\partial b} = cabca+cabca = 2 cabca $</p>
-<p>(the first term corresponds to the first occurrence of $b $, the second to the second). Okay, but then the vacua-representations will be the representations of the quotient-algebra (which I like to call the <strong>vacualgebra</strong>)</p>
-<p>$\mathcal{U}(Q,\Phi) = \frac{\mathbb{C} Q}{(\partial \Phi/\partial a, \forall a)} $</p>
-<p>which in ‘physical relevant settings’ (whatever that means…) turn out to be <strong>Calabi-Yau algebras</strong>.</p>
-<p>But, let us return to the case of subgroups of the modular group and their quivers. Do we have a natural <strong>super-potential</strong> in this case? Well yes, the quiver encoded a triangulation of the compactification of $\mathbb{H}/\Lambda $ and if we choose an orientation it turns out that all ‘black’ triangles (with respect to the Dedekind tessellation) have their arrow-sides defining a necklace, whereas for the ‘white’ triangles the <strong>reverse</strong> orientation makes the arrow-sides into a necklace. Hence, it makes sense to look at the <strong>cubic</strong> superpotential $\Phi $ being the sum over all triangle-sides-necklaces with a +1-coefficient for the black triangles and a -1-coefficient for the white ones. Let’s consider an index three example from a previous post</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver3.jpg" style="float:left;margin-right:10px;"><br>
-[tex]\xymatrix{&amp; &amp; \rho \ar[lld]_d \ar[ld]^f \ar[rd]^e &amp; \\<br>
-i \ar[rrd]_a &amp; i+1 \ar[rd]^b &amp; &amp; \omega \ar[ld]^c \\<br>
-&amp; &amp; 0 \ar[uu]^h \ar@/^/[uu]^g \ar@/_/[uu]_i &amp;}[/tex]</p>
-<p>In this case the super-potential coming from the triangulation is</p>
-<p>$\Phi = -aid+agd-cge+che-bhf+bif $</p>
-<p>and therefore we have a noncommutative algebra $\mathcal{U}(Q,\Phi) $ associated to this index 3 subgroup. Contrary to what I believed at the start of this series, the algebras one obtains in this way from dessins d’enfants are <strong>far from being Calabi-Yau</strong> (in whatever definition). For example, using a GAP-program written by <a href="http://www.win.ua.ac.be/~rbockl/research/">Raf Bocklandt</a> Ive checked that the growth rate of the above algebra is similar to that of $\mathbb{C}[x] $, so in this case $\mathcal{U}(Q,\Phi) $ can be viewed as a noncommutative curve (with singularities).</p>
-<p>However, this is not the case for all such algebras. For example, the vacualgebra associated to the second index three subgroup (whose fundamental domain and quiver were depicted at the end of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-modular-group-and-superpotentials-2.html">this post</a>) has growth rate similar to that of $\mathbb{C} \langle x,y \rangle $…</p>
-<p>I have an outlandish conjecture about the growth-behavior of all algebras $\mathcal{U}(Q,\Phi) $ coming from dessins d’enfants : <strong>the algebra sees what the monodromy representation of the dessin sees of the modular group (or of the third braid group)</strong>.<br>
-I can make this more precise, but perhaps it is wiser to calculate one or two further examples…</p>
+			<p>Okay, let’s have it out in the open :</p>
+<p>I’m officially diagnosed as being <strong>depressed</strong> by both PD1 and PD2!</p>
+<p>Coming from the two top experience-experts on my mood swings, I’d better take this<br>
+seriously. So, do they come up with an explanation for this ‘depression’?</p>
+<p>PD1 blames it on the celebrated <strong>mid-life-crisis</strong> which in her world is merely the generic phrase uttered when a parent does something ‘odd’.</p>
+<p>If thePartner wants to spend some time among old friends, or wants to get involved in community work, it’s called ‘mid-life crisis’.</p>
+<p>When both of us join a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=81">demonstration</a> for the first time in over a decade, it’s MLC etc. etc.</p>
+<p>In recent years I heard her say the MLC- phrase often enough referring to her friends’ parents and thePartner but somehow I always got away, until recently…</p>
+<p>PD2 blames it on my turning 48 last week, a fact I cannot deny but then, what’s so special about 48? I don’t get it.</p>
+<p>Feeble as their explanations may be, they still may have a point. Sure, some losses do affect me. Some recent, some imminent, some unfortunately permanent, some hopefully temporary…</p>
+<p>I realise this is a bit cryptic to the uninitiated, but then I’ve given up writing about personal stuff a long time ago (to the dismay of PD2 who would welcome more web-presence when self-googling…).</p>
+<p>But wait… Hey, that may be part of the problem :</p>
+<p><strong>I’ve given up writing about so many things recently that there’s hardly anything sufficiently interesting left to write about</strong>.</p>
+<p>In the post-<a href="http://en.wikipedia.org/wiki/Marc_Dutroux">Dutroux scare</a> I did remove all pictures and references to our daughters from my web-pages, for you don’t want to know the weirdos that have a look at it and you definitely do not want to think about what they might do when they obtain my address from the university web-page….</p>
+<p>Surely a valid point. So, away with all writing about personal stuff.</p>
+<p>Then, more recently (and I hope at least some of you noticed it…) I’ve imposed a ban  on critical postings about people or events going on in noncommutative algebra/geometry. The reason behind this decision is personal, so if I didnt tell you in private you’ll never find it here.</p>
+<p>Speaking about this with <a href="http://www.math.washington.edu/~smith/personal.html">Paul Smith</a> at the last Oberwolfach, he had an hilarious reply.</p>
+<p>“I wouldn’t say you were critical. I’d say you are sometimes pretty <strong>intense</strong> and I love it, as long as I’m not on the receiving end…”</p>
+<p>But see, that’s just the problem. Mathematicians are so vane that there is always someone who feels to be on the receiving end!</p>
+<p>Let’s say, hypothetically speaking, that I write a somewhat critical post about the ongoing cluster-algebra hype, we all know some people who will not like it. Ditto about (again hypothetically…) symplectic-reflection algebras, ditto about etc. etc.</p>
+<p>Compare this with the entertaining about-life-or-death fights going on in physics-blogs. If you don’t know what I’m talking about and want to have a good laugh, have a go at the comments to this <a href="http://www.math.columbia.edu/~woit/wordpress/?p=401">Not Even Wrong Post</a>.</p>
+<p>Possibly, I should come to terms with the fact that blogging is an activity which will never be tolerated by the autism-enriched environment of mathematicians and that I should just give it up.</p>
+<p>Or, perhaps, I should regain my writing-freedom and blog about whatever I feel strongly about at that particular moment in time (and remember, I do suffer from violent mood-swings so these opinions may change overnight…), be it critical or if you want ‘intense’, and hope that not too many will think they are on the receiving end…</p>
+<p>I realize that I will sometimes be accused of ‘jealousy’, sometimes of being ‘frustrated’. But, let’s face it : bottling up one’s frustrations, that’s precisely the thing that leads to a genuine depression… </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-superpotentials/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/writing-with-gloves-on/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-335 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-blogging tag-borcherds tag-games tag-geometry tag-google tag-itouch tag-latex tag-latexrender tag-noncommutative tag-wordpress entry">
+	</div><div class="post-305 post type-post status-publish format-standard hentry category-imath tag-geometry tag-mac tag-ppc entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-for-linking/">thanks for linking</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/sage/">sage</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 11, 2008 by lieven	</p>
+		Published May 24, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/google-referrals.jpg" width="500"></p>
-<p>I’ve re-installed the <a href="http://www.semiologic.com/software/marketing/google-analytics/">Google analytics plugin</a> on december 22nd, so it is harvesting data for three weeks only. Still, it is an interesting tool to gain insight in the social networking aspect of math-blogging, something I’m still very bad at…</p>
-<p>Below the list of all blogs referring at least 10 times over this last three weeks. In brackets are the <strong>number of referrals</strong> and included are the <strong>average time Avg.</strong> they spend on this site, as well as the <strong>bounce back rate BB</strong>. It gives me the opportunity to link back to some of their posts, as a small token of gratitude. I may repeat this  in the future, so please keep on linking…</p>
-<p><a href="http://www.math.columbia.edu/~woit/wordpress/">Not Even Wrong (69)</a> : Avg (1.05 min) BB (52.94%)</p>
-<p>The most recent post of Peter is an update on the <a href="http://www.math.columbia.edu/~woit/wordpress/?p=638">plagiarism scandal</a> on the arXiv.</p>
-<p><a href="http://golem.ph.utexas.edu/category/">The n-category cafe (63)</a> : Avg (2.13 min) BB (50%)</p>
-<p>The one series I followed at the cafe lately was the <a href="http://golem.ph.utexas.edu/category/2008/01/geometric_representation_theor_18.html">Geometric Representation Theory course</a> run by John Baez and James Dolan. They provide downloadable movies as well as notes.</p>
-<p><a href="http://borcherds.wordpress.com/">Richard Borcherd’s blog (47)</a> : Avg (1.53 min) BB (53.19%)</p>
-<p>It is great to see that Borcherds has taken up blogging again, with a post on the <a href="http://borcherds.wordpress.com/">uselessness of set theory</a>.</p>
-<p><a href="http://kea-monad.blogspot.com/">The Arcadian functor (32)</a> : Avg (3.45 min) BB (34.38 %)</p>
-<p>It is clear from the low bounce-back rate and the high average time spend on this site, that Kea’s readers and mine have common interests. Often I feel that Kea and I are talking about the same topics, but that our language is so different, that it is difficult for me to spot the precise connection. I definitely should start (for myself) a translation-project of her <a href="http://arcadianfunctor.wordpress.com/category/m-theory/">M-theory posts</a>.</p>
-<p><a href="http://rupertgee.wordpress.com/">RupertGee’s iBlog (23)</a> : Avg (6.48 min) BB (34.7 %)</p>
-<p>Surprisingly, and contrasting to my <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/sobering-up.html">previous rant</a> iTouch-people (or at least those coming here from Rupert Gee’s blog) sure take time to read the posts and look for more.</p>
-<p><a href="http://www.arsmathematica.net/">Ars Mathematica (22)</a> : Avg (0:01 min) BB (77,2 %)</p>
-<p>Well, the average time and bounce back rate say it all : people coming here from Ars Mathematica are not interested in longer posts…</p>
-<p><a href="http://www.ipodtouchfans.com/forums/showthread.php">iTouch Fans Forum (14)</a> : Avg (2:07 min) BB (42.86 %)</p>
-<p>Again, better statistics than I would have expected.</p>
-<p><a href="http://vivatsgasse7.wordpress.com/">Vivatsgasse 7 (13)</a> : Avg (1:51 min) BB (38.46 %)</p>
-<p>I hope these guys haven’t completely given up on blogging as it is one of my favourites.</p>
-<p><a href="http://www.sixthform.info/maths/">Sixth form mathematics (12)</a> : Avg (1:40 min) BB (25 %)</p>
-<p>My few old posts on LaTeXrender still draw referrals…</p>
-<p><a href="http://strategicboard.com/index.php">Strategic Boards (12)</a> : Avg (0:01 min) BB (91.67 %)</p>
-<p>People in strategic board games are not really in my game-posts it seems…</p>
-<p><a href="http://cornellmath.wordpress.com/">The Everything Seminar (11)</a> : Avg (2:04 min) BB (72.73 %)</p>
-<p>Greg Muller has been posting a couple of nice posts on chord diagrams, starting <a href="http://cornellmath.wordpress.com/2007/12/13/chord-diagrams/">here</a>.</p>
-<p><a href="http://noncommutativegeometry.blogspot.com/">Noncommutative Geometry (11)</a> : Avg (3:36 min) BB (27.27 %)</p>
-<p>Well, we are interested in the same thing viewed from different angles, so good average times and a low bounce back rate. Maybe, I should make another attempt to have cross-interaction between the two blogs.</p>
+			<p>SAGE<br>
+(which stands for ‘Software for Algebra and Geometry<br>
+Experimentation’) includes and offers an interface to GAP, Singular,<br>
+Maxima and even <a href="http://pari.math.u-bordeaux.fr/">PARI</a> as<br>
+well as an interface to other packages such as Maple, Magma and<br>
+Mathematica (see <a href="http://modular.math.washington.edu/sage/features.html">here</a><br>
+for a full list of its features). More importantly, Sage offers a <a href="http://modular.math.washington.edu/SAGEbin/apple_osx/">binary</a><br>
+for both PPC and Intel-Macs! I did check this out and it runs without<br>
+problems, in fact, after this initial check I installed from the sources<br>
+on my MacBook Pro and after one hour of compiling I did have working<br>
+(though not full) versions of GAP, Maxima and Singular.    At first I<br>
+was a bit worried that only small subsets of the three systems were<br>
+installed, but it is quite easy to extend your Sage with additional<br>
+packages. From the Unix-prompt do a     <code>sage -optional</code><br>
+and you will get a list of all (additional) packages you have already<br>
+installed and those available for installation.  SAGE is pretty well<br>
+documented with tutorials and reference manual to be found <a href="http://modular.math.washington.edu/sage/documentation.html">here
+a&gt;. Even if you do not want to learn (yet) the Sage-commands but just<br>
+want to continue using the programs under its hood, this is pretty easy.<br>
+For example, to get to Maxima, you only have to type<br>
+<code>!maxima</code> from the sage-prompt to open up a maxima-session<br>
+(and similarly for Gap and Singular).</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sagemaxima.jpg"></p>
+<p>Bill<br>
+Schelter’s Affine-package is not included, but you can load and install<br>
+it from the maxima-prompt by <code>load("affine.lisp");</code> but some<br>
+commands such as ‘fast_central_elements’ do not seem to<br>
+work as expected (or maybe I forgot the drill over the years, I’ll try<br>
+it out again).</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-for-linking/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/sage/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-334 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-geometry tag-paintings entry">
+	</div><div class="post-307 post type-post status-publish format-standard hentry category-imath tag-apple tag-geometry tag-latex tag-mac tag-ppc tag-tiger entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/doodles-worth-millions-or-not/">Doodles worth millions (or not)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hold-on-to-those-ppc-macs/">hold on to those PPC macs</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 10, 2008 by lieven	</p>
+		Published May 22, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Via <a href="http://www.gittte.be/">PD1</a>, who told me the story on her 23rd birthday, yesterday.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/doodles.jpg" width="500"></p>
-<p>The story starts with Alex Matter, whose father, Herbert, and mother, Mercedes, were artists and friends of <a href="http://en.wikipedia.org/wiki/Jackson_Pollock">Jackson Pollock</a>, famous for his drip-paintings. He discovered a group of small drip paintings in a storage locker in Wainscott, N.Y. which he believed to be authentic Pollocks, and if he is proved right, they would be worth millions of dollars.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/pollock.jpg" style="float:left;margin-right:10px;"> Usually such discoveries lead to heated debates among art-critics and Pollock-experts whether one finds proof to authenticate the paintings. Not this time. In steps a mathematician who claims that he can authenticate a Pollock drip-painting by calculating its fractal dimension (??!!)… and claims that these drippings cannot be Pollocks because their dimension is too small… LOL!</p>
-<p>This madmatician is <a href="http://www.uoregon.edu/~msiuo/taylor/art/info.html">Richard Taylor</a> from the University of Oregon in Corvallis.</p>
-<blockquote><p>Taylor took a digital image of a Pollock painting into his lab, broke the image into its separate colors, and computed the fractal dimension of the lines in each color. Each time, he got a number between 1 and 2, confirming his notion that Pollock’s paintings are fractal. “Rather than mimicking nature,” Taylor says, Pollock “adopted its language of fractals to build his own patterns.”</p>
-<p>In 1999, Taylor reported that the fractal dimension of Pollock’s paintings increased during his life. His early drip paintings have a loose web of lines, mostly at the same scale. Because these paintings show no fractal qualities, their dimension is near 1. But Pollock’s later paintings have a dense network of overlapping lines, ranging from large, bold strokes to delicate threads, Taylor calculated a fractal dimension of 1.72 for these works.
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/macbookpro.jpg" style="float:left;margin-right:10px;">   On my<br>
+return from <a href="http://www.mfo.de/">O</a> a brand new 15inch <a href="http://www.apple.com/macbookpro/">MacBook Pro</a> lie waiting in<br>
+my office. By that evening I had wrecked the system to the extend that I<br>
+could no longer login and had to reinstall from scratch… I was<br>
+about to trow it away but tried it out for a few more days and<br>
+eventually began to understand it a bit. In short : the new Intel Macs<br>
+promise to be really good hardware, unfortunately some essential<br>
+software lags behind, so if you want a stress-free Mac-life… hold<br>
+on to your PPC mac a few months longer. If you are impatient and want to<br>
+learn some of the pitfalls, read on…    I’m ashamed to admit this<br>
+but the first thing I did on my new machine was to create a WindowsXP<br>
+partition… <a href="http://www.apple.com/macosx/bootcamp/">BootCamp</a> does what it<br>
+promises to do and is extremely easy to use once you can start it. The<br>
+installation guide does tell that you jave to update your systems<br>
+software and firmware, but that’s what you do anyway after a new<br>
+install, right? Wrong! You update the software but _not_ the<br>
+firmware and it took me some time to come to this simple conclusion. How<br>
+to check whether your firmware is up to date? Go under the apple to<br>
+‘About this Mac’, click on ‘More Info’ and look at your<br>
+‘  Boot ROM Version:’ if it says MBP11.0055.B03 you’re ok, if not<br>
+you have to install the <a href="http://www.apple.com/support/downloads/macbookprosmcfirmwareupdate.html">newest firmware</a> which is a slightly terrifying experience<br>
+with soundsignals included, but works fine. Once this is done, you can<br>
+start BootCamp and have a Windows partition in no time. At a certain<br>
+moment you have to decide on possible partition-formats for the Windows<br>
+part, I choose the ‘Fat’ option to be able to swap files across<br>
+the partitions.    Next, what does a mathematician wants from a<br>
+computer? To run LaTeX! I’ve installed LaTeX on more Macs than I<br>
+remember so I continued on automatic pilot, getting Gerben Wierda’s <a href="http://ii2.sourceforge.net/">i-Installer</a>, startd it up and<br>
+… my machine froze! Nothing, not even a ‘Force Quit’, was<br>
+possible any more. Today, there is a clear warning message as the<br>
+i-Installer page (i don’t recall seeing it there last week, but then it<br>
+is a recent problem. Things broke down on May 11th when I was still in<br>
+O)   </p>
+<blockquote><p> WARNING: i-Installer on Mac OS X 10.4.6 may trigger<br>
+the Mac OS X 10.4.6 bug that partially freezes your system.  May 2006:<br>
+i-Installer did work perfectly on Mac OS X 10.4.3, the version of Tiger<br>
+that was shipped with the Developer Transition Kit. When the first intel<br>
+machines were sold by Apple, these contained 10.4.4 and on that system,<br>
+i-Installer experiences troubles because of problems deep inside Apple’s<br>
+Frameworks. The only way I could solve this was to make i-Installer a<br>
+PowerPC-only application again and ask for Apple’s help to determine<br>
+where the problem was. So far, this has been s slow process without any<br>
+noticeable results. The PowerPC-only version worked fine until Apple<br>
+released 10.4.6 and especially the latest upgrades (Security Upgrade<br>
+2006-003 and maybe QuickTime). As I am writing this (May 21) a<br>
+completely updated Mac OS X 10.4.6 on intel will partially freeze in<br>
+various circumstances, triggered by various applications (MatLab,<br>
+i-Installer, etc.). Sadly, the just released MacBook (successor of the<br>
+iBook) is shipping with this broken version of the OS. Hence, there is<br>
+now no i-Installer that reliably works on intel machines with recent OS<br>
+versions and even worse, i-Installer may trigger a nasty bug in recent<br>
+Mac OS X intel versions.  </p></blockquote>
+<p>   Scary isn’t it? You have a<br>
+brand new expensive machine but cannot typeset a single paper…<br>
+Fortunately, the <a href="http://www.uoregon.edu/~koch/texshop/obtaining.html">TeXShop<br>
+page</a> not only mentions the problem, but also a workaround</p>
+<blockquote><p> On May 11, 2006, Apple provided security updates for Mac OS<br>
+X. These updates broke i-Installer on Intel (it continues to work on<br>
+PowerPC). If you have an Intel Mac and you have installed this update,<br>
+you must use the MacTeX install package until this problem is fixed.<br>
+Once TeX is installed, it works fine. </p></blockquote>
+<p>   The first<br>
+assertion is true : installing the <a href="http://www.tug.org/~koch/">MacTeX package</a> gives you a working<br>
+TeX-installation, with TeXShop, Excalibur, BibTeX and i-Installer coming<br>
+for free. But don’t think the i-Installer problem has been solved, I<br>
+tried it out and voila another ice-age…    So far so good but<br>
+sometimes we like to compute things, don’t we? Like some commutative<br>
+algebra or algebraic geometry things via <a href="http://www.singular.uni-kl.de/">Singular</a>? I remembered to<br>
+install this via the <a href="http://fink.sourceforge.net/">Fink<br>
+project</a> but already their news-items are not very promissing</p>
+<blockquote><p> A preliminary version of Fink for the Intel architecture is<br>
+now ready. No binary packages are available, and things are still rough<br>
+around the edges, but it should be usable if you are patient!  To<br>
+install it, you need to install the XCode compiler and SDK packages (at<br>
+minimum). Then you need to get the file fink-0.24.14.tar.gz from the<br>
+Sourceforge file release page for Fink, expand the file, and run the<br>
+command ./bootstrap.sh . At the end of the bootstrap process, run fink<br>
+selfupdate and you’ll get the currently available packages.  At last<br>
+check, there were about 1750 packages in the “stable” tree,<br>
+but about 150 of those did not build. When things are truly stable,<br>
+another annoucement will be made here. </p></blockquote>
+<p>   The normal<br>
+FinkCommander didn’t work either but then I found a version which does<br>
+at <a href="http://homepage.mac.com/charleslo/">Charles K. C. Lo’s<br>
+Homepage</a>. I verified it by having the fink-TeTeX package installed<br>
+(which works!) and then I wanted to do a Singular-install… Things<br>
+seemed to start off well (once you change the freferences to install<br>
+also unstable packages) but then the installation procedure halted with<br>
+the message   </p>
+<blockquote><p> Failed: phase compiling: singular-3.0.1-1013<br>
+failed  Before reporting any errors, please run “fink<br>
+selfupdate” and try again.  If you continue to have issues, please<br>
+check to see if the FAQ on fink’s website solves the problem.  If not,<br>
+ask on the fink-users or fink-beginners mailing lists.  As a last<br>
+resort, you can try e-mailing the maintainer directly:          Michael<br>
+Brickenstein bricken at mathematik.uni-kl.de  <strong>Note that many<br>
+fink package maintainers do not (yet) have access to OS X on Intel<br>
+hardware, so you may have better luck on the mailing lists.</strong>
 </p></blockquote>
-<p>His paper on this “Authenticating Pollock Paintings Using Fractal Geometry” can be found <a href="http://materialscience.uoregon.edu/taylor/art/TaylorSubmission.pdf">here</a>. Luckily, the story doesn’t end here. In steps a graduate student in astrophysics at Case Western, <a href="http://front.math.ucdavis.edu/author/L.Krauss">Katherine Jones-Smith</a> who had to give a seminar talk to her fellow students.</p>
-<blockquote><p> “I was sort of bored with particle astrophysics,” Jones-Smith says, so she looked around for something different. She came across an account of Taylor’s work, and “it sounded really cool,” she recalls.</p>
-<p>“The obvious check to me was to make sure that not any old scribble would appear to be fractal,” she says. “So, I made some scribbles.” Much to her surprise, when she computed the fractal dimension of her scribbles, they turned out to be greater than 1.</p></blockquote>
-<p>Recently, she arXived her findings in the paper <a href="http://arxiv.org/abs/0710.4917">Drip Paintings and Fractal Analysis</a> from which the above doodles are taken, called appropriately “Gross pebbles” and “Mixed stars”.</p>
-<blockquote><p>When Katherine Jones-Smith made some doodles on a page “”pretty ugly” ones, she says”she found that they shared the qualities of a Pollock, according to an analysis that follows Taylor’s approach. <strong>“Either Taylor is wrong, or Kate’s drawings are worth $40 million,” says Jones-Smith’s collaborator Harsh Mathur. “We’d be happy either way.</strong>“</p></blockquote>
-<p>More on this hilarious story can be found in <a href="http://www.sciencenews.org/articles/20070224/bob9.asp">this science news article</a>, this <a href="http://www.sciencenews.org/articles/20070224/bob9.asp">New-York times story</a> or the <a href="http://bioephemera.com/2007/02/07/pollocks-bollocks/">Pollocks-bollocks blog entry</a> over at <a href="http://bioephemera.com/">biophemera</a>.</p>
+<p>   So, maybe I should just donate my MacBook Pro to the<br>
+Fink-project? A similar problem with installing Maxima… I didn’t<br>
+even try out GAP via Fink but went for a niversal Unix-installation for<br>
+GAP and this WORKED! even with all packages and tables and the whole I<br>
+dont know what. Thank you, GAPpers, perhaps all algebraists on Intel<br>
+Macs should shift to GroupTheory?    But hey! My Intel-Mac does have a<br>
+WindowsXP partition… So, I did a binary Windows install of<br>
+Singular and Maxima and both work without problems. Still, it is a<br>
+strange situation. Fortunately, I did resolve these issues but that will<br>
+have to wait until tomorrow…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/doodles-worth-millions-or-not/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hold-on-to-those-ppc-macs/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-235 post type-post status-publish format-standard hentry category-imath tag-geometry tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-master-class/">noncommutative geometry master class</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 19, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here is<br>
+the program of the NOG-masterclass 2006 :    <strong>april 2006</strong></p>
+<ul>
+<li><a href="http://helios.univ-reims.fr/Labos/AnnuaireRecherche/labos/mathsInfo/UMR6056.html">Jacques Alev</a> (Univ. Reims)<br>
+“Deformations of Poisson algebras”. : 18-21 april   </li>
+<li><a href="http://www.win.ua.ac.be/~gvdwey/">Geert Van de Weyer</a><br>
+(FWO-Antwerp) “Noncommutative Poisson geometry”  : 25-28<br>
+april</li>
+</ul>
+<p>   <strong>may 2006</strong>   </p>
+<ul>
+<li><a href="http://www.math.ua.ac.be/algebra/member.php?who=freddy.van.oystaeyen">Fred Van Oystaeyen</a> (Univ. Antwerp)<br>
+“Dequantization”  : 2-5 May</li>
+<li><a href="http://www.math.ua.ac.be/algebra/member.php?who=raf.bocklandt">Raf<br>
+Bocklandt</a> (FWO-Antwerp) “Geometric invariant theory”  :<br>
+16-19 May</li>
+<li><a href="http://www.maths.warwick.ac.uk/~bww/home.html">Bruce Westbury</a><br>
+(Univ. Warwick) “Magic square and magic triangle”  : 30<br>
+May-2 June</li>
+</ul>
+<p>   <strong>june 2006</strong>   </p>
+<ul>
+<li><a href="http://www.wisdom.weizmann.ac.il/~joseph/">Anthony Joseph</a><br>
+(Weizmann Inst.) “Invariants for biparabolic actions and the<br>
+geometry of their coadjoint orbits” : 5-9 june  </li>
+<li><a href="http://www-fourier.ujf-grenoble.fr/~mbrion/">Michel Brion</a><br>
+(Univ. Grenoble) TBA : 12-17 june  </li>
+<li><a href="http://www.mathematik.uni-bielefeld.de/~ringel/">Claus Michael<br>
+Ringel</a> (Univ. Bielefeld) “Tilted algebras and cluster tilted<br>
+algebras” : 15-20 june  </li>
+<li><a href="http://www.maths.ox.ac.uk/~erdmann/">Karin Erdmann</a> (Univ.<br>
+Oxford) TBA : 19-23 june  </li>
+</ul>
+<p>   Lecture rooms and latest changes<br>
+can be consulted <a href="http://www.math.ua.ac.be/algebra/seminar.php">here</a>. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-master-class/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-258 post type-post status-publish format-standard hentry category-stories tag-connes tag-geometry tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/why-mathematicians-cant-write/">why mathematicians can’t write</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 29, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=257">The Music of the<br>
+Primes</a> will attract many young people to noncommutative geometry a<br>
+la Connes. It would be great if someone would spend a year trying to<br>
+write a similar pamphlet in favour of noncommutative _algebraic_<br>
+geometry, but as I mentioned before chances are not very high as most<br>
+mathematicians are unwilling to sacrifice precision and technical detail<br>
+for popular success. Still, perhaps we should reconsider this position.<br>
+  A fine illustration why most mathematicians cannot write books for a<br>
+bigger audience is to  be found in the preface to the book “The<br>
+problems of mathematics” (out of print or at least out of<br>
+amazon.com) by the Warwick mathematician <a href="http://members.aol.com/istewjoat/homepage.html">Ian Stewart</a>.<br>
+Below I quote a fraction from his ‘An interview with a<br>
+mathematician…’    </p>
+<blockquote><p> (I)nterviewer : … So,<br>
+Mathematician : what delights do you have in store for us? <br>
+(M)athematician : I thought I’d say a bit about how you can get a TOP<br>
+but non-DIFF 4-manifold by surgery on the Kummer surface. You see,<br>
+there’s this fascinating cohomology intersection form related to the<br>
+exceptional Lie algebra $E_8$, and…<br> (I) : That’s<br>
+fascinating.<br> (M) : Thank you. <br> (I) : Is all that<br>
+gobbledegook really significant? <br> (M) : Of course! It’s one of the<br>
+most important discoveries of the last decade! <br> (I) : Can you<br>
+explain it in words ordinary mortals can understand? <br> (M) : Look,<br>
+buster, if ordinary mortals could understand it, you wouldn’t need<br>
+mathematicians to do the job for you, right? <br> (I) : I don’t want<br>
+the technical details. Just a general feeling for what’s going on. <br> (M) : You can’t get a feeling for what’s going on without<br>
+understanding the technical details.<br> (I) : Why not? <br> (M) :<br>
+Well, you just can’t.<br> (I) : Physicists seem to manage. <br> (M)<br>
+: But they work with things from everyday experience… <br> (I) :<br>
+Sure. ‘How gluon antiscreening affects the colour charge of a<br>
+quark.’ ‘Conduction bands in Gallium Arsenide.’ Trip over<br>
+‘em all the time on the way to work, don’t you? <br> (M) : Yes,<br>
+but… <br> (I) : I’m sure that the physicists find all the<br>
+technical details just as fascinating as you do. But they don’t let them<br>
+intrude so much.<br> (M) : But how can I explain things properly if I<br>
+don’t give the details? <br> (I) : <strong>How can anyone else<br>
+understand them if you do?</strong> <br> (M) : But if I skip the fine<br>
+points, some of the things I say won’t be completely true! How can I<br>
+talk about manifolds without mentioning that the theorems only work if<br>
+the manifolds are finite-dimensional paracompact Hausdorff with empty<br>
+boundary? <br> (I) : Lie a bit. <br> (M) : Oh, but I couldn’t do<br>
+that! <br> (I) : Why not? Everybody else does. <br> (M) : But, I<br>
+must tell the truth! <br> (I) : Sure. But you might be prepared to<br>
+bend it a little, if it helps people understand what you’re doing. <br> (M) : Well…  </p></blockquote>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/why-mathematicians-cant-write/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -272,7 +480,7 @@ I can make this more precise, but perhaps it is wiser to calculate one or two fu
 <span aria-current="page" class="page-numbers current">24</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/25/">25</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/61/">61</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/37/">37</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/25/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -288,7 +496,7 @@ I can make this more precise, but perhaps it is wiser to calculate one or two fu
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">334</span>
+        <span class="ssp-id" style="display:none">258</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

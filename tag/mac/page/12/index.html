@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,300 +147,361 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>mac</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-204 post type-post status-publish format-standard hentry category-imath tag-dvonn tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-sudoku tag-wordpress entry">
+	<div class="post-267 post type-post status-publish format-standard hentry category-imath tag-arty tag-gtd tag-mac tag-markdown tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-and-work-ahead/">mathML and work ahead</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/markdown/">markdown</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 8, 2007 by lieven	</p>
+		Published April 17, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It has<br>
-been a difficult design decision, but I‚Äôm going to replace the <a href="http://www.sixthform.info/steve/wordpress/">LaTeXRender WordPress<br>
-Plugin</a> for <a href="http://www.w3.org/Math/">mathML</a> as the<br>
-default TeX-interface for NeverEndingBooks. I will keep LaTeXRender on<br>
-standby as I may have to use exotic packages or commands that iTeX does<br>
-not deliver, but for most math-related posts, MathML will do the job<br>
-nicely (as <a href="http://golem.ph.utexas.edu/category/">the n-category<br>
-cafe</a> shows every day (or even more often)). Not that I stopped being<br>
-a dilettante but I’m going to do most of my writings (including<br>
-blog-posts) using <a href="http://www.literatureandlatte.com/">Scrivener</a> (more on this<br>
-another time) and Scrivener supports <a href="http://fletcher.freeshell.org/wiki/MultiMarkdown">MultiMarkdown</a> and allows exporting to LaTeX and XHTML (using MathML).</p>
-
-<p>I could never have pulled this off in such a short time without <a href="http://golem.ph.utexas.edu/~distler/blog/">Jacques Distler</a><br>
-more or less on constant stand-by (thanks Jacques!). Looking at the<br>
-times his emails were send I have no idea in which time zone he lives<br>
-(let alone sleeps…). So, here a walk-through the changes :</p>
-<p>As<br>
-I’m on WP 2.0.5 I’ll start with Frederick’ <a href="http://www.ibiblio.org/litlfred/mathBlog/projects/itextomml">post</a>. He tells me I have to install first the itex2MML binary as<br>
-explained <a href="http://golem.ph.utexas.edu/~distler/blog/archives/000367.html">by<br>
-Jacques</a> but I find that there is more recent <a href="http://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html"><br>
-material</a> and therefore download the most recent imath2MML-package<br>
-and follow the readme. There is a Mac OSX binary but it’s not clear<br>
-for what processor (PPC/Intel/Binary) but a quick mail to Jacques learns<br>
-me that it’s PPC which is fine by me but on the spot he puts a<br>
-universal binary online, so whatever your Mac is you can just download<br>
-the binary, copy it to /usr/local/bin and make sure its chmodded<br>
-755.</p>
-<p>Back to Frederick’s <a href="http://www.ibiblio.org/litlfred/mathBlog/projects/itextomml">post</a>, download and install the plugin itexToMML.php in the usual way<br>
-(fortunately I spot just in time that I have to change one line saying<br>
-where my itex2MML binary is (in Frederick’s file it is NOT the default<br>
-location)). You can verify whether the plugin and itex2MML do what they<br>
-are supposed to do by typing a LaTeX-command in a post and save it. The<br>
-output will not produce the desired formula but have a look at the<br>
-source file and see whether there is some mathML code in it. If so,<br>
-fine! If not, go back and check everything.</p>
-<p>If this works, it is<br>
-“merely” a problem of getting your mathML served. Frederick suggests<br>
-to unpack wordpress_mathML.zip in the wp-includes directory (but you<br>
-better make sure you have made a copy of the original class.php and<br>
-functions-formatting.php files. In the end I decided against this<br>
-approach (that is, to replace only the functions-formatting.php but NOT<br>
-the class.php file). If you have two or more themes you want to<br>
-maintain, it is probably better to change the headers (because this is<br>
-what we have to do to get mathML served) only in those themes which are<br>
-XML-sound. In my case, the Command Line Interface theme most certainly is NOT!!!).</p>
-<p>Go to your<br>
-theme-files and look for the header.php (or similar) file and replace<br>
-the default header by the code in the addendum to <a href="http://golem.ph.utexas.edu/~distler/blog/archives/000367.html"><br>
-this post</a> within php-tags. If you can go to your blog-page then you<br>
-are in good shape and things should work well (apart possibly from<br>
-layout considerations, see below). Of course, in my case i was greeted<br>
-by ” XML “yellow screen of death” (as Jacques calls<br>
-it) and I was convinced I did something wrong, so I tried out several<br>
-useless things for a couple of hours before it dawned on me that the<br>
-reason might just be that my blog-files were not valid XHTML (and the<br>
-new headers are very demanding on serving only well-form XHTML). I had<br>
-to modify all changes I made to sidebars etc. as well as rewrite parts<br>
-of my first posts (I used to take a rather liberal view on writing<br>
-blog-posts, writing a mixture between Markdown and improvised HTML and<br>
-in the process was very lax about closing IMG-tags and the likes).<br>
-But after some time and numerous corrections to the files I got the<br>
-main-page up and running (and even had the mathML served as a readable<br>
-formula) apart from the fact that I barely recognized my own site.</p>
-<p>I printed out source files of the page with and without changed<br>
-headers and couldn‚Äôt find a difference. So, it had to do with the<br>
-CSS-style files, but why on earth would the new headers be picky about<br>
-CSS? But as a last resort, after narrowing the search down to one<br>
-CSS-line, I asked Jacques whether he had an idea what went on. His reply<br>
-will be remembered for quite some time :</p>
-<blockquote><p>A fascinating<br>
-question.  The answer is that it *is* following the CSS directive, but<br>
-in XHTML, ‘body’ is not what you think it is.  ‘body’ is just big enough<br>
-to contain its content. It does not fill the viewport. ‘html’ fills the<br>
-viewport.  The solution (a solution) is described in<br>
-http://golem.ph.utexas.edu/~distler/blog/archives/000203.html
-</p></blockquote>
-<p>Many hours later, I still haven‚Äôt got a clue what<br>
-this is all about, but I blindly followed the hint and surely all<br>
-problems vanished. In short, another day wasted in front of a<br>
-computer-screen.</p>
-<p>At the moment I’m back to old headers and<br>
-will not be writing mathML for some time as I have the vast job ahead to<br>
-validate all my previous posts to XHTML-standards (if not you would see<br>
-more yellows screens of death than anything else. So, here‚Äôs the<br>
-strategy I’ll be taking in the weeks ahead (I’ll sleep on it tonight<br>
-so if any of you think there is a better way, reply quickly)</p>
-<ul>
-<li>rewrite each and every post in proper MultiMarkdown using iTeX for<br>
-the most common math and only resorting to LaTeXRender for exotic things<br>
-(such as Sudoku, Chess, Dvonn) and run these posts through Markdown<br>
-(to get basic HTML and all links in place).</li>
-<li>download these<br>
-files to the WP-database (so that in the CLI-interface you will be able<br>
-to follow all links, but will read all iTeX as TeX-commands (as the<br>
-command line intended after all).</li>
-<li>in the process change all<br>
-broken links to the default permalink-structure (with index.php?p=231 or<br>
-so).</li>
-</ul>
-<p>Clearly, this is a work that will take a couple of<br>
-weeks but it may be fun to reread these old posts and possibly add new<br>
-information about the subjects. When I‚Äôm making these changes, I‚Äôll<br>
-use the new headers so if you are using a smart browser look out for the<br>
-yellow screens. When they happen, either use a dumb browser (such as<br>
-Safari) or go into CLI-interface mode where everything should still<br>
-work. I plan to start with the oldest posts as this seems more fun to<br>
-me.</p>
+			<p>The <a href="http://www.43folders.com/2004/09/how_does_a_nerd.html">nerd<br>
+implimentation of GTD</a> is based on plain text-files, or more<br>
+precisely  </p>
+<p>– all lists in text files, kept in directory<br>
+“~/Documents/txt”<br> – all documents maintained in Markdown for easy<br>
+HTML conversion  </p>
+<p>I’ve been writing HTML-code since the times<br>
+that the best browser around was something called <a href="http://www.ncsa.uiuc.edu/Divisions/PublicAffairs/MosaicHistory/history.html">NCSA Mosaic</a> so I’ve never paid too much attention to<br>
+<a href="http://daringfireball.net/projects/markdown/">Markdown</a><br>
+before. Here is its main purpose</p>
+<blockquote>
+<p>Markdown is a<br>
+text-to-HTML conversion tool for web writers. Markdown allows you to<br>
+write using 	an easy-to-read, easy-to-write plain text format, then<br>
+convert it to structurally valid XHTML (or &gt;HTML). 	Thus, Markdown is<br>
+two things: (1) a plain text formatting syntax; and (2) a software tool,<br>
+	written in Perl, that converts the plain text formatting to<br>
+HTML.</p>
+</blockquote>
+<p>An example of Markdown-code followed by its<br>
+HTML-output can be seen at the <a href="http://bluecloth.rubyforge.org/">BlueCloth website</a> and I have<br>
+to agree that the Markdown text is very legible. I’ve been playing<br>
+around with Markdown for a couple of days now (in fact this post is<br>
+written in Markdown as WordPress has a Markdown-plugin) and have found a<br>
+few uses for it (more on this another time). Essential sites to visit if<br>
+you want to learn some Markdown are : its <a href="http://daringfireball.net/projects/markdown/basics">basic<br>
+syntax</a> and in the rare cases that this doesn’t do what you want to<br>
+do there is also a <a href="http://daringfireball.net/projects/markdown/syntax">full<br>
+syntax</a> page.</p>
+<p>If you want to use Markdown to write your<br>
+HTML-pages you need to be able to convert Markdown to HTML (and<br>
+conversely although the uses for this are not immediately clear, but<br>
+there are plenty of good reasons!). That’s what the<br>
+<strong>Markdown.pl</strong> Perl-script does for you (one way) and the<br>
+Python-script <strong>html2text.py</strong> (to be found <a href="http://www.aaronsw.com/2002/html2text/">here</a>) (the other<br>
+way).</p>
+<p>To get them working using <a href="http://www.barebones.com/products/bbedit/index.shtml">BBedit</a><br>
+all you have to do is to put them in the _BBEdit Support/Unix<br>
+Support/Unix Filters_ directory (to be found in the BBEdit-folder in<br>
+_/Applications_). Then, if you have written a Markdown-text, do a<br>
+_Select All_ go to the <strong>!#</strong> menu and look for<br>
+Markdown.pl under _Unix Filters_ and voila, you have valid XHTML<br>
+(the other direction is similar).</p>
+<p>This is a bit of work and one<br>
+would like to do both operations in nearly all Applications using the<br>
+_Services Menu_ (in fact, until a few weeks ago I had no clue<br>
+that there was something as useful as this menu hidden under the<br>
+program-name-menu of any Cocoa-program!). This is best done using <a href="http://gu.st/proj/HumaneText.service/">HumaneText.service</a>. The<br>
+installation is really as siimple as they say on this page (although it<br>
+took me a couple of trials before it worked, and I use the Services-menu<br>
+rather than the keystroke-shortcuts). </p>
+<p><strong>HumaneText</strong> works perfectly with TextEdit,<br>
+SubEthaEdit and (probably more important to mathematicians) TeXShop and<br>
+iTeXMac (the two most common front-ends for (La)TeX under OS X). A<br>
+noteworthy exception is BBEdit (hence the above laborious work-around).<br>
+Sometimes there are problems with punctuation in the conversion but you<br>
+can get around this using <a href="http://daringfireball.net/projects/smartypants/">SmartyPants</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-and-work-ahead/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/markdown/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-228 post type-post status-publish format-standard hentry category-imath tag-google tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-wordpress entry">
+	</div><div class="post-266 post type-post status-publish format-standard hentry category-imath tag-apple tag-arxiv tag-geometry tag-gmd tag-gtd tag-mac tag-non-commutative tag-tiger entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/">command line interface</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/gmd/">GMD</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 7, 2007 by lieven	</p>
+		Published April 14, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Way<br>
-back in 1999 I read Neal Stephenson’s pamphlet <a href="http://www.amazon.co.uk/Beginning-Was-Command-Line-Neal-Stephenson/dp/0380815931/sr=8-11/qid=1170864554/ref=pd_ka_11/203-3776750-7074362?ie=UTF8&amp;s=books">In the Beginning ! Was the Command Line</a> and<br>
-decided I should and would have Linux running on my clamshell iBook.<br>
-Needless to say this was (a) a foolish idea and (b) not entirely trivial<br>
-in those dark OS 9-days. Still, I somehow managed with the help op <a href="http://lowendmac.com/ppclinux/index.html">PPC Linux</a> and was<br>
-proudly wearing their T-shirt (at least for a couple of weeks in early<br>
-2000). Fortunately, as a <a href="http://www.kernelthread.com/mac/osx/history.html">brief OS X<br>
-history</a> recalls, OS X was released March 24, 2001 and put an end to<br>
-my Linux-folly and I’m pretty certain even Neal Stephenson is on Mac OSX<br>
-these days.</p>
-<p>Needless to say I couldn’t resist installing the <a href="http://themes.wordpress.net/columns/1-column/1418/cli-10/"><br>
-Wordpress CLI-theme</a> the moment I spotted it! A command line<br>
-interface to your blog! awesome! If you want to have a go at the<br>
-original version, take a look at <a href="http://blog.elinc.ca/rodcli/index.php">Rod McFarland’s blog</a>.<br>
-Just type ‘ls’ to the prompt and you’ll be hooked. Or you can have a<br>
-look at the command line interface of NeverEndingBooks by going to the<br>
-left sidebar and clicking CLI under the ‘Command Line Version’ header<br>
-(don’t be afraid you can always come back by clicking on the<br>
-GUI-interface over there). My design is black on a light-gray background<br>
-and is no where near as cool as the original theme but it was the only<br>
-quick way around some limitations of the CLI-theme.</p>
-<p>The<br>
-CLI-theme operates as a front-end via a small interpreter which draws<br>
-the information directly from the WordPress-database. As a result you<br>
-loose the effect of all post-processing by plugins such as <a href="http://www.michelf.com/projects/php-markdown/">Markdown</a> and <a href="http://www.sixthform.info/steve/wordpress/">LatexRender</a> two of<br>
-the plugins I use most! I could still live with the idea that pure LaTeX<br>
-was served to a CLI-environment between tex-tags, but surely I didn’t<br>
-want to loose all my links! The quick (and extremely dirty) way around<br>
-it was to resubmit the relevant part of the HTML-source files of the<br>
-GUI-frontend posts to the WP-database. And to serve the same LaTeX-gifs<br>
-to the GUI and CLI interface I needed the backgound to be rather light<br>
-gray (taking #BDBDBD gray would have been much nicer wrt. the cool<br>
-rasterized grayed-images but then some of the more recent LaTeX-gifs<br>
-became partially unreadable). Oh, and in the process I had to update the<br>
-permalink structure, thereby wrecking allmost all internal<br>
-reference-links (but I’ll sort them out soon, I promise). </p>
-<p>So, a<br>
-lot of work for a rather meagre result. What do I like about the<br>
-CLI-interface (apart from old time nostalgia)? I really like the<br>
-searching facility. Just type ‘search yourword’ to the prompt and it<br>
-will give you all posts containing that word (much quicker than in the<br>
-GUI-interface) and if you remember at least one word from a post-title,<br>
-feeding it to the prompt will give you the entire post (or a list of<br>
-posts if the same word appears in different posts). Try out typing<br>
-‘Perelman’ to see what I mean. Besides, bots don’t seem to know what to<br>
-do with the CLI-interface so for the few days I had this theme as my<br>
-default theme I was alone on NeverEndingBooks mast of the time (which<br>
-helped a lot having to change that many posts). So, whenever I want to<br>
-have the site to myself I’ll just change the default theme from now<br>
-on.</p>
-<p>Still, I did put back the old GUI as default because the<br>
-CLI-theme still has a few drawbacks. Such as, it is impossible to write<br>
-a sizable comment (not that too many of you do this, but anyway) and<br>
-some other quirks. Still Rod McFarland is working on a version 2 (and<br>
-even set up a <a href="http://code.google.com/p/wordpress-cli/">google-group</a> for<br>
-those who want to code along, and maybe I’ll join the effort) which<br>
-promises a great improvement and I’m rather confident that by version<br>
-3.14 it will be in a state that I’ll have the CLI-interface as my<br>
-default. Until then, I’ll keep up the two front-ends and allow you to<br>
-toggle as you like (your browser will remember your preference).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/commandline.jpg"></p>
-<p>I realize most of you are youngsters and not of my cpu2<br>
-generation so have a hard time imagining how exiting a command line<br>
-prompt is. Fortunately, Neal Stephenson has made the full text of ‚ÄúIn<br>
-the beginning ! was the command line‚Äù <a href="http://www.cryptonomicon.com/beginning.html">available</a> as a<br>
-free download. Print it out and enjoy!</p>
+			<p>I’m always<br>
+extremely slow to pick up a trend (let alone a hype), in mathematics as<br>
+well as in real life. It took me over a year to know of the existence of<br>
+_blogs_ and to realize that they were a much easier way to<br>
+maintain a webpage than manually modifying HTML-pages. But, eventually I<br>
+sometimes get there, usually with the help of the <a href="http://www.macdevcenter.com/">mac-dev-center</a>. So, once again,<br>
+I read their <a href="http://www.macdevcenter.com/pub/a/mac/2005/03/08/productivity.html">gettings things done with your mac</a> article long after it was<br>
+posted and completely unaware of the <a href="http://www.amazon.com/exec/obidos/ASIN/0142000280/104-3738293-1714365">Getting Things Done</a> (or GTD) hype.  </p>
+<p>At first, it just<br>
+sounds as one of those boring managament-nonsense-peptalk things (and<br>
+probably that is precisely what it generically is). Or what do you think<br>
+about the following resume from <a href="http://www.43folders.com/2004/09/getting_started.html">Getting<br>
+started with ‘Getting things done’</a> :</p>
+<ol>
+<li>identify all the<br>
+stuff in your life that isn√ït in the right place (close all open<br>
+loops)</li>
+<li>get rid of the stuff that isn√ït yours or you don√ït<br>
+need right now</li>
+<li>create a right place that you trust and that<br>
+supports your working style and values</li>
+<li>put your stuff in the<br>
+right place, consistently</li>
+<li>do your stuff in a way that honors<br>
+your time, your energy, and the context of any given moment</li>
+<li>iterate and refactor mercilessly</li>
+</ol>
+<p>But in fact there is<br>
+also some interesting material around at the <a href="http://www.43folders.com/">43 folders</a> website which bring this<br>
+management-talk closer to home such as the <a href="http://www.43folders.com/2004/09/how_does_a_nerd.html">How does a<br>
+nerd hack GTD?</a> post.</p>
+<p>Also of interest are his findings after<br>
+a year working with the GTD setup. These are contained in three posts :<br>
+<a href="http://www.43folders.com/2004/12/a_year_of_getti.html">A Year<br>
+of Getting Things Done: Part 1, The Good Stuff</a>, followed by <a href="http://www.43folders.com/2004/12/a_year_of_getti_1.html">A Year of<br>
+Getting Things Done: Part 2, The Stuff I Wish I Were Better At</a> to<br>
+end with <a href="http://www.43folders.com/2004/12/a_year_of_getti_2.html">A Year of<br>
+Getting Things Done: Part 3, The Future of GTD?</a>. If these three<br>
+postings don’t get you intrigued, nothing else will.</p>
+<p>So, is<br>
+there something like _GMD : Getting Mathematics Done_? Clearly, I<br>
+don’t mean getting theorems proved, that’s a thing of a few seconds of<br>
+inspiration and months to fill in the gaps. But, perhaps all this GTD<br>
+and the software mentioned can be of some help to manage the<br>
+everyday-workflow of mathematicians, such as checking the arXiv and the<br>
+web, maintaining an email-, pdf- and BiBTeX-database, drafting papers,<br>
+books and courses etc. </p>
+<p>In the next few weeks I’ll try out some<br>
+of the tricks. Probably another way to state this is the question “which<br>
+Apps will survive Tiger?” Now that it is official that <a href="http://www.apple.com/macosx/overview/">Tiger</a> (that is, Mac<br>
+10.4 to non-apple eaters) will be released by the end of the month it is<br>
+time to rethink which of the tools I really like to keep and which is<br>
+just useless garbage I picked up along the road. For example, around<br>
+this time last year I had a <a href="http://www.perl.com/">Perl<br>
+phase</a> and bought half a meter or so of O’Reilly Perl-books. And yes<br>
+I did write a few simple scripts, some useful such as my own <a href="https://lievenlebruyn.github.io/neverendingbooks/arxiv.shtml">arXiv RSS-feeds</a>,<br>
+some not so useful as a web-spider I wrote to check on changes in the<br>
+list of hamepages of people working in non-commutative algebra and<br>
+geometry. A year later I realize I’ll never become a <a href="http://www.perlmonks.org/">Perl Monk</a>. So from now on I want to<br>
+make my computer-life as useful and easy as possible, relying on wizards<br>
+to provide me with cool software to use and help me enjoy mathematics<br>
+even more. I’ll keep you posted how my GMD-adventure goes.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/gmd/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-226 post type-post status-publish format-standard hentry category-imath tag-geometry tag-google tag-mac tag-noncommutative tag-osx tag-wordpress entry">
+	</div><div class="post-302 post type-post status-publish format-standard hentry category-imath tag-differential tag-geometry tag-latex tag-mac tag-non-commutative tag-quivers tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/minute-changes/">minute changes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/pdfsync/">pdfsync</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 28, 2006 by lieven	</p>
+		Published April 13, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>These<br>
-lazy days between christmas and new-year’s eve are ideal to do finally<br>
-those things one would like to postpone indefinitely. Here is a list of<br>
-the tiny changes made to this blog :    At last, an upgrade from <a href="http://codex.wordpress.org/Upgrading_WordPress">WordPress version<br>
-2.0 to 2.0.5</a>. Something I always defer because of the warnings to<br>
-back up databases and all changed files and preferences (and as I have<br>
-these sporadic periods of changing the PHP-code to my taste, I tend to<br>
-forget the changes I’ve made). Still, things went smoothly as far as I<br>
-can detect, the only problem I encountered was following the<br>
-instructions to the letter, such as   </p>
-<blockquote><p> Special Exception:<br>
-the wp-content/cache folder should be deleted. </p></blockquote>
-<p>   when what<br>
-they really mean is that one should only delete the<br>
-<strong>contents</strong> of the cache-directory. So, I had a 5-second<br>
-scare starting up the homepage and being greated with an error message<br>
-saying something to the effect that WP couldn’t write to this directory.<br>
-   Apart from security reasons, this upgrade was necessary to install<br>
-some <a href="http://codex.wordpress.org/Plugins">WordPress Plugins</a>.<br>
-Top of my wish-list being <a href="http://www.sargant.com/blog/wordpress-plugins/rs-discuss/">RS-<br>
-Discuss</a>.   </p>
-<blockquote><p> RS Discuss is a brand new, tiny, lightweight<br>
-wordpress forum plugin that is entirely self-contained and integrates<br>
-tightly and seamlessly into your existing WordPress website. Despite its<br>
-size, it’s got everything that makes a forum a useful tool: <br> Full<br>
-integration with WordPress’ own user system<br> Multiple forum<br>
-setup<br> RSS feeds for forums, topics and user activity to keep<br>
-track<br> Search capabilities<br> Sidebar widget integration<br>
-Totally customisable, including different setups for different themes<br> Fully featured mdoerator controls including pinning and locking<br>
-topics<br> Clean uninstall if you don’t like it <img src="https://lievenlebruyn.github.io/neverendingbooks/wp-includes/images/smilies/icon_smile.gif" alt=":)" class="wp-smiley">  </p></blockquote>
-<p>   So, if<br>
-you like to make your own contribution to this site (apart from<br>
-commenting), the forums (note to old schoolmates : i know it should<br>
-really be fora…) are open to all from the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/forum/">top menu :<br>
-forum</a>. At present I’ve only set up a forum dedicated to discussions<br>
-on noncommutative algebra/geometry but if you like other discussions,<br>
-you will find a way to let me know.     Below each post you will now<br>
-find a collection of colourful logos. They enable someone who registered<br>
-to one of the may social-bookmarking sites to add the post to their<br>
-bookmarks. Here, I used the <a href="http://push.cx/sociable">Sociable<br>
-plugin</a>. Last year I had a brief period experimenting with CiteULike<br>
-(see <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/2006/01/13/citeulike/"><br>
-this post</a> ) and I intend to explore some of these bookmarking<br>
-systems further over the coming months.    I’ve moved <a href="http://www.math.ua.ac.be/~lebruyn/">My Online Publication Page</a><br>
-over to this blog using the <a href="http://sergioandreozzi.com/wordpress/bib2html/">bib2html<br>
-plugin</a>. It is now avalable from the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/publications/">top menu<br>
-: biblio</a>. Every publication has its own BibTeX-popup link as well as<br>
-a link to the full PDF-file of the preprint version of the paper or book<br>
-(which may differ slightly from the published version). This page will<br>
-soon replace the older MOPP-page.    I’ve moved the Archives of this<br>
-blog to the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/archive/">top menu :<br>
-archive</a> using the <a href="http://justinblanton.com/projects/smartarchives/">Smart Archives<br>
-Plugin</a> which gives a much better way to read though the past of<br>
-NeverEndingBooks. Actually getting this plugin to work did cost me some<br>
-time and (security)-worries, but these are solved, I hope. I you cannot<br>
-get it to work under WP-2.0.5, contact me and I’ll hopefully still<br>
-remember what I did.    The default Calendar is replaced by an <a href="http://www.apple.com/macosx/features/ical/">iCal</a>-subscribable<br>
-calendar using the <a href="http://wpcal.firetree.net/">Event Calendar<br>
-Plugin</a>. So far, I haven’t added upcoming events yet, but it seemed<br>
-like a good thing to have when our masterclass-noncommutative geometry<br>
-starts next semester. Note to Self : Event Calendar is incompatible with<br>
-the Sociable-plugin, so deactivate it when you want to add a new event.<br>
-  And then there are some totally useless plugins which I just couldnt<br>
-resist to install. Such as the <a href="http://eightface.com/wordpress/mystatus/">mystatus plugin</a><br>
-which offers an easy way to let you know what keeps me bizzy these days<br>
-(you will find it in the left-hand sidebar) or the <a href="http://www.georss.org/trac/trac.cgi/wiki/GeoPress">GeoPress<br>
-plugin</a> which enables me to add google-maps to whatever post I like.<br>
-For instance, as you may have guessed, I wrote this post from our home<br>
-and as google-maps of Antwerp have improved drasticly, you can zoom in<br>
-to my environment to any level of detail you feel appropriate…</p>
-<p></p>    INSERT_MAP    
-<p></p> Added : this map seems to work with<br>
-Firefox, Flock and Camino under MacOSX but not with Safari. If you<br>
-happen to know why, please let me know.
+			<p>I<br>
+expect to be writing a lot in the coming months. To start, after having<br>
+given the course once I noticed that I included a lot of new material<br>
+during the talks (mainly concerning the component coalgebra and some<br>
+extras on non-commutative differential forms and symplectic forms) so<br>
+I\’d better update the Granada notes<br>
+soon as they will also be the basis of the master course I\’ll start<br>
+next week. Besides, I have to revise the <a href="http://www.arxiv.org/abs/math.RA/0406618">Qurves and<br>
+Quivers</a>-paper and to start drafting the new bachelor courses for<br>
+next academic year (a course on representation theory of finite groups,<br>
+another on Riemann surfaces and an upgrade of the geometry-101 course).
+ </p>
+<p>So, I\’d better try to optimize my LaTeX-workflow and learn<br>
+something about the <a href="http://itexmac.sourceforge.net/pdfsync.html">pdfsync package</a>.<br>
+Here is what it is supposed to do :  </p>
+<blockquote>
+<p>pdfsync is<br>
+an acronym for synchronization between a pdf file and the TeX or so<br>
+source file used in the production process. As TeX system is not a<br>
+WYSIWYG editor, you cannot modify the output directly, instead, you must<br>
+edit a source file then run the production process. The pdfsync helps<br>
+you finding what part of the output corresponds to what line of the<br>
+source file, and conversely what line of the source file corresponds to<br>
+a location of a given page in the ouput. This feature is achieved with<br>
+the help of an auxiliary file: foo.pdfsync corresponding to a foo.pdf.
+</p>
+</blockquote>
+<p>All you have to do is to put the pdfsync.sty file<br>
+in the directory _~/Library/texmf/tex/latex/pdfsync.sty_ and to<br>
+include the pdfsync-package in the preamble of the LaTeX-document. Under<br>
+my default iTex-front-end <a href="http://www.uoregon.edu/~koch/texshop/texshop.html">TeXShop</a> it<br>
+works well to go from a spot in the PDF-file to the corresponding place<br>
+in the source-code, but in the other direction it only shows the<br>
+appropriate page rather than indicate the precise place with a red dot<br>
+as it does in the alternative front-end <a href="http://itexmac.sourceforge.net/">iTeXMac</a>.  </p>
+<p>A major<br>
+drawback for me is that pdfsync doesn\’t live in harmony with my<br>
+favorite package for drawing commutative diagrams <a href="http://ftp.ktug.or.kr/tex-archive/nonfree/macros/generic/diagrams/%0Ataylor/">diagrams.sty</a>. For example, the 75 pages of the current<br>
+version of the Granada notes become blown-up to 96 pages because each<br>
+commutative diagram explodes to nearly page size! So I will also have to<br>
+translate everything to <a href="http://www.cl.cam.ac.uk/TeXdoc/xypic/xyguide-html/">xymatrix</a>&amp;#<br>
+8230;</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/minute-changes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/pdfsync/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-120 post type-post status-publish format-standard hentry category-imath tag-mac entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/squeezebox/">squeezebox</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 25, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/squeezebox.jpg" style="float:left;margin-right:10px;"><br>
+This week I finished the first phase of my home-network plans : from<br>
+every computer one can stream <i>iTunes</i>-music files to be played in<br>
+the living room, and from every computer one can stream <i>iPhoto</i> or<br>
+<i>iMovie</i>-files to the TV-set. Both solutions involve new hardware<br>
+and as it usually is with hardware : there are elegant or clumsy<br>
+solutions. The photo-video solution is rather clumsy so I’ll postpone<br>
+it until later. The audio-solution on the other hand is extremely<br>
+elegant : I bought a squeeze<font color="red">box</font> from <a href="http://www.slimdevices.com/" target="_blank" rel="noopener">slimdevices</a>.<br>
+It is extremely small (22cmx5cmx12cm) so you can place it virtually<br>
+everywhere, it can be connected to your network either wireless or by<br>
+ethernet and it has several alternatives to connect to your speakers or<br>
+hifi-set  : a headphone mini-jack (which is at the moment what I use to<br>
+connect it to a pair of powered speakers) but I can always upgrade my<br>
+listening experience using : analog audio RCA, digital optical or<br>
+digital coax. The service it provides is excellent, all information is<br>
+available from their website (they do not ship a CD but you can download<br>
+the latest version of <a href="http://www.slimdevices.com/su_downloads.html" target="_blank" rel="noopener">slimserver</a> from the website (available for all<br>
+platforms)) and they have several <a href="http://www.slimdevices.com/dev_resources.html" target="_blank" rel="noopener">forums</a> among which a rather enthusiastic<br>
+users-forum (no surprise to me). You get it running in no time. First<br>
+download slimserver and install it on the machine(s) containing music<br>
+you want to stream over the network. What it does is to add one extra<br>
+item to your <i>SystemPreferences</i> and clicking it you can start the<br>
+SlimServer. Then, power up the squeeze<font color="red">box</font> and<br>
+follow the messages on the display. I choose to connect to a wireless<br>
+network, it then detects the names of the possible networks and asks you<br>
+to choose one, asks what type of encryption it uses (for Airport b take<br>
+64 bit, for g take 128 bit encryption). The most difficult part is to<br>
+type in the wireless password as it wants the <i>hexadecimal</i><br>
+equivalent of your pass phrase. To find it, open up <i>Airport Admin<br>
+Utility</i>, log in to the network you want and on the screen you get<br>
+look for the <i>password icon</i>, clicking it will give you the<br>
+hexadecimal WEP-key. If you are familiar with SMS you’ll find it easier<br>
+than me to type this in to the squeeze<font color="red">box</font><br>
+(use the number keys to simulate a keyboard). After this it will connect<br>
+to your network and get the IP-address of the SlimServer (the computer<br>
+on which you started the server) and you have access to its<br>
+<i>iTunes</i>-library. Two caveats : make sure you use the MP3-option to<br>
+get CD’s into iTunes (the default setting of <i>Preferences/import</i><br>
+is AAC not MP3 (btw. slimdevices now claim that you may also use<br>
+AAC-files, I didn’t check this out yet but have no doubts it will<br>
+work). The second is that the display screen is rather small to browse<br>
+the library if you are used to iTunes’ window. A neat way around it is<br>
+to use a webbrowser on ANY computer in your network (for example the<br>
+iBook on your lap). Just fire up <i>Safari</i> and go to the<br>
+<i>Rendezvous-window</i> (it took me some time to figure out what they<br>
+meant by it : in Safari go to the <i>Bookmarks</i> pulldown menu, then<br>
+choose <i>Show all bookmarks</i> and on this page you will find a<br>
+<i>Rendezvous</i>-tab, click it and one of the bookmarks will be<br>
+<i>SlimServer</i> and by clicking on it you have web-access to control<br>
+your squeeze<font color="red">box</font>. Very neat, this Rendezvous<br>
+awareness and a sharp contrast to the clumsy photo-video solution. So,<br>
+if you want to free your music and hear it via hifi-standards rather<br>
+than via computer-soundcards go and buy as many squeeze<font color="red">box</font> sets as you will need to fill your house with<br>
+music!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/squeezebox/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-214 post type-post status-publish format-standard hentry category-featured tag-mac tag-modular entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/isbn-prefix/">ISBN prefix</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 27, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ISBNecht.jpg" style="float:left;margin-right:10px;">   How to sell<br>
+modular arithmetic to students only interested in literature? Well, try<br>
+to explain the structure of <a href="http://www.isbn-international.org/en/whatis.html">ISBN-numbers</a><br>
+“The ISBN (International Standard Book Number) is a unique<br>
+machine-readable identification number, which marks any book<br>
+unmistakably. This number is defined in ISO Standard 2108. The number<br>
+has been in use now for 30 years and has revolutionised the<br>
+international book-trade. 166 countries and territories are officially<br>
+ISBN members. The ISBN accompanies a publication from its production<br>
+onwards.” The ISBN-number of a book is a ten-digit number divided into<br>
+four parts, separated by hyphens telling you a lot about the ambitions<br>
+and location of the book’ publisher.  I’ll explain some of it by<br>
+telling how I obtained the barcode for the first book to be published by<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/">neverendingbooks.org</a> (see<br>
+picture). The first part is the <a href="http://www.isbn-international.org/en/identifiers.html">group<br>
+identifier</a> and identifies a country, area or language area<br>
+participating in the ISBN system. For the Netherlands and the Flemish<br>
+speaking part of Belgium this identifier is <strong>90</strong>. Hence,<br>
+depending on your location you have to approach different agencies in<br>
+order to obtain an ISBN-number. If you are living in the US all you have<br>
+to do is to invent a name for your PublishingHouse, get your Visa-card<br>
+out and visit <a href="https://commerce.bowker.com/standards/home/index.asp">isbn.org</a><br>
+. For smaller groups the process is more personal. The first time I<br>
+tried to apply for an ISBN-number with <a href="http://www.boekenbank.be/publiek/index.cfm">De Boekenbank</a> I<br>
+messed up and got immediately an email telling me what I did wrong. I<br>
+replied explaining what NeverEndingBooks had in mind and asked advice on<br>
+how to set it up properly. I’m sure I’ll need this personal contact<br>
+again in the near future. The second part is the _Publisher<br>
+Identifier_ or _prefix_. I didn’t know this before but the<br>
+very definition of a _publisher_ is the person or company<br>
+registering a book’s ISBN. Hence, if you intend to publish a series of<br>
+books your local ISBN-agency has to reserve a certain amount of<br>
+ISBN-numbers for you, all having the same start-block (the prefix). The<br>
+shorter the prefix the more ambitious the PublishingHouse. The<br>
+registered prefix of NeverEndingBooks is <strong>90809390</strong> which<br>
+tells the experienced ISBN-watcher that we intend in the next years to<br>
+publish “only” ten books. If you have more energy you can also apply<br>
+for a series of 100, 1000 or even 10000 ISBN-numbers but the amount of<br>
+money needed to register these series increases quickly‚Ä¶ The third<br>
+part of the ISBN-number is the _title identifier_ so for our<br>
+first book it is just <strong>1</strong>. However, in order to register<br>
+it you have to provide the agency (minimally) with a title and<br>
+publication date (fortunately, author, price, number of pages etc. are<br>
+optional at this stage). Anyway, the first real deadline for<br>
+NeverEndingBooks will be may 15th 2005! And now it is time to return<br>
+to modular arithmetic, the fourth part is a _check digit_. The<br>
+check digit is the last digit of an ISBN. It is calculated on a modulus<br>
+11 with  weights 10-2, using X in lieu of 10 where ten would occur as a<br>
+check digit. This means that each of the first nine digits of the ISBN<br>
+ excluding the check digit  itself is multiplied by a number<br>
+ranging from 10 to 2 and that the resulting sum of  the products, plus<br>
+the check digit, must be divisible by 11 without a remainder. In our<br>
+case, we have the following numbers(weights) <strong>9(10) 0(9) 8(8)<br>
+0(7) 9(6) 3(5) 9(4) 0(3) 1(2)</strong> We have to multiply the numbers<br>
+with their weight and add them all up,<br>
+<strong>90+0+64+0+54+15+36+0+2=261=8(mod 11)</strong> whence the check<br>
+digit should be <strong>3</strong>. For example, I know already that the<br>
+ISBN-number of the second book to be published by NeverEndingBooks will<br>
+be 90-809390-2-1 but, due to lacking information, it will take a while<br>
+before it can be registered.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/isbn-prefix/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -454,7 +515,7 @@ happen to know why, please let me know.
 <span aria-current="page" class="page-numbers current">12</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/13/">13</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/33/">33</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/20/">20</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/13/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -470,7 +531,7 @@ happen to know why, please let me know.
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">226</span>
+        <span class="ssp-id" style="display:none">214</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
