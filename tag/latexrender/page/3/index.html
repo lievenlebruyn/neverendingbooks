@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,138 +147,502 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>latexrender</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-12055 post type-post status-publish format-standard hentry category-featured tag-dvonn tag-elkies tag-games tag-latex tag-latexrender tag-puzzle tag-sudoku entry">
+	<div class="post-228 post type-post status-publish format-standard hentry category-imath tag-google tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/">NeverEndingBooks-games</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/">command line interface</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 13, 2007 by lieven	</p>
+		Published February 7, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here a list of pdf-files of NeverEndingBooks-posts on games, in reverse chronological order.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/">Continue reading<span class="screen-reader-text">NeverEndingBooks-games</span></a></div>
+			<p>Way<br>
+back in 1999 I read Neal Stephenson’s pamphlet <a href="http://www.amazon.co.uk/Beginning-Was-Command-Line-Neal-Stephenson/dp/0380815931/sr=8-11/qid=1170864554/ref=pd_ka_11/203-3776750-7074362?ie=UTF8&amp;s=books">In the Beginning ! Was the Command Line</a> and<br>
+decided I should and would have Linux running on my clamshell iBook.<br>
+Needless to say this was (a) a foolish idea and (b) not entirely trivial<br>
+in those dark OS 9-days. Still, I somehow managed with the help op <a href="http://lowendmac.com/ppclinux/index.html">PPC Linux</a> and was<br>
+proudly wearing their T-shirt (at least for a couple of weeks in early<br>
+2000). Fortunately, as a <a href="http://www.kernelthread.com/mac/osx/history.html">brief OS X<br>
+history</a> recalls, OS X was released March 24, 2001 and put an end to<br>
+my Linux-folly and I’m pretty certain even Neal Stephenson is on Mac OSX<br>
+these days.</p>
+<p>Needless to say I couldn’t resist installing the <a href="http://themes.wordpress.net/columns/1-column/1418/cli-10/"><br>
+Wordpress CLI-theme</a> the moment I spotted it! A command line<br>
+interface to your blog! awesome! If you want to have a go at the<br>
+original version, take a look at <a href="http://blog.elinc.ca/rodcli/index.php">Rod McFarland’s blog</a>.<br>
+Just type ‘ls’ to the prompt and you’ll be hooked. Or you can have a<br>
+look at the command line interface of NeverEndingBooks by going to the<br>
+left sidebar and clicking CLI under the ‘Command Line Version’ header<br>
+(don’t be afraid you can always come back by clicking on the<br>
+GUI-interface over there). My design is black on a light-gray background<br>
+and is no where near as cool as the original theme but it was the only<br>
+quick way around some limitations of the CLI-theme.</p>
+<p>The<br>
+CLI-theme operates as a front-end via a small interpreter which draws<br>
+the information directly from the WordPress-database. As a result you<br>
+loose the effect of all post-processing by plugins such as <a href="http://www.michelf.com/projects/php-markdown/">Markdown</a> and <a href="http://www.sixthform.info/steve/wordpress/">LatexRender</a> two of<br>
+the plugins I use most! I could still live with the idea that pure LaTeX<br>
+was served to a CLI-environment between tex-tags, but surely I didn’t<br>
+want to loose all my links! The quick (and extremely dirty) way around<br>
+it was to resubmit the relevant part of the HTML-source files of the<br>
+GUI-frontend posts to the WP-database. And to serve the same LaTeX-gifs<br>
+to the GUI and CLI interface I needed the backgound to be rather light<br>
+gray (taking #BDBDBD gray would have been much nicer wrt. the cool<br>
+rasterized grayed-images but then some of the more recent LaTeX-gifs<br>
+became partially unreadable). Oh, and in the process I had to update the<br>
+permalink structure, thereby wrecking allmost all internal<br>
+reference-links (but I’ll sort them out soon, I promise). </p>
+<p>So, a<br>
+lot of work for a rather meagre result. What do I like about the<br>
+CLI-interface (apart from old time nostalgia)? I really like the<br>
+searching facility. Just type ‘search yourword’ to the prompt and it<br>
+will give you all posts containing that word (much quicker than in the<br>
+GUI-interface) and if you remember at least one word from a post-title,<br>
+feeding it to the prompt will give you the entire post (or a list of<br>
+posts if the same word appears in different posts). Try out typing<br>
+‘Perelman’ to see what I mean. Besides, bots don’t seem to know what to<br>
+do with the CLI-interface so for the few days I had this theme as my<br>
+default theme I was alone on NeverEndingBooks mast of the time (which<br>
+helped a lot having to change that many posts). So, whenever I want to<br>
+have the site to myself I’ll just change the default theme from now<br>
+on.</p>
+<p>Still, I did put back the old GUI as default because the<br>
+CLI-theme still has a few drawbacks. Such as, it is impossible to write<br>
+a sizable comment (not that too many of you do this, but anyway) and<br>
+some other quirks. Still Rod McFarland is working on a version 2 (and<br>
+even set up a <a href="http://code.google.com/p/wordpress-cli/">google-group</a> for<br>
+those who want to code along, and maybe I’ll join the effort) which<br>
+promises a great improvement and I’m rather confident that by version<br>
+3.14 it will be in a state that I’ll have the CLI-interface as my<br>
+default. Until then, I’ll keep up the two front-ends and allow you to<br>
+toggle as you like (your browser will remember your preference).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/commandline.jpg"></p>
+<p>I realize most of you are youngsters and not of my cpu2<br>
+generation so have a hard time imagining how exiting a command line<br>
+prompt is. Fortunately, Neal Stephenson has made the full text of ‚ÄúIn<br>
+the beginning ! was the command line‚Äù <a href="http://www.cryptonomicon.com/beginning.html">available</a> as a<br>
+free download. Print it out and enjoy!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-12054 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-blogging tag-gmd tag-google tag-latex tag-latexrender tag-riemann tag-teaching tag-tiger tag-wordpress entry">
+	</div><div class="post-310 post type-post status-publish format-standard hentry category-imath tag-blogging tag-connes tag-dvonn tag-geometry tag-latex tag-latexrender entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-general/">NeverEndingBooks-general</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/">Latexrender and dvonn boards</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 12, 2007 by lieven	</p>
+		Published January 9, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here a list of pdf-files of NeverEndingBooks-posts on general topics, in reverse chronological order.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-general/">Continue reading<span class="screen-reader-text">NeverEndingBooks-general</span></a></div>
+			<p>In order<br>
+to blog a bit about Dvonn-strategy, I made myself a simple Dvonn<br>
+LaTeX-template which works very well on paper but which gets mutilated<br>
+by Latexrender, for example the first situation of the  looks<br>
+like</p>
+<p>$~\xymatrix@=.3cm @!C @R=.7cm{ &amp; &amp; \Black{2} \connS &amp; &amp;<br>
+\bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp;<br>
+\bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connS &amp; &amp; \SWhite \conneS &amp; &amp;  \\ &amp; \bull{b}{4} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \Black{6} \connS &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp;<br>
+&amp; \bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp;<br>
+\SWhite \connS &amp; &amp; \SWhite \conneS  &amp;  \\ \SBlack \connbeginS &amp; &amp;<br>
+\SBlack \connS &amp; &amp; \BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3}<br>
+\conn &amp; &amp; \Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS  \\ &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; \\ &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp; \Black{5}<br>
+\conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp; \bull{f}{1} \con &amp; &amp;<br>
+\bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2} &amp; &amp;} $</p>
+<p>The<br>
+reason behind this unwanted clipping is that Latexrender uses<br>
+**convert** to take the relevant part of a ps-page containing only the<br>
+TeXed formula on an empty page by performing clipping and then converts<br>
+it into a GIF-file (or any other format you desire). The obvious way<br>
+round this is to enlarge my template by adding two additional rows and<br>
+columns and putting visible nonsense there (such as dots) to enlarge the<br>
+relevant part so that no clipping is done of essential info. But then<br>
+(1) the picture generated becomes even larger than that above and (2) I<br>
+don’t want you to see the extra nonsensical dots…  The essential line<br>
+in the **class.latexrender.php** file is</p>
+<p><code>$command =<br>
+$this-&gt;_convert_path." -density ".$this-&gt;_formula_density.<br>
+    " -trim -transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
+             $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
+<p>             So<br>
+I needed to delve into the [manual pages for the convert command](http://amath.colorado.edu/computing/software/man/convert.html)<br>
+of the ImageMagick-package. To my surprise, the *-trim* option (which I<br>
+thought to adjust somewhat by adding parameters) doesn’t exist! Still, I<br>
+got around my second problem using the *crop* option and around the<br>
+first by using the very useful *geometry* option. The latter is also<br>
+useful if you find that the size of the output of Latexrender is not<br>
+compatible with the size of your regular text. Of course you can amend<br>
+this somewhat by using the *extarticle* documentclass (as suggested) but<br>
+if you want to further adjust it, use for example</p>
+<p><code> -geometry<br>
+86%</code></p>
+<p>to size the output to exactly 86% (or whatever you need).<br>
+So, whenever I want to do some Dvonn-blogging from now on I’ll change my<br>
+class.latexrender.php file as follows</p>
+<p><code>  $command =<br>
+$this-&gt;_convert_path." -crop 0x0-10% -crop 0x0+10% -density<br>
+".$this-&gt;_formula_density.                     " -geometry 80%<br>
+-transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
+   $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
+<p>   which<br>
+produces the output</p>
+<p>$\xymatrix@=.3cm  @R=.7cm{.&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp;<br>
+&amp; &amp; &amp; \\ &amp;  &amp; &amp; \Black{2} \connS &amp; &amp; \bull{d}{5} \conn &amp; &amp; \bull{e}{5}<br>
+\conn &amp; &amp; \bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn<br>
+&amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \conneS &amp; &amp; &amp; \\ &amp; &amp;<br>
+\bull{b}{4} \conn &amp; &amp; \SBlack \connS &amp; &amp; \Black{6} \connS &amp; &amp;<br>
+\bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp; \bull{g}{4} \conn  &amp; &amp;<br>
+\bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\conneS  &amp;  &amp; \\ &amp; \SBlack \connbeginS &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3} \conn &amp; &amp;<br>
+\Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; . \\ &amp;  &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; &amp; \\ &amp; &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
+\Black{5} \conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
+\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2}<br>
+&amp; &amp; &amp; \\ . &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; } $</p>
+<p>which (I hope) you will<br>
+find slightly better…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-general/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-207 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-connes tag-geometry tag-latex tag-latexrender tag-leopard tag-mac tag-noncommutative tag-wordpress entry">
+	</div><div class="post-165 post type-post status-publish format-standard hentry category-imath tag-latex tag-latexrender tag-mac tag-markdown tag-tiger tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/">mathML versus LaTeXRender</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-plugin-for-wordpress-under-tiger/">latexrender plugin for wordpress under tiger</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 21, 2007 by lieven	</p>
+		Published September 5, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<dl>
-<dt>No math</dt>
-<dt>today. If you’re interested in the latest on noncommutative geometry,</dt>
-<dt>head over to the NCG-blog where Alain Connes has a post on</dt>
-<dt><a href="http://noncommutativegeometry.blogspot.com/2007/03/time.html">Time</a>.</dt>
-<dt>Still, Alain’s post is a good illustration of what Ill be rambling about</dt>
-<dd>TeX and how to use it in a blog.</dd>
-</dl>
-<p>If you’re running a math-blog,<br>
-sooner or later you want to say something more than new-age speak like<br>
-‘points talking to each other’ and get to the essence of it. In short,<br>
-you want to talk math and it’s a regrettable fact that math doesnt go<br>
-well with ASCII. In everyday life we found a way around this : we all<br>
-use TeX to write papers and even email-wise (among mathematicians) we<br>
-write plain TeX-commands as this language is more common to us than<br>
-English. But, plain TeX and the blogosphere don’t mix well. If you’re<br>
-expecting only professional mathematicians to read what you write, you<br>
-might as well arXiv your thoughts. Im convinced the majority of people<br>
-coming here (for whatever reason) dont speak plain-TeX.  Fortunately,<br>
-there is technology to display TeX-symbols on a blog. Personally, I was<br>
-an early adapter to<br>
-<a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXRender</a> and even today a<br>
-fair share of page-views relates to the few<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/?s=latexrender">posts</a> I did on<br>
-how to get latexrender working on a mac. Some time ago I<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/?p=204">switched</a> to mathML and now I’m<br>
-regretting I ever did…</p>
-<p>Mind you, I’m convinced that mathML is the<br>
-‘proper’ way to get TeX to the internet but there are at the moment some<br>
-serious drawbacks. For starters, it is highly user-unfriendly. You<br>
-simply cannot expect people to switch browsers (as well as installing<br>
-extra fonts) just because they come to your site (or you have to be a<br>
-pretty arrogant git). Speaking for myself, Im still having (against my<br>
-better judgment) Safari as my default browser, so when I come to a site<br>
-like the <a href="http://golem.ph.utexas.edu/category/">n-category cafe</a> I just<br>
-skim the plain-text in between and if (and only if) the topic interests<br>
-me tremendously I’ll allow myself to switch to Flock or Firefox to read<br>
-the post in detail. I’m convinced most of you have a similar<br>
-surfing-attitude.  MathML also has serious consequences on the<br>
-server-side. If you want to serve mathML you have to emit headers which<br>
-expect everything to follow to be purified XHTML. If I ever forget a<br>
-closing tag in a post, this is enough to break down NeverEndingBooks to<br>
-all Firefox-users. I’ve been writing HTML since the times when the best<br>
-browser around was something called <a href="http://en.wikipedia.org/wiki/Mosaic_(web_browser%5C%5C)">NCSA Mosaic</a> so Ive a<br>
-pretty lax attitude to end-tags (especially in IMG-tags) and Im just<br>
-getting too old to change these bad habbits now…  It seems I’m not the<br>
-only one. Many developers of WordPress-plugins write bad XHTML-code, so<br>
-the last couple of weeks I’ve been spending more time fixing up code<br>
-than writing posts. If you want to run a mathML-wordpress site you might<br>
-find the following hints helpfull.   If you get a ‘yellow screen of<br>
-death’ when viewing your site with Firefox, chances are that one of your<br>
-plugin-authors missed a closing tag in the HTML-rendering of his/her<br>
-plugin. As a rule of thumb : go for the IMG-tags first!   I’m sorry to<br>
-say, but <a href="http://www.sixthform.info/steve/wordpress/">Latexrender-Steve</a><br>
-is among the XHTML-offenders. (On a marginal note, LaTeXrender also has<br>
-its drawbacks : to mathematicians this may seem incredible but what<br>
-Latexrender does to get one expression displayed is to TeX an entire<br>
-file, get the image from the ps-file turn it into a gif and display it,<br>
-so one gets a GIF-folder of enrmous proportions. Hence, use Latexrender<br>
-only if you have your own server and dont have to care about memory<br>
-constraints. Another disadvantedge was that the GIFs were displayed with<br>
-a vertical offset, but this has been solved recently (use the ‘offset<br>
-beta’ files in the distribution)). Wrt. to that offset-beta version, use<br>
-this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/latex.php.txt">latex.php file</a> instead (I<br>
-changed the IMG-line).  Some plugins may not serve the correct headers<br>
-to display mathML. So, if you want to allow readers to have a<br>
-printer-friendly version of your mathML-post, get the <a href="http://www.lesterchan.net/wordpress/readme/wp-print.html">WP-print plugin</a> BUT<br>
-change to this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/wp-print.php.txt">wp-print.php file</a> in order to<br>
-send the proper headers.  Sometimes there are just forgotten lines/tags<br>
-in the code, such as in the [future calendar plugin](http://anthologyoi.com/wordpress/plugins/future-posts-calendar-<br>
-plugin.html). So, please use <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/future_calendar.php.txt">this version</a><br>
-of the future.calendar.php file.   And so on, and so on. The joys of<br>
-trying to maintain a mathML-based blog… So, no surprise I’m seriously<br>
-considering to ditch mathML and change to normal headers soon. One of<br>
-the things I like about LaTeXRender is that it can be extended, meaning<br>
-that you can get your own definitions and packages loaded whereas with<br>
-mathML you’re bound to write iTeX, which Ill never manage.  But, again,<br>
-mathML will be the correct technology once all major browsers are mathML<br>
-capable and the font-problem is resolved. Does anyone know whether<br>
-Safari 3 (in Leopard, that is Mac OS 10.5 to the rest of you) will be<br>
-mathML-able?</p>
+			<p> Promises and pie-crusts are made to be broken, a <a href="http://www.incompetech.com/authors/swift/">wiser man</a> once<br>
+  said. Still, promises have a much longer life-span and sometimes their<br>
+  real content becomes redundant over time.</p>
+<p>A year ago, I<br>
+  promised<br>
+  to document how I got the <a href="http://sixthform.info/steve/wordpress/index.php?cat=2"><br>
+  LaTeXRender Plugin for WordPress</a> working under OS X. The procedure<br>
+  consisted of some trial-and-error operations, installing non-standard<br>
+  versions of software and hardcoding certain directories throughout<br>
+  certain files…</p>
+<p>Not something I was looking forward<br>
+  to when I decided to upgrade this <a href="http://www.wordpress.org/">WordPress</a> blog but,<br>
+  surprisingly, things went pretty smoothly this time (Mac-technology<br>
+  has improved a lot). So, please don’t worry too much about <a href="http://sixthform.info/steve/wordpress/index.php?p=23">this<br>
+  post</a> and follow the (late) instructions below.</p>
+<p>First<br>
+  things first : I will assume you have the ‘generic’ LaTeX<br>
+  running under Tiger (10.4),that is, use the <a href="http://www.rna.nl/ii.html">i-Installer</a> to download BOTH<br>
+  LaTeX and Imagemagick! Further, in order to get WordPress up and<br>
+  running, have <a href="http://dev.mysql.com/downloads/mysql/4.0.html">the standard<br>
+  MySQL 4.0 package</a> installed for 10.3 (<strong>not</strong> version<br>
+  4.1…) and don’t use the generic Mac-PHP version, but<br>
+  instead download <a href="http://www.entropy.ch/software/macosx/php/">Marc<br>
+  Liyanage’s PHP5 package</a> which has plenty of additional<br>
+  packages installed (notably, GDlib and MCRYPT which comes in handy if<br>
+  you want to fight spam-comments using <a href="http://www.blueeye.us/wordpress/?p=5">BotCheck</a>).</p>
+<p> \r<br>
+  \n</p>
+<p>Download <a href="http://sixthform.info/steve/wordpress/index.php">wp-<br>
+  latexrender.zip</a> and follow the instructions given to the letter<br>
+  (there is one undocumented extra directory you have to fill in at the<br>
+  start of the <strong>latexrender-plugin.php</strong> file). There is<br>
+  just one additional thing to do. Find in the<br>
+  <strong>class.latexrender.php</strong> file the line starting<br>
+  with</p>
+<pre>// convert dvi file to postscript using
+  dvips</pre>
+<p>  and include the following lines just before it<br>
+  :  </p>
+<pre>// begin of workaround // extending the PATH
+  environmental variable Soldpath =
+  getenv(‚ÄúPATH‚Äù); Swhere_imagemagick_is =
+  ‚Äú/usr/local/bin‚Äù; if (Soldpath) { Swhere_imagemagick_is .=
+  ‚Äú:Soldpath‚Äù;} putenv(‚ÄúPATH=Swhere_imagemagick_is‚Äù); //
+  end of workaround </pre>
+<p>activate the plugin and it<br>
+  should work! Still, there are three things you may want to change. In<br>
+  the <strong>latex.php</strong> file uncomment the indicated lines as<br>
+  you will be using htmlArea to input your posts. In addition, if you<br>
+  have the MarkDown-plugin enabled, it is best to append additional<br>
+  lines such as</p>
+<pre> Slatex_formula =
+  str_replace(‚Äú_‚Äù,‚Äù_‚Äù,Slatex_formula);     Slatex_formula
+  =
+  str_replace(‚Äú_‚Äù,‚Äù_‚Äù,Slatex_formula); </pre>
+<p>(<br>
+  between the first ” ” should be the beginning and end<br>
+  em-tag respectively) or underscores will be interpreted as em-tags.<br>
+  If you run into additional similar problems, the procedure is to<br>
+  comment-out the line</p>
+<pre>
+  unlink(Sthis-&gt;_tmp_dir.‚Äù/‚Äù.Sthis-&gt;_tmp_filename.‚Äù.tex‚Äù);
+  </pre>
+<p>  near the end of  class.latexrender.php  , look in the<br>
+  tmp directory for the TeX-file, detect the problem and add similar<br>
+  lines to the ones above to solve it.  Another useful thing to do<br>
+  is to add TeX-packages in the class.latexrender.php file. My own<br>
+  version has the following predefined symbols and loaded<br>
+  packages  </p>
+<pre> function wrap_formula(Slatex_formula) {
+  Sstring  =
+  ‚Äú\\documentclass[‚Äú.Sthis-&gt;_font_size.‚Äùpt]{‚Äú.Sthis-&gt;_latexclass
+  .‚Äù}\\n‚Äù;  Sstring .=
+  ‚Äú\\usepackage[latin1]{inputenc}\\n‚Äù;  Sstring .=
+  ‚Äú\\usepackage{amsmath}\\n‚Äù;  Sstring .=
+  ‚Äú\\usepackage{amsfonts}\\n‚Äù;  Sstring .=
+  ‚Äú\\usepackage{amssymb}\\n‚Äù;  Sstring .=
+  ‚Äú\\usepackage{xy}\\n‚Äù;  Sstring .=
+  ‚Äú\\xyoption{all}\\n‚Äù;  Sstring .=
+  ‚Äú\\\\newcommand{\\vtx}[1]{*+[o][F-]{Scriptscriptstyle
+  #1}}\\n‚Äù;  Sstring .= ‚Äú\\\\newcommand{\\mathbb{C}c}{\\Bbbk}\\n‚Äù;
+  Sstring .= ‚Äú\\\\newcommand{\\mathbb{C}}{\\mathbb{C}}\\n‚Äù;  Sstring .=
+  ‚Äú\\\\newcommand{\\mathbb{Q}}{\\mathbb{Q}}\\n‚Äù;  Sstring .=
+  ‚Äú\\\\newcommand{\\mathbb{Z}}{\\mathbb{Z}}\\n‚Äù;  Sstring .=
+  ‚Äú\\\\newcommand{\\mathbb{N}}{\\mathbb{N}}\\n‚Äù;  Sstring .=
+  ‚Äú\\\\newcommand{\\mathbf}[1]{{\\\\text{\\em \\usefont{OT1}{cmtt}{m}{n}
+  #1}}}\\n‚Äù;  Sstring .= ‚Äú\\pagestyle{empty}\\n‚Äù;  Sstring
+  .= ‚Äú\\begin{document}\\n‚Äù;  Sstring .=
+  ‚ÄúS‚Äù.Slatex_formula.‚ÄùS\\n‚Äù;  Sstring .=
+  ‚Äú\\end{document}\\n‚Äù;          return Sstring;     }
+  </pre>
+<p>   which, among other things, allow all commenters to add<br>
+  quiver-pictures using xymatrix and vtx to depict vertices. Oh yes, you<br>
+  can allow comments to include LaTeX-code by uncommenting the<br>
+  line   </p>
+<pre>  // add_filter(‚Äòcomment_text‚Äô,
+  ‚Äòaddlatex‚Äô); </pre>
+<p>in the latexrender-plugin.php<br>
+  file (but before you do make sure you have spam under control, such as<br>
+  with BotCheck mentioned above). That’s all for now. If you want<br>
+  to use TeX in a comment, make sure to put the code between tags [ tex<br>
+  ] and [ /tex ] (omitting the extra spaces). If you want me to add<br>
+  other LaTeX-packages, leave a comment.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-plugin-for-wordpress-under-tiger/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-269 post type-post status-publish format-standard hentry category-imath tag-latex tag-latexrender tag-markdown tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/marklatexdown/">markLaTeXdown</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 20, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Clearly,<br>
+an extended version of <a href="http://daringfireball.net/projects/markdown/">Markdown</a><br>
+including LaTeX-commands would be useful for mathematicians and surely<br>
+I’m not the first to think about this. In fact, I found a somewhat<br>
+pompous text <a href="http://www.luxagraf.com/archives/mac_os_x/hifitext">New adventures<br>
+if hifi text</a> by someone claiming to have done precisely that (though<br>
+he doesn’t give much details nor post a version of his altered program).</p>
+<p>Still, it is pretty clear how to convert a _Markdown+LaTeX_<br>
+textfile to plain LaTeX (at least for <a href="http://www.anaesthetist.com/mnm/perl/regex.htm">regex-lovers</a><br>
+). Modify the _Markdown.pl_ script so that the Markdown markup is<br>
+translated not to HTML-tags but to LaTeX-commands. </p>
+<p>More<br>
+interesting material can be found in a thread on _Markdown and<br>
+Mathematics_ starting with <a href="http://six.pairlist.net/pipermail/markdown-discuss/2004-April/000369.html">this post</a>. In it, they search for a good way to include<br>
+LaTeX-mathematical commands in a MarkDown text. In fact, this is part of<br>
+a more general quest for a good _escape character_ in Markdown to<br>
+create _Markdown plus something_ versions. They opt for<br>
+<strong>{{</strong> and <strong>}}</strong> rather than the usual<br>
+<strong>$</strong> signs. </p>
+<p>I think the alternatives <strong>[<br>
+tex ]</strong> and <strong>[ /tex ]</strong> are slightly better because<br>
+then you could feed the text to a functional <a href="http://wordpress.org/">WordPress</a> installation with the <a href="http://www.mayer.dial.pipex.com/latexrender/latexrender.htm"><br>
+LaTeXRender</a> plugin installed  and copy the relevant part from the HTML-source of<br>
+the resulting post to get a HTML-version of the mathematical text with<br>
+all LaTeX-code converted to pictures. Clearly, typing the suggested tags<br>
+is somewhat cumbersome so I would type them using the<br>
+<strong>{{</strong> and <strong>}}</strong> proposal (one<br>
+<strong>{</strong> is not enough because a lot a LaTeX code uses single<br>
+curly brackets) and then do a global replace to get the<br>
+LaTeXRender-tags.</p>
+<p>Even more interesting would be to have a<br>
+version of the <strong>html2txt.py</strong> script for LaTeX, that is,<br>
+converting a LaTeX-file to Markdown + LaTeXcode which would give an easy<br>
+way to convert your existing papers to HTML if you feed the LaTeXRender<br>
+plugin with all the required newcommands and packages.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/marklatexdown/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-290 post type-post status-publish format-standard hentry category-imath tag-apple tag-latex tag-latexrender tag-mac tag-tiger tag-tracks tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/tiger-days-1/">tiger days 1</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 8, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>It<br>
+should be really day 2 but yesterday evening I was a bit overoptimistic<br>
+and tried to get MySQL, Ruby, Rails &amp; Tracks installed and in the<br>
+process totally wrecked my Ruby-system (and probably a few things more).<br>
+Besides, I found out that the _Carbon Copy Cloner_ work-around<br>
+doesn\’t really work (that is, one canNOT boot from the cloned copy)<br>
+etc. etc. In short, a lot of frustration. So today, I started all over<br>
+again (using the install notes below to guide me and so I could reduce<br>
+the total time to about 2 hrs). But, as this was the easy bit (still to<br>
+come : MySQL, PHP, WordPress+LatexRender, Ruby&amp;Tracks etc.) and I<br>
+don\’t want to redo everything again when I do something horribly wrong<br>
+I changed my overall tactics. I\’ll keep identical copies on my iBook<br>
+and on my iMac and do the next batch of installs on just one machine and<br>
+check whether everything works before syncing it to the other. If<br>
+something gets messed up I resync to the state of the previous day. Just<br>
+one question left : what program to use for the backup/restore now that<br>
+CCC seems to be broken? Fortunately, there is still <a href="http://sourceforge.net/projects/psyncx/">PsyncX</a> which still<br>
+seems to work fine (at least today…). Below, for what it is worth,<br>
+yesterday\’s log of events :  </p>
+<p>Okay, I checked that I can still<br>
+TeX papers and connect to the printer on the iMac (after Archive/Install<br>
+to Tiger). Most other things have broken down, such as my <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=271">mind on tracks</a><br>
+and my MySQL-database, but I\’m quite hopeful I can rebuild them all.<br>
+So, time for a drastic _Erase/Install_ on my iBook.   </p>
+<p><strong>12:04</strong> : One final safety check. Connect the external<br>
+HD, select the _Carbon Copy Cloned_ partition as StartUp Disk and<br>
+do a Restart to verify that it can be cloned back should everything go<br>
+terribly wrong. Seems to work nicely, so change again from StartUp disk,<br>
+restart and disconnect the external HD.  </p>
+<p><strong>12:16</strong><br>
+: Printed the <a href="http://www.macdevcenter.com/lpt/a/5825">macdevcenter install<br>
+tips</a> and made a fresh pot of coffee. Took the unread part of the<br>
+newspaper with me, connected Jan\’s iPod, made it the new StartUp disk<br>
+and did another Restart.  </p>
+<p><strong>12:24</strong> : Selected<br>
+\’English\’ as the main language. Selected _DiskUtility_ from the<br>
+_Utilities_ menu (before you have to select a Disk destination).<br>
+Selected the HD, clicked _Erase_ and choose _Erase Free<br>
+Space_ first, then choose the SecurityOption to \’zero out data\’.<br>
+(Both steps require a lot of extra time but what is the point of doing<br>
+an Erase if you don\’t erase properly? Btw. the macdev-article does not<br>
+agree with me on this point.) Meanwhile, had some coffee and a<br>
+read…  </p>
+<p><strong>13:23</strong> : Did quit DiskUtility<br>
+which brought me back to the Installer. Selected the HD and clicked on<br>
+_Options_ to select Erase&amp;Install and clicked Continue. Then<br>
+clicked on _Custom Install_ to choose which Packages to Install.<br>
+Did choose _all_ Printer Drivers but in _Language<br>
+Translations_ only selected : French, German and Dutch. Didn\’t<br>
+select X11! Clicked : _Install_ and had yet another cup of<br>
+coffee…  </p>
+<p><strong>13:45</strong> : Restarted! Got me into<br>
+the SetupAssistant. Didn\’t choose to transfer info from another Mac. It<br>
+selected our wireless network immediately, and asked me for my .Mac<br>
+account info. Did create my main account and finished at<br>
+<strong>13:53</strong> Only had to stop iTunes from wanting to put<br>
+PodSoftware onto the connected iPod… Checked for SoftwareUpdate<br>
+but there was none. Am connected to internet but had to add my other<br>
+mail-account. Done and received email at <strong>14:05</strong> Found<br>
+our Printer but did gray out two-sided printing (have to remember later<br>
+how I did set this up…).  </p>
+<p><strong>14:12</strong> : Time<br>
+to add the _Xcode Tools_ : opened the folder on the iPod and<br>
+clicked on _XcodeTools.mpkg_ . Followed he default installation.<br>
+Finished and deconnected the iPod at <strong>14:24</strong> Took a break<br>
+to decide how to continue. (21.97Gb available) Update today : do a<br>
+custom install using also cross-development!  </p>
+<p><strong>14:37</strong> : Okay, first things first : get myself a<br>
+working TeX-system starting from <a href="http://www.uoregon.edu/~koch/texshop/obtaining.html">this page</a><br>
+to get the latest version of TeXShop and the i-Installer and place both<br>
+in the Applications folder and in the Dock. Placed the _To Your<br>
+Library_ folder of TeXShop in my ~/Library (containing the texmf<br>
+etc. path for pdfsync). Then followed <a href="http://www.uoregon.edu/~koch/texshop/installing.html">this<br>
+page</a> and the i-Installer to install the packages in the right order<br>
+:  </p>
+<ul>
+<li>FreeType 2   </li>
+<li>libwmf   </li>
+<li>Ghostscript<br>
+8   </li>
+<li>ImageMagick   </li>
+<li>FontForge   </li>
+<li>TeX (did a<br>
+Full install with 2005 Devel.)   </li>
+</ul>
+<p>Had a brief look<br>
+through the other packages and maybe I\’ll install _Latex to RTF_<br>
+and _RTF 2 Latex_ later. Created a _DMG_ folder and put<br>
+the downloaded disk images into it. Created a_PAPERS_ folder and<br>
+transferred the last version of the paper with Stijn to check TeX but<br>
+clearly it couldn\’t find the _diagrams.sty_ file (I know I have<br>
+to quit using this, but I\’ll better get it over for backward<br>
+compatibility; put it into ~/Library/texmf/tex/latex/. Ran TeX again<br>
+without problems this time and checked the nice source-PDF syncing<br>
+(apple-click to jump). Finished : <strong>15:37</strong>  </p>
+<p><strong>15:56</strong> : As long as administration sends me<br>
+_Word_ documents and expects me to read them, I have no choice<br>
+but to install _Office X_ . The upshot was that while searching<br>
+for the OfficeCD I found also the HP LaserJet 1320 CD and installed the<br>
+driver so now I can print 2-sided (using Printer Setup Utility) . Done :<br>
+<strong>16:15</strong>  </p>
+<p><strong>16:45</strong> : Used the<br>
+_.mac System Preference_ to get syncing started with my iDisk to<br>
+get adresses, calendars and passwords etc. on my iBook. Also filled in<br>
+the Sharing Preferences. Now that I have the passwords at hand, it is<br>
+time to get the latest versions of some of the shareware I own (and copy<br>
+their disk image to the DMG folder)  </p>
+<ul>
+<li><a href="http://www.devon-technologies.com/products/devonthink/overview.php">DevonThink</a>   </li>
+<li><a href="http://www.devon-technologies.com/products/devonagent/overview.php">DenonAgent</a>   </li>
+<li>Pod2Go : the <a href="http://www.kainjow.com/pod2go/">site</a> seems to be down at the<br>
+moment but fortunately, I have a disk image of it which will have to do<br>
+for now (note to self : check later whether the site is permanently<br>
+dead…) Update today : it is up and running again…  </li>
+</ul>
+<p>and while I\’m at it I may as well get my wallet out and<br>
+purchase the full version of _Lite_ versions I like and use a lot<br>
+:  </p>
+<ul>
+<li><a href="http://flyingmeat.com/voodoopad/">VoodooPad</a>   </li>
+<li><a href="http://ranchero.com/netnewswire/">NetNewsWire</a>   </li>
+<li><a href="http://www.panic.com/transmit/index.html">Transmit</a>   </li>
+</ul>
+<p>Fortunately, there is also a lot of excellent freeware that I<br>
+want to use   </p>
+<ul>
+<li><a href="http://quicksilver.blacktree.com/">QuickSilver</a>   </li>
+<li><a href="http://www.bombich.com/software/ccc.html">Carbon Copy Cloner</a><br>
+Update today : skip and use PsyncX instead.   </li>
+<li><a href="http://cocoamysql.sourceforge.net/">CocoaMySQL</a>   </li>
+<li><a href="http://www.codingmonkeys.de/subethaedit/">SubEthaEdit</a>   </li>
+</ul>
+<p>One of the following days : MySQL, PHP and perhaps Tracks but<br>
+first I desperately need to do some maths to kick off from all this<br>
+nonsense…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/tiger-days-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -290,8 +654,6 @@ mathML-able?</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/2/">2</a>
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/4/">4</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/7/">7</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latexrender/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -307,7 +669,7 @@ mathML-able?</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">207</span>
+        <span class="ssp-id" style="display:none">290</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

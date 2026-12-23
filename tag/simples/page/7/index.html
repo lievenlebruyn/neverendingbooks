@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,111 +147,392 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>simples</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-37 post type-post status-publish format-standard hentry category-featured tag-geometry tag-latex tag-m-geometry tag-noncommutative tag-quivers tag-representations tag-simples entry">
+	<div class="post-347 post type-post status-publish format-standard hentry category-featured tag-moduli tag-noncommutative tag-quivers tag-rationality tag-representations tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/">M-geometry (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-3/">noncommutative topology (3)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published September 15, 2007 by lieven	</p>
+		Published February 3, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Take an affine $\mathbb{C} $-algebra A (not necessarily commutative). We will assign to it a strange object called the <strong>tangent-quiver</strong> $\vec{t}~A $, compute it in a few examples and later show how it connects with existing theory and how it can be used. This series of posts can be seen as the promised notes of my talks at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">GAMAP-workshop</a> but in reverse order… If some of the LaTeX-pictures are not in the desired spots, please size and resize your browser-window and they will find their intended positions.</p>
-<p>A <strong>vertex</strong> $v $ of $\vec{t}~A $ corresponds to the isomorphism class of a finite dimensional <strong>simple</strong> A-representations $S_v $ and between any two such vertices, say $v $ and $w $, the number of directed <strong>arrows</strong> from $v $ to $w $ is given by the dimension of the Ext-space</p>
-<p>$dim_{\mathbb{C}}~Ext^1_A(S_v,S_w) $</p>
-<p>Recall that this Ext-space counts the equivalence classes of short exact sequences of A-representations</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] &amp; V \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>where two such sequences (say with middle terms V resp. W) are equivalent if there is an A-isomorphism $V \rightarrow^{\phi} W $ making the diagram below commutative</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] \ar[d]^{id_{S_w}} &amp; V \ar[r] \ar[d]^{\phi} &amp; S_v \ar[r] \ar[d]^{id_{S_v}} &amp; 0 \\\<br>
-0 \ar[r] &amp; S_w \ar[r] &amp; W \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>The Ext-space measures how many non-split extensions there are between the two simples and is always a finite dimensional vectorspace. So the <strong>tangent quiver</strong> $\vec{t}~A $ has the property that in all vertices there are at most finitely many loops and between any two vertices there are a finite number of directed arrows, but in principle a vertex may be the origin of arrows connecting it to infinitely many other vertices.</p>
-<p>Right, now let us at least motivate the terminology. Let $X $ be a (commutative) affine variety with coordinate ring $A = \mathbb{C}[X] $ then what is $\vec{t}~A $ in this case? To begin, as $\mathbb{C}[X] $ is commutative, all its finite dimensional simple representations are one-dimensional and there is one such for every <strong>point</strong> $x \in X $. Therefore, the vertices of $\vec{t}~A $ correspond to the points of the affine variety $X $. The simple A-representation $S_x $ corresponding to a point $x $ is just evaluating polynomials in $x $. Moreover, if $x \not= y $ then there are no non-split extensions between $S_x $ and $S_y $ (a commutative semi-local algebra splits as a direct sum of locals), therefore in $\vec{t}~A $ there can only be loops and no genuine arrows between different vertices. Finally, the number of loops in the vertex corresponding to the point $x $ can be computed using the fact that the self-extensions can be identified with the <strong>tangent space</strong> at $x $, that is</p>
-<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C}[X]}(S_x,S_x) = dim_{\mathbb{C}}~T_x~X $</p>
-<p>That is, if $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety $X $, then the quiver $\vec{t}~A $ is the set of points of $X $ having in each point $x $ as many loops as the dimension of the tangent space $T_x~X $. So, in this case, the quiver $\vec{t}~A $ contains all information about tangent spaces to the variety and that’s why we call it the <strong>tangent quiver</strong>.</p>
-<p>Let’s go into the noncommutative wilderness. A first, quite trivial, example is the <strong>group algebra</strong> $A = \mathbb{C} G $ of a finite group $G $, then the simple A-representations are just the irreducible G-representations and as the group algebra is <strong>semi-simple</strong> every short exact sequence splits so all Ext-spaces are zero. That is, in this case the tangent quiver $\vec{t}~A $ in just a finite set of vertices (as many as there are irreducible G-representations) and no arrows nor loops.</p>
-<p>Now you may ask whether there are examples of tangent quivers having arrows apart from loops. So, take another easy finite dimensional example : the <strong>path algebra</strong> $A = \mathbb{C} Q $ of a finite quiver $Q $ <strong>without oriented cycles</strong>. Recall that the path algebra is the vectorspace having as basis all vertices and all oriented paths in the quiver Q (and as there are no cycles, this basis is finite) and multiplication is induced by concatenation of paths. Here an easy example. Suppose the quiver Q looks like</p>
-<p>[tex]\xymatrix{\vtx{} \ar[r] &amp; \vtx{} \ar[r] &amp; \vtx{}}[/tex]</p>
-<p>then the path algebra is 6 dimensional as there are 3 vertices, 2 paths of length one (the arrows) and one path of length two (going from the leftmost to the rightmost vertex). The concatenation rule shows that the three vertices will give three idempotents in A and one easily verifies that the path algebra can be identified with upper-triangular $3 \times 3 $ matrices</p>
-<p>$\mathbb{C} Q \simeq \begin{bmatrix} \mathbb{C} &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; 0 &amp; \mathbb{C} \end{bmatrix} $</p>
-<p>where the diagonal components correspond to the vertices, the first offdiagonal components to the two arrows and the corner component corresponds to the unique path of length two. Right, for a general finite quiver without oriented cycles is the quite easy to see that all finite dimensional simples are one-dimensional and correspond to the vertex-idempotents, that is every simple is of the form $S_v = e_v \mathbb{C} Q e_v $ where $e_v $ is the vertex idempotent. No doubt, you can guess what the <strong>tangent quiver</strong> $\vec{t}~A = \vec{t}~\mathbb{C} Q $ will be, can’t you?</p>
+			<p>For<br>
+finite dimensional hereditary algebras, one can describe its<br>
+noncommutative topology (as developed in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=346">part 2</a>)<br>
+explicitly, using results of <a href="http://www.math.uni-muenster.de/reine/u/reinekem/">Markus<br>
+Reineke</a> in <a href="http://arxiv.org/abs/math.RA/0105121">The monoid<br>
+of families of quiver representations</a>. Consider a concrete example,<br>
+say</p>
+<p>   $A = \begin{bmatrix} \mathbb{C} &amp; V \\ 0 &amp; \mathbb{C}<br>
+\end{bmatrix}$  where $V$ is an n-dimensional complex vectorspace, or<br>
+equivalently, A is the path algebra of the two point, n arrow quiver<br>
+$\xymatrix{\vtx{} \ar@/^/[r] \ar[r] \ar@/_/[r] &amp; \vtx{}} $<br>
+Then, A has just 2 simple representations S and T (the vertex reps) of<br>
+dimension vectors s=(1,0) and t=(0,1). If w is a word in S and T we can<br>
+consider the set $\mathbf{r}_w$ of all A-representations having a<br>
+Jordan-Holder series with factors the terms in w (read from left to<br>
+right) so $\mathbf{r}_w \subset \mathbf{rep}_{(a,b)}~A$ when there are a<br>
+S-terms and b T-terms in w. Clearly all these subsets can be given the<br>
+structure of a monoid induced by concatenation of words, that is<br>
+$\mathbf{r}_w \star \mathbf{r}_{w’} = \mathbf{r}_{ww’}$  which is<br>
+Reineke’s *composition monoid*. In this case it is generated by<br>
+$\mathbf{r}_s$ and $\mathbf{r}_t$ and in the composition monoid the<br>
+following relations hold among these two generators<br>
+$\mathbf{r}_t^{\star n+1} \star \mathbf{r}_s = \mathbf{r}_t^{\star n}<br>
+\star \mathbf{r}_s \star \mathbf{r}_t \quad \text{and} \quad<br>
+\mathbf{r}_t \star \mathbf{r}_s^{\star n+1} = \mathbf{r}_s \star<br>
+\mathbf{r}_t \star \mathbf{r}_s^{\star n}$  With these notations we can<br>
+now see that the left basic open set in the noncommutative topology<br>
+(associated to a noncommutative word w in S and T) is of the form<br>
+$\mathcal{O}^l_w = \bigcup_{w’} \mathbf{r}_{w’}$  where the union is<br>
+taken over all words w’ in S and T such that in the composition monoid<br>
+the relation holds $\mathbf{r}_{w’} = \mathbf{r}_w \star \mathbf{r}_{u}$<br>
+for another word u. Hence, each op these basic opens hits a large number<br>
+of $~\mathbf{rep}_{\alpha}$, in fact far too many for our purposes….<br>
+So, what do we want? We want to define a noncommutative notion of<br>
+birationality and clearly we want that if two algebras A and B are<br>
+birational that this is the same as saying that some open subsets of<br>
+their resp. $\mathbf{rep}$’s are homeomorphic. But, what do we<br>
+understand by *noncommutative birationality*?  Clearly, if A and B are<br>
+prime Noethrian, this is clear. Both have a ring of fractions and we<br>
+demand them to be isomorphic (as in the commutative case). For this<br>
+special subclass the above noncommutative topology based on the Zariski<br>
+topology on the simples may be fine.  </p>
+<p>However, most qurves don’t have<br>
+a canonical ‘ring of fractions’. Usually they will have infinitely<br>
+many simple Artinian algebras which should be thought of as being<br>
+_a_ ring of fractions. For example, in the finite dimensional<br>
+example A above, if follows from <a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a>‘s work <a href="http://www.amazon.com/gp/product/0521278538/102-5714622-6578538?v=glance&amp;n=283155">Representations of rings over skew fields</a> that<br>
+there is one such for every (a,b) with gcd(a,b)=1 and (a,b) satisfying<br>
+$a^2+b^2-n a b &lt; 1$ (an indivisible Shur root for A).</p>
+<p>And<br>
+what is the _noncommutative birationality result_ we are aiming<br>
+for in each of these cases? Well, the inspiration for this comes from<br>
+another result by Aidan (although it is not stated as such in the<br>
+paper…) <a href="http://www.arxiv.org/abs/math.AG/9911014">Birational<br>
+classification of moduli spaces of representations of quivers</a>. In<br>
+this paper Aidan proves that if you take one of these indivisible Schur<br>
+roots (a,b) above, and if you look at $\alpha_n = n(a,b)$ that then the<br>
+moduli space of semi-stable quiver representations for this multiplied<br>
+dimension vector is birational to the quotient variety of<br>
+$1-(a^2+b^2-nab)$-tuples of $ n \times n $-matrices under simultaneous<br>
+conjugation.</p>
+<p>   So, *morally speaking* this should be stated as the<br>
+fact that A is (along the ray determined by (a,b)) noncommutative<br>
+birational to the free algebra in $1-(a^2+b^2-nab)$ variables. And we<br>
+want a noncommutative topology on $\mathbf{rep}~A$ to encode all these<br>
+facts… As mentioned before, this can be done by replacing simples with<br>
+bricks (or if you want Schur representations) but that will have to wait<br>
+until next week. </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-3/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-24 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-simples tag-wordpress entry">
+	</div><div class="post-346 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-noncommutative tag-quivers tag-representations tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/">Hexagonal Moonshine (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-noncommutative-topology-2/">a noncommutative topology 2</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 13, 2007 by lieven	</p>
+		Published February 1, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Hexagons keep on popping up in the representation theory of the modular group and its close associates. We have seen <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">before</a> that singularities in 2-dimensional representation varieties of the three string braid group $B_3 $ are ‘clanned together’ in hexagons and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=22">last time</a> Ive mentioned (in passing) that the representation theory of the modular group is controlled by the double quiver of the extended Dynkin diagram $\tilde{A_5} $, which is an hexagon…</p>
-<p>Today we’re off to find representations of the extended modular group $\tilde{\Gamma} = PGL_2(\mathbb{Z}) $, which is obtained by adding to the modular group (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=23">this post</a> for a proof of generation)</p>
-<p>$\Gamma = \langle U=\begin{bmatrix} 0 &amp; -1 \\\ 1 &amp; 0 \end{bmatrix},V=\begin{bmatrix} 0 &amp; 1 \\\ -1 &amp; 1 \end{bmatrix} \rangle $ the matrix $R=\begin{bmatrix} 0 &amp; 1 \\\ 1 &amp; 0 \end{bmatrix} $</p>
-<p>In terms of generators and relations, one easily verfifies that</p>
-<p>$\tilde{\Gamma} = \langle~U,V,R~|~U^2=R^2=V^3=(RU)^2=(RV)^2=1~\rangle $</p>
-<p>and therefore $\tilde{\Gamma} $ is the <a href="http://unapologetic.wordpress.com/2007/03/03/amalgamated-free-products/">amalgamated free product</a> of the <a href="http://en.wikipedia.org/wiki/Dihedral_group">dihedral groups</a> $D_2 $ and $D_3 $ over their common subgroup $C_2 = \langle~R~\rangle $, that is</p>
-<p>$\tilde{\Gamma} = \langle U,R | U^2=R^2=(RU)^2=1 \rangle \ast_{\langle R | R^2=1 \rangle} \langle V,R | V^3=R^2=(RV)^2=1 \rangle = D_2 \ast_{C_2} D_3 $</p>
-<p>From this description it is easy to find all n-dimensional $\tilde{\Gamma} $-representations $V $ and relate them to quiver-representations. $D_2 = C_2 \times C_2 $ and hence has 4 1-dimensonal simples $S_1,S_2,S_3,S_4 $. Restricting $V\downarrow_{D_2} $ to the subgroup $D_2 $ it decomposes as</p>
-<p>$V \downarrow_{D_2} \simeq S_1^{\oplus a_1} \oplus S_2^{\oplus a_2} \oplus S_3^{\oplus a_3} \oplus S_4^{\oplus a_4} $ with $a_1+a_2+a_3+a_4=n $</p>
-<p>Similarly, because $D_3=S_3 $ has two one-dimensional representations $T,S $ (the trivial and the sign representation) and one simple 2-dimensional representation $W $, restricting $V $ to this subgroup gives a decomposition</p>
-<p>$V \downarrow_{D_3} \simeq T^{b_1} \oplus S^{\oplus b_2} \oplus W^{\oplus b_3} $, this time with $b_1+b_2+2b_3=n $</p>
-<p>Restricting both decompositions further down to the common subgroup $C_2 $ one obtains a $C_2 $-isomorphism $V \downarrow_{D_2} \rightarrow^{\phi} V \downarrow_{D_3} $ which implies also that the above numbers must be chosen such that $a_1+a_3=b_1+b_3 $ and $a_2+a_4=b_2+b_3 $. We can summarize all this info about $V $ in a representation of the quiver</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quivertilde.gif" style="float:left;margin-right:10px;"> Here, the vertex spaces on the left are the iso-typical factors of $V \downarrow_{D_2} $ and those on the right those of $V \downarrow_{D_3} $ and the arrows give the block-components of the $C_2 $-isomorphism $\phi $. The nice things is that one can also reverse this process to get all $\tilde{\Gamma} $-representations from $\theta $-semistable representations of this quiver (having the additional condition that the square matrix made of the arrows is invertible) and isomorphisms of group-representation correspond to those of quiver-representations!</p>
-<p>This proves that for all n the varieties of n-dimensional representations $\mathbf{rep}_n~\tilde{\Gamma} $ are smooth (but have several components corresponding to the different dimension vectors $~(a_1,a_2,a_3,a_4;b_1,b_2,b_3) $ such that $\sum a_i = n = b_1+b_2+2b_3 $.</p>
-<p>The basic principle of _M-geometry_ is that a lot of the representation theory follows from the ‘clan’ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">this post</a>) determined by the simples of smallest dimensions. In the case of the extended modular group $\tilde{\Gamma} $ it follows that there are exactly 4 one-dimensional simples and exactly 4 2-dimensional simples, corresponding to the dimension vectors</p>
-<p>$\begin{cases} a=(0,0,0,1;0,1,0) \\\ b=(0,1,0,0;0,1,0) \\\ c=(1,0,0,0;1,0,0) \\\ d=(0,0,1,0;1,0,0) \end{cases} $ resp. $\begin{cases} e=(0,1,1,0;0,0,1) \\\ f=(1,0,0,1;0,0,1) \\\ g=(0,0,1,1;0,0,1) \\\ h=(1,1,0,0;0,0,1) \end{cases} $</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/onequivertilde.gif" style="float:left;margin-right:10px;"> If one calculates the ‘clan’ of these 8 simples one obtains the double quiver of the graph on the left. Note that a and b appear twice, so one should glue the left and right hand sides together as a Moebius-strip. That is, the clan determining the representation theory of the extended modular group is a Moebius strip made of two hexagons!</p>
-<p>However, one should not focuss too much on the hexagons (that is, the extended Dynkin diagram $\tilde{A_5} $) here. The two ‘backbones’ (e–f and g–h) have their vertices corresponding to 2-dimensional simples whereas the topand bottom vertices correspond to one-dimensional simples. Hence, the correct way to look at this clan is as two copies of the double quiver of the extended Dynkin diagram $\tilde{D_5} $ glued over their leaf vertices to form a Moebius strip. Remark that the components of the sotropic root of $\tilde{D_5} $ give the dimensions of the corresponding $\tilde{\Gamma} $ simples.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/doubleD5.gif" align="center/"></p>
-<p>The remarkable ubiquity of (extended) Dynkins never ceases to amaze!</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (3)</span></a></div>
+			<p>A *qurve*<br>
+is an affine algebra such that $~\Omega^1~A$ is a projective<br>
+$~A~$-bimodule. Alternatively, it is an affine algebra allowing lifts of<br>
+algebra morphisms through nilpotent ideals and as such it is the ‘right’<br>
+noncommutative generalization of Grothendieck’s smoothness criterium.<br>
+Examples of qurves include : semi-simple algebras, coordinate rings of<br>
+affine smooth curves, hereditary orders over curves, group algebras of<br>
+virtually free groups, path algebras of quivers etc.   </p>
+<p>Hence, qurves<br>
+behave a lot like curves and as such one might hope to obtain one day a<br>
+‘birational’ classification of them, if we only knew what we mean<br>
+by this. Whereas the etale classification of them is understood (see for<br>
+example <a href="http://www.arxiv.org/abs/math.RA/0304196">One quiver to<br>
+rule them all</a> or <a href="http://www.arxiv.org/abs/math.RA/0406618">Qurves and quivers</a> )<br>
+we don’t know what the Zariski topology of a qurve might be.</p>
+<p>Usually, one assigns to a qurve $~A~$ the Abelian category of all its<br>
+finite dimensional representations $\mathbf{rep}~A$ and we would like to<br>
+equip this set with a topology of sorts. Because $~A~$ is a qurve, its<br>
+scheme of n-dimensional representations $\mathbf{rep}_n~A$ is a smooth<br>
+affine variety for each n, so clearly $\mathbf{rep}~A$ being the disjoint<br>
+union of these acquires a trivial but nice commutative topology.<br>
+However, we would like open sets to hit several of the components<br>
+$\mathbf{rep}_n~A$ thereby ‘connecting’ them to form a noncommutative<br>
+topological space associated to $~A~$.</p>
+<p>In <a href="http://arxiv.org/abs/math.RA/0307138">a noncommutative topology on<br>
+rep A</a> I proposed a way to do this and though the main idea remains a<br>
+good one, I’ll ammend the construction next time. Whereas we don’t know<br>
+of a topology on the whole of $\mathbf{rep}~A$, there is an obvious<br>
+ordinary topology on the subset $\mathbf{simp}~A$ of all simple finite<br>
+dimensional representations, namely the induced topology of the Zariski<br>
+topology on $~\mathbf{spec}~A$, the prime spectrum of twosided prime ideals<br>
+of $~A~$. As in commutative algebraic geometry the closed subsets of the<br>
+prime spectrum consist of all prime ideals containing a given twosided<br>
+ideal. A typical open subset of the induced topology on $\mathbf{simp}~A$<br>
+hits many of the components $\mathbf{rep}_n~A$, but how can we extend it to<br>
+a topology on the whole of the category $\mathbf{rep}~A$ ?</p>
+<p>  Every<br>
+finite dimensional representation has (usually several) Jordan-Holder<br>
+filtrations with simple successive quotients, so a natural idea is to<br>
+use these filtrations to extend the topology on the simples to all<br>
+representations by restricting the top (or bottom) of the Jordan-Holder<br>
+sequence.  Let W be the set of all words w such as $U_1U_2 \ldots U_k$<br>
+where each $U_i$ is an open subset of $\mathbf{simp}~A$. We can now define<br>
+the *left basic open set* $\mathcal{O}_w^l$ consisting of all finite<br>
+dimensional representations M having a Jordan-Holder sequence such that<br>
+the i-th simple factor (counted from the bottom) belongs to $U_i$.<br>
+(Similarly, we can define a *right basic open set* by counting from the<br>
+top or a *symmetric basic open set* by merely requiring that the simples<br>
+appear in order in the sequence).  One final technical (but important)<br>
+detail is that we should really consider equivalence classes of left<br>
+basic opens. If w and w’ are two words we will denote by $\mathbf{rep}(w<br>
+\cup w’)$ the set of all finite dimensional representations having a<br>
+Jordan-Holder filtration with enough simple factors to have one for each<br>
+letter in w and w’. We then define $\mathcal{O}^l_w \equiv<br>
+\mathcal{O}^l_{w’}$ iff $\mathcal{O}^l_w \cap \mathbf{rep}(w \cup w’) =<br>
+\mathcal{O}^l_{w’} \cap \mathbf{rep}(w \cup w’)$.  Equivalence classes of<br>
+these left basic opens form a partially ordered set (induced by<br>
+set-theoretic inclusion) with a unique minimal element 0 (the empty set<br>
+corresponding to the empty word) and a uunique maximal element 1 (the<br>
+set $\mathbf{rep}~A$ corresponding to the letter $w=\mathbf{simp}~A$).<br>
+Set-theoretic union induces an operation $\vee$ and the operation<br>
+$~\wedge$ is induced by concatenation of words, that is,<br>
+$\mathcal{O}^l_w \wedge \mathcal{O}^l_{w’} \equiv \mathcal{O}^l_{ww’}$.<br>
+This then defines a **left noncommutative topology** on $\mathbf{rep}~A$ in<br>
+the sense of Van Oystaeyen (see [part<br>
+1](https://lievenlebruyn.github.io/neverendingbooks/index.php/noncommutative-topology-1 $<br>
+). To be precise, it satisfies the axioms in the left and middle column<br>
+of the following picture  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/notopaxioms.jpg">  and<br>
+similarly, the right basic opens give a right noncommutative topology<br>
+(satisfying the axioms of the middle and right columns) whereas the<br>
+symmetric opens satisfy all axioms giving the basis of a noncommutative<br>
+topology. Even for very simple finite dimensional qurves such as<br>
+$\begin{bmatrix} \mathbb{C} &amp; \mathbb{C} \\ 0 &amp; \mathbb{C}<br>
+\end{bmatrix}$  this defines a properly noncommutative topology on the<br>
+Abelian category of all finite dimensional representations which<br>
+obviously respect isomorphisms so is really a noncommutative topology on<br>
+the orbits.  Still, while this may give a satisfactory local definition,<br>
+in gluing qurves together one would like to relax simple representations<br>
+to *Schurian* representations. This can be done but one has to replace<br>
+the topology coming from the Zariski topology on the prime spectrum by<br>
+the partial ordering on the *bricks* of the qurve, but that will have to<br>
+wait until next time…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-noncommutative-topology-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-22 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-simples entry">
+	</div><div class="post-322 post type-post status-publish format-standard hentry category-featured tag-elkies tag-klein tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/">Hexagonal Moonshine (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-klein-stack/">the Klein stack</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 11, 2007 by lieven	</p>
+		Published June 15, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Delving into finite dimensional representations of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ it is perhaps not too surprising to discover numerical connections with modular functions. Here, one such strange observation and a possible explanation.</p>
-<p>Using the _fact_ that the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is the free group product $C_2 \ast C_3 $ it is fairly easy to see that the variety of all n-dimensional representations $\mathbf{rep}_n~\Gamma $ is smooth (though it contains several connected components). Some of these components will contain simple representations, some will not. Anyway, we are not interested in all n-dimensional representations but in the <strong>isomorphism classes</strong> of such representations. The best algebraic approximation to this problem is by studying the quotient varieties</p>
-<p>$\mathbf{iss}_n~\Gamma = \mathbf{rep}_n~\Gamma // GL(n) $</p>
-<p>under the action of $GL(n) $ by basechange. Geometric invariant theory tells us that the points of this quotient variety correspond to isoclasses of <strong>semi-simple</strong> n-dimensional representations (whence the notation $\mathbf{iss}_n $). Again, these quotient varieties split into several connected components, some of which will have an open subset of points corresponding to <strong>simple</strong> representations.</p>
-<p>It is a natural idea to compute the <strong>codimension</strong> of subvariety of proper semi-simples in the component of maximal dimension containing simple representations. _M-geometry_ allows you to reduce such calculation to quiver-problems. Anyway, if one does this for small values of n one obtains the following sequence of codimension-numbers (starting with $n=1 $</p>
-<p>0,1,1,1,1,3,1,3,3,3,3,5,3,5,5,5,5,7,5,7,…</p>
-<p>which doesnt seem too exciting before you feed it to <a href="http://www.research.att.com/~njas/sequences/">Sloan’s integer sequences encyclopedia</a> when one discovers that it is precisely sequence <a href="http://www.research.att.com/~njas/sequences/A063195">A063195</a> which gives the dimensions of weight 2n _cuspidal newforms_<br>
- for $\Gamma_0(6) $…</p>
-<p>The optimistic “moonshine”-interpretation of this might be that these newforms can be viewed somehow as functions on the varieties of finite dimensional $\Gamma $-representations having the property that they pick out generic simple representations as their non-zeroes.</p>
-<p>Be that as it may (one never knows in these matters), here a more down-to-earth explanation. The sequence <a href="http://www.research.att.com/~njas/sequences/A063195">A063195</a> obviously has a 6-periodicity behaviour so it suffices to understand why the codimension-sequence should have a similar feature (modulo computing the first few terms of it and observing the coincidence with the first few terms of A063195).</p>
-<p>The modular group has exactly 6 one-dimensional representations and if one calculates their clan as in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">hexagonal moonshine (1)</a> one obtains the hexagonal quiver</p>
-<p>[tex]\xymatrix{&amp; \vtx{S_1}  \ar@/^/[dl] \ar@/^/[dr] &amp; \\ \vtx{S_6}  \ar@/^/[ur] \ar@/^/[d] &amp; &amp; \vtx{S_2}  \ar@/^/[ul] \ar@/^/[d] \\  \vtx{S_5}  \ar@/^/[u] \ar@/^/[dr] &amp; &amp; \vtx{S_3}  \ar@/^/[u] \ar@/^/[dl] \\ &amp; \vtx{S_4}  \ar@/^/[ur] \ar@/^/[ul] &amp; }[/tex]</p>
-<p>M-geometry tells us that this clan contains enough information to determine the components of $\mathbf{rep}_n~\Gamma $ that contain simple representations. They correspond to dimension-vectors of this hexagonal quiver, say</p>
-<p>$~(a_1,a_2,a_3,a_4,a_5,a_6) $</p>
-<p>such that $a_i \leq a_{i-1}+a_{i+1} $. Moreover, the component is of maximal dimension if the components $a_i $ are evenly spread over the six vertices.<br>
-This then explains that the codimension sequence we are interested in must satisfy 6-periodicity.</p>
-<p><strong>Reference</strong></p>
-<p>This post corrects the erroneous statement made in <a href="http://www.arxiv.org/abs/math/0610587">math.AG/0610587</a> that the codimension sequence are the dimensions of weight 2n modular forms. The day the paper hit the arXiv I informed the author of the mistakes he made and told him how they could be corrected. Having waited 9 months I’ve given up hope that a revision/correction is imminent.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (2)</span></a></div>
+			<p>Klein’s<br>
+quartic $X$is the smooth plane projective curve defined by<br>
+$x^3y+y^3z+z^3x=0$ and is one of the most remarkable mathematical<br>
+objects around. For example, it is a Hurwitz curve meaning that the<br>
+finite group of symmetries (when the genus is at least two this group<br>
+can have at most $84(g-1)$ elements) is as large as possible, which in<br>
+the case of the quartic is $168$ and the group itself is the unique<br>
+simple group of that order, $G = PSL_2(\mathbb{F}_7)$ also known as<br>
+Klein\’s group.      John Baez has written a [beautiful page](http://math.ucr.edu/home/baez/klein.html) on the Klein quartic and<br>
+its symmetries. Another useful source of information is a paper by Noam<br>
+Elkies [The Klein quartic in number theory](www.msri.org/publications/books/Book35/files/elkies.pd).<br>
+The quotient map $X \rightarrow X/G \simeq \mathbb{P}^1$ has three<br>
+branch points of orders $2,3,7$ in the points on $\mathbb{P}^1$ with<br>
+coordinates $1728,0,\infty$. These points correspond to the three<br>
+non-free $G$-orbits consisting resp. of $84,56$ and $24$ points.<br>
+Now, remove from $X$ a couple of $G$-orbits to obtain an affine open<br>
+subset $Y$ such that $G$ acts on its cordinate ring $\mathbb{C}[Y]$ and<br>
+form the Klein stack (or hereditary order) $\mathbb{C}[Y] \bigstar G$,<br>
+the skew group algebra. In case the open subset $Y$ contains all<br>
+non-free orbits, the [one quiver](neverendingbooks.local/master/coursenotes/onequiver.pdf) of this<br>
+qurve has the following shape      $\xymatrix{\vtx{} \ar@/^/[dd] \\<br>
+\\ \vtx{} \ar@/^/[uu]} $    $\xymatrix{&amp; \vtx{} \ar[ddl] &amp; \\<br>
+&amp; &amp; \\ \vtx{} \ar[rr] &amp; &amp; \vtx{} \ar[uul]} $   $\xymatrix{&amp; &amp;<br>
+\vtx{} \ar[dll] &amp; &amp; \\ \vtx{} \ar[d] &amp; &amp; &amp; &amp; \vtx{} \ar[ull] \\ \vtx{}<br>
+\ar[dr] &amp; &amp; &amp; &amp; \vtx{} \ar[u] \\ &amp; \vtx{} \ar[rr] &amp; &amp; \vtx{} \ar[ur]<br>
+&amp;} $      Here, the three components correspond to the three<br>
+non-free orbits and the vertices correspond to the isoclasses of simple<br>
+$\mathbb{C}[Y] \bigstar G$ of dimension smaller than $168$. There are<br>
+two such of dimension $84$, three of dimension $56$ and seven of<br>
+dimension $24$ which I gave the non-imaginative names \’twins\’,<br>
+\’trinity\’ and \’the dwarfs\’.      As we want to spice up later this<br>
+Klein stack to a larger group, we need to know the structure of these<br>
+exceptional simples as $G$-representations. Surely, someone must have<br>
+written a paper on the general problem of finding the $G$-structure of<br>
+simples of skew-group algebras $A \bigstar G$, so if you know a<br>
+reference please let me know. I used an old paper by Idun Reiten and<br>
+Christine Riedtmann to do this case (which is easier as the stabilizer<br>
+subgroups are cyclic and hence the induced representations of their<br>
+one-dimensionals correspond to the exceptional simples).  </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-klein-stack/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-321 post type-post status-publish format-standard hentry category-featured tag-klein tag-mathieu tag-non-commutative tag-quivers tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/sexing-up-curves/">sexing up curves</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 10, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here the<br>
+story of an idea to construct new examples of non-commutative compact<br>
+manifolds, the computational difficulties one runs into and, when they<br>
+are solved, the white noise one gets. But, perhaps, someone else can<br>
+spot a gem among all gibberish…<br>
+[Qurves](https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=/TheLibrary/papers/qaq.pdf) (aka quasi-free algebras, aka formally smooth<br>
+algebras) are the \’affine\’ pieces of non-commutative manifolds. Basic<br>
+examples of qurves are : semi-simple algebras (e.g. group algebras of<br>
+finite groups), [path algebras of<br>
+quivers](http://www.lns.cornell.edu/spr/2001-06/msg0033251.html) and<br>
+coordinate rings of affine smooth curves.      So, let us start with an<br>
+affine smooth curve $X$ and spice it up to get a very non-commutative<br>
+qurve. First, we bring in finite groups. Let $G$ be a finite group<br>
+acting on $X$, then we can form the skew-group algebra $A = \mathbfk[X]<br>
+\bigstar G$. These are examples of prime Noetherian qurves (aka<br>
+hereditary orders). A more pompous way to phrase this is that these are<br>
+precisely the [one-dimensional smooth Deligne-Mumford<br>
+stacks](http://www.math.lsa.umich.edu/~danielch/paper/stacks.pdf).<br>
+As the 21-st century will turn out to be the time we discovered the<br>
+importance of non-Noetherian algebras, let us make a jump into the<br>
+wilderness and consider the amalgamated free algebra product      $A =<br>
+(\mathbf k[X] \bigstar G) \ast_{\mathbf k G} \mathbfk H$      where $G<br>
+\subset H$ is an interesting extension of finite groups. Then, $A$ is<br>
+again a qurve on which $H$ acts in a way compatible with the $G$-action<br>
+on $X$ and $A$ is hugely non-commutative…      A very basic example :<br>
+let $\mathbb{Z}/2\mathbb{Z}$ act on the affine line $\mathbfk[x]$ by<br>
+sending $x \mapsto -x$ and consider a finite [simple<br>
+group](http://mathworld.wolfram.com/SimpleGroup.html) $M$. As every<br>
+simple group has an involution, we have an embedding<br>
+$\mathbb{Z}/2\mathbb{Z} \subset M$ and can construct the qurve<br>
+$A=(\mathbfk[x] \bigstar \mathbb{Z}/2\mathbb{Z}) \ast_{\mathbfk<br>
+\mathbb{Z}/2\mathbb{Z}} \mathbfk M$ on which the simple group $M$ acts<br>
+compatible with the involution on the affine line. To study the<br>
+corresponding non-commutative manifold, that is the Abelian category<br>
+$\mathbf{rep}~A$ of all finite dimensional representations of $A$ we have<br>
+to compute the [one quiver to rule them<br>
+all](https://lievenlebruyn.github.io/neverendingbooks/master/coursenotes/onequiver.pdf) for<br>
+$A$.      Because $A$ is a qurve, all its representation varieties<br>
+$\mathbf{rep}_n~A$ are smooth affine varieties, but they may have several<br>
+connected components. The direct sum of representations turns the set of<br>
+all these components into an Abelian semigroup and the vertices of the<br>
+\’one quiver\’ correspond to the generators of this semigroup whereas<br>
+the number of arrows between two such generators is given by the<br>
+dimension of $Ext^1_A(S_i,S_j)$ where $S_i,S_j$ are simple<br>
+$A$-representations lying in the respective components.      All this<br>
+may seem hard to compute but it can be reduced to the study of another<br>
+quiver, the Zariski quiver associated to $A$ which is a bipartite quiver<br>
+with on the left the \’one quiver\’ for $\mathbfk[x] \bigstar<br>
+\mathbb{Z}/2\mathbb{Z}$ which is just      $\xymatrix{\vtx{}<br>
+\ar@/^/[rr] &amp; &amp; \vtx{} \ar@/^/[ll]} $      (where the two vertices<br>
+correspond to the two simples of $\mathbb{Z}/2\mathbb{Z}$) and on the<br>
+right the \’one quiver\’ for $\mathbf k M$ (which just consists of as<br>
+many verticers as there are simple representations for $M$) and where<br>
+the number of arrows from a left- to a right-vertex is the number of<br>
+$\mathbb{Z}/2\mathbb{Z}$-morphisms between the respective simples. To<br>
+make matters even more concrete, let us consider the easiest example<br>
+when $M = A_5$ the alternating group on $5$ letters. The corresponding<br>
+Zariski quiver then turns out to be      $\xymatrix{&amp; &amp; \vtx{1} \\\<br>
+\vtx{}\ar[urr] \ar@{=&gt;}[rr] \ar@3[drr] \ar[ddrr] \ar[dddrr] \ar@/^/[dd]<br>
+&amp; &amp; \vtx{4} \\\ &amp; &amp; \vtx{5} \\\ \vtx{} \ar@{=&gt;}[uurr] \ar@{=&gt;}[urr]<br>
+\ar@{=&gt;}[rr] \ar@{=&gt;}[drr] \ar@/^/[uu] &amp; &amp; \vtx{3} \\\ &amp; &amp;<br>
+\vtx{3}} $      The Euler-form of this quiver can then be used to<br>
+calculate the dimensions of the EXt-spaces giving the number of arrows<br>
+in the \’one quiver\’ for $A$. To find the vertices, that is, the<br>
+generators of the component semigroup we have to find the minimal<br>
+integral solutions to the pair of equations saying that the number of<br>
+simple $\mathbb{Z}/2\mathbb{Z}$ components based on the left-vertices is<br>
+equal to that one the right-vertices. In this case it is easy to see<br>
+that there are as many generators as simple $M$ representations. For<br>
+$A_5$ they correspond to the dimension vectors (for the Zariski quiver<br>
+having the first two components on the left)      $\begin{cases}<br>
+(1,2,0,0,0,0,1) \\   (1,2,0,0,0,1,0) \\   (3,2,0,0,1,0,0) \\<br>
+(2,2,0,1,0,0,0) \\   (1,0,1,0,0,0,0)   \end{cases}$      We now have all<br>
+info to determine the \’one quiver\’ for $A$ and one would expect a nice<br>
+result. Instead one obtains a complete graph on all vertices with plenty<br>
+of arrows. More precisely one obtains as the one quiver for $A_5$<br>
+$\xymatrix{&amp; &amp; \vtx{} \ar@{=}[dll] \ar@{=}[dddl] \ar@{=}[dddr]<br>
+\ar@{=}[drr] &amp; &amp; \\\ \vtx{} \ar@(ul,dl)|{4} \ar@{=}[rrrr]|{6}<br>
+\ar@{=}[ddrrr]|{8} \ar@{=}[ddr]|{4} &amp; &amp; &amp; &amp; \vtx{} \ar@(ur,dr)|{8}<br>
+\ar@{=}[ddlll]|{6} \ar@{=}[ddl]|{10} \\\ &amp; &amp; &amp; &amp; &amp; \\\ &amp; \vtx{}<br>
+\ar@(dr,dl)|{4} \ar@{=}[rr]|{8} &amp; &amp; \vtx{} \ar@(dr,dl)|{11} &amp; } $<br>
+  with the number of arrows (in each direction) indicated. Not very<br>
+illuminating, I find. Still, as the one quiver is symmetric it follows<br>
+that all quotient varieties $\mathbf{iss}_n~A$ have a local Poisson<br>
+structure. Clearly, the above method can be generalized easily and all<br>
+examples I did compute so far have this \’nearly complete graph\’<br>
+feature.      One might hope that if one would start with very special<br>
+curves and groups, one might obtain something more interesting. Another<br>
+time I\’ll tell what I got starting from Klein\’s quartic (on which the<br>
+simple group $PSL_2(\mathbb{F}_7)$ acts) when the situation was sexed-up<br>
+to the sporadic simple Mathieu group $M_{24}$ (of which<br>
+$PSL_2(\mathbb{F}_7)$ is a maximal subgroup).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/sexing-up-curves/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-276 post type-post status-publish format-standard hentry category-featured tag-conway tag-monster tag-moonshine tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/simple-groups/">simple groups</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 24, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/simplelarge.jpg">  </p>
+<p>I<br>
+found an old copy (Vol 2 Number 4 1980) of the <a href="http://www.springeronline.com/sgw/cda/frontpage/0,10735,5-40012-70%0A-1042774-0,00.html">The Mathematical Intelligencer</a> with on its front<br>
+cover the list of the 26 _known_ sporadic groups together with a<br>
+starred added in proof saying   </p>
+<blockquote>
+<ul>
+<li>added in<br>
+proof … the classification of finite simple groups is complete.<br>
+there are no other sporadic groups.  </li>
+</ul>
+</blockquote>
+<p>(click on the left picture to see a larger scanned image). In it is a<br>
+beautiful paper by <a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Conway.html">John Conway</a> “Monsters and moonshine” on the<br>
+classification project. Along the way he describes the simplest<br>
+non-trivial simple group $A_5 $ as the icosahedral group. as well as<br>
+other interpretations as Lie groups over finite fields. He also gives a<br>
+nice introduction to representation theory and the properties of the<br>
+character table allowing to reconstruct $A_5 $ only knowing that there<br>
+must be a simple group of order 60. <br> A more technical account<br>
+of the classification project (sketching the main steps in precise<br>
+formulations) can be found online in the paper by Ron Solomon <a href="http://www.ams.org/notices/199502/solomon.pdf">On finite simple<br>
+groups and their classification</a>. In addition to the posts by <a href="http://math.ucr.edu/home/baez/README.html">John Baez</a> mentioned<br>
+in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=46">this<br>
+post</a> he has a few more columns on Platonic solids and <a href="http://math.ucr.edu/home/baez/week62.html">their relation to Lie<br>
+algebras</a>, continued <a href="http://math.ucr.edu/home/baez/week63.html">here</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/simple-groups/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -264,8 +545,6 @@ This then explains that the codimension sequence we are interested in must satis
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/6/">6</a>
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/8/">8</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/13/">13</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -281,7 +560,7 @@ This then explains that the codimension sequence we are interested in must satis
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">22</span>
+        <span class="ssp-id" style="display:none">276</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

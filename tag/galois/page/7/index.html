@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,124 +147,321 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Galois</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-361 post type-post status-publish format-standard hentry category-featured tag-connes tag-galois tag-representations entry">
+	<div class="post-62 post type-post status-publish format-standard hentry category-featured tag-galois tag-grothendieck tag-mathieu tag-monster tag-permutation-representation tag-representations tag-riemann tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-bost-connes-hecke-algebra/">the Bost-Connes Hecke algebra</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monsieur-mathieu/">Monsieur Mathieu</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 19, 2008 by lieven	</p>
+		Published March 1, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>As before, $\Gamma $ is the subgroup of the rational linear group $GL_2(\mathbb{Q}) $ consisting of the matrices</p>
-<p>$\begin{bmatrix} 1 &amp; b \\ 0 &amp; a \end{bmatrix} $ with $a \in \mathbb{Q}_+ $ and $\Gamma_0 $ the subgroup of all matrices $\begin{bmatrix} 1 &amp; n \\ 0 &amp; 1 \end{bmatrix} $ with $n \in \mathbb{N} $. Last time, we have seen that the <strong>double coset space</strong> $\Gamma_0 \backslash \Gamma / \Gamma_0 $ can be identified with the set of all rational points in the <strong>fractal comb</strong> consisting of all couples $~(a,b) $ with $a=\frac{m}{n} \in \mathbb{Q}_+ $ and $b \in [0,\frac{1}{n}) \cap \mathbb{Q} $</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/bostconnesspace.jpg" width="500"></p>
-<p>The blue spikes are at the positive natural numbers $a={ 1,2,3,\ldots } $. Over $a=1 $ they correspond to the matrices $\begin{bmatrix} 1 &amp; \gamma \\ 0 &amp; 1 \end{bmatrix} $ with $\gamma \in [0,1) \cap \mathbb{Q} $ and as matrix-multiplication of such matrices corresponds to addition of the $\gamma $ we see that these cosets can be identified with the additive group $\mathbb{Q}/\mathbb{Z} $ (which will reappear at a later stage as the multiplicative group of all roots of unity).</p>
-<p>The Bost-Connes <strong>Hecke algebra</strong> $\mathcal{H} = \mathcal{H}(\Gamma,\Gamma_0) $ is the <strong>convolution algebra</strong> of all comlex valued functions with finite support on the double coset space $\Gamma_0 \backslash \Gamma / \Gamma_0 $. That is, as a vector space the algebra has as basis the functions $e_X $ with $X \in \Gamma_0 \backslash \Gamma / \Gamma_0 $ (that is, $X $ is a point of the fractal comb) and such that $e_X(X)=1 $ and $e_X(Y)=0 $ for all other double cosets $Y \not= X $. The algebra product on $\mathcal{H} $ is the convolution-product meaning that if $f,f’ $ are complex functions with finite support on the Bost-Connes space, then they can also be interpreted as $\Gamma_0 $-bi-invariant functions on the group $\Gamma $ (for this just means that the function is constant on double cosets) and then $f \ast f’ $ is the function defined for all $\gamma \in \Gamma $ by</p>
-<p>$f \ast f'(\gamma) = \sum_{\mu \in  \Gamma/ \Gamma_0} f(\mu) f'(\mu^{-1} \gamma) $</p>
-<p>Last time we have seen that the coset-space $\Gamma / \Gamma_0 $ can be represented by all rational points $~(a,b) $ with $b&lt;1 $. At first sight, the sum above seems to be infinite, but, f and f’ are non-zero only at finitely many double cosets and we have see last time that $\Gamma_0 $ acts on one-sided cosets with finite orbits. Therefore, $f \ast f $ is a well-defined $\Gamma_0 $-bi-invariant function with finite support on the fractal comb $\Gamma_0 \backslash \Gamma / \Gamma_0 $. Further, observe that the unit element of $\mathcal{H} $ is the function corresponding to the identity matrix in $\Gamma $.</p>
-<p>Looking at fractal-comb picture it is obvious that the Bost-Connes Hecke algebra $\mathcal{H} $ is a huge object. Today, we will prove the surprising result that it can be generated by the functions corresponding to the tiny portion of the comb, shown below.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/generatorshecke.jpg" width="500"></p>
-<p><!-- more --></p>
-<p>That is, we will show that $\mathcal{H} $ is generated by the functions $e(\gamma) $ corresponding to the double-coset $X_{\gamma} = \begin{bmatrix} 1 &amp; \gamma \\ 0 &amp; 1 \end{bmatrix} $ (the rational points of the blue line-segment over 1, or equivalently, the elements of the group $\mathbb{Q}/\mathbb{Z} $), together with the functions $\phi_n $ corresponding to the double-coset $X_n = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; n \end{bmatrix} $ for all $ n \in \mathbb{N}_+ $ (the blue dots to the right in the picture) and the functions $\phi_n^* $ corresponding to the double cosets $X_{1/n} = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; \frac{1}{n} \end{bmatrix} $ (the red dots to the left).</p>
-<p>Take a point in the fractal comb $X = \begin{bmatrix} 1 &amp; \gamma \\ 0 &amp; \frac{m}{n} \end{bmatrix} $ with $~(m,n)=1 $ and $\gamma \in [0,\frac{1}{n}) \cap \mathbb{Q} \subset [0,1) \cap \mathbb{Q} $. Note that as $\gamma &lt; \frac{1}{n} $ we have that $n \gamma &lt; 1 $ and hence $e(n \gamma) $ is one of the (supposedly) generating functions described above.</p>
-<p>Because $X = \begin{bmatrix} 1 &amp; \gamma \\ 0 &amp; \frac{m}{n} \end{bmatrix} = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; m \end{bmatrix} \begin{bmatrix} 1 &amp; n \gamma \\ 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; \frac{1}{n} \end{bmatrix} = X_m X_{n \gamma} X_{1/n} $ we are aiming for a relation in the Hecke algebra $\phi_m \ast e(n \gamma) \ast \phi^*_n = e_X $. This is ‘almost’ true, except from a coefficient.</p>
-<p>Let us prove first the equality of functions $e_X \ast \phi_n = n \phi_m \ast e(n \gamma) $. To do this we have to show that they have the same value for all points $Y \in \Gamma_0 \backslash \Gamma / \Gamma_0 $ in the fractal comb. Let us first study the function on the right hand side.</p>
-<p>$\phi_m \ast e(n \gamma) = \sum_{g \in \Gamma/\Gamma_0} \phi_m(g) e(n \gamma)(g^{-1}Y) $. Because $X_m \Gamma_0 $ is already a double coset (over $m $ we have a comb-spike of length one, so all rational points on it determine at the same time a one-sided and a double coset. Therefore, $\phi_m(g) $ is zero unless $g = X_m $ and then the value is one.</p>
-<p>Next, let us consider the function on the left-hand side. $e_X \ast \phi_n(Y) = \sum_{g \in \Gamma / \Gamma_0} e_X(g) \phi_m( g^{-1} Y) $. We have to be a bit careful here as the double cosets over $a=\frac{m}{n} $ are different from the left cosets. Recall from last time that the left-cosets over a are given by all rational points of the form $~(a,b) $ with $ b &lt; 1 $ whereas the double-cosets over a are represented by the rational points of the form $~(a,b) $ with $b &lt; \frac{1}{n} $ and hence the $\Gamma_0 $-orbits over a all consist of precisely n elements g.<br>
-That is, $e_X(g) $ is zero for all $ g \in \Gamma/\Gamma_0 $ except when g is one of the following matrices</p>
-<p>$ g \in { \begin{bmatrix} 1 &amp; \gamma \\ 0 &amp; \frac{m}{n} \end{bmatrix}, \begin{bmatrix} 1 &amp; \gamma+\frac{1}{n} \\ 0 &amp; \frac{m}{n} \end{bmatrix}, \begin{bmatrix} 1 &amp; \gamma + \frac{2}{n} \\ 0 &amp; \frac{m}{n} \end{bmatrix}, \ldots, \begin{bmatrix} 1 &amp; \gamma + \frac{n-1}{n} \\ 0 &amp; \frac{m}{n} \end{bmatrix} } $</p>
-<p>Further, $\phi_n(g^{-1}Y) $ is zero unless $g^{-1}Y \in \Gamma_0 \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; n \end{bmatrix} \Gamma_0 $, or equivalently, that $Y \in \Gamma_0 g \Gamma_0 \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; n \end{bmatrix} \Gamma_0 = \Gamma_0 g \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; n \end{bmatrix} \Gamma_0 $  and for each of the choices for g we have that</p>
-<p>$ \begin{bmatrix} 1 &amp; \gamma + \frac{k}{n} \\ 0 &amp; \frac{m}{n} \end{bmatrix} \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; n \end{bmatrix} = \begin{bmatrix} 1 &amp; n \gamma + k \\ 0 &amp; m \end{bmatrix} \sim \begin{bmatrix} 1 &amp; n\gamma \\ 0 &amp; m \end{bmatrix} $</p>
-<p>Therefore, the function $e_X \ast \phi_n $ is zero at every point of the fractal comb unless at $\begin{bmatrix} 1 &amp; n \gamma \\ 0 &amp; m \end{bmatrix} $ where it is equal to $n $. This proves the claimed identity of functions and as one verifies easily that $\phi_n^* \ast \phi_n = 1 $, it follows that all base vectors $e_X $ of $\mathcal{H} $ can be expressed in the claimed generators</p>
-<p>$ e_X = n \phi_m \ast e(n \gamma) \ast \phi_n^* $</p>
-<p>Bost and Connes use slightly different generators, namely with $\mu_n = \frac{1}{\sqrt{n}} \phi_n $ and $\mu_n^* = \sqrt{n} \phi_n^* $ in order to have all relations among the generators being defined over $\mathbb{Q} $ (as we will see another time). This will be important later on to have an action of the cyclotomic Galois group $Gal(\mathbb{Q}^{cycl}/\mathbb{Q}) $ on certain representations of $\mathcal{H} $.</p>
+			<p>Even a virtual course needs an opening line, so here it is :  <strong>Take your favourite $SL_2(\mathbb{Z}) $-representation</strong>  Here is mine : the permutation presentation of the Mathieu group(s). <a href="http://www-groups.dcs.st%20and.ac.uk/~history/Biographies/Mathieu_Emile.html">Emile Leonard Mathieu</a> is remembered especially for his discovery (in 1861 and 1873) of five sporadic simple groups named after him, the Mathieu groups $M_{11},M_{12},M_{22},M_{23} $ and $M_{24} $. These were studied in his thesis on transitive functions. He had a refreshingly direct style<br>
+of writing. I’m not sure what Cauchy would have thought (Cauchy died in 1857) about this ‘acknowledgement’ in his 1861-paper in which Mathieu describes $M_{12} $ and claims the construction of $M_{24} $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieu1861.jpg"></p>
+<p>Also the opening sentenses of his 1873 paper are nice, something along the lines of “if no expert was able to fill in the details of my claims made twelve years ago, I’d better do it myself”.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieu1873.jpg"></p>
+<p>However, even after this paper opinions remained divided on the issue whether or not he did really achieve his goal, and the matter was settled decisively by Ernst Witt connecting the Mathieu groups to Steiner systems (if I recall well from Mark Ronan’s book <a href="http://www.amazon.co.uk/Symmetry-Monster-Greatest-Quests%20Mathematics/dp/0192807226/">Symmetry and the monster</a>)</p>
+<p>As Mathieu observed, the quickest way to describe these groups would be to give generators, but as these groups are generated by two permutations on 12 respectively 24 elements, we need to have a mnemotechnic approach to be able to reconstruct them whenever needed.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieu.jpg" style="float:left;margin-right:10px;"></p>
+<p>Here is a nice approach, due to Gunther Malle in a Luminy talk in 1993 on “Dessins d’enfants” (more about them later). Consider the drawing of “Monsieur Mathieu” on the left.  That is, draw the left-handed bandit picture on 6 edges and vertices, divide each edge into two and give numbers to both parts (the actual numbering is up to you, but for definiteness let us choose the one on the left). Then, $M_{12} $ is generated by the order two permutation describing the labeling of both parts of the edges</p>
+<p>$s=(1,2)(3,4)(5,8)(7,6)(9,12)(11,10) $</p>
+<p>together with the order three permutation obtained from cycling counterclockwise<br>
+around a trivalent vertex and calling out the labels one encounters. For example, the three cycle corresponding to the ‘neck vertex’ is $~(1,2,3) $ and the total permutation<br>
+is</p>
+<p>$t=(1,2,3)(4,5,6)(8,9,10) $</p>
+<p>A quick verification using GAP tells that these elements do indeed generate a simple group of order 95040.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg"></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ETmathieu.jpg" style="float:left;margin-right:10px;"></p>
+<p>Similarly, if you have to reconstruct the largest Mathieu group from scratch, apply the same method to the the picture above or to “ET Mathieu” drawing  on the left.  This picture I copied from <a href="http://www.labri.fr/perso/zvonkin/">Alexander Zvonkin</a>‘s paper <a href="http://www.labri.fr/perso/zvonkin/Research/drawgroup.ps.gz">How to draw a group</a> as well as the computational details below.</p>
+<p>This is all very nice and well but what do these drawings have to do with Grothendieck’s “dessins d’enfants”? Consider the map from the projective line  onto itself</p>
+<p>$\mathbb{P}^1_{\mathbb{C}} \rightarrow \mathbb{P}^1_{\mathbb{C}}$</p>
+<p>defined by the rational map</p>
+<p>$f(z) = \frac{(z^3-z^2+az+b)^3(z^3+cz^2+dz+e)}{Kz} $</p>
+<p>where N. Magot calculated that</p>
+<p>$a=\frac{107+7 \sqrt{-11}}{486},<br>
+b=-\frac{13}{567}a+\frac{5}{1701}, c=-\frac{17}{9},<br>
+d=\frac{23}{7}a+\frac{256}{567},<br>
+e=-\frac{1573}{567}a+\frac{605}{1701} $</p>
+<p>and finally</p>
+<p>$K =<br>
+-\frac{16192}{301327047}a+\frac{10880}{903981141} $</p>
+<p>One verifies that this map is 12 to 1 everywhere except over the points ${<br>
+0,1,\infty } $ (that is, there are precisely 12 points mapping under f to a given point of $\mathbb{P}^1_{\mathbb{C}} – { 0,1,\infty } $. From the expression of f(z) it is clear that over 0 there lie 6 points (3 of which with multiplicity three, the others of multiplicity one). Over $\infty $ there are two points, one with multiplicity 11 and one with multiplicity one. The difficult part is to compute the points lying over 1. The miraculous fact of the given values is that</p>
+<p>$f(z)-1 = \frac{-B(z)^2}{Kz} $</p>
+<p>where</p>
+<p>$B(z)=z^6+\frac{1}{11}(10c-8)z^5+(5a+9d-7c)z^4+(2b+4ac+8e-6d)z^3+$<br>
+$(3ad+bc-5e)z^2+2aez-be) $</p>
+<p>and hence there are 6 points lying over 1 each with mutiplicity two.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/RiemannSphere.jpg" style="float:left;margin-right:10px;"></p>
+<p>Right, now consider the complex projective line $\mathbb{P}^1_{\mathbb{C}} $ as the Riemann sphere $S^2 $     and mark the six points lying over 1 by a white vertex and the six points lying over 0 with a black vertex (in the source sphere). Now, lift the real interval $[0,1] $ in the target sphere $\mathbb{P}^1_{\mathbb{C}} = S^2 $ to its inverse image on the source sphere.  As there are exactly 12 points lying over each real<br>
+number $0 \lneq r \lneq 1 $, this inverse image will consist of 12 edges which are noncrossing and each end in one black and one white vertex. The obtained graph will look like the \”Monsieur Mathieu\” drawing above with the vertices corresponding to the black vertices and the three points over 1 of multiplicity three corresponding to the<br>
+trivalent vertices, those of multiplicity one to the three end-vertices. The white vertices correspond to mid-points of the six edges, so that we do get a drawing with twelve edges, one corresponding to each number.  From the explicit description of f(z) it is clear that this map is defined over $\mathbb{Q}\sqrt{-11} $ which is also the<br>
+smallest field containing all character-values of the Mathieu group $M_{12} $. Further, the Galois group of the extension $Gal(\mathbb{Q}\sqrt{-11}/\mathbb{Q}) =<br>
+\mathbb{Z}/2\mathbb{Z} $ and is generated by complex conjugation.  So, one might wonder what would happen if we replaced in the definition of the rational map f(z) the value of a by  $a = \frac{107-\sqrt{-11}}{486} $.  It turns out that this modified map has the same properties as $f(z) $ so again one can draw on the source sphere a picture consisting of twelve edges each ending in a white and black vertex.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuR.jpg" style="float:left;margin-right:10px;"></p>
+<p>If we consider the white vertices (which incidentally each lie on two edges as all points lying over 0 are of multiplicity two) as mid-points of longer edges connecting the<br>
+black vertices we obtain a drawing on the sphere which looks like \”Monsieur Mathieu\” but this time as a right handed bandit,  and applying our mnemotechnic rule we obtain _another_ (non conjugated) embedding of $M_{12} $ in the full symmetric group on 12 vertices.</p>
+<p>What is the connection with $SL_2(\mathbb{Z}) $-representations? Well, the permutation generators s and t of $M_{12} $ (or $M_{24} $ for that matter) have orders two and three, whence there is a projection from the free group product $C_2 \star C_3 $ (here $C_n $ is just the cyclic group of order n) onto $M_{12} $ (respectively $M_{24} $). Next<br>
+time we will say more about such free group products and show (among other things) that  $PSL_2(\mathbb{Z}) \simeq C_2 \star C_3 $  whence the connection with $SL_2(\mathbb{Z}) $. In a following lecture we will extend the Monsieur Mathieu example to<br>
+arbitrary dessins d\’enfants which will allow us to assign to curves defined over $\overline{\mathbb{Q}} $ permutation representations of $SL_2(\mathbb{Z}) $ and other _cartographic groups_ such as the congruence subgroups $\Gamma_0(2) $ and<br>
+$\Gamma(2) $.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-bost-connes-hecke-algebra/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monsieur-mathieu/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-337 post type-post status-publish format-standard hentry category-featured tag-cryptography tag-galois tag-rationality entry">
+	</div><div class="post-229 post type-post status-publish format-standard hentry category-imath tag-galois tag-geometry tag-noncommutative tag-quivers tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-crypto-lattice/">the crypto lattice</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/master-class-2007/">master class 2007</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 12, 2008 by lieven	</p>
+		Published February 9, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Last time we have seen that <strong>tori</strong> are dual (via their group of characters) to <strong>lattices with a Galois action</strong>. In particular, the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/weil-descent.html">Weil descent</a> torus $R_n=R^1_{\mathbb{F}_{p^n}/\mathbb{F}_p} \mathbb{G}_m $ corresponds to the <strong>permutation</strong> lattices $R_n^* = \mathbb{Z}[x]/(x^n-1) $. The action of the generator $\sigma $ (the Frobenius) of the Galois group $Gal(\mathbb{F}_{p^n}/\mathbb{F}_p) $ acts on the lattice by multiplication with $x $.</p>
-<p>An old result of Masuda (1955), using an even older lemma by Speiser (1919), asserts than whenever the character-lattice $T^* $ of a torus $T $ is a permutation-lattice, the torus is <strong>rational</strong>, that is, the function-field<br>
-of the torus $\mathbb{F}_p(T) $ is purely trancendental</p>
-<p>$\mathbb{F}_p(y_1,\ldots,y_d) = \mathbb{F}_p(T) = (\mathbb{F}_{q^n}(T^*))^{Gal} $</p>
-<p>(recall from last time that the field on the right-hand side is the field of fractions of the $Gal $-invariants of the group-algebra of the free Abelian group $T^* = \mathbb{Z} \oplus \ldots \oplus \mathbb{Z} $ where the rank is equal to the dimension $d $ of the torus).</p>
-<p>The basic observation made by Rubin and Silverberg was that the known results on crypto-compression could be reformulated in the language of algebraic tori as : <strong>the tori $T_2 $ (LUC-system) and $T_6 $ (CEILIDH-system) are rational!</strong> So, what about the next cryptographic challenges? Are the tori $T_{30} $, $T_{210} $ etc. also rational varieties?</p>
-<p>Recall that as a group, the $\mathbb{F}_p $-points of the torus $T_n $, is the subgroup of $\mathbb{F}_{p^n}^* $ corresponding to the most crypto-challenging cyclic subgroup of order $\Phi_n(p) $ where $\Phi_n(x) $ is the n-th <a href="http://en.wikipedia.org/wiki/Root_of_unity#Cyclotomic_polynomials">cyclotomic polynomial</a>. The character-lattice of this crypto-torus $T_n $ we call the <strong>crypto-lattice</strong> and it is</p>
-<p>$T_n^* = \mathbb{Z}[x]/(\Phi_n(x)) $</p>
-<p>(again the action of the Frobenius is given by multiplication with $x $) and hence has rank $\phi(n) $, explaining that the torus $T_n $ has dimension $\phi(n) $ and hence that we can at best expect a compression from $n $-pits to $\phi(n) $-pits. Note that the lattice $T_n^* $ is no longer a permutation lattice, so we cannot use the Masuda-Speiser result to prove rationality of $T_n $.</p>
-<p>What have mathematicians proved on $T_n $ before it became a hot topic? Well, there is an old conjecture by V. E. Voskresenskii asserting that all $T_n $ should be rational! Unfortunately, he could prove this only when $n $ is a prime power. Further, he proved that for all $n $, the lattice $T_n $ is at least <strong>stably-rational</strong> meaning that it is rational <strong>upto adding free parameters</strong>, that is</p>
-<p>$\mathbb{F}_p(T_n)(z_1,\ldots,z_l) = \mathbb{F}_p(y_1,\ldots,y_{d+l}) $</p>
-<p>which, sadly, is only of cryptographic-use if $l $ is small (see below). A true rationality result on $T_n $ was proved by A.A. Klyashko : $T_n $ is rational whenever $n=p^a.q^b $ a product of two prime powers.But then, $30=2 \times 3 \times 5 $ the first unknown case…</p>
-<p>At Crypto 2004, Marten van Dijk and David Woodruff were able to use an explicit form of Voskresenskii stable rationality result to get an asymptotic optimal crypto-compression rate of $n/\phi(n) $, but their method was of little practical use in the $T_{30} $, for what their method gave was a rational map</p>
-<p>$T_{30} \times \mathbb{A}^{32}_{\mathbb{F}_p} \rightarrow \mathbb{A}^{40}_{\mathbb{F}_p} $</p>
-<p>and the number of added parameters (32) is way too big to be of use.</p>
-<p>But then, one can use century-old results on cyclotomic polynomials to get a much better bound, as was shown in the paper <a href="http://mirror.cr.yp.to/eprint.iacr.org/2004/352.pdf">Practical cryptography in high dimensional tori</a> by the collective group of all people working (openly) on tori-cryptography. The idea is that whenever q is a prime and a is an integer not divisible by q, then on the level of cyclotomic polynomials we have the identity</p>
-<p>$\Phi_{aq}(x) \Phi_a(x) = \Phi_a(x^q) $</p>
-<p>On the level of tori this equality implies (via the character-lattices) an ismorphism (with same assumptions)</p>
-<p>$T_{aq}(\mathbb{F}_p) \times T_a(\mathbb{F}_p) \simeq (R^1_{\mathbb{F}_{p^q}/\mathbb{F}_p} T_a)(\mathbb{F}_p) = T_a(\mathbb{F}_{p^q}) $</p>
-<p>whenever aq is not divisible by p. Apply this to the special case when $q=5,a=6 $ then we get</p>
-<p>$T_{30}(\mathbb{F}_p) \times T_6(\mathbb{F}_p) \simeq R^1_{\mathbb{F}_{p^5}/\mathbb{F}_p} T_6(\mathbb{F}_p) $</p>
-<p>and because we know that $T_6 $ is a 2-dimensional rational torus we get, using Weil descent, a rational map</p>
-<p>$T_{30} \times \mathbb{A}^2_{\mathbb{F}_p} \rightarrow  \mathbb{A}^{10}_{\mathbb{F}_p} $</p>
-<p>which can be used to get better crypto-compression than the CEILIDH-system!</p>
-<p>This concludes what I know of the OPEN state of affairs in tori-cryptography. I’m sure ‘people in hiding’ know a lot more at the moment and, if not, I have a couple of ideas I’d love to check out. So, when I seem to have disappeared, you know what happened…</p>
+			<p>Next<br>
+week our <strong>master programme on noncommutative geometry</strong><br>
+will start. Here is the list of all international mini-courses (8 hours<br>
+each) and firm or tentative dates. For the latest update, it is always<br>
+best to check with the <a href="http://www.math.ua.ac.be/algebra/seminar.php">Arts seminar<br>
+website</a>.</p>
+
+<ul>
+<li>
+<p><a href="http://www.mathematik.uni-muenchen.de/personen/hjschneider_en.php">Hans-Juergen Schneider</a> (Munich) “Hopf Galois extensions and<br>
+quotient theory of Hopf algebras”. February 20-23 each day from<br>
+10h30-12h30.  </p>
+</li>
+<li>
+<p><a href="http://wmaz1.math.uni-wuppertal.de/reineke/">Markus Reineke</a><br>
+(Wuppertal) “Representations of quivers”. February 27-28, March 1-2<br>
+each day from 10h30-12h30.  </p>
+</li>
+<li><a href="http://www.math.ua.ac.be/algebra/member.php?who=artur.ruuge"><br>
+Arthur Ruuge</a> (Moscow) “Semiclassical approximation of quantum<br>
+mechanics”. March 6-9 each day from 10h30-12h30.  </li>
+<li>Rupert Yu<br>
+(Poitiers) in March or April.  </li>
+<li>Isar Stubbe (Antwerp) in April.
+ </li>
+<li>Fred Van Oystayen (Antwerp) in April.  </li>
+<li>Raf<br>
+Bocklandt (Antwerp) in April or May.  </li>
+<li>Goro Kato (Los Angeles)<br>
+in May.  </li>
+<li>Florin Panaite (Bucharest) in May.  </li>
+<li>Pjotr<br>
+Hajac (Warsaw) in June.  </li>
+</ul>
+<p>Apart from these mini-courses<br>
+there will be four regular courses (approx. 30hrs each) during the whole<br>
+semester. </p>
+<ul>
+<li>Raf Bocklandt “Knot theory”.  </li>
+<li>Lieven Le Bruyn “Noncommutative geometry”.  </li>
+<li>Geert Van<br>
+de Weyer “Quantum groups”.  </li>
+<li>Fred Van Oysyaeyen<br>
+“Noncommutative algebra”.  </li>
+</ul>
+<p>&lt;</p>
+<p>p&gt;Dates and places of all<br>
+lectures will be made available through the <a href="http://www.math.ua.ac.be/algebra/seminar.php">Arts seminar<br>
+site</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-crypto-lattice/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/master-class-2007/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-332 post type-post status-publish format-standard hentry category-featured tag-cryptography tag-galois tag-simples entry">
+	</div><div class="post-227 post type-post status-publish format-standard hentry category-imath tag-calabi-yau tag-galois tag-geometry tag-grothendieck tag-kontsevich tag-moduli tag-non-commutative tag-noncommutative tag-riemann tag-superpotential entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/weil-descent/">Weil descent</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/2006-paper-nominees/">2006 paper nominees</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 9, 2008 by lieven	</p>
+		Published December 29, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A classic <a href="http://www-history.mcs.st-andrews.ac.uk/Biographies/Weil.html">Andre Weil</a>-tale is his narrow escape from being shot as a Russian spy</p>
-<blockquote><p>The war was a disaster for Weil who was a conscientious objector and so wished to avoid military service. He fled to Finland, to visit Rolf Nevanlinna, as soon as war was declared. This was an attempt to avoid being forced into the army, but it was not a simple matter to escape from the war in Europe at this time. Weil was arrested in Finland and when letters in Russian were found in his room (they were actually from Pontryagin describing mathematical research) things looked pretty black. One day Nevanlinna was told that they were about to execute Weil as a spy, and he was able to persuade the authorities to deport Weil instead.</p></blockquote>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/weil.gif" style="float:left;margin-right:10px;"> However, <a href="http://en.wikipedia.org/wiki/Andr%C3%A9_Weil">Weil’s wikipedia entry</a> calls this a story too good to be true, and continues</p>
-<blockquote><p>In 1992, the Finnish mathematician Osmo Pekonen went to the archives to check the facts. Based on the documents, he established that Weil was not really going to be shot, even if he was under arrest, and that Nevanlinna probably didn’t do – and didn’t need to do – anything to save him. Pekonen published a paper on this with an afterword by Andre Weil himself. Nevanlinna’s motivation for concocting such a story of himself as the rescuer of a famous Jewish mathematician probably was the fact that he had been a Nazi sympathizer during the war. The story also appears in Nevanlinna’s autobiography, published in Finnish, but the dates don’t match with real events at all. It is true, however, that Nevanlinna housed Weil in the summer of 1939 at his summer residence Korkee at Lohja in Finland – and offered Hitler’s Mein Kampf as bedside reading.</p></blockquote>
-<p>This old spy-story gets a recent twist now that it turns out that Weil’s descent theory of tori has applications to cryptography. So far, I haven’t really defined what tori are, so let us start with some basics.</p>
-<p>The simplest (and archetypical) example of an <strong>algebraic torus</strong> is the <strong>multiplicative group</strong>(scheme) $\mathbb{G}_m $ over a finite field $\mathbb{F}_q $ which is the affine variety</p>
-<p>$\mathbb{V}(xy-1) \subset \mathbb{A}^2_{\mathbb{F}_q} $. that is, the $\mathbb{F}_q $ points of $\mathbb{G}_m $ are precisely the couples ${ (x,\frac{1}{x})~:~x \in \mathbb{F}_q^* } $ and so are in one-to-one correspondence with the non-zero elements of $\mathbb{F}_q $. The coordinate ring of this variety is the ring of Laurant polynomials $\mathbb{F}_q[x,x^{-1}] $ and the fact that multiplication induces a group-structure on the points of the variety can be rephrased by saying that this coordinate ring is a <strong>Hopf algebra</strong> which is just the Hopf structure on the <strong>group-algebra</strong> $\mathbb{F}_q[\mathbb{Z}] = \mathbb{F}_q[x,x^{-1}] $. This is the first indication of a connection between <strong>tori</strong> defined over $\mathbb{F}_q $ and <strong>lattices</strong> (that is free $\mathbb{Z} $-modules with an action of the Galois group $Gal(\overline{F}_q/F_q) $. In this correspondence, the multiplicative group scheme $\mathbb{G}_m $ corresponds to $\mathbb{Z} $ with the trivial action.</p>
-<p>Now take a field extension $\mathbb{F}_q \subset \mathbb{F}_{q^n} $, is there an affine variety, defined over $\mathbb{F}_q $ whose $\mathbb{F}_q $-points are precisely the invertible elements $\mathbb{F}_{q^n}^* $? Sure! Just take the multiplicative group over $\mathbb{F}_{q^n} $ and write the elements x and y as $x = x_1 + x_2 a_2 + \ldots + x_n a_n $ (and a similar expression for y with ${ 1,a_2,\ldots,a_n }$ being a basis of $\mathbb{F}_{q^n}/\mathbb{F}_q $ and write the defning equation $xy-1 $ out, also with respect to this basis and this will then give you the equations of the desired variety, which is usually denoted by $R^1_{\mathbb{F}_{q^n}/\mathbb{F}_q} \mathbb{G}_m $ and called the <strong>Weil restriction of scalars torus</strong>.</p>
-<p>A concrete example? Take $\mathbb{F}_9 = \mathbb{F}_3(\sqrt{-1}) $ and write $x=x_1+x_2 \sqrt{-1} $ and $y=y_1+y_2 \sqrt{-1} $, then the defining equation $xy-1 $ becomes</p>
-<p>$~(x_1y_1-x_2y_2) + (x_1y_2-x_2y_1) \sqrt{-1} = 1 $</p>
-<p>whence $R^1_{\mathbb{F}_9/\mathbb{F}_3} = \mathbb{V}(x_1y_1-x_2y_2-1,x_1y_2-x_2y_1) \subset \mathbb{A}^4_{\mathbb{F}_3} $, the intersection of two quadratic hypersurfaces in 4-dimensional space.</p>
-<p>Why do we call $R^1 \mathbb{G}_m $ a _torus_? Well, as with any variety defined over $\mathbb{F}_q $ we can also look at its points over a field-extension, for example over the algebraic closure $\overline{\mathbb{F}}_q $ and then it is easy to see that</p>
-<p>$R^1_{\mathbb{F}_{q^n}/\mathbb{F}_q} \mathbb{G}_m (\overline{\mathbb{F}}_q) = \overline{\mathbb{F}}_q^* \times \ldots \times \overline{\mathbb{F}}_q^* $ (n copies)</p>
-<p>and such algebraic groups are called <strong>tori</strong>. (To understand terminology, the compact group corresponding to $\mathbb{C}^* \times \mathbb{C}^* $ is $U_1 \times U_1 = S^1 \times S^1 $, so a torus).</p>
-<p>In fact, it is already the case that the $\mathbb{F}_{q^n} $ points of the restriction of scalar torus are $\mathbb{F}_{q^n}^* \times \ldots \times \mathbb{F}_{q^n}^* $ and therefore we call this field a <strong>splitting field</strong> of the torus.</p>
-<p>This is the general definition of an algebraic torus : a <strong>torus T over $\mathbb{F}_q $</strong> is an affine group scheme over $\mathbb{F}_q $ such that, if we extend scalars to the algebraic closure (and then it already holds for a finite extension) we get an isomorphism of affine group schemes</p>
-<p>$T \times_{\mathbb{F}_q} \overline{\mathbb{F}}_q = \overline{\mathbb{F}}_q^* \times \ldots \times \overline{\mathbb{F}}_q^* = (\overline{\mathbb{F}}_q^*)^{n} $</p>
-<p>in which case we call T a torus of dimension n. Clearly, the Galois group $Gal(\overline{\mathbb{F}}_q^*/\mathbb{F}_q) $ acts on the left hand side in such a way that we recover $T $ as the orbit space for this action.</p>
-<p>Hence, anther way to phrase this is to say that an algebraic torus is the <strong>Weil descent</strong> of an action of the Galois group on the algebraic group $\overline{\mathbb{F}}_q^* \times \ldots \times \overline{\mathbb{F}}_q^* $.</p>
-<p>Of course we can also rephrase this is more algebraic terms by looking at the coordinate rings. The coordinate ring of the algebraic group $~(\overline{\mathbb{F}}_q^*)^n $ is the group-algebra of the rank n lattice $\mathbb{Z}^n = \mathbb{Z} \oplus \ldots \oplus \mathbb{Z} $ (the free Abelian group of rank n), that is,<br>
-$\overline{\mathbb{F}}_q [ \mathbb{Z}^n ] $. Now the Galois group acts both on the field $\overline{\mathbb{F}}_q $ as on the lattice $\mathbb{Z}^n $ coming from the action of the Galois group on the extended torus $T \times_{\mathbb{F}_q} \overline{\mathbb{F}}_q $. In fact, it is best to denote this specific action on $\mathbb{Z}^n $ by $T^* $ and call $T^* $ the character group of $T $. Now, we recover the coordinate ring of the $\mathbb{F}_q $-torus $T $ as the ring of invariants</p>
-<p>$\mathbb{F}_q[T] = \overline{\mathbb{F}}_q [T^*]^{Gal(\overline{\mathbb{F}}_q/\mathbb{F}_q)} $</p>
-<p>Hence, the restriction of scalars torus $R^1_{\mathbb{F}_{q^n}/\mathbb{F}_q} \mathbb{G}_m $ is an n-dimensional torus over $\mathbb{F}_q $ and its corresponding character group is the free Abelian group of rank n which can be written as $\mathbb{Z}[x]/(x^n-1) = \mathbb{Z}1 \oplus \mathbb{Z}x \oplus \ldots \oplus \mathbb{Z}x^{n-1} $ and where the action of the cyclic Galois group $Gal(\mathbb{F}_{q^n}/\mathbb{F}_q) = C_n = \langle \sigma \rangle $ s such that the generator $\sigma $ as as multiplication by $x $. That is, in this case the character group is a <strong>permutation lattice</strong> meaning that the $\mathbb{Z} $-module has a basis which is permuted under the action of the Galois group. Next time we will encounter more difficult tori sich as the <strong>crypto-torus</strong> $T_n $.</p>
+			<p>Here are<br>
+my nominees for the 2006 paper of the year award in mathematics &amp;<br>
+mathematical physics :    <strong>in math.RA : math.RA/0606241</strong><br>
+: <a href="http://www.arxiv.org/abs/math.RA/0606241">Notes on A-infinity<br>
+algebras, A-infinity categories and non-commutative geometry. I</a> by<br>
+<a href="http://www.arxiv.org/find/math/1/au:+Kontsevich_M/0/1/0/all/0/1"><br>
+Maxim Kontsevich</a> and <a href="http://www.arxiv.org/find/math/1/au:+Soibelman_Y/0/1/0/all/0/1"><br>
+Yan Soibelman</a>. Here is the abstract :   </p>
+<blockquote><p> We develop<br>
+geometric approach to A-infinity algebras and A-infinity categories<br>
+based on the notion of formal scheme in the category of graded vector<br>
+spaces. Geometric approach clarifies several questions, e.g. the notion<br>
+of homological unit or A-infinity structure on A-infinity functors. We<br>
+discuss Hochschild complexes of A-infinity algebras from geometric point<br>
+of view. The paper contains homological versions of the notions of<br>
+properness and smoothness of projective varieties as well as the<br>
+non-commutative version of Hodge-to-de Rham degeneration conjecture. We<br>
+also discuss a generalization of Deligne’s conjecture which includes<br>
+both Hochschild chains and cochains. We conclude the paper with the<br>
+description of an action of the PROP of singular chains of the<br>
+topological PROP of 2-dimensional surfaces on the Hochschild chain<br>
+complex of an A-infinity algebra with the scalar product (this action is<br>
+more or less equivalent to the structure of 2-dimensional Topological<br>
+Field Theory associated with an “abstract” Calabi-Yau<br>
+manifold). </p></blockquote>
+<p>   <strong>why ?</strong> : Because this paper<br>
+probably gives the correct geometric object associated to a<br>
+non-commutative algebra (a huge coalgebra) and consequently the right<br>
+definition of a map between noncommutative affine schemes. In a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/2006/09/11/coalgebras-and-non-geometry-3/">previous post </a> (and its predecessors) I’ve<br>
+tried to explain how this links up with my own interpretation and since<br>
+then I’ve thought more about this, but that will have to wait for<br>
+another time.    <strong>in hep-th : hep-th/0611082</strong> : <a href="http://www.arxiv.org/abs/hep-th/0611082">Children’s Drawings From<br>
+Seiberg-Witten Curves</a> by  Sujay K. Ashok, Freddy Cachazo, Eleonora<br>
+Dell’Aquila. Here is the abstract :   </p>
+<blockquote><p> We consider N=2<br>
+supersymmetric gauge theories perturbed by tree level superpotential<br>
+terms near isolated singular points in the Coulomb moduli space. We<br>
+identify the Seiberg-Witten curve at these points with polynomial<br>
+equations used to construct what Grothendieck called “dessins<br>
+d’enfants” or “children’s drawings” on the Riemann<br>
+sphere. From a mathematical point of view, the dessins are important<br>
+because the absolute Galois group Gal(\bar{Q}/Q) acts faithfully on<br>
+them. We argue that the relation between the dessins and Seiberg-Witten<br>
+theory is useful because gauge theory criteria used to distinguish<br>
+branches of N=1 vacua can lead to mathematical invariants that help to<br>
+distinguish dessins belonging to different Galois orbits. For instance,<br>
+we show that the confinement index defined in hep-th/0301006 is a Galois<br>
+invariant. We further make some conjectures on the relation between<br>
+Grothendieck’s programme of classifying dessins into Galois orbits and<br>
+the physics problem of classifying phases of N=1 gauge theories.
+</p></blockquote>
+<p>   <strong>why ?</strong> : Because this paper gives the<br>
+best introduction I’ve seen to Grothendieck’s dessins d’enfants<br>
+(slightly overdoing it by giving a crash course on elementary Galois<br>
+theory in appendix A) and kept me thinking about dessins and their<br>
+Galois invariants ever since (again, I’ll come back to this later). </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/weil-descent/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/2006-paper-nominees/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-304 post type-post status-publish format-standard hentry category-featured tag-galois tag-hexagonal tag-representations tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/football-representation-theory/">football representation theory</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 9, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Unless<br>
+you never touched a football in your life (that’s a _soccer-ball_<br>
+for those of you with an edu account) you will know that the world<br>
+championship in Germany starts tonight. In the wake of it, the field of<br>
+‘football-science’ is booming. The BBC runs its <a href="http://www.bbc.co.uk/science/hottopics/football/ball.shtml">The<br>
+Science of Football-site</a> and did you know the following?</p>
+<blockquote><p> Research indicates that watching such a phenomenon is not<br>
+only exciting, it can be good for our health too. The Scottish<br>
+researchers found that there were 14% fewer psychiatric admissions in<br>
+the weeks after one World Cup than before it started. </p></blockquote>
+<p>But, would you believe that some of the best people in the field<br>
+(Kostant and Sternberg to name a few) have written papers on the<br>
+representation theory of a football? Perhaps this becomes more plausible<br>
+when you realize that a football has the same shape as the <a href="http://www.psyclops.com/bucky.shtml">buckyball</a> aka Carbon60.<br>
+Because the football (or buckyball) is a truncated icosahedron, its<br>
+symmetry group is $A_5$, the smallest of all simple groups and its<br>
+representations explain some physical properties of the buckyball. Some<br>
+of these papers are freely available and are an excellent read. In fact,<br>
+I’m thinking of using them in my course on representations of finite<br>
+groups, nxt year.    <a href="http://www.cs.ucsd.edu/users/fan/research/papers/mathematic_and_buckyball.pdf">Mathematics and the Buckyball</a> by Fan<br>
+Chung and Schlomo Sternberg is a marvelous introduction to<br>
+representation theory. Among other things they explain how Schur’s<br>
+lemma, Frobenius reciprocity and Maschke’s theorem are used to count the<br>
+number of lines in the infra red buckyball spectrum!    <a href="http://www.ams.org/notices/199509/kostant.pdf">The Graph of the<br>
+Truncated Icosahedron and the Last Letter of Galois</a> by Bertram<br>
+Kostant explains the observation, first made by Galois in his last<br>
+letter to Chevalier, that $A_{5} = PSL_2(\mathbb{F}_5)$ embeds into<br>
+$PSL_{2}(\mathbb{F}_{11})$ and applies this to the buckyball.</p>
+<blockquote><p> In effect, the model we are proposing for C60is such that<br>
+each carbon atom can be labeled by an element of order 11 in PSl(2,11)<br>
+in such a fashion that the carbon bonds can be expressed in terms of the<br>
+group structure of PSl(2,11). It  will be seen that the twelve pentagons<br>
+are exactly the intersections of M with the twelve Borel sub- groups of<br>
+PSl(2,11). (A Borel subgroup is any subgroup which is conjugate to the<br>
+group PSl(2,11) defined in (2).) In particular the pentagons are the<br>
+maximal sets of commuting elements in M. The most subtle point is the<br>
+natural existence of the hexagonal bonds. This will arise from a group<br>
+theoretic linkage of any element of order 11 in one Borel subgroup with<br>
+a uniquely defined element of order 11 in another Borel subgroup.
+</p></blockquote>
+<p>   These authors consequently joined forces to write <a href="http://www.math.ucsd.edu/~fan/wp/groupb.pdf">Groups and the<br>
+Buckyball</a> in which they give further applications of the Galois<br>
+embeddings to the electronic spectrum of the buckyball.    Another<br>
+account can be found in the Master Thesis by Joris Mooij called <a href="http://www.math.ru.nl/medewerkers/heckman/Scriptie.pdf">The<br>
+vibrational spectrum of Buckminsterfullerene – An application of<br>
+symmetry reduction and computer algebra</a>.    Plenty to read should<br>
+tonight’s match Germany-Costa Rica turn out to be boring… </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/football-representation-theory/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-306 post type-post status-publish format-standard hentry category-stories tag-borcherds tag-conway tag-galois tag-mathieu tag-modular tag-monster tag-moonshine tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/symmetry-and-the-monster/">symmetry and the monster</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 2, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="http://www.math.uic.edu/scripts/profile.php?pid=RonM721">Mark<br>
+Ronan</a> has written a beautiful book intended for the general public<br>
+on <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0192807226/qid%3D1149227688/202-0873516-4896645">Symmetry and the Monster</a>.      The<br>
+book’s main theme is the classification of the finite simple groups. It<br>
+starts off with the introduction of groups by Galois, gives the<br>
+classifivcation of the finite Lie groups, the Feit-Thompson theorem and<br>
+the construction of several of the sporadic groups (including the<br>
+Mathieu groups, the Fischer and Conway groups and clearly the<br>
+(Baby)Monster), explains the Leech lattice and the Monstrous Moonshine<br>
+conjectures and ends with Richard Borcherds proof of them using vertex<br>
+operator algebras.     As in the case of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=257">Music of the<br>
+Primes</a> it is (too) easy to be critical about notation. For example,<br>
+whereas groups are just called symmetry groups, I don’t see the point of<br>
+calling simple groups ‘atoms of symmetry’. But, unlike du Sautoy,<br>
+Mark Ronan stays close to mathematical notation, lattices are just<br>
+lattices, characer-tables are just that, j-function is what it is etc.<br>
+And even when he simplifies established teminology, for example<br>
+‘cyclic arithmetic’ for modular arithmetic, ‘cross-section’<br>
+for involution centralizer, ‘mini j-functions’ for Hauptmoduln<br>
+etc. there are footnotes (as well as a glossary) mentioning the genuine<br>
+terms.     Group theory is a topic with several colourful people<br>
+including the three Johns <a href="http://www-history.mcs.st-andrews.ac.uk/Mathematicians/Leech.html">John Leech</a>, <a href="http://math.ucr.edu/home/baez/ADE.html">John<br>
+McKay</a> and <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a><br>
+and several of the historical accounts in the book are a good read. For<br>
+example, I’ve never known that the three Conway groups were essentially<br>
+discovered in just one afternoon and a few telephone exchanges between<br>
+Thompson and Conway.     This year I’ve tried to explain some of<br>
+monstrous moonshine to an exceptionally good second year of<br>
+undergraduates but failed miserably. Whereas I somehow managed to give<br>
+the construction and proof of simplicity of Mathieu 24, elliptic and<br>
+modular functions were way too difficult for them. Perhaps I’ll give it<br>
+another (downkeyed) try using ‘Symmetry and the Monster’ as<br>
+reading material. Let’s hope Oxford University Press will soon release a<br>
+paperback (and cheaper) version. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/symmetry-and-the-monster/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -277,8 +474,7 @@ $\overline{\mathbb{F}}_q [ \mathbb{Z}^n ] $. Now the Galois group acts both on t
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/galois/page/6/">6</a>
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/galois/page/8/">8</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/galois/page/15/">15</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/galois/page/9/">9</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/galois/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -294,7 +490,7 @@ $\overline{\mathbb{F}}_q [ \mathbb{Z}^n ] $. Now the Galois group acts both on t
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">332</span>
+        <span class="ssp-id" style="display:none">306</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

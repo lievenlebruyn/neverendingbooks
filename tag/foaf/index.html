@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -362,6 +362,192 @@ my MB-type…</p>
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/meyers-briggs-intj/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-239 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-brain tag-foaf tag-mac tag-osx entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/added-to-mybrain-arxiv/">added to MyBrain : arXiv</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 31, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Clearly, someone who <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238"><br>
+subscribed to your brain</a> shouldn’t have to check the <a href="http://www.arxiv.org/">arXiv</a> every morning only to find out<br>
+that you still haven’t posted _the_ paper s(h)e is expecting of<br>
+you, based on your recent BrainActivity… </p>
+<p>So why not<br>
+package this into your Brain subscription? It is easy enough to get all<br>
+posts by a specific author from the archive but, unfortunately, the<br>
+arXiv doesn’t provide RSS-feeds of this information (at least, not to my<br>
+knowledge). Still, it is possible to fix this with <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/arxivposts.pl">a tiny<br>
+Perl-script</a>.</p>
+<p>So copy the code and adjust it replacing MyInfo<br>
+by Yours (or sligthly safer, get the <a href="https://lievenlebruyn.github.io/neverendingbooks/SOURCES/arxivpost.pl">arxivpost.pl<br>
+</a> file as I had to add a few spaces to get it un-parsed) and safe it<br>
+somewhere on your system.</p>
+<p>So how to put this to use? Btw. I know<br>
+that all of you know this by heart and that I may have given you the<br>
+(false, i swear) illusion to be fairly knowledgeable writing a<br>
+Perl-script in half an hour, but believe me, in two months (and sooner<br>
+when it’s up to me) I will have completely eradicated all this<br>
+techie-stuff from MyBrain. Then, it will take me infinitely longer to<br>
+remember/reconstruct things than it will take me now to blog this here,<br>
+so please either bear with me or go somewhere more interesting.</p>
+<p>You’d better have Perl installed on your system, but then you have to<br>
+install extra modules from <a href="http://www.cpan.org/">CPAN</a> the<br>
+Comprehensive Perl Archive Network (this is to Perl what <a href="http://www.ctan.org/">CTAN</a> is to TeX for the mathematicians<br>
+among us). That’s pretty easy if you remember the correct commands. The<br>
+generic way to do this is by firing up your Terminal and typing things<br>
+like</p>
+<pre><code> iBookLieven:~ lieven$ sudo perl -MCPAN -e shell
+Password:  cpan shell -- CPAN exploration and modules installation
+(v1.83) ReadLine support enabled  cpan&gt; install Template::Extract
+</code></pre>
+<p>and similarly for the other modules you’ll need,<br>
+LWP::Simple and XML::RSS. You may be asked questions but just go for the<br>
+default. If something goes wrong and you get a message that the module<br>
+failed to install, you have to go for a manual override…</p>
+<p>Go to <a href="http://www.cpan.org/">CPAN</a> and do a <a href="http://search.cpan.org/">search</a> on the module’s name. You’ll<br>
+be given a list op files to download, go for the one you need and<br>
+download the souce somewhere. Then, again in Terminal do the following<br>
+routine</p>
+<ul>
+<li>cd to the downloaded and extracted directory
+</li>
+<li>perl Makefile.PL  </li>
+<li>make  </li>
+<li>make test  </li>
+<li>sudo make install  </li>
+</ul>
+<p>Even if the test fails with<br>
+certain errors, just go ahead (it will not matter for the trivial uses<br>
+we have for these modules) and the last command is Mac OSX only (I’m<br>
+pretty certain that Linux-fanatics know what to do instead and for<br>
+Windows-diehards, well….).</p>
+<p>Having all modules installed<br>
+you can execute the file with </p>
+<p><code> perl arxivpost.pl<br>
+</code></p>
+<p>(assuming you created the Directory in which the program<br>
+is supposed to safe the arxivXXX.rdf file and assuming you made it<br>
+writable). That’s it. You now have your own RSS feeds of all your papers<br>
+on the arXiv which you should make for of YourBrain subscription). </p>
+<p>Just one more thing you should do. Make this a <a href="http://www.unixgeeks.org/security/newbie/unix/cron-1.html">cron<br>
+job</a>. Check at what local time the arXiv puts online the new papers<br>
+of the day (assume it is 3am) then do a <strong>sudo crontab -e</strong><br>
+and then add a line to the file as</p>
+<p><code> 5 3 * * Mon-Fri perl<br>
+/pathtowhereitis/arxivpost.pl </code></p>
+<p>and your subscribers will<br>
+only have to wait 5 minutes to know whether you did it…(or not).<br>
+You can check it out either by subscribing to MyBrain or subscribing to<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/FOAF/arxivLLB.rdf">http://www.<br>
+neverendingbooks.org/FOAF/arxivLLB.rdf</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/added-to-mybrain-arxiv/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-238 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-blogging tag-brain tag-cuntz tag-foaf entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/subscribe-to-my-brain/">subscribe to my brain</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 30, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>or<br>
+rather, I’d like to subscribe to your brain! But I figure you’d allow<br>
+this (at best) only on a ‘share-alike’ basis so let me take the first<br>
+step.    Maybe you already have your newsaggregator pointed to this<br>
+weblog, but what if you could be able to follow all traces I leave on<br>
+the web (or at least those you feel like following)? It’s a great idea<br>
+which started off with a couple of posts. Like John Resig’s <a href="http://ejohn.org/blog/life-as-rss/">Life as RSS</a>   </p>
+<blockquote><p>
+A little while ago I began to realize just how much of my personal<br>
+information is digitally created every day. This is both scary and<br>
+enticing (to me). Scary, due to the fact that people can harness this<br>
+information for evil/marketing. Enticing because I should be able to<br>
+(theoretically) harness this information to provide a better user<br>
+experience for the people who care (me and my friends, I assume). So,<br>
+the other day I sat down and tried to figure out every accessible data<br>
+medium that I generate and have access to.<br> … My masterplan:<br>
+Essentially, an RSS aggregator (makes sense, nothing special) that pulls<br>
+all of my personal RSS feeds into one place and provides an overall<br>
+statistical view of the information that it contains. I may even provide<br>
+some detailed information, save for things in the ‘Personal’ category.<br>
+What I like about this is the fact that most of this information is<br>
+completely public (or is possible to make completely public) – they’re<br>
+all using common/widely available programs or tools. So, stage one: Set<br>
+up a personal life browser – stage two: Open it up for the world to play<br>
+with. </p></blockquote>
+<p>   soon to be followed upp by Lost Boy’s <a href="http://www.ldodds.com/blog/archives/000050.html">My Life in<br>
+RDF</a> and continued by Louche Cannon <a href="http://www.breakawayrepublic.com/blog/?p=40">I want to subscribe<br>
+to your brain</a>   </p>
+<blockquote><p> The other day I was talking to a former<br>
+colleague and I was trying to explain how I have gradually switched to<br>
+using an assortment of social content tools as my primary mechanism for<br>
+finding relevant and authoritative information on the web. With these<br>
+tools, I can subscribe to an assortment of RSS feeds produced by people<br>
+who I trust and think of as authorities in their respective subjects. In<br>
+short, I said, “I can subscribe to their brains”.<br>  Or at least I<br>
+can in theory! At the moment, for those of non-geekly tendencies, the<br>
+practicalities of “subscribing to somebody’s brain” are a little<br>
+daunting. If you have an RSS-aware browser or have installed one of the<br>
+useful bookmarklets provided by the likes of bloglines, then subscribing<br>
+to individual RSS feeds is relatively easy. The problem is that I might<br>
+be interested subscribing to:<br>  – What person X is blogging  <br>
+– What person X is bookmarking- on several social bookmarking sites<br>
+(e.g. del.isio.us, CiteULike, Furl)  <br> – What person X is listening<br>
+to (e.g. AudioScrobbler)  <br> – What person X is taking pictures of<br>
+(e.g. Flickr)  <br> – What person X’s travel schedule is (e.g. iCal)<br>
+<br> – What books X is reading or planning on reading (e.g. Amazon<br>
+wish lists)  <br>  The first problem is finding out what feeds person<br>
+X provides. Most of the time you have to ask them, or search through the<br>
+individual services for the person’s name. If you are dealing with a<br>
+relatively clued-in person, you might be lucky enough to find links to<br>
+their various feeds off of their home page or in the margins of their<br>
+blogs. If you are dealing with an uber-geek, then you might find this<br>
+information encoded in their FOAF file. All that seems to be missing is<br>
+the button titled “Subscribe to X’s Brain”. </p></blockquote>
+<p>   While it is<br>
+still a Work In Progress (and will continue to be for some time as I’d<br>
+like to get used to the idea and explore its possibilities) you’ll find<br>
+a button to ‘subscribe to my brain’ on the buttom left. Look out for<br>
+this :    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb1.jpg"><br>
+  Click on it and you’ll stare at a text-file. Save it to your desktop,<br>
+fire up your Newsaggregator (which I assume is something like <a href="http://ranchero.com/netnewswire/">NetNewsWire</a> ). Look under<br>
+‘File’ for ‘Import Subscriptions’ and open the saved<br>
+BrainLeBruynL.opml-file. It will make a folder with name the present<br>
+date&amp;time but you can always rename the folder to something like<br>
+‘Lieven’s brain’… Then you will look at something like<br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb2.jpg">    which<br>
+will give you a pretty good idea of what I was upto just now (posting a<br>
+few references on Cuntz and Berest to <a href="http://www.citeulike.org/">CiteULike</a> while listening to <a href="http://www.rebekkabakken.com/">Rebekka Bakken</a> via iTunes. If<br>
+you’ll open up the folder you get an even clearer picture    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb3.jpg">    which tells<br>
+you that since last time I’ve posted three new references to CiteULike,I<br>
+listened to at least 10 new songs (Audioscrobbler only remember the last<br>
+10 ones) and that there is one new post here! You can also check on my<br>
+recent bookmarks at del.icio.us and over the next few weeks you may also<br>
+detect activity in a few other places (and I may add an arXiv scraper<br>
+just in case you think I’m not posting there anymore).    Clearly, it is<br>
+up to you to unsubscribe to those regions of my brain you don’t care to<br>
+follow but the overall picture may give you a pretty accurate picture of<br>
+my present ‘state of mind’.    In the coming posts I’ll take you through<br>
+the process of setting up a ‘subscribe to my brain’ for yourself and<br>
+I’ll explore (for myself) some of the possible uses of this scheme. The<br>
+ultmate aim being to see buttons like    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png">    appear on<br>
+your site as well!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/subscribe-to-my-brain/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -384,7 +570,7 @@ my MB-type…</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">285</span>
+        <span class="ssp-id" style="display:none">238</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,120 +147,413 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Connes</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-454 post type-post status-publish format-standard hentry category-absolute category-geometry tag-arxiv tag-connes tag-consani tag-geometry tag-grothendieck entry">
+	<div class="post-258 post type-post status-publish format-standard hentry category-stories tag-connes tag-geometry tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-1/">Connes-Consani for undergraduates (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/why-mathematicians-cant-write/">why mathematicians can’t write</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 3, 2008 by lieven	</p>
+		Published March 29, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A couple of weeks ago, <a href="http://www.alainconnes.org/en/">Alain Connes</a> and <a href="http://www.math.jhu.edu/~kc/">Katia Consani</a> arXived their <a href="http://arxiv.org/abs/0809.2926">paper</a> “On the notion of geometry over $\mathbb{F}_1 $”. Their subtle definition is phrased entirely in <a href="http://en.wikipedia.org/wiki/Alexander_Grothendieck">Grothendieck</a>‘s scheme-theoretic language of representable functors and may be somewhat hard to get through if you only had a few years of mathematics.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/Consani.jpg" style="float:right;margin-left:10px;"> I’ll try to give the essence of their definition of an <strong>affine scheme over $\mathbb{F}_1 $</strong> (and illustrate it with an example) in a couple of posts. All you need to know is what a finite Abelian group is (if you know what a cyclic group is that’ll be enough) and what a commutative algebra is. If you already know what a functor and a natural transformation is, that would be great, but we’ll deal with all that abstract nonsense when we’ll need it.</p>
-<p>So take two finite Abelian groups A and B, then a group-morphism is just a map $f~:~A \rightarrow B $ preserving the group-data. That is, f sends the unit element of A to that of B and<br>
-f sends a product of two elements in A to the product of their images in B. For example, if $A=C_n $ is a cyclic group of order n with generator g and $B=C_m $ is a cyclic group of order m with generator h, then every groupmorphism from A to B is entirely determined by the image of g let’s say that this image is $h^i $. But, as $g^n=1 $ and the conditions on a group-morphism we must have that $h^{in} = (h^i)^n = 1 $ and therefore m must divide i.n. This gives you all possible group-morphisms from A to B.</p>
-<p>They are plenty of finite abelian groups and many group-morphisms between any pair of them and all this stuff we put into one giant sack and label it $\mathbf{abelian} $. There is another, even bigger sack, which is even simpler to describe. It is labeled $\mathbf{sets} $ and contains all sets as well as all maps between two sets.</p>
-<p>Right! Now what might be a <strong>map</strong> $F~:~\mathbf{abelian} \rightarrow \mathbf{sets} $ between these two sacks? Well, F should map any abelian group A to a set F(A) and any group-morphism $f~:~A \rightarrow B $ to a map between the corresponding sets $F(f)~:~F(A) \rightarrow F(B) $ and do all of this nicely. That is, F should send compositions of group-morphisms to compositions of the corresponding maps, and so on. If you take a pen and a piece of paper, you’re bound to come up with the exact definition of a <strong>functor</strong> (that’s what F is called).</p>
-<p>You want an example? Well, lets take F to be the map sending an Abelian group A to its set of elements (also called A) and which sends a groupmorphism $A \rightarrow B $ to the same map from A to B. All F does is ‘forget’ the extra group-conditions on the sets and maps. For this reason F is called the <strong>forgetful functor</strong>. We will denote this particular functor by $\underline{\mathbb{G}}_m $, merely to show off.</p>
-<p>Luckily, there are lots of other and more interesting examples of such functors. Our first class we will call <strong>maxi-functors</strong> and they are defined using a finitely generated $\mathbb{C} $-algebra R. That is, R can be written as the quotient of a polynomial algebra</p>
-<p>$R = \frac{\mathbb{C}[x_1,\ldots,x_d]}{(f_1,\ldots,f_e)} $</p>
-<p>by setting all the polynomials $f_i $ to be zero. For example, take R to be the ring of Laurant polynomials</p>
-<p>$R = \mathbb{C}[x,x^{-1}] = \frac{\mathbb{C}[x,y]}{(xy-1)} $</p>
-<p>Other, and easier, examples of $\mathbb{C} $-algebras is the <strong>group-algebra</strong> $\mathbb{C} A $ of a finite Abelian group A. This group-algebra is a finite dimensional vectorspace with basis $e_a $, one for each element $a \in A $ with multiplication rule induced by the relations $e_a.e_b = e_{a.b} $ where on the left-hand side the multiplication . is in the group-algebra whereas on the right hand side the multiplication in the index is that of the group A. By choosing a different basis one can show that the group-algebra is really just the direct sum of copies of $\mathbb{C} $ with component-wise addition and multiplication</p>
-<p>$\mathbb{C} A = \mathbb{C} \oplus \ldots \oplus \mathbb{C} $</p>
-<p>with as many copies as there are elements in the group A. For example, for the cyclic group $C_n $ we have</p>
-<p>$\mathbb{C} C_n = \frac{\mathbb{C}[x]}{(x^n-1)} = \frac{\mathbb{C}[x]}{(x-1)} \oplus \frac{\mathbb{C}[x]}{(x-\zeta)} \oplus \frac{\mathbb{C}[x]}{(x-\zeta^2)} \oplus \ldots \oplus \frac{\mathbb{C}[x]}{(x-\zeta^{n-1})} = \mathbb{C} \oplus \mathbb{C} \oplus \mathbb{C} \oplus \ldots \oplus \mathbb{C} $</p>
-<p>The <strong>maxi-functor</strong> asociated to a $\mathbb{C} $-algebra R is the functor</p>
-<p>$\mathbf{maxi}(R)~:~\mathbf{abelian} \rightarrow \mathbf{sets} $</p>
-<p>which assigns to a finite Abelian group A the set of all algebra-morphism $R \rightarrow \mathbb{C} A $ from R to the group-algebra of A. But wait, you say (i hope), we also needed a functor to do something on groupmorphisms $f~:~A \rightarrow B $. Exactly, so to f we have an algebra-morphism $f’~:~\mathbb{C} A \rightarrow \mathbb{C}B $ so the functor on morphisms is defined via composition</p>
-<p>$\mathbf{maxi}(R)(f)~:~\mathbf{maxi}(R)(A) \rightarrow \mathbf{maxi}(R)(B) \qquad \phi~:~R \rightarrow \mathbb{C} A \mapsto f’ \circ \phi~:~R \rightarrow \mathbb{C} A \rightarrow \mathbb{C} B $</p>
-<p>So, what is the maxi-functor $\mathbf{maxi}(\mathbb{C}[x,x^{-1}] $? Well, any $\mathbb{C} $-algebra morphism $\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A $ is fully determined by the image of $x $ which must be a unit in $\mathbb{C} A = \mathbb{C} \oplus \ldots \oplus \mathbb{C} $. That is, all components of the image of $x $ must be non-zero complex numbers, that is</p>
-<p>$\mathbf{maxi}(\mathbb{C}[x,x^{-1}])(A) = \mathbb{C}^* \oplus \ldots \oplus \mathbb{C}^* $</p>
-<p>where there are as many components as there are elements in A. Thus, the sets $\mathbf{maxi}(R)(A) $ are typically huge which is the reason for the maxi-terminology.</p>
-<p>Next, let us turn to <strong>mini-functors</strong>. They are defined similarly but this time using finitely generated $\mathbb{Z} $-algebras such as $S=\mathbb{Z}[x,x^{-1}] $ and the integral group-rings $\mathbb{Z} A $ for finite Abelian groups A. The structure of these inegral group-rings is a lot more delicate than in the complex case. Let’s consider them for the smallest cyclic groups (the ‘isos’ below are only approximations!)</p>
-<p>$\mathbb{Z} C_2 = \frac{\mathbb{Z}[x]}{(x^2-1)} = \frac{\mathbb{Z}[x]}{(x-1)} \oplus \frac{\mathbb{Z}[x]}{(x+1)} = \mathbb{Z} \oplus \mathbb{Z} $</p>
-<p>$\mathbb{Z} C_3 = \frac{\mathbb{Z}[x]}{(x^3-1)} = \frac{\mathbb{Z}[x]}{(x-1)} \oplus \frac{\mathbb{Z}[x]}{(x^2+x+1)} = \mathbb{Z} \oplus \mathbb{Z}[\rho] $</p>
-<p>$\mathbb{Z} C_4 = \frac{\mathbb{Z}[x]}{(x^4-1)} = \frac{\mathbb{Z}[x]}{(x-1)} \oplus \frac{\mathbb{Z}[x]}{(x+1)} \oplus \frac{\mathbb{Z}[x]}{(x^2+1)} = \mathbb{Z} \oplus \mathbb{Z} \oplus \mathbb{Z}[i] $</p>
-<p>For a $\mathbb{Z} $-algebra S we can define its <strong>mini-functor</strong> to be the functor</p>
-<p>$\mathbf{mini}(S)~:~\mathbf{abelian} \rightarrow \mathbf{sets} $</p>
-<p>which assigns to an Abelian group A the set of all $\mathbb{Z} $-algebra morphisms $S \rightarrow \mathbb{Z} A $. For example, for the algebra $\mathbb{Z}[x,x^{-1}] $ we have that</p>
-<p>$\mathbf{mini}(\mathbb{Z} [x,x^{-1}]~(A) = (\mathbb{Z} A)^* $</p>
-<p>the set of all invertible elements in the integral group-algebra. To study these sets one has to study the units of cyclotomic integers. From the above decompositions it is easy to verify that for the first few cyclic groups, the corresponding sets are $\pm C_2, \pm C_3 $ and $\pm C_4 $. However, in general this set doesn’t have to be finite. It is a well-known result that the group of units of an integral group-ring of a finite Abelian group is of the form</p>
-<p>$(\mathbb{Z} A)^* = \pm A \times \mathbb{Z}^{\oplus r} $</p>
-<p>where $r = \frac{1}{2}(o(A) + 1 + n_2 -2c) $ where $o(A) $ is the number of elements of A, $n_2 $ is the number of elements of order 2 and c is the number of cyclic subgroups of A. So, these sets can still be infinite but at least they are a lot more manageable, explaining the <strong>mini</strong>-terminology.</p>
-<p>Now, we would love to go one step deeper and define <strong>nano-functors</strong> by the same procedure, this time using finitely generated algebras over $\mathbb{F}_1 $, the <a href="http://en.wikipedia.org/wiki/Field_with_one_element">field with one element</a>. But as we do not really know what we might mean by this, we simply define a <strong>nano-functor</strong> to be a <strong>subfunctor</strong> of a <strong>mini-functor</strong>, that is, a nano-functor N has an associated mini-functor $\mathbf{mini}(S) $ such that for all finite Abelian groups A we have that $N(A) \subset \mathbf{mini}(S)(A) $.</p>
-<p>For example, the forgetful functor at the beginning, which we pompously denoted $\underline{\mathbb{G}}_m $ is a nano-functor as it is a subfunctor of the mini-functor $\mathbf{mini}(\mathbb{Z}[x,x^{-1}]) $.</p>
-<p>Now we are <strong>allmost</strong> done : an affine $\mathbb{F}_1 $-scheme in the sense of Connes and Consani is a pair consisting of a nano-functor N and a maxi-functor $\mathbf{maxi}(R) $ such that two rather strong conditions are satisfied :</p>
-<ul>
-<li>there is an <strong>evaluation</strong> ‘map’ of functors $e~:~N \rightarrow \mathbf{maxi}(R) $  </li>
-<li>this pair determines uniquely a ‘minimal’ mini-functor $\mathbf{mini}(S) $ of which N is a subfunctor  </li>
-</ul>
-<p>of course we still have to turn this into proper definitions but that will have to await another post. For now, suffice it to say that the pair $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}])) $ is a $\mathbb{F}_1 $-scheme with corresponding uniquely determined mini-functor $\mathbf{mini}(\mathbb{Z}[x,x^{-1}]) $, called the <strong>multiplicative group scheme</strong>.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">Continued here</a></p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=257">The Music of the<br>
+Primes</a> will attract many young people to noncommutative geometry a<br>
+la Connes. It would be great if someone would spend a year trying to<br>
+write a similar pamphlet in favour of noncommutative _algebraic_<br>
+geometry, but as I mentioned before chances are not very high as most<br>
+mathematicians are unwilling to sacrifice precision and technical detail<br>
+for popular success. Still, perhaps we should reconsider this position.<br>
+  A fine illustration why most mathematicians cannot write books for a<br>
+bigger audience is to  be found in the preface to the book “The<br>
+problems of mathematics” (out of print or at least out of<br>
+amazon.com) by the Warwick mathematician <a href="http://members.aol.com/istewjoat/homepage.html">Ian Stewart</a>.<br>
+Below I quote a fraction from his ‘An interview with a<br>
+mathematician…’    </p>
+<blockquote><p> (I)nterviewer : … So,<br>
+Mathematician : what delights do you have in store for us? <br>
+(M)athematician : I thought I’d say a bit about how you can get a TOP<br>
+but non-DIFF 4-manifold by surgery on the Kummer surface. You see,<br>
+there’s this fascinating cohomology intersection form related to the<br>
+exceptional Lie algebra $E_8$, and…<br> (I) : That’s<br>
+fascinating.<br> (M) : Thank you. <br> (I) : Is all that<br>
+gobbledegook really significant? <br> (M) : Of course! It’s one of the<br>
+most important discoveries of the last decade! <br> (I) : Can you<br>
+explain it in words ordinary mortals can understand? <br> (M) : Look,<br>
+buster, if ordinary mortals could understand it, you wouldn’t need<br>
+mathematicians to do the job for you, right? <br> (I) : I don’t want<br>
+the technical details. Just a general feeling for what’s going on. <br> (M) : You can’t get a feeling for what’s going on without<br>
+understanding the technical details.<br> (I) : Why not? <br> (M) :<br>
+Well, you just can’t.<br> (I) : Physicists seem to manage. <br> (M)<br>
+: But they work with things from everyday experience… <br> (I) :<br>
+Sure. ‘How gluon antiscreening affects the colour charge of a<br>
+quark.’ ‘Conduction bands in Gallium Arsenide.’ Trip over<br>
+‘em all the time on the way to work, don’t you? <br> (M) : Yes,<br>
+but… <br> (I) : I’m sure that the physicists find all the<br>
+technical details just as fascinating as you do. But they don’t let them<br>
+intrude so much.<br> (M) : But how can I explain things properly if I<br>
+don’t give the details? <br> (I) : <strong>How can anyone else<br>
+understand them if you do?</strong> <br> (M) : But if I skip the fine<br>
+points, some of the things I say won’t be completely true! How can I<br>
+talk about manifolds without mentioning that the theorems only work if<br>
+the manifolds are finite-dimensional paracompact Hausdorff with empty<br>
+boundary? <br> (I) : Lie a bit. <br> (M) : Oh, but I couldn’t do<br>
+that! <br> (I) : Why not? Everybody else does. <br> (M) : But, I<br>
+must tell the truth! <br> (I) : Sure. But you might be prepared to<br>
+bend it a little, if it helps people understand what you’re doing. <br> (M) : Well…  </p></blockquote>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/why-mathematicians-cant-write/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-424 post type-post status-publish format-standard hentry category-absolute tag-blogging tag-brauer tag-connes tag-geometry tag-marcolli tag-noncommutative tag-riemann tag-simples tag-wordpress entry">
+	</div><div class="post-257 post type-post status-publish format-standard hentry category-stories tag-connes tag-geometry tag-marcolli tag-noncommutative tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/looking-for-f_un/">Looking for F_un</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/music-of-the-primes/">music of the primes</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 3, 2008 by lieven	</p>
+		Published March 28, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>There are only a handful of human activities where one goes to extraordinary lengths to keep a dream alive, in spite of overwhelming evidence : religion, theoretical physics, supporting the Belgian football team and …  mathematics.</p>
-<p>In recent years several people spend a lot of energy looking for properties of an elusive object : <strong>the field with one element</strong> $\mathbb{F}_1 $, or in French : “F-un”. The topic must have reached a level of maturity as there was a conference dedicated entirely to it : <a href="http://www.math.vanderbilt.edu/~ncgoa/workshop2008.html">NONCOMMUTATIVE GEOMETRY AND GEOMETRY OVER THE FIELD WITH ONE ELEMENT</a>.</p>
-<p>In this series I’d like to find out what the fuss is all about, why people would like it to exist and what it has to do with noncommutative geometry. However, before we start two remarks :</p>
-<p>The field $\mathbb{F}_1 $ <strong>does not exist</strong>, so don’t try to make sense of sentences such as “The ‘field with one element’ is the free algebraic monad generated by one constant (p.26), or the universal generalized ring with zero (p.33)” in the <a href="http://en.wikipedia.org/wiki/Field_with_one_element">wikipedia-entry</a>. The simplest proof is that in any (unitary) ring we have $0 \not= 1 $ so any ring must contain at least two elements. A more highbrow version : the ring of integers $\mathbb{Z} $ is the initial object in the category of unitary rings, so it cannot be an algebra over anything else.</p>
-<p>The second remark is that several people have already written blog-posts about $\mathbb{F}_1 $. Here are a few I know of : David Corfield at the <a href="http://golem.ph.utexas.edu/category/2007/04/the_field_with_one_element.html">n-category cafe</a> and at his <a href="http://www.dcorfield.pwp.blueyonder.co.uk/2005/11/november-1-12.html">old blog</a>, Noah Snyder at the <a href="http://sbseminar.wordpress.com/2007/08/14/the-field-with-one-element/">secret blogging seminar</a>, Kea at the <a href="http://kea-monad.blogspot.com/2008/06/m-theory-lesson-193.html">Arcadian functor</a>, AC and K. Consani at <a href="http://noncommutativegeometry.blogspot.com/2008/05/ncg-and-fun.html">Noncommutative geometry</a> and John Baez wrote about it in his <a href="http://math.ucr.edu/home/baez/week259.html">weekly finds</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Riemann.jpg" hspace="10" style="float:left;margin-right:10px;"> The dream we like to keep alive is that we will prove the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis</a> one fine day by lifting Weil’s proof of it in the case of curves over finite fields to rings of integers.</p>
-<p>Even if you don’t know a word about Weil’s method, if you think about it for a couple of minutes, there are two immediate formidable problems with this strategy.</p>
-<p>For most people this would be evidence enough to discard the approach, but, we mathematicians have found extremely clever ways for going into denial.</p>
-<p>The first problem is that if we want to think of $\mathbf{spec}(\mathbb{Z}) $ (or rather its completion adding the infinite place) as a curve over some field, then $\mathbb{Z} $ must be an algebra over this field. However, no such field can exist…</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/soule.jpg" hspace="10" style="float:right;margin-left:10px;"> No problem! If there is no such field, let us invent one, and call it $\mathbb{F}_1 $. But, it is a bit hard to do geometry over an illusory field. <a href="http://www.ihes.fr/~soule/">Christophe Soule</a> succeeded in defining varieties over $\mathbb{F}_1 $ in a <a href="http://www.mpim-bonn.mpg.de/digitalAssets/456_MPI-1999-50-m.ps">talk at the 1999 Arbeitstagung</a> and in a more recent write-up of it : <a href="http://www.alainconnes.org/docs/soule.pdf">Les varietes sur le corps a un element</a>.</p>
-<p>We will come back to this in more detail later, but for now, here’s the main idea. Consider an existent field $k $ and an algebra $k \rightarrow R $ over it. Now study the properties of the functor (extension of scalars) from $k $-schemes to $R $-schemes. Even if there is no morphism $\mathbb{F}_1 \rightarrow \mathbb{Z} $, let us assume it exists and define $\mathbb{F}_1 $-varieties by requiring that these guys should satisfy the properties found before for extension of scalars on schemes defined over a field by going to schemes over an algebra (in this case, $\mathbb{Z} $-schemes). Roughly speaking this defines $\mathbb{F}_1 $-schemes as subsets of points of suitable $\mathbb{Z} $-schemes.</p>
-<p>But, this is just one half of the story. He adds to such an $\mathbb{F}_1 $-variety extra topological data ‘at infinity’, an idea he attributes to J.-B. Bost. This added feature is a $\mathbb{C} $-algebra $\mathcal{A}_X $, which does not necessarily have to be commutative. He only writes : “Par ignorance, nous resterons tres evasifs sur les proprietes requises sur cette $\mathbb{C} $-algebre.”</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/connes.jpg" width="200" hspace="10" style="float:left;margin-right:10px;"> The algebra $\mathcal{A}_X $ originates from trying to bypass the second major obstacle with the Weil-Riemann-strategy. On a smooth projective curve all points look similar as is clear for example by noting that the completions of all local rings are isomorphic to the formal power series $k[[x]] $ over the basefield, in particular there is no distinction between ‘finite’ points and those lying at ‘infinity’.</p>
-<p>The completions of the local rings of points in $\mathbf{spec}(\mathbb{Z}) $ on the other hand are completely different, for example, they have residue fields of different characteristics… Still, local class field theory asserts that their quotient fields have several common features. For example, their <a href="http://en.wikipedia.org/wiki/Brauer_group">Brauer groups</a> are all isomorphic to $\mathbb{Q}/\mathbb{Z} $. However, as $Br(\mathbb{R}) = \mathbb{Z}/2\mathbb{Z} $ and $Br(\mathbb{C}) = 0 $, even then there would be a clear distinction between the finite primes and the place at infinity…</p>
-<p><a href="http://www.alainconnes.org/en/">Alain Connes</a> came up with an extremely elegant solution to bypass this problem in <a href="http://www.alainconnes.org/docs/imufinal.pdf">Noncommutative geometry and the Riemann zeta function</a>. He proposes to replace finite dimensional central simple algebras in the definition of the Brauer group by AF (for Approximately Finite dimensional)-central simple algebras over $\mathbb{C} $. This is the origin and the importance of the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-bost-connes-hecke-algebra.html">Bost-Connes algebra</a>.</p>
-<p>We will come back to most of this in more detail later, but for the impatient, Connes has written a paper together with Caterina Consani and Matilde Marcolli <a href="http://www.alainconnes.org/docs/funBC.pdf">Fun with $\mathbb{F}_1 $</a> relating the Bost-Connes algebra to the field with one element.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/musicofprimes.jpg" style="float:left;margin-right:10px;">   Let me<br>
+admit it : i was probably wrong in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=161">this post</a> to<br>
+advise against downloading <a href="http://arxiv.org/abs/math.QA/0601054">A walk in the noncommutative<br>
+garden</a> by Alain Connes and Matilde Marcolli. After all, it seems<br>
+that Alain&amp;Matilde are on the verge of proving the biggest open<br>
+problem in mathematics, <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">the Riemann<br>
+hypothesis</a> using noncommutative geometry. At least, this is the<br>
+impression one gets from reading through <a href="http://www.amazon.co.uk/exec/obidos/ASIN/1841155802/qid=1143548529/sr=8-1/ref=sr_8_xs_ap_i1_xgl/202-3736662-9061465">The music of the<br>
+primes, why an unsolved problem in mathematics matters</a> by Oxford<br>
+mathematician <a href="http://www.maths.ox.ac.uk/~dusautoy/nonflashindex.htm">Prof.<br>
+Marcus du Sautoy</a>…    At the moment I’ve only read the first<br>
+chapter (_Who wants to be a millionaire?_) and the final two<br>
+chapters (_From orderly zeros to quantum chaos_ and _The<br>
+missing piece of the jigsaw_) as I assume I’ll be familiar with most<br>
+of the material in between (and also, I’m saving these chapters for some<br>
+vacation reading). From what I’ve read, I agree most with the final<br>
+review at <a href="">amazon.co.uk</a>   </p>
+<blockquote><p> <strong>Fascinating<br>
+and infuriating</strong>, October 5, 2004 <br> Reviewer: pja_jennings<br>
+from Southampton, Hants. United Kingdom<br>   This is a book I found<br>
+fascinating and infuriating in turns. It is an excellent layman’s<br>
+history of number theory with particular reference to prime numbers and<br>
+the Riemann zeta function. As such it is well worth the reading. <br>
+However I found that there are certain elements, more of style than<br>
+anything else, that annoyed me. Most of the results are handed to us<br>
+without any proof whatsoever. All right, some of these proofs would be<br>
+obviously well beyond the layman, but one is described as being<br>
+understandable by the ancient Greeks (who started the whole thing) so<br>
+why not include it as a footnote or appendix? <br> Having established<br>
+fairly early on that the points where a mathematical function<br>
+“reaches sea level” are known as zeros, why keep reverting<br>
+to the sea level analogy? And although the underlying theme throughout<br>
+the book is the apparent inextricable link between the zeta function’s<br>
+zeros and counting primes, the Riemann hypothesis, I could find no<br>
+clear, concise statement of exactly what Riemann said.<br> Spanning<br>
+over 2000 years, from the ancient Greeks to the 21st century, this is a<br>
+book I would thoroughly recommend.   </p></blockquote>
+<p>   Books on <a href="http://en.wikipedia.org/wiki/Fermat's_last_theorem">Fermat’s last<br>
+theorem</a> (and there are some nice ones, such as Alf Van der Poorten’s<br>
+<a href="http://www.maths.mq.edu.au/~alf/NotesonFLT.html">Notes on<br>
+Fermat’s last theorem</a>) can take Wiles’ solution as their focal<br>
+point. Failing a solution, du Sautoy constructs his book around an<br>
+April’s Fool email-message by Bombieri in which he claimed that a young<br>
+physicist did prove the Riemann hypothesis after hearing a talk by Alain<br>
+Connes. Here’s du Sautoy’s account (on page 3)   </p>
+<blockquote><p>According<br>
+to his email, Bombieri has been beaten to his prize. ‘There are<br>
+fantastic developments to Alain Connes’s lecture at IAS last wednesday.’<br>
+Bombieri began. Several years previously, the mathematical world had<br>
+been set alight by the news that Alain Connes had turned his attention<br>
+to trying to crack the Riemann Hypothesis. Connes is one of the<br>
+revolutionaries of the subject, a benign Robespierre of mathematics to<br>
+Bombieri’s Louis XVI. He is an extraordinary charismatic figure whose<br>
+fiery style is far from the image of the staid, awkward mathematician.<br>
+He has the drive of a fanatic convinced of his world-view, and his<br>
+lectures are mesmerising. Amongst his followers he has almost cult<br>
+status. They will happily join him on the mathematical barricades to<br>
+defend their hero against any counter-offensive mounted from the ancien<br>
+regime’s entrenched positions.</p></blockquote>
+<p>   Contrary to physics,<br>
+mathematics doesn’t produce many books aimed at a larger public. To a<br>
+large extend this is caused by most mathematicians’ unwillingness to<br>
+sacrifice precision and technical detail. Hence, most of us would never<br>
+be able to come up with something like du Sautoy’s description of Weil’s<br>
+work on the zeta function of curves over finite fields (page 295)</p>
+<blockquote><p>It was while exploring some of these related landscapes that<br>
+Weil discovered a method that would explain why points at sea level in<br>
+them like to be in a straight line. The landscapes where Weil was<br>
+successful did not have to do with prime numbers, but held the key to<br>
+counting how many solutions an equation such as $y^2=x^3-x$ will have if<br>
+you are working on one of Gauss’s clock calculators.</p></blockquote>
+<p>   But,<br>
+it is far too easy to criticize people who do want to make the effort.<br>
+Books such as this one will bring more young people to mathematics than<br>
+any high-publicity-technical-paper. To me, the chapter on quantum chaos<br>
+was an eye-opener as I hadn’t heard too much about all of this before.<br>
+Besides, du Sautoy accompanies this book with an interesting website <a href="http://www.musicoftheprimes.com/">musicofprimes</a> and several of<br>
+his articles for newspapers available from his <a href="http://www.maths.ox.ac.uk/~dusautoy/newright.htm">homepage</a> are<br>
+a good read (in case you wonder why the book-cover is full of joggers<br>
+with a prime number on their T-shirt, you might have a look at <a href="http://plus.maths.org/issue26/features/sautoy/">Beckham in his<br>
+prime number</a>).    <a href="http://www.amazon.co.uk/exec/obidos/ASIN/1841155802/qid=1143548529/sr=8-1/ref=sr_8_xs_ap_i1_xgl/202-3736662-9061465">The music of the<br>
+primes</a> will definitely bring many students to noncommutative<br>
+geometry and its possible use to proving the Riemann Hypothesis.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/looking-for-f_un/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/music-of-the-primes/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-418 post type-post status-publish format-standard hentry category-stories tag-connes tag-geometry tag-noncommutative tag-riemann entry">
+	</div><div class="post-67 post type-post status-publish format-standard hentry category-featured tag-connes tag-cuntz tag-geometry tag-grothendieck tag-kontsevich tag-marcolli tag-non-commutative tag-noncommutative tag-quillen tag-rationality tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/new-world-record-obscurification/">New world record obscurification</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-1/">noncommutative topology (1)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published April 7, 2008 by lieven	</p>
+		Published January 29, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>I’ve always thought of Alain Connes as the unchallengeable world-champion opaque mathematical writing, but then again, I was proven wrong.</p>
-<p>Alain’s writings are crystal clear compared to the monstrosity the AMS released to the world : <a href="http://www.amazon.co.uk/Search-Riemann-Zeros-Michel-Lapidus/dp/0821842226/">In search of the Riemann zeros – Strings, fractal membranes and noncommutative spacetimes</a> by <a href="http://math.ucr.edu/~lapidus/">Michel L. Lapidus</a>.</p>
-<p>Here’s a generic half-page from a total of 558 pages (or rather 314, as the remainder consists of appendices, bibliography and indices…). I couldn’t find a <strong>single</strong> precise, well-defined and proven statement in the entire book.</p>
-<blockquote><p><strong>4.2. Fractal Membranes and the Second Quantization of Fractal Strings</strong> <br>
-“The first quantization is a mystery while the second quantization is a functor” Edward Nelson (quoted in [Con6,p.515])</p>
-<p>
-We briefly discuss here joint work in preparation with Ryszard Nest [LapNe1]. This work was referred to several times in Chapter 3, and, as we pointed out there, it provides mathematically rigorous construction of fractal membranes (as well as of self-similar membranes), in the spirit of noncommutative geometry and quantum field theory (as well as of string theory). It also enables us to show that the expected properties of fractal (or self-similar) membranes, derived in our semi-heuristic model presented in Sections 3.2 and 3.2. are actually satisfied by the rigorous model in [LapNe1]. In particular, there is a surprisingly good agreement between the author’s original intuition on fractal (or self-similar) membrane, conceived as an (adelic) Riemann surface with infinite genus or as an (adelic) infinite dimensional torus, and properties of the noncommutative geometric model in [LapNe1]. In future joint work, we hope to go beyond [LapNe1] and to give even more (noncommutative) geometric content to this analogy, possibly along the lines suggested in the next section (4.3).<br>
-We will merely outline some aspects of the construction, without supplying any technical details, instead referring the interested reader to the forthcoming paper [LapNe1] for a complete exposition of the construction and precise statements of results.</p></blockquote>
-<p>Can the AMS please explain to the interested person buying this book why (s)he will have to await a (possible) forthcoming paper to (hopefully) make some sense of this apparent nonsense?</p>
+			<p>A couple of days ago <a href="http://www.arsmathematica.net/">Ars Mathematica</a> had a post <a href="http://www.arsmathematica.net/archives/2006/01/26/noncommutative-geometry/">Cuntz on noncommutative topology</a> pointing to a (new, for me) <a href="http://www.ams.org/notices/200108/fea-cuntz.pdf">paper</a> by <a href="http://wwwmath.uni-muenster.de/u/cuntz/cuntz.html">Joachim Cuntz</a> </p>
+<blockquote><p>
+A couple of years ago, the Notices of the AMS featured an article on noncommutative geometry a la Connes: Quantum Spaces and Their Noncommutative Topology by Joachim Cuntz. The hallmark of this approach is the heavy reliance on K theory. The first few pages of the article are fairly elementary (and full of intriguing pictures), before the K theory takes over.
+</p></blockquote>
+<p>A few comments are in order. To begin, the paper is **not** really about noncommutative geometry a la Connes, but rather about noncommutative geometry a la Cuntz&amp;Quillen (based on quasi-free algebras) or, equivalently, a la Kontsevich (formally smooth algebras) or if I may be so bold a la moi (qurves).</p>
+<p>About the **intruiging pictures** : it seems to be a recent trend in noncommutative geometry research papers to include meaningless pictures to lure the attention of the reader. But, unlike aberrations such as the recent <a href="http://en.wikipedia.org/wiki/Pastiche">pastiche</a> by Alain Connes and Mathilde Marcolli <a href="http://arxiv.org/abs/math.QA/0601054">A Walk in the Noncommutative Garden</a>, Cuntz is honest about their true meaning</p>
+<blockquote><p>
+I am indebted to my sons, Nicolas and Michael,<br>
+for the illustrations to the examples above. Since<br>
+these pictures have no technical meaning, they<br>
+are only meant to provide a kind of suggestive<br>
+visualization of the corresponding quantum spaces.
+</p></blockquote>
+<p>As one of these pictures made it to the cover of the **Notices** an explanation was included by the cover-editor</p>
+<blockquote><p>
+About the Cover : </p>
+<p>The image on this month’s cover arose from<br>
+Joachim Cuntz’s effort to render into visible art<br>
+his own internal vision of a noncommutative<br>
+torus, an object otherwise quite abstract. His<br>
+original idea was then implemented by his son<br>
+Michael in a program written in Pascal.  More<br>
+explicitly, he says that the construction started<br>
+out with a triangle in a square, then translated<br>
+the triangle by integers times a unit along a line<br>
+with irrational slope; plotted the images thus<br>
+obtained in a periodic manner;  and stopped<br>
+just before the figure started to seem cluttered. <br>
+Many mathematicians carry around inside<br>
+their heads mental images of the abstractions<br>
+they work with, and manipulate these objects<br>
+somehow in conformity with their mental imagery. They probably also make aesthetic judgements of the value of their work according to<br>
+the visual qualities of the images. These presumably common phenomena remain a rarely<br>
+explored domain in either art or psychology. </p>
+<p>—Bill Casselman(covers@ams.org)
+</p></blockquote>
+<p>There can be no technical meaning to the pictures as in the Connes and Cuntz&amp;Quillen approach there is only a noncommutative algebra and _not_ an underlying geometric space, so there is no topology, let alone a noncommutative topology. Of course, I do understand why Cuntz&amp;others name it as such. They view the noncommutative algebra as the ring of functions on some virtual noncommutative space and they compute topological invariants (such as K-groups) of the algebras and interprete them as information about the noncommutative topology of these virtual and unspecified spaces.</p>
+<p>Still, it is perfectly possible to associate to a qurve (aka quasi-free algebra or formally smooth algebra) a genuine noncommutative topological space. In this series of posts I’ll explain the little I know of the history of this topic, the thing I posted about it a couple of years ago, why I abandoned the project and the changes I made to it since and the applications I have in mind, both to new problems (such as the birational_classification of qurves) as well as classical problems (such as rationality problems for $PGL_n $ quotient spaces).</p>
+<p>Although others have tried to define noncommutative topologies before, I learned about them from <a href="http://www.math.ua.ac.be/algebra/member.php?who=freddy.van.oystaeyen">Fred Van Oystaeyen</a>. Fred spend the better part of his career constructing structure sheaves associated to noncommutative algebras, mainly to prime Noetherian algebras (the algebras of preference for the majority of non-commutative algebraists). So, suppose you have an ordinary (meaning, the usual commutative definition) topological space X associated to this algebra R, he wants to define an algebra of sections on every open subset $X(\sigma) $ by taking a suitable localization of the algebra $Q_{\sigma}(R) $. This localization is taken with respect to a suitable filter of left ideals $\mathcal{L}(\sigma) $ of R and is defined to be the subalgebra of the classiocal quotient ring $Q(R) $ (which exists because $R$ is prime Noetherian in which case it is a simple Artinian algebra)</p>
+<p>$Q_{\sigma}(R) = { q \in Q(R)~|~\exists L \in \mathcal{L}(\sigma)~:~L q \subset R } $</p>
+<p>(so these localizations are generalizations of the usual Ore-type rings of fractions). But now we come to an essential point : if we want to glue this rings of sections together on an intersection $X(\sigma) \cap X(\tau) $ we want to do this by ‘localizing further’. However, there are two ways to do this, either considering $~Q_{\sigma}(Q_{\tau}(R)) $ or considering $Q_{\tau}(Q_{\sigma}(R)) $ and these two algebras are only the same if we impose fairly heavy restrictions on the filters (or on the algebra) such as being compatible.</p>
+<p>As this gluing property is essential to get a sheaf of noncommutative algebras we seem to get stuck in the general (non compatible) case. Fred’s way out was to make a distinction between the intersection $X_{\sigma} \cap X_{\tau} $ (on which he put the former ring as its ring of sections) and the intersection $X_{\tau} \cap X_{\sigma} $ (on which he puts the latter one). So, the crucial new ingredient in a noncommutative topology is that the order of intersections of opens matter !!!</p>
+<p>Of course, this is just the germ of an idea. He then went on to properly define what a noncommutative topology (and even more generally a noncommutative Grothendieck topology) should be by using this localization-example as guidance. I will not state the precise definition here (as I will have to change it slightly later on) but early version of it can be found in the Antwerp Ph.D. thesis by Luc Willaert (1995) and in Fred’s book <a href="http://www.amazon.com/gp/product/082470424X/102-5714622-6578538?v=glance&amp;n=283155">Algebraic geometry for associative algebras</a>.</p>
+<p>Although _qurves_ are decidedly non-Noetherian (apart from trivial cases), one can use Fred’s idea to associate a noncommutative topological space to a qurve as I will explain next time. The quick and impatient may already sneak at my old note <a href="http://www.arxiv.org/abs/math.RA/0307138">a non-commutative topology on rep A</a> but please bear in mind that I changed my mind since on several issues…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/new-world-record-obscurification/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-311 post type-post status-publish format-standard hentry category-featured tag-connes tag-dvonn entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/dvonn-2-overload/">dvonn (2) overload</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 11, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In the<br>
+[previous post](https://lievenlebruyn.github.io/neverendingbooks/index.php?p=309) we have<br>
+seen that it is important to have lots of mobile pieces around in the<br>
+endgame and that it is hard for a computer-program to evaluate a<br>
+position correctly. In fact, we illustrated this with a position which<br>
+‘clearly’ looks much better for Black (the computer) whereas it is<br>
+already lost!  In fact, the computer lost this particular game already 7<br>
+plies earlier. Consider the position</p>
+<p>$\xymatrix@=.3cm @!C<br>
+@R=.7cm{.&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; \\ &amp; &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp;<br>
+\bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connS &amp; &amp; \SWhite \conneS &amp; &amp; &amp; \\ &amp; &amp; \SBlack \connS &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \Black{6} \connS &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp;<br>
+&amp; \bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp;<br>
+\SWhite \connS &amp; &amp; \SWhite \conneS  &amp; &amp; \\ &amp; \SBlack \connbeginS &amp; &amp;<br>
+\SBlack \connS &amp; &amp; \BDvonn{2} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \BDvonn{3} \connS &amp; &amp; \White{4} \connS  &amp; &amp; \SWhite \connS &amp;<br>
+&amp; \Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; . \\ &amp; &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \SBlack \connS &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; &amp; \\ &amp; &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
+\Black{5} \conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
+\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2}<br>
+&amp; &amp; &amp; \\ .&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; } $</p>
+<p>Probably, Black lost the<br>
+game with its last move d1-f3 thereby disconnecting its pieces into two<br>
+clusters. White (the human player) must already have realized at this<br>
+moment he had a good chance of winning (as indicated in the previous<br>
+post) by letting Black run out of moves by building large stacks on the<br>
+third row, White building a stack of the appropriate size which then<br>
+jumps on the largest Black stack on the final move. Btw. this technique<br>
+is called *sharpshooting*  in Dvonn-parlance  </p>
+<blockquote><p> The concept<br>
+of manipulating the height of a stack so that it can land precisely on a<br>
+critical space. It’s a matter of counting and one-digit addition. Notice<br>
+that this doesn’t necessarily mean putting your own stacks atop one<br>
+another – the best sharpshooting moves are moves which also neutralize.<br>
+To counter a sharpshooting move is called “spoiling”. </p></blockquote>
+<p>  But<br>
+for this strategy to have a chance, White must keep the Black stacks<br>
+containing the Dvonn pieces on the third row. At the moment the stack on<br>
+c3 can move to c1 or  to c5 and with his next move White counters this<br>
+by *overloading* the stack, that is  </p>
+<blockquote><p> To spoil a move or<br>
+prevent a lifting move by moving atop the enemy stack. Even if the<br>
+opponent has enough control to retake the stack, he cannot move it<br>
+because it has become taller. </p></blockquote>
+<p>  So, White sacrifies his<br>
+height 4 stack on g3 with the move g3-c3. Black must take back<br>
+immediately (if not, White moves c3-i3 and all Black’s material in  the<br>
+farmost right cluster is lost) but now the previously mobile Black<br>
+height 2 stack at c3 has become an immobile (or *old stack*) height 7<br>
+stack which has no option but to stay on c3 (clearly Black will never<br>
+move it to j3…).  Next, White performs a similar startegy to<br>
+neutralize the *young* height 3 Black stack on f3 by overloading it by 2<br>
+and hence after the forced recapture it becomes a height 6 Black stack<br>
+which must remain on f3 forever. Here are the actual moves  1) g3-c3<br>
+b2-c3   2) h2-h3 b4-c5   3) h3-f3 e2-f3    and we end up with the<br>
+situation we analyzed last time, that is</p>
+<p>$\xymatrix@=.3cm  @!C<br>
+@R=.7cm{.&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; \\ &amp;  &amp; &amp; \Black{2} \connS &amp; &amp;<br>
+\bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp;<br>
+\bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connS &amp; &amp; \SWhite \conneS &amp; &amp; &amp; \\ &amp; &amp; \bull{b}{4} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \Black{6} \connS &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp;<br>
+&amp; \bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp;<br>
+\SWhite \connS &amp; &amp; \SWhite \conneS  &amp;  &amp; \\ &amp; \SBlack \connbeginS &amp; &amp;<br>
+\SBlack \connS &amp; &amp; \BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3}<br>
+\conn &amp; &amp; \Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; . \\<br>
+&amp;  &amp; \Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; &amp; \\ &amp; &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
+\Black{5} \conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
+\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2}<br>
+&amp; &amp; &amp; \\ . &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; } $</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/dvonn-2-overload/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-310 post type-post status-publish format-standard hentry category-imath tag-blogging tag-connes tag-dvonn tag-geometry tag-latex tag-latexrender entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/">Latexrender and dvonn boards</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 9, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In order<br>
+to blog a bit about Dvonn-strategy, I made myself a simple Dvonn<br>
+LaTeX-template which works very well on paper but which gets mutilated<br>
+by Latexrender, for example the first situation of the  looks<br>
+like</p>
+<p>$~\xymatrix@=.3cm @!C @R=.7cm{ &amp; &amp; \Black{2} \connS &amp; &amp;<br>
+\bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp;<br>
+\bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connS &amp; &amp; \SWhite \conneS &amp; &amp;  \\ &amp; \bull{b}{4} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \Black{6} \connS &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp;<br>
+&amp; \bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp;<br>
+\SWhite \connS &amp; &amp; \SWhite \conneS  &amp;  \\ \SBlack \connbeginS &amp; &amp;<br>
+\SBlack \connS &amp; &amp; \BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3}<br>
+\conn &amp; &amp; \Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS  \\ &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; \\ &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp; \Black{5}<br>
+\conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp; \bull{f}{1} \con &amp; &amp;<br>
+\bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2} &amp; &amp;} $</p>
+<p>The<br>
+reason behind this unwanted clipping is that Latexrender uses<br>
+**convert** to take the relevant part of a ps-page containing only the<br>
+TeXed formula on an empty page by performing clipping and then converts<br>
+it into a GIF-file (or any other format you desire). The obvious way<br>
+round this is to enlarge my template by adding two additional rows and<br>
+columns and putting visible nonsense there (such as dots) to enlarge the<br>
+relevant part so that no clipping is done of essential info. But then<br>
+(1) the picture generated becomes even larger than that above and (2) I<br>
+don’t want you to see the extra nonsensical dots…  The essential line<br>
+in the **class.latexrender.php** file is</p>
+<p><code>$command =<br>
+$this-&gt;_convert_path." -density ".$this-&gt;_formula_density.<br>
+    " -trim -transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
+             $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
+<p>             So<br>
+I needed to delve into the [manual pages for the convert command](http://amath.colorado.edu/computing/software/man/convert.html)<br>
+of the ImageMagick-package. To my surprise, the *-trim* option (which I<br>
+thought to adjust somewhat by adding parameters) doesn’t exist! Still, I<br>
+got around my second problem using the *crop* option and around the<br>
+first by using the very useful *geometry* option. The latter is also<br>
+useful if you find that the size of the output of Latexrender is not<br>
+compatible with the size of your regular text. Of course you can amend<br>
+this somewhat by using the *extarticle* documentclass (as suggested) but<br>
+if you want to further adjust it, use for example</p>
+<p><code> -geometry<br>
+86%</code></p>
+<p>to size the output to exactly 86% (or whatever you need).<br>
+So, whenever I want to do some Dvonn-blogging from now on I’ll change my<br>
+class.latexrender.php file as follows</p>
+<p><code>  $command =<br>
+$this-&gt;_convert_path." -crop 0x0-10% -crop 0x0+10% -density<br>
+".$this-&gt;_formula_density.                     " -geometry 80%<br>
+-transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
+   $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
+<p>   which<br>
+produces the output</p>
+<p>$\xymatrix@=.3cm  @R=.7cm{.&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp;<br>
+&amp; &amp; &amp; \\ &amp;  &amp; &amp; \Black{2} \connS &amp; &amp; \bull{d}{5} \conn &amp; &amp; \bull{e}{5}<br>
+\conn &amp; &amp; \bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn<br>
+&amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \conneS &amp; &amp; &amp; \\ &amp; &amp;<br>
+\bull{b}{4} \conn &amp; &amp; \SBlack \connS &amp; &amp; \Black{6} \connS &amp; &amp;<br>
+\bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp; \bull{g}{4} \conn  &amp; &amp;<br>
+\bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\conneS  &amp;  &amp; \\ &amp; \SBlack \connbeginS &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3} \conn &amp; &amp;<br>
+\Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; . \\ &amp;  &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; &amp; \\ &amp; &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
+\Black{5} \conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
+\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2}<br>
+&amp; &amp; &amp; \\ . &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; } $</p>
+<p>which (I hope) you will<br>
+find slightly better…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -273,8 +566,7 @@ We will merely outline some aspects of the construction, without supplying any t
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/12/">12</a>
 <span aria-current="page" class="page-numbers current">13</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/14/">14</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/24/">24</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/15/">15</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/connes/page/14/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -290,7 +582,7 @@ We will merely outline some aspects of the construction, without supplying any t
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">418</span>
+        <span class="ssp-id" style="display:none">310</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
