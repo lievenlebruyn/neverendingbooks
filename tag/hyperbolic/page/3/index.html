@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,125 +147,244 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>hyperbolic</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-61 post type-post status-publish format-standard hentry category-featured tag-arty tag-arxiv tag-calabi-yau tag-dedekind tag-hyperbolic tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-quivers tag-riemann tag-simples tag-superpotential entry">
+	<div class="post-20 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-hyperbolic tag-mathieu tag-modular tag-permutation-representation entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/">Superpotentials and Calabi-Yaus</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons/">Hyperbolic Mathieu polygons</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 22, 2007 by lieven	</p>
+		Published June 27, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Yesterday, <a href="http://www.math.uu.nl/people/stienstra/">Jan Stienstra</a> gave a talk at <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a> entitled “Quivers, superpotentials and Dimer Models”. He started off by telling that the talk was based on a paper he put on the arXiv <a href="http://arxiv.org/abs/0711.0464">Hypergeometric Systems in two Variables, Quivers, Dimers and Dessins d’Enfants</a> but that he was not going to say a thing about dessins but would rather focuss on the connection with superpotentials instead…pleasing some members of the public, while driving others to utter despair.</p>
-<p>Anyway, it gave me the opportunity to figure out for myself what dessins might have to do with <strong>dimers</strong>, whathever these beasts are. Soon enough he put on a slide containing the definition of a dimer and from that moment on I was lost in my own thoughts… realizing that a <strong>dessin d’enfant had to be a dimer for the Dedekind tessellation of its associated Riemann surface!</strong><br>
-and a few minutes later I could slap myself on the head for not having thought of this before :</p>
-<blockquote><p>There is a natural way to associate to a Farey symbol (aka a permutation representation of the modular group) a quiver and a superpotential (aka a necklace) defining (conjecturally) a Calabi-Yau algebra! Moreover, different embeddings of the cuboid tree diagrams in the hyperbolic plane may (again conjecturally) give rise to all sorts of arty-farty fanshi-wanshi dualities…</p></blockquote>
-<p>I’ll give here the details of the simplest example I worked out during the talk and will come back to general procedure later, when I’ve done a reference check. I don’t claim any originality here and probably all of this is contained in Stienstra’s paper or in some physics-paper, so if you know of a reference, please leave a comment. Okay, remember the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> ?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif"></p>
-<p>So, all hyperbolic triangles we will encounter below are colored black or white. Now, take a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> and consider its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> in the hyperbolic plane. If we start with the Farey symbol</p>
-<p>[tex]\xymatrix{\infty \ar@{-}_{(1)}[r] &amp; 0 \ar@{-}_{\bullet}[r] &amp; 1 \ar@{-}_{(1)}[r] &amp; \infty} [/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimer.jpg" style="float:left;margin-right:10px;"> we get the special polygonal region bounded by the thick edges, the vertical edges are identified as are the two bottom edges. Hence, this fundamental domain has 6 vertices (the 5 blue dots and the point at $i \infty $) and 8 hyperbolic triangles (4 colored black, indicated by a black dot, and 4 white ones).</p>
-<p>Right, now let us associate a <strong>quiver</strong> to this triangulation (which embeds the quiver in the corresponding Riemann surface). The vertices of the triangulation are also the vertices of the quiver (so in our case we are going for a quiver with 6 vertices). Every hyperbolic edge in the triangulation gives one arrow in the quiver between the corresponding vertices. The orientation of the arrow is determined by the color of a triangle of which it is an edge : if the triangle is black, we run around its edges counter-clockwise and if the triangle is white we run over its edges clockwise (that is, the orientation of the arrow is independent of the choice of triangles to determine it). In our example, there is one arrows directed from the vertex at $i $ to the vertex at $0 $, whether you use the black triangle on the left to determine the orientation or the white triangle on the right. If we do this for all edges in the triangulation we arrive at the quiver below</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimerquiver.jpg" width="500"></p>
-<p>where x,y and z are the three finite vertices on the $\frac{1}{2} $-axis from bottom to top and where I’ve used the physics-convention for double arrows, that is there are two F-arrows, two G-arrows and two H-arrows. Observe that the quiver is of <strong>Calabi-Yau type</strong> meaning that there are as much arrows coming into a vertex as there are arrows leaving the vertex.</p>
-<p>Now that we have our quiver we determine the <strong>superpotential</strong> as follows. Fix an orientation on the Riemann surface (for example counter-clockwise) and sum over all black triangles the product of the edge-arrows counterclockwise <strong>MINUS</strong> sum over all white triangles<br>
-the product of the edge arrows counterclockwise. So, in our example we have the cubic superpotential</p>
-<p>$IH’B+HAG+G’DF+FEC-BHI-H’G’A-GFD-CEF’ $</p>
-<p>From this we get the associated noncommutative algebra, which is the quotient of the path algebra of the above quiver modulo the following ‘commutativity relations’</p>
-<p>$\begin{cases} GH &amp;=G’H’ \\ IH’ &amp;= IH \\ FE &amp;= F’E \\ F’G’ &amp;= FG \\ CF &amp;= CF’ \\ EC &amp;= GD \\ G’D &amp;= EC \\ HA &amp;= DF \\ DF’ &amp;= H’A \\ AG &amp;= BI \\ BI &amp;= AG’ \end{cases} $</p>
-<p>and <strong>morally</strong> this should be a Calabi-Yau algebra (( can someone who knows more about CYs verify this? )). This concludes the walk through of the procedure. Summarizing : <strong>to every Farey-symbol one associates a Calabi-Yau quiver and superpotential, possibly giving a Calabi-Yau algebra!</strong></p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m24hyperpolygon.gif" align="center/"></p>
+<p>Today we will link <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">modular quilts</a> (via their associated cuboid tree diagrams) to <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">special hyperbolic polygons</a>. The above drawing gives the hyperbolic polygon (the gray boundary) associated to the M(24) tree diagram (the black interior graph). In general, the correspondence goes as follows.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif" style="float:left;margin-right:10px;"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m12extendedgraph.gif" style="float:right;margin-left:10px;"> Recall that a cuboid tree diagram is a tree such that all internal vertices are 3-valent and have a specified ordering on the incident edges (given by walking counterclockwise around the vertex) and such that all leaf-vertices are tinted blue or red, the latter ones are paired via an involution (indicated by giving paired red vertices the same label). Introduce a new 2-valent vertex on all edges joining two internal vertices or a blue vertex to an internal vertex. So, the picture on the right corresponds to the tree diagram on the left. Equip this extended tree with a metric such that every edge has length equal to an f-edge in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">Dedekind tessellation</a>. Fix an edge having a red vertex and develop this isometrically onto the f-edge connecting $i $ to $\rho $ in the tessellation. Then, the extended tree develops uniquely along the f-edges of the tessellation and such that the circled black and blue vertices correspond to odd vertices, the circled red and added uncircled vertices correspond to even vertices in the tessellation. Starting from the above tree (and choosing the upper-left edge to start the embedding), we obtain the picture on the left (we have removed the added 2-valent vertices)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly2.gif"></p>
+
+<p>We will now associate a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">special hyperbolic polygon</a> to this tree. At a red vertex take the even line going through the vertex. If under the involution the red vertex is send to itself, the even edges will be paired. Otherwise, the line is a free side and will be paired to the free side containing the red vertex corresponding under the involution. At a blue vertex, take the two odd edges making an angle of $\frac{\pi}{3} $ with the tree-edge containing the blue vertex. These odd edges will be paired. If we do this procedure for all blue and red vertices, we obtain a special polygon (see the picture on the right, the two vertical lines are paired).<br>
+Conversely, suppose we start with a special polygon such as the one on the left below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly3.gif"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly4.gif"></p>
+
+<p>and consider all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the picture on the right above. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. This correspondence <strong>special polygons —&gt;&gt; tree diagrams</strong> is finite to one as we have made a choice in the starting red vertex and edge. If we would have taken the other edge containing a red vertex we would end up with the following special polygon</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly5.gif"></p>
+<p>It is no accident that these two special polygons consist of exactly 24 triangles of the Dedekind tessellation as they correspond to the index 12 subgroup of the modular group $\Gamma $ determining the 12-dimensional permutation representation of the Mathieu group $M_{12} $. Similarly, the top drawing has 48 hyperbolic triangles and corresponds to the 24-dimensional permutation representation of $M_{24} $. Another time we will make the connection with <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey series</a> which will allow us to give free generators of finite index subgroups.</p>
+<p><strong>Reference</strong></p>
+<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math. 113 (1991) 1053-1133</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons/">Continue reading<span class="screen-reader-text">Hyperbolic Mathieu polygons</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-42 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-riemann entry">
+	</div><div class="post-19 post type-post status-publish format-standard hentry category-featured tag-hyperbolic tag-mathieu tag-modular tag-permutation-representation tag-representations tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/">the iguanodon dissected</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams/">Modular quilts and cuboid tree diagrams</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published November 9, 2007 by lieven	</p>
+		Published June 25, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here the details of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=41">iguanodon series</a>. Start with the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequence</a> $F(n) $of order n which is the sequence of completely reduced fractions between 0 and 1 which, when in lowest terms, have denominators less than or equal to n, arranged in order of increasing size. Here are the first eight Fareys</p>
-<p>F(1) = {0⁄1, 1⁄1} <br>
-F(2) = {0⁄1, 1⁄2, 1⁄1} <br>
-F(3) = {0⁄1, 1⁄3, 1⁄2, 2⁄3, 1⁄1} <br>
-F(4) = {0⁄1, 1⁄4, 1⁄3, 1⁄2, 2⁄3, 3⁄4, 1⁄1}<br>
-F(5) = {0⁄1, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 1⁄1}<br>
-F(6) = {0⁄1, 1⁄6, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 5⁄6, 1⁄1}<br>
-F(7) = {0⁄1, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 1⁄1}<br>
-F(8) = {0⁄1, 1⁄8, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 3⁄8, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 5⁄8, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 7⁄8, 1⁄1}</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/landau.jpg" style="float:left;margin-right:10px;"> Farey sequences have plenty of mysterious properties. For example, in 1924 J. Franel and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Landau.html">Edmund Landau</a> proved that an asymptotic density result about Farey sequences is equivalent to the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis</a>.<br>
-More precisely, let a(n) be the number of terms in the Farey sequence F(n) (that is, a(1)=2,a(2)=3,…,a(8)=23 etc. This is sequence <a href="http://www.research.att.com/~njas/sequences/A005728">A005728</a> in the online integer sequences catalog).<br>
-Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equivalent to the Riemann hypothesis</p>
-<p>For every $\epsilon &gt; 0 $ there is a constant C depending on $\epsilon $ such that</p>
-<p>$\sum_{j=1}^{a(n)} | F(n)_j – \frac{j}{a(n)} | &lt; C n^{\frac{1}{2}+\epsilon} $</p>
-<p>when n goes to infinity. Anyway, let us continue our construction. Farey sequences are clearly symmetric around 1/2 so let us just take half of them, so we jump to 1 when we have reached 1/2. Let us extend this halved Farey on both sides with $\infty $ and call it the <strong>modified Farey sequence</strong> f(n). For example,</p>
-<p>$f(3) = {~\infty,0,\frac{1}{3},\frac{1}{2},1,\infty } $</p>
-<p>Now consider the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> in which we identify the two sides connected to $\infty $ and mark two consecutive Farey numbers as</p>
-<p>[tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex]</p>
-<p>That is, the Farey code associated to the modified sequence f(3) is</p>
-<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">earlier</a> that to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics for the sequence f(3)).</p>
-<p>Next, we can associate to this special polygon a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">cuboid tree diagram</a> by considering all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the left picture below. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. The obtained cuboid tree diagram is depicted on the right below.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif"></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuquilt.gif" style="float:left;margin-right:10px;"> Finally, identifying the red points (as they lie on geodesics connected to $\infty $ which are identified in the Farey code), adding even points on the remaining geodesics and numbering the obtained half-lines we obtain the dessin d’enfant given on the left hand side. To such a dessin we can associate its monodromy group which is a permutation group on the half-lines generated by an order two element indicating which half-lines make up a line and an order three element indicating which half-lines one encounters by walking counter-clockwise around a three-valent vertex. For the dessin on the left the group is therefore the subgroup of $S_{12} $ generated by the elements</p>
-<p>$\alpha = (1,2)(3,4)(5,6)(7,8)(9,10)(11,12) $</p>
-<p>$\beta = (1,2,3)(4,5,7)(8,9,11) $</p>
-<p>and a verification with GAP tells us that this group is the sporadic Mathieu group $M_{12} $. This concludes the description of the second member of the Iguanodon series. If you like to check that the first 8 iguanodons are indeed the simple groups</p>
-<p>$L_2(7), M_{12}, A_{16}, M_{24}, A_{28}, A_{40}, A_{48}, A_{60}, \ldots $</p>
-<p>the following dissection of the Iguanodon may prove useful</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo2.gif"></p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ellipticquilt.gif" style="float:left;margin-right:10px;"> Conjugacy classes of finite index subgroups of the <a href="http://en.wikipedia.org/wiki/Modular_group">modular group</a> $\Gamma = PSL_2(\mathbb{Z}) $ are determined by a combinatorial gadget : a <strong>modular quilt</strong>. By this we mean a finite connected graph drawn on a Riemann surface such that its vertices are either black or white. Moreover, every edge in the graph connects a black to a white vertex and the valency (that is, the number of edges incodent to a vertex) of a black vertex is either 1 or 2, that of a white vertex is either 1 or 3. Finally, for every white vertex of valency 3, there is a prescribed cyclic order on the edges incident to it.</p>
+<p>On the left a modular quilt consisting of 18 numbered edges (some vertices and edges re-appear) which gives a honeycomb tiling on a torus. All white vertices have valency 3 and the order of the edges is given by walking around a point in counterclockwise direction. For example, the order of the edges at the top left vertex (which re-appears at the middle right vertex) can be represented by the 3-cycle (6,11,14), that around the central vertex gives the 3-cycle (2,7,16).</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams/">Continue reading<span class="screen-reader-text">Modular quilts and cuboid tree diagrams</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-27 post type-post status-publish format-standard hentry category-featured tag-blackjack tag-conway tag-geometry tag-hyperbolic tag-mathieu tag-symmetry entry">
+	</div><div class="post-18 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-latex tag-modular entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-3/">Mathieu’s blackjack (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation/">The Dedekind tessellation</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 17, 2007 by lieven	</p>
+		Published June 22, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>If you only tune in now, you might want to have a look at the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">definition</a> of Mathieu’s blackjack and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=26">the first part</a> of the proof of the Conway-Ryba winning strategy involving the Steiner system S(5,6,12) and the Mathieu sporadic group $M_{12} $.</p>
-<p>We’re trying to disprove the existence of <strong>misfits</strong>, that is, of non-hexad positions having a total value of at least 21 such that every move to a hexad would increase the total value. So far, we succeeded in showing that such a misfit must have the patern</p>
-<p>$\begin{array}{|c|ccc|} \hline  6 &amp; III  &amp; \ast &amp; 9 \\  5 &amp; II &amp; 7 &amp; . \\ IV &amp;  I &amp; 8 &amp; . \\ \hline  &amp;  &amp;  &amp;  \end{array} $</p>
-<p>That is, a misfit must contain the 0-card (queen) and cannot contain the 10 or 11(jack) and must contain 3 of the four Romans. Now we will see that a misfit also contains precisely one of {5,6} (and consequently also exactly one card from {7,8,9}). To start, it is clear that it cannot contain BOTH 5 and 6 (then its total value can be at most 20). So we have to disprove that a misfit can miss {5,6} entirely (and so the two remaining cards (apart from the zero and the three Romans) must all belong to {7,8,9}).</p>
-<p>Lets assume the misfit misses 5 and 6 and does not contain 9. Then, it must contain 4 (otherwise, its column-distribution would be (0,3,3,0) and it would be a hexad). There are just three such positions possible</p>
-<p>$\begin{array}{|c|ccc|} \hline  . &amp; \ast  &amp; \ast &amp; . \\  . &amp; \ast &amp; \ast &amp; . \\ \ast &amp;  . &amp; \ast &amp; . \\ \hline – &amp; – &amp; ? &amp; ?  \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; \ast  &amp; \ast &amp; . \\  . &amp; . &amp; \ast &amp; . \\ \ast &amp;  \ast &amp; \ast &amp; . \\ \hline – &amp; + &amp; ? &amp; ?  \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; .  &amp; \ast &amp; . \\  . &amp; \ast &amp; \ast &amp; . \\ \ast &amp;  \ast &amp; \ast &amp; . \\ \hline – &amp; 0 &amp; ? &amp; ?  \end{array} $</p>
-<p>Neither of these can be misfits though. In the first one, there is an 8-&gt;5 move to a hexad of smaller total value (in the second a 7-&gt;5 move and in the third a 7-&gt;6 move). Right, so the 9 card must belong to a misfit. Assume it does not contain the 4-card, then part of the misfit looks like (with either a 7- or an 8-card added)</p>
-<p>$\begin{array}{|c|ccc|} \hline  . &amp; \ast  &amp; \ast &amp; \ast \\  . &amp; \ast &amp; ? &amp; . \\ . &amp;  \ast &amp; ? &amp; . \\ \hline  &amp;  &amp;  &amp;   \end{array} $ contained in the unique hexad $\begin{array}{|c|ccc|} \hline  \ast &amp; \ast  &amp; \ast &amp; \ast \\  . &amp; \ast &amp;  &amp; . \\ . &amp;  \ast &amp;  &amp; . \\ \hline  &amp;  &amp;  &amp;   \end{array} $</p>
-<p>Either way the moves 7-&gt;6 or 8-&gt;6 decrease the total value, so it cannot be a misfit. Therefore, a misfit must contain both the 4- and 9-card. So it is of the form on the left below</p>
-<p>$\begin{array}{|c|ccc|} \hline  . &amp; ?  &amp; \ast &amp; \ast \\  . &amp; ? &amp; ? &amp; . \\ \ast &amp;  ? &amp; ? &amp; . \\ \hline  &amp;  &amp;  &amp;     \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; .  &amp; \ast &amp; . \\  . &amp; \ast &amp; \ast &amp; \ast \\ \ast &amp;  \ast &amp; . &amp; . \\ \hline  – &amp; 0 &amp;  – &amp;   +  \end{array} $ $\begin{array}{|c|ccc|} \hline  . &amp; .  &amp; \ast &amp; \ast \\  . &amp; \ast &amp; \ast &amp; . \\ \ast &amp;  \ast &amp; . &amp; . \\ \hline  &amp;  &amp;  &amp;     \end{array} $</p>
-<p>If this is a genuine misfit only the move 9-&gt;10 to a hexad is possible (the move 9-&gt;11 is not possible as all BUT ONE of {0,1,2,3,4} is contained in the misfit). Now, the only hexad containing 0,4,10 and 2 from {1,2,3} is in the middle, giving us what the misfit must look like before the move, on the right. Finally, this cannot be a misfit as the move 7-&gt;5 decreases the total value.</p>
-<p>That is, we have proved the claim that a misfit must <strong>contain one of {5,6} and one of {7,8,9}</strong>. Right, now we can deliver the elegant finishing line of the Kahane-Ryba proof. A misfit must contain 0 and three among {1,2,3,4} (let us call the missing card s), one of $5+\epsilon $ with $0 \leq \epsilon \leq 1 $ and one of $7+\delta $ with $0 \leq \delta \leq 2 $. Then, the total value of the misfit is</p>
-<p>$~(0+1+2+3+4-s)+(5+\epsilon)+(7+\delta)=21+(1+\delta+\epsilon-s) $</p>
-<p>So, if this value is strictly greater than 21 (and we will see in a moment is has to be if it is at least 21) then we deduce that $s &lt; 1 + \delta + \epsilon \leq 4 $. Therefore $1+\delta+\epsilon $ belongs to the misfit. But then the move $1+\delta \epsilon \rightarrow s $ moves the misfit to a 6-tuple with total value 21 and hence (as we see in a moment) must be a hexad and hence this is a decreasing move! So, finally, there are no misfits!</p>
-<p>Hence, from every non-hexad pile of total value at least 21 we have a legal move to a hexad. Because the other player cannot move from an hexad to another hexad we are done with our strategy provided we can show (a) that the total value of any hexad is at least 21 and (b) that ALL 6-piles of total value 21 are hexads. As there are only 132 hexads it is easy enough to have their sum-distribution. Here it is</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/numberhexads.gif" align="center/"></p>
-<p>That is, (a) is proved by inspection and we see that there are 11 hexads of sum 21 (the <strong>light hexads</strong> in Conway-speak) and there are only 11 ways to get 21 as a sum of 6 distinct numbers from {0,1,..,11} so (b) follows. Btw. the obvious symmetry of the sum-distribution is another consequence of the duality t-&gt;11-t discussed briefly at the end of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=26">part 2</a>.</p>
-<p>Clearly, I’d rather have conceptual proofs for all these facts and briefly tried my hand. Luckily I did spot the following phrase on page 326 of Conway-Sloane (discussing the above distribution) :</p>
-<p>“It will not be easy to explain all the above observations. They are certainly connected with hyperbolic geometry and with the ‘hole’ structure of the Leech lattice.”</p>
-<p>So, I’d better leave it at this…</p>
-<p><strong>References</strong></p>
-<p>Joseph Kahane and Alexander J. Ryba, “<a href="http://www.combinatorics.org/Volume_8/PDF/v8i2r11.pdf">The hexad game</a>“</p>
-<p>John H. Conway and N. J.A. Sloane, “Sphere packings, Lattices and Groups” chp. 11 ‘The Golay codes and the Mathieu groups’</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-3/">Continue reading<span class="screen-reader-text">Mathieu’s blackjack (3)</span></a></div>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif" align="center"></p>
+<p>In 1877, <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Dedekind.html">Richard Dedekind</a> discovered one of the most famous pictures in mathematics : the black&amp;white tessellation of the upper half-plane in hyperbolic triangles. Recall that the group $SL_2(\mathbb{Z}) $ of all invertible 2×2 integer matrices with determinant $1$ acts on the upper halfplane via</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation/">Continue reading<span class="screen-reader-text">The Dedekind tessellation</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathieus-blackjack-3/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-64 post type-post status-publish format-standard hentry category-stories tag-dessin-denfants tag-elkies tag-galois tag-geometry tag-grothendieck tag-hyperbolic tag-klein tag-mathieu tag-modular tag-permutation-representation tag-riemann entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-rejected-proposal-ever/">The best rejected proposal ever</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 7, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/grothendieck.jpg" style="float:left;margin-right:10px;"><br>
+The Oscar in<br>
+the category <strong>The Best Rejected Research Proposal in Mathematics<br>
+(ever)</strong>     goes to … <a href="http://www-history.mcs.st-andrews.ac.uk/Biographies/Grothendieck.html">Alexander Grothendieck</a><br>
+for his proposal <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseFr.pdf">Esquisse d’un Programme</a>, Grothendieck\’s research program from 1983, written as<br>
+part of his application for a position at the CNRS, the French<br>
+equivalent of the NSF.  An English translation is<br>
+<a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseEng.pdf">available</a>.</p>
+<p>Here is one of the problems discussed :<br>
+  <strong>Give TWO non-trivial elements of<br>
+$Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $</strong>  the _absolute_<br>
+Galois group of the algebraic closure of the rational numbers<br>
+$\overline{\mathbb{Q}} $, that is the group of all<br>
+$\mathbb{Q} $-automorphisms of $\overline{\mathbb{Q}} $. One element<br>
+most of us can give (complex-conjugation) but to find any other<br>
+element turns out to be an extremely difficult task.</p>
+<p>To get a handle on<br>
+this problem, Grothendieck introduced his _’Dessins d’enfants’_<br>
+(Children’s drawings).  Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=62">last session</a> the pictures of the<br>
+left and right handed Monsieur Mathieu</p>
+<p><img src="https://lievenlebruyn.github.io/neverendingbooks/DATA/twomathieus.jpg"></p>
+<p>The left hand side drawing was associated to a map<br>
+$\mathbb{P}^1_{\mathbb{C}} \rightarrow \mathbb{P}^1_{\mathbb{C}} $ which was<br>
+defined over the field $\mathbb{Q} \sqrt{-11} $ whereas the right side<br>
+drawing was associated to the map given when one applies to all<br>
+coefficients the unique non-trivial automorphism in  the Galois group<br>
+$Gal(\mathbb{Q}\sqrt{-11}/\mathbb{Q}) $ (which is<br>
+complex-conjugation). Hence, the Galois group<br>
+$Gal(\mathbb{Q}\sqrt{-11}/\mathbb{Q}) $ acts _faithfully_ on the<br>
+drawings associated to maps $\mathbb{P}^1_{\mathbb{Q}\sqrt{-11}} \rightarrow<br>
+\mathbb{P}^1_{\mathbb{Q}\sqrt{-11}} $ which are ramified only over<br>
+the points ${ 0,1,\infty } $.</p>
+<p>Grothendieck’s idea was to<br>
+extend this to more general maps. Assume that a projective smooth curve<br>
+(a Riemann surface) X is defined over the algebraic numbers<br>
+$\overline{\mathbb{Q}} $ and <strong>assume</strong> that there is a map  $X<br>
+\rightarrow \mathbb{P}^1_{\mathbb{C}} $  ramified only over the points<br>
+${ 0,1,\infty } $, then we can repeat the procedure of last time and<br>
+draw a picture on X consisting of d edges (where d is the degree<br>
+of the map, that is the number of points lying over another point of<br>
+$\mathbb{P}^1_{\mathbb{C}} $) between white resp. black points (the<br>
+points of X lying over 1 (resp. over 0)).</p>
+<p>Call such a drawing a<br>
+<strong>‘dessin d\’enfant’</strong> and look at the collection of ALL dessins<br>
+d’enfants associated to ALL such maps where X runs over ALL curves<br>
+defined over $\overline{\mathbb{Q}} $. On this set, there is an action<br>
+of the <strong>absolute Galois group</strong><br>
+$Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ and if this action would be<br>
+faithful, then this would give us insight into this<br>
+group.  However, at that time even the existence of a map $X \rightarrow<br>
+\mathbb{P}^1 $ ramified in the three points ${ 0,1,\infty } $<br>
+seemed troublesome to prove, as Grothendieck recalls in his proposal</p>
+<blockquote><p> In more erudite terms, could it be true that<br>
+every projective  non-singular algebraic curve defined over a number<br>
+field occurs as a possible ‚ modular curve‚ parametrising<br>
+elliptic curves equipped with a suitable  rigidification? Such a<br>
+supposition seemed so crazy that I was almost embarrassed to submit<br>
+it to the competent people in the domain. Deligne  when I consulted<br>
+him found it crazy indeed, but didn’t have any counterexample up<br>
+his sleeve. Less than a year later, at the International Congress  in<br>
+Helsinki, the Soviet mathematician Bielyi announced exactly that result,<br>
+ with a proof of disconcerting simplicity which fit into two little<br>
+pages of a  letter of Deligne ‚ never, without a doubt, was such a<br>
+deep and disconcerting  result proved in so few lines! <br>
+In<br>
+the form in which Bielyi states it, his result essentially says that<br>
+ every algebraic curve defined over a number field can be obtained as<br>
+a  covering of the projective line ramified only over the points 0,<br>
+1 and infinity. This result seems to have remained more or less<br>
+unobserved. Yet, it appears  to me to have considerable importance. To<br>
+me, its essential message is  that there is a profound identity<br>
+between the combinatorics of finite maps  on the one hand, and the<br>
+geometry of algebraic curves defined over number fields on the<br>
+other. This deep result, together with the algebraic-  geometric<br>
+interpretation of maps, opens the door onto a new, unexplored  world within reach of all, who pass by without seeing it.
+ </p></blockquote>
+<p>Belyi’s proof is indeed relatively easy<br>
+(full details can be found in the paper <a href="http://www.math.jussieu.fr/~leila/Fschneps.pdf">Dessins d’enfants on the<br>
+Riemann sphere</a> by Leila<br>
+Schneps). Roughly it goes as follows : as both X and the map are<br>
+defined over $\overline{\mathbb{Q}} $ the map is only ramified over<br>
+(finitely many) $\overline{\mathbb{Q}} $-points. Let S be the finite<br>
+set of all Galois-conjugates of these points and consider the polynomial</p>
+<p>$f_0(z_0) = \prod_{s \in S} (z_0 -s) \in<br>
+\mathbb{Q}[z_0] $</p>
+<p>Now, do a<br>
+<a href="http://en.wikipedia.org/wiki/Resultant">resultant</a> trick. Consider the<br>
+polynomial  $f_1(z_1) = Res_{z_0}(\frac{d f_0}{d<br>
+z_0},f_0(z_0)-z_1) $  then the roots of $f_1(z_1) $ are exactly the<br>
+finite critical values of $f_0 $, $f_1 $ is again defined over<br>
+$\mathbb{Q} $ and has lower degree (in $z_1 $) than $f_0 $ in $z_1 $.<br>
+Continue this trick a finite number of times untill you have constructed<br>
+a polynomial $f_n(z_n) \in \mathbb{Q}[z_n] $ of degree zero.</p>
+<p>Composing<br>
+the original map with the maps $f_j $ in succession yields that all<br>
+ramified points of this composition are<br>
+$\mathbb{Q} $-points!  Now, we only have to limit the number of<br>
+these ramified $\mathbb{Q} $-points (let us call this set T) to three.</p>
+<p>Take any three elements of T, then there always exist integers $m,n<br>
+\in \mathbb{Z} $ such that the three points go under a linear<br>
+fractional transformation (a Moebius-function associated to a matrix in<br>
+$PGL_2(\mathbb{Q}) $) to ${ 0,\frac{m}{m+n},1 } $. Under the<br>
+transformation  $z \rightarrow \frac{(m+n)^{m+n}}{m^m<br>
+n^n}z^m(1-z)^n $  the points 0 and 1 go to 0 and<br>
+$\frac{m}{m+n} $ goes to 1 whence the ramified points of the<br>
+composition are one less in number than T. Continuing in this way we<br>
+can get the set of ramified $\mathbb{Q} $-points of a composition at<br>
+most having three elements and then a final Moebius transformation gets<br>
+them to ${ 0,1,\infty } $, done!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleincolour.jpg" style="float:left;margin-right:10px;"> As a tribute for this clever<br>
+argument, maps $X \rightarrow \mathbb{P}^1 $ ramified only in 0,1 and<br>
+$\infty $ are now called <strong>Belyi morphisms</strong>.  Here is an example of<br>
+a Belyi-morphism (and the corresponding dessin d’enfants) associated to<br>
+one of the most famous higher genus curves around : the <a href="http://math.ucr.edu/home/baez/klein.html">Klein<br>
+quartic</a> (if you haven’t done<br>
+so yet, take your time to go through this marvelous pre-blog post by<br>
+John Baez).</p>
+<p>One can define the Klein quartic as the plane projective<br>
+curve K with defining equation in<br>
+$\mathbb{P}^2_{\\mathbb{C}} $ given by   $X^3Y+Y^3Z+Z^3X = 0 $  K has<br>
+a large group of automorphism, namely the simple group of order<br>
+168  $G = PSL_2(\mathbb{F}_7) =<br>
+SL_3(\mathbb{F}_2) $  It is a classical fact (see for example<br>
+the excellent paper by Noam Elkies <a href="http://www.msri.org/publications/books/Book35/files/elkies.pdf">The Klein quartic in number theory</a>) that the quotient map  $K \rightarrow K/G =<br>
+\mathbb{P}^1_{\mathbb{C}} $  is ramified only in the points<br>
+0,1728 and $\infty $ and the number of points of K lying over them<br>
+are resp. 56, 84 and 24. Now, compose this map with the Moebius<br>
+transormation taking ${ 0,1728,\infty } \rightarrow { 0,1,\infty } $<br>
+then the resulting map is a Belyi-map for the Klein quartic.  A<br>
+topological construction of the Klein quartic is fitting 24 heptagons<br>
+together so that three meet in each vertex, see below for the gluing<br>
+data-picture in the hyperbolic plane : the different heptagons are given<br>
+a number but they appear several times telling how they must fit<br>
+together)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleinhepto.jpg"></p>
+<p>The resulting figure has exactly $\frac{7 \times 24}{2} =<br>
+84 $ edges and the 84 points of K lying over 1 (the white points in<br>
+the dessin) correspond to the midpoints of the edges. There are exactly<br>
+$\frac{7 \times 24}{3}=56 $ vertices corresponding to the 56 points<br>
+lying over 0 (the black points in the dessin). Hence, the dessin<br>
+d\’enfant associated to the Klein quartic is the figure traced out by<br>
+the edges on K.   Giving each of the 168 half-edges a<br>
+different number one assigns to the white points a permutation of order<br>
+two and to the three-valent black-points a permutation of order three,<br>
+whence to the Belyi map of the Klein quartic corresponds a<br>
+168-dimensional permutation representation of $SL_2(\mathbb{Z}) $,<br>
+which is not so surprising as the group of automorphisms is<br>
+$PSL_2(\mathbb{F}_7) $ and the permutation representation is just the<br>
+regular representation of this group.</p>
+<p>Next time we will see how<br>
+one can always associate to a curve defined over<br>
+$\overline{\mathbb{Q}} $ a permutation representation (via the Belyi<br>
+map and its dessin) of one of the congruence subgroups $\Gamma(2) $ or<br>
+$\Gamma_0(2) $ or of $SL_2(\mathbb{Z}) $ itself.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-best-rejected-proposal-ever/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -275,10 +394,7 @@ Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equ
 		<div class="nav-links"><a class="prev page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hyperbolic/page/2/">Previous</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hyperbolic/">1</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hyperbolic/page/2/">2</a>
-<span aria-current="page" class="page-numbers current">3</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hyperbolic/page/4/">4</a>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hyperbolic/page/5/">5</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hyperbolic/page/4/">Next</a></div>
+<span aria-current="page" class="page-numbers current">3</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -293,7 +409,7 @@ Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equ
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">27</span>
+        <span class="ssp-id" style="display:none">64</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

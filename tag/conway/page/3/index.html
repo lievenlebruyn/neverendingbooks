@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,223 +147,288 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Conway</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9083 post type-post status-publish format-standard hentry category-geometry category-gov tag-aperiodic-tiling tag-conway tag-cut-and-project tag-tiling entry">
+	<div class="post-8489 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-big-picture tag-conway tag-modular-group tag-monstrous-moonshine entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2/">Conway’s musical sequences (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/">Monstrous dessins 2</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 3, 2021 by lieven	</p>
+		Published July 24, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences">Conway musical sequence</a> is an infinite word in $L$ and $S$, containing no two consecutive $S$’s nor three consecutive $L$’s, such that all its inflations remain musical sequences.</p>
-<p>We’ve seen that such musical sequences encode an aperiodic tiling of the line in short ($S$) and long ($L$) intervals, and that such tilings are all finite locally isomorphic.</p>
-<p>But, apart from the middle $C$-sequences (the one-dimensional cartwheel tilings) we gave no examples of such tilings (or musical sequences). Let’s remedy this!</p>
-<p>Take any real number $c$ as long as it is not an integral combination of $1$ and $\tfrac{1}{\tau}$ (with $\tau$ the <a href="https://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a>) and assign to any integer $a \in \mathbb{Z}$ a tile<br>
-\[<br>
-P_c(a) = \begin{cases} S \\ L \end{cases} ~\text{iff}~\lceil c+(a+1)\frac{1}{\tau} \rceil – \lceil c+a \frac{1}{\tau} \rceil = \begin{cases} 0 \\ 1 \end{cases} \]<br>
-(instead of ceilings we might have taken floors, because of the restriction on $c$).</p>
-<p>With a little bit of work we see that the deflated word determined by $P_c$ is again of this type, more precisely $def(P_c) = P_{-(c-\lfloor c \rfloor)\frac{1}{\tau}}$. But then it also follows that inflated words are of this type, meaning that all $P_c$ define a musical sequence.</p>
-<p>Let’s just check that these sequences satisfy the gluing restrictions. If there is no integer between $c+a\tfrac{1}{\tau}$ and $c+(a+1)\tfrac{1}{\tau}$, because $2 \tfrac{1}{\tau} \approx 1.236$ there must be an interval in the preceding and the following $\tfrac{1}{\tau}$-interval, showing that an $S$ in the sequence has an $L$ on its left and right, so there are no two consecutive $S$’s in the sequences.</p>
+			<p>Let’s try to identify the $\Psi(n) = n \prod_{p|n}(1+\frac{1}{p})$ <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</a> with the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from the standard lattice $L_1$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</p>
+<p>Here are all $24=\Psi(12)$ lattices at hyperdistance $12$ from $L_1$ (the boundary lattices):</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12.jpg" width="100%"></p>
+<p>You can also see the $4 = \Psi(3)$ lattices at hyperdistance $3$ (those connected to $1$ with a red arrow) as well as the intermediate $12 = \Psi(6)$ lattices at hyperdistance $6$.</p>
+<p>The vertices of Conway’s Big Picture are the projective classes of integral sublattices of the standard lattice $\mathbb{Z}^2=\mathbb{Z} e_1 \oplus \mathbb{Z} e_2$.</p>
+<p>Let’s say our sublattice is generated by the integral vectors $v=(v_1,v_2)$ and $w=(w_1.w_2)$. How do we determine its class $L_{M,\frac{g}{h}}$ where $M \in \mathbb{Q}_+$ is a strictly positive rational number and $0 \leq \frac{g}{h} 
+Here’s an example: the sublattice (the thick dots) is spanned by the vectors $v=(2,1)$ and $w=(1,4)$</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap4.jpg" width="90%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/sublattice2114.jpg" width="60%"><br>
 </center>
-<p>Similarly, if two consecutive $\tfrac{1}{\tau}$-intervals have an integer in them, the next interval cannot contain an integer as $3 \tfrac{1}{\tau} \approx 1.854 <br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap5.jpg" width="90%"><br>
-</p>
-<p>Now we come to the essential point: these sequences can be obtained by the <a href="https://tilings.math.uni-bielefeld.de/glossary/cut-and-project/">cut-and-project method</a>.</p>
-<p>Take the line $L$ through the origin with slope $\tfrac{1}{\tau}$ and $L^{\perp}$ the line perpendicular it.</p>
-<p>Consider the unit square $H$ and $H_{\vec{\gamma}}=H + \vec{\gamma}$ its translation under a shift vector $\vec{\gamma}=(\gamma_x,\gamma_y)$ and let $\pi$ (or $\pi^{\perp}$) be the orthogonal projection of the plane onto $L$ (or onto $L^{\perp}$). One quickly computes that<br>
+<p>Well, we try to find a basechange matrix in $SL_2(\mathbb{Z})$ such that the new 2nd base vector is of the form $(0,z)$. To do this take coprime $(c,d) \in \mathbb{Z}^2$ such that $cv_1+dw_1=0$ and complete with $(a,b)$ satisfying $ad-bc=1$ via <a href="https://en.wikipedia.org/wiki/B%C3%A9zout%27s_theorem">Bezout</a> to a matrix in $SL_2(\mathbb{Z})$ such that<br>
 \[<br>
-\pi(a,b) = (\frac{\tau^2 a + \tau b}{1+\tau^2},\frac{\tau a + b}{1+\tau^2}) \quad \text{and} \quad<br>
-\pi^{\perp}(a,b) = (\frac{a-\tau b}{1+\tau^2},\frac{\tau^2b-\tau a}{1+\tau^2}) \]<br>
-In the picture, we take $\vec{\gamma}=(c,-\tau c)$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap1.jpg" width="70%"><br>
-</center>
-<p>The <strong>window</strong> $W$ will be the strip, parallel with $L$ with basis $\pi^{\perp}(H_{\vec{\gamma}})$.</p>
-<p>We <strong>cut</strong> the standard lattice $\mathbb{Z}^2$, of all points with integer coordinates in the plane, by retricting to the window $\mathcal{P}=\mathbb{Z}^2 \cap W$.</p>
-<p>Next, we <strong>project</strong> $\mathcal{P}$ onto the line $L$, and we get a set of endpoints of intervals which divide the line $L$ into short intervals of length $\tfrac{1}{\sqrt{1+\tau^2}}$ and long intervals of length $\tfrac{\tau}{\sqrt{1+\tau^2}}$.</p>
-<p>For $(a,b) \in W$, the interval will be short if $(a,b+1) \in W$ and long if $(a+1,b) \in W$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap2.jpg" width="80%"><br>
-</center>
-<p>Because these intervals differ by a factor $\tau$ in length, we get a tiling of the line by short intervals $S$ and long intervals $L$. It is easy to see that they satisfy the gluing restrictions (remember, no two consecutive short intervals and no three consecutive long intervals): the horizontal width of the window $W$ is $1+\tau \approx 2.618$ (so there cannot be three consecutive long intervals in the projection) and the vertical width of the window $W$ is $1+\tfrac{1}{\tau} = \tau \approx 1.618$ so there cannot be two consecutive short intervals in the projection.</p>
-<p>Ready for the punchline?</p>
-<p>The sequence obtained from projecting $\mathcal{P}$ is equal to the sequence $P_{(1+\tau^2)c}$. So, we get all musical sequences of this form from the cut-and-project method!</p>
-<p>On $L^{\perp}$ the two end-points of the window are<br>
+\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \begin{bmatrix} v_1 &amp; v_2 \\ w_1 &amp; w_2 \end{bmatrix} = \begin{bmatrix} x &amp; y \\ 0 &amp; z \end{bmatrix} \]<br>
+then the sublattice is of class $L_{\frac{x}{z},\frac{y}{z}~mod~1}$.</p>
+<p>In the example, we have<br>
 \[<br>
-\begin{cases}<br>
-\pi^{\perp}(c+1,-\tau c) = (\frac{(1+\tau^2)c+1}{1+\tau^2},- \tau \frac{(1+\tau^2)c+1}{1+\tau^2}) \\<br>
- \pi^{\perp}(c,-\tau c+1) = (\frac{(1+\tau^2)c-\tau}{1+\tau^2},-\tau \frac{(1+\tau^2)c-\tau}{1+\tau^2})<br>
- \end{cases} \]<br>
-Therefore, a point $(a,b) \in \mathbb{Z}^2$ lies in the window $W$ if and only if<br>
+\begin{bmatrix} 0 &amp; 1 \\ -1 &amp; 2 \end{bmatrix} \begin{bmatrix} 2 &amp; 1 \\ 1  &amp; 4 \end{bmatrix} = \begin{bmatrix} 1 &amp; 4 \\ 0 &amp; 7 \end{bmatrix} \]<br>
+so this sublattice is of class $L_{\frac{1}{7},\frac{4}{7}}$.</p>
+<p>Starting from a class $L_{M,\frac{g}{h}}$ it is easy to work out its hyperdistance from $L_1$: let $d$ be the smallest natural number making the corresponding matrix integral<br>
 \[<br>
-(1+\tau^2)c-\tau <br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap6.jpg" width="90%"><br>
-</p>
-<p>and from the inequalities above this implies that both $(a+1,b+1)$ and $(a+1,b+2)$ are in $W$, giving a short interval $S$ in the projection.</p>
-<p>(2) : If $\lceil (1+\tau^2)c + (b+1)\tau \rceil – \lceil (1+\tau^2)c+b \tau \rceil =1$, then there must be an integer $a$ such that $(1+\tau^2)c+b \tau <br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap7.jpg" width="90%"><br>
-</p>
-<p>giving from the inequalities that both $(a+1,b+1)$ and $(a+2,b+1)$ are in $W$, giving a long interval $L$ in the projection, finishing the proof.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-8990 post type-post status-publish format-standard hentry category-groups category-math category-number-theory tag-borcherds tag-bruhat tag-conway tag-de-jonquiere tag-eisenbud tag-fischer tag-frenkel tag-griess tag-hardy tag-harris tag-leech tag-lepowski tag-lie tag-mathieu tag-mckay tag-meurman tag-norton tag-ono tag-ramanujan tag-steiner tag-stillwell entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/borcherds-favourite-numbers/">Borcherds’ favourite numbers</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published March 2, 2021 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Whenever I visit someone’s YouTube or Twitter profile page, I hope to see an interesting banner image. Here’s the one from <a href="https://www.youtube.com/channel/UCIyDqfi_cbkp-RU20aBF-MQ">Richard Borcherds’ YouTube Channel</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BorcherdsNumbers.jpg" width="100%"></p>
-<p>Not too surprisingly for Borcherds, almost all of these numbers are related to the <a href="https://en.wikipedia.org/wiki/Monster_group">monster group</a> or its <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">moonshine</a>.</p>
-<p>Let’s try to decode them, in no particular order.</p>
-<p><strong>196884</strong></p>
-<p><a href="https://en.wikipedia.org/wiki/John_McKay_(mathematician)">John McKay’s</a> observation $196884 = 1 + 196883$ was the start of the whole ‘monstrous moonshine’ industry. Here, $1$ and $196883$ are the dimensions of the two smallest irreducible representations of the monster simple group, and $196884$ is the first non-trivial coefficient in <a href="https://en.wikipedia.org/wiki/J-invariant">Klein’s j-function</a> in number theory.</p>
-<p>$196884$ is also the dimension of the space in which <a href="https://en.wikipedia.org/wiki/Robert_Griess">Robert Griess</a> constructed the Monster, following <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Simon Norton’s</a> lead that there should be an algebra structure on the monster-representation of that dimension. This algebra is now known as the <a href="https://en.wikipedia.org/wiki/Griess_algebra">Griess algebra</a>.</p>
-<p>Here’s a recent talk by Griess <a href="https://www.youtube.com/watch?v=Zynb7VKRr-U">“My life and times with the sporadic simple groups”</a> in which he tells about his construction of the monster (relevant part starting at 1:15:53 into the movie).</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/Zynb7VKRr-U?start=4553" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p><strong>1729</strong></p>
-<p>1729 is the second (and most famous) <a href="https://en.wikipedia.org/wiki/Taxicab_number">taxicab number</a>. A long time ago I did write a post about the classic Ramanujan-Hardy story <a href="https://en.wikipedia.org/wiki/Ken_Ono">the taxicab curve</a> (note to self: try to tidy up the layout of some old posts!).</p>
-<p>Recently, connections between Ramanujan’s observation and K3-surfaces were discovered. Emory University has an enticing press release about this: <a href="http://esciencecommons.blogspot.com/2015/10/mathematicians-find-magic-key-to-drive.html">Mathematicians find ‘magic key’ to drive Ramanujan’s taxi-cab number</a>. The paper itself is <a href="https://arxiv.org/abs/1510.00735">here</a>.</p>
-<blockquote><p>“We’ve found that Ramanujan actually discovered a K3 surface more than 30 years before others started studying K3 surfaces and they were even named. It turns out that Ramanujan’s work anticipated deep structures that have become fundamental objects in arithmetic geometry, number theory and physics.”</p>
-<p><a href="https://en.wikipedia.org/wiki/Ken_Ono">Ken Ono</a></p></blockquote>
-<p><strong>24</strong></p>
-<p>There’s no other number like $24$ responsible for the existence of sporadic simple groups.</p>
-<p>24 is the length of the <a href="https://en.wikipedia.org/wiki/Binary_Golay_code#:~:text=In%20mathematics%20and%20electronics%20engineering,finite%20sporadic%20groups%20in%20mathematics.">binary Golay code</a>, with isomorphism group the sporadic <a href="https://en.wikipedia.org/wiki/Mathieu_group">Mathieu group</a> $M_24$ and hence all of the other Mathieu-groups as subgroups.</p>
-<p>24 is the dimension of the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a>, with isomorphism group the Conway group $Co_0 = .0$ (dotto), giving us modulo its center the sporadic group $Co_1=.1$ and the other <a href="https://en.wikipedia.org/wiki/Conway_group">Conway groups</a> $Co_2=.2, Co_3=.3$, and all other sporadics of the second generation in the <a href="https://en.wikipedia.org/wiki/Pariah_group">happy family</a> as subquotients (McL,HS,Suz and $HJ=J_2$)</p>
-<p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/SporadicGroups.svg/680px-SporadicGroups.svg.png" width="60%"><br>
-</center>
-<p>24 is the central charge of the <a href="https://en.wikipedia.org/wiki/Monster_vertex_algebra">Monster vertex algebra</a> constructed by Frenkel, Lepowski and Meurman. Most experts believe that the Monster’s reason of existence is that it is the symmetry group of this vertex algebra. John Conway was one among few others hoping for a nicer explanation, as he said in this <a href="https://www.youtube.com/watch?v=lbN8EMcOH5o">interview with Alex Ryba</a>.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/lbN8EMcOH5o" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>24 is also an important number in <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a>, see for example the post <a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24">the defining property of 24</a>. There’s a lot more to say on this, but I’ll save it for another day.</p>
-<p><strong>60</strong></p>
-<p>60 is, of course, the order of the smallest non-Abelian simple group, $A_5$, the rotation symmetry group of the icosahedron. $A_5$ is the symmetry group of choice for most viruses <a href="https://lievenlebruyn.github.io/neverendingbooks/the-symmetries-of-covid-19">but not the Corona-virus</a>.</p>
-<p><strong>3264</strong></p>
-<p>3264 is the correct solution to <a href="https://en.wikipedia.org/wiki/Steiner%27s_conic_problem">Steiner’s conic problem</a> asking for the number of conics in $\mathbb{P}^2_{\mathbb{C}}$ tangent to five given conics in general position.</p>
-<p></p><center><br>
-<img decoding="async" src="https://www.juliahomotopycontinuation.org/images/given_conics_example.png" width="60%"><br>
-</center>
-<p>Steiner himself claimed that there were $7776=6^5$ such conics, but realised later that he was wrong. The correct number was first given by <a href="https://en.wikipedia.org/wiki/Ernest_de_Jonqui%C3%A8res">Ernest de Jonquières</a> in 1859, but a rigorous proof had to await the advent of modern intersection theory.</p>
-<p>Eisenbud and Harris wrote a book on intersection theory in algebraic geometry, freely available online: <a href="https://scholar.harvard.edu/files/joeharris/files/000-final-3264.pdf">3264 and all that</a>.</p>
-<p><strong>248</strong></p>
-<p>248 is the dimension of the exceptional simple Lie group <a href="https://en.wikipedia.org/wiki/E8_(mathematics)">$E_8$</a>. $E_8$ is also connected to the monster group.</p>
-<p>If you take two Fischer involutions in the monster (elements of conjugacy class 2A) and multiply them, the resulting element surprisingly belongs to one of just 9 conjugacy classes:</p>
-<p>1A,2A,2B,3A,3C,4A,4B,5A or 6A</p>
-<p>The orders of these elements are exactly the dimensions of the fundamental root for the extended $E_8$ Dynkin diagram.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/e8monster.png"></p>
-<p>This is yet another moonshine observation by John McKay and I wrote a couple of posts about it and about Duncan’s solution: <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">the monster graph and McKay’s observation</a>, and <a href="https://lievenlebruyn.github.io/neverendingbooks/e8-from-moonshine-groups">$E_8$ from moonshine groups</a>.</p>
-<p><strong>163</strong></p>
-<p>163 is a remarkable number because of the ‘modular miracle’<br>
+d. \begin{bmatrix} M &amp; \frac{g}{h} \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} u &amp; v \\ 0 &amp; w \end{bmatrix} \in M_2(\mathbb{Z}) \]<br>
+then $L_{M,\frac{g}{h}}$ is at hyperdistance $u . w$ from $L_1$.</p>
+<p>Now that we know how to find the lattice class of any sublattice of $\mathbb{Z}^2$, let us assign a class to any point $[c:d]$ of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
+<p>As $gcd(c,d)=1$, by Bezout we can find a integral matrix with determinant $1$<br>
 \[<br>
-e^{\pi \sqrt{163}} = 262537412640768743.99999999999925… \]<br>
-This is somewhat related to moonshine, or at least to Klein’s j-function, which by a result of Kronecker’s detects the classnumber of imaginary quadratic fields $\mathbb{Q}(\sqrt{-D})$ and produces integers if the classnumber is one (as is the case for $\mathbb{Q}(\sqrt{-163})$).</p>
-<p>The details are in the post <a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-miracle-of-163">the miracle of 163</a>, or in the paper by John Stillwell, <a href="https://www.jstor.org/stable/2695682?seq=1#metadata_info_tab_contents">Modular Miracles</a>, The American Mathematical Monthly, 108 (2001) 70-76.</p>
-<p>Richard Borcherds, the math-vlogger, has an entertaining video about this story: <a href="https://www.youtube.com/watch?v=a9k_QmZbwX8">MegaFavNumbers 262537412680768000</a></p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/a9k_QmZbwX8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>His description of the $j$-function (at 4:13 in the movie) is simply hilarious!</p>
-<p>Borcherds connects $163$ to the monster moonshine via the $j$-function, but there’s another one.</p>
-<p>The monster group has $194$ conjugacy classes and monstrous moonshine assigns a ‘moonshine function’ to each conjugacy class (the $j$-function is assigned to the identity element). However, these $194$ functions are not linearly independent and the space spanned by them has dimension exactly $163$.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/borcherds-favourite-numbers/#comments">One Comment</a></span>		</div>
-	</article>
-	</div><div class="post-8955 post type-post status-publish format-standard hentry category-geometry category-gov category-groups tag-conway tag-cut-and-project tag-musical-sequence tag-penrose tag-penrose-tiling tag-tilings entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/">Conway’s musical sequences</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published March 2, 2021 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Before we’ll come to applications of <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals">quasicrystals to viruses</a> it is perhaps useful to illustrate essential topics such as deflation, inflation, aperiodicity, local isomorphism and the cut-and project method in the simplest of cases, that of $1$-dimensional tilings.</p>
-<p>We want to tile the line $\mathbb{R}^1$ with two kinds of tiles, short ($S$) and ($L$) long intervals, differing by a <a href="https://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a> factor $\tau=\tfrac{1}{2}(1+\sqrt{5}) \approx 1.618$.<br>
+S_{[c:d]} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \]<br>
+But then the matrix<br>
+\[<br>
+\begin{bmatrix} a.n &amp; b.n \\ c &amp; d \end{bmatrix} \]<br>
+has determinant $n$.</p>
+<p>Working backwards we see that the class $L_{[c:d]}$ of the sublattice of $\mathbb{Z}^2$ spanned by the vectors $(a.n,b.n)$ and $(c,d)$ is of hyperdistance $n$ from $L_1$.</p>
+<p>This is how the correspondence between points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ and classes in Conway’s big picture at hyperdistance $n$ from $L_1$ works.</p>
+<p>Let’s do an example. Take the point $[7:3] \in \mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">last time</a>), then<br>
+\[<br>
+\begin{bmatrix} -2 &amp; -1 \\ 7 &amp; 3 \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
+so we have to determine the class of the sublattice spanned by $(-24,-12)$ and $(7,3)$. As before we have to compute<br>
+\[<br>
+\begin{bmatrix} -2 &amp; -7 \\ 7 &amp; 24 \end{bmatrix} \begin{bmatrix} -24 &amp; -12 \\ 7 &amp; 3 \end{bmatrix} = \begin{bmatrix} -1 &amp; 3 \\ 0 &amp; -12 \end{bmatrix} \]<br>
+giving us that the class $L_{[7:3]} = L_{\frac{1}{12}\frac{3}{4}}$ (remember that the second term must be taken $mod~1$).</p>
+<p>If you do this for all points in $\mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (and $\mathbb{P}^1(\mathbb{Z}/6\mathbb{Z})$ and $\mathbb{P}^1(\mathbb{Z}/3 \mathbb{Z})$) you get this version of the picture we started with</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12coordinates.jpg" width="100%"><br>
+</center>
+<p>You’ll spot that the preimages of a canonical coordinate of $\mathbb{P}^1(\mathbb{Z}/m\mathbb{Z})$ for $m | n$ are the very same coordinate together with ‘new’ canonical coordinates in $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
+<p>To see that this correspondence is one-to-one and that the index of the congruence subgroup<br>
+\[<br>
+\Gamma_0(n) = \{ \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}~|~n|r~\text{and}~ps-qr=1 \} \]<br>
+in the full modular group $\Gamma = PSL_2(\mathbb{Z})$ is equal to $\Psi(n)$ it is useful to consider the action of $PGL_2(\mathbb{Q})^+$ on the right on the classes of lattices.</p>
+<p>The stabilizer of $L_1$ is the full modular group $\Gamma$ and the stabilizer of any class is a suitable conjugate of $\Gamma$. For example, for the class $L_n$ (that is, of the sublattice spanned by $(n,0)$ and $(0,1)$, which is of hyperdistance $n$ from $L_1$) this stabilizer is<br>
+\[<br>
+Stab(L_n) = \{ \begin{bmatrix} a &amp; \frac{b}{n} \\ c.n &amp; d \end{bmatrix}~|~ad-bc = 1 \} \]<br>
+and a very useful observation is that<br>
+\[<br>
+Stab(L_1) \cap Stab(L_n) = \Gamma_0(n) \]<br>
+This is the way Conway likes us to think about the congruence subgroup $\Gamma_0(n)$: it is the joint stabilizer of the classes $L_1$ and $L_n$ (as well as all classes in the ‘thread’ $L_m$ with $m | n$).</p>
+<p>On the other hand, $\Gamma$ acts by rotations on the big picture: it only fixes $L_1$ and maps a class to another one of the same hyperdistance from $L_1$.The index of $\Gamma_0(n)$ in $\Gamma$ is then the number of classes at hyperdistance $n$.</p>
+<p>To see that this number is $\Psi(n)$, first check that the classes at hyperdistance $p^k$ for $p$ a prime number and for all $k$ for the $p+1$ free valent tree with root $L_1$, so there are exactly $p^{k-1}(p+1)$ classes as hyperdistance $p^k$.</p>
+<p>To get from this that the number of hyperdistance $n$ classes is indeed $\Psi(n) = \prod_{p|n}p^{v_p(n)-1}(p+1)$ we have to use the prime- factorisation of the hyperdistance (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">this post</a>).</p>
+<p>The fundamental domain for the action of $\Gamma_0(12)$ by Moebius tranfos on the upper half plane must then consist of $48=2 \Psi(12)$ black or white hyperbolic triangles<br>
 </p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms1.jpg" width="50%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.png" width="60%"><br>
 </center>
-<p>Clearly, no two tiles may overlap and we impose a <strong>gluing restriction</strong>: there can be no two consecutive $S$-intervals in the tiling, and no three consecutive $L$-intervals.</p>
-<p>The <strong>code</strong> of a tiling is a doubly infinite word in $S$ and $L$ such that there are no two consecutive $S$’s nor three consecutive $L$’s. For example<br>
-\[<br>
-\sigma = \dots LSLLSLS\underline{L}LSLLSL \dots \]<br>
-We underline one tile to distinguish the sequence from shifts of it.</p>
-<p><strong>Conway’s musical sequences</strong> will be special codes (or tilings), allowing for the inverse operations of <strong>inflation</strong> and <strong>deflation</strong>, terms coined by <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> in relation to Penrose tilings. The musical sequences are important to understand Conway’s worms (sometimes called “wormholes”) which are strings of Long and Short bow ties in a Penrose tiling, and to measure the distances between Amman bars. In fact, many of the properties of Penrose tilings and $3$-dimensional quasicrystals (for example, local isomorphism) have their counterparts for tilings having a musical sequence as code.</p>
+<p>Next time we’ll see how to deduce the ‘monstrous’ Grothendieck dessin d’enfant for $\Gamma_0(12)$ from it</p>
 <p></p><center><br>
-<img decoding="async" src="https://static01.nyt.com/images/2020/04/18/obituaries/14Conway1/14Conway1-facebookJumbo.jpg" width="80%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"><br>
 </center>
-<p>Conway’s investigations of Penrose tiles held up work on the <a href="https://en.wikipedia.org/wiki/ATLAS_of_Finite_Groups">ATLAS-project</a> and caused some problems at home:</p>
-<blockquote><p>“In pursuing his investigations, he unsurped some of his wife Eileen’s territory, covering the dining table with an infinite nuisance of tiles. He cut them out himself, causing his right hand to hurt with cramps for days. To Eileen’s dismay, he studied the dining table mosaic for a year, relegating family meals to the kitchen and prohibiting dinner parties.”</p>
-<p>From <a href="https://siobhanroberts.com/genius-at-play/">“Genius at Play – The curious mind of John Horton Conway”</a> by Siobhan Roberts
-</p></blockquote>
-<p>Let’s investigate inflation and deflation of these tilings.</p>
-<p>The point of the golden factor $\tau$ is to allow for <strong>deflation</strong>. That is, we can replace a tiling by another one with tiles $S$ and $L$ both a factor $\tfrac{1}{\tau}=\tau-1 \approx 0.618$ smaller than the original tiles. If the original $S$-tile has length $a$ (and the $L$-tile length $\tau a$), then the new tile $S$ wil have length $\tfrac{1}{\tau}a$ and the new $L$-tile length $a$.<br>
-We do this by replacing each old $S$-tile by a new $L$-tile, and to break up any old $L$-tile in a new $L$ and new $S$-tile, as $\tau a = a + \tfrac{1}{\tau}a$ (note that $\tau^2=\tau+1$)<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms2.jpg" width="70%"><br>
-</center>
-<p>To get the code of the deflated tiling we replace each letter $S$ by a letter $L$ and each $L$ by $LS$. The underlined letter will be the first letter of the deflated underlined letter in the original sequence. The deflated sequence of the one above is<br>
-\[<br>
-def(\sigma) = \dots LSLLSLSLLSL\underline{L}SLSLLSLSLLS \dots \]<br>
-and it is easy to see that the deflated tiling satisfies again the gluing condition.</p>
-<p>Certain of these tilings (not all!) allow for an inverse to deflation, called <strong>inflation</strong>, increasing the size of the tiles by a factor $\tau$.</p>
-<p>Starting from a tiling we divide each $L$-tile in half and these mid-points will be end-points of the tiles in the new tiling, erasing all endpoints of the original one. The inflated tiling will have two sorts of tiles, a new short one $S$ of length $\tau a$ obtained from the end-half of an original $L$-tile, followed b the start-half of an original $L$-tile, and a new long tile $L$ of length $\tau^2 a = (\tau+1) a$, made of the end-half of an original $L$, followed by an original $S$, followed by the start-half of an original $L$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms3.jpg" width="70%"><br>
-</center>
-<p>We get the code of the inflated tiling by replacing first each $L$ by $ll$ and subsequently replace each word $lSl$ by a letter $L$ and each $ll$ by $S$. An example,<br>
-\[<br>
-\sigma = \dots LSLLSLSLLSL\underline{L}SLSLLSLSLLS \dots \\<br>
-\dots llSllllSllSllllSlll\underline{l}SllSllllSllSllllS \dots \\<br>
-inf(\sigma) = \dots (l)LSLLSLS\underline{L}LSLLS(lS) \dots \]</p>
-<p>But, the inflated tiling may no longer satisfy the gluing condition. An example<br>
-\[<br>
-\dots LSLSLSL \dots \mapsto \dots llSllSllSll \dots \mapsto \dots (l)LLL(l) \dots \]</p>
-<p>A <strong>Conway musical sequence</strong> is the code of a tiling $\sigma$ such that all its consecutive inflations $inf^n(\sigma)$ satisfy the gluing condition. For the corresponding <strong>Conway tiling</strong> $\sigma$ we have that<br>
-\[<br>
-def(inf(\sigma))=\sigma=inf(def(\sigma)) \]</p>
-<p>Let’s construct at least two such Conway tilings (later we’ll see that there are uncountably many). Take $C_n=def^n(LS\underline{L})$ and write it in a special form to highlight symmetries.<br>
-\begin{eqnarray*}<br>
-C_0 =&amp; (L.S)\underline{L} \\<br>
-C_1 =&amp; L(S.L)\underline{L}S \\<br>
-C_2 =&amp; LSL(L.S)\underline{L}SL \\<br>
-C_3 =&amp; LSLLSL(S.L)\underline{L}SLLS \\<br>
-C_4 =&amp; LSLLSLSLLSL(L.S)\underline{L}SLLSLSL<br>
-\end{eqnarray*}</p>
-<p>The even terms have middle-part $(L.S)$ and the odd ones $(S.L)$. The remaing left and right parts are each others reflexion (or part of it). This is easily seen by induction as are the inclusions<br>
-\[<br>
-C_0 \subset C_2 \subset C_4 \subset \dots \subset C_{even}  \quad \text{and} \quad C_1 \subset C_3 \subset C_5 \subset \dots \subset C_{odd} \]</p>
-<p>$C_{even}$ and $C_{odd}$ are special Conway musical sequences, called the <strong>middle $C$-sequences</strong>, and are each others inflation and deflation. If you are familiar with Penrose tilings, these are the $1$-dimensional counterparts of the cartwheel Penrose tiling (here with the $10$ Conway worms emanating from the center, and with the borders of the first few cartwheels drawn).</p>
-<p></p><center><br>
-<img decoding="async" src="https://ksuweb.kennesaw.edu/~sedwar77/tile/aperiodic/penrose2/worms.gif" width="80%"><br>
-</center>
-<p>A direct consequence of inflation on Conway’s musical sequences is that the corresponding tiling is <strong>aperiodic</strong>, that is, it has no translation symmetry.</p>
-<p>For, inflation only depends on the local configuration of tiles, so if translation by $R$ is a symmetry of a musical sequence $\sigma$ then it is also a symmetry of $inf(\sigma)$, and so also of $inf^n(\sigma)$. But for large $n$ we will have that $R Returning to the middle C-sequences, what was the point of starting with $C_0 = LSL$? Well, it follows directly from the gluing restrictions that any letter in a musical sequence is part of a subword $LSL$ of $\sigma$. But then, every finite subword $W$ of $\sigma$ is also a subword of $C_{2n}$ for some large $n$.</p>
-<p></p>For, let $d$ be the length of the interval corresponding to $W$ and choose $n$ such that $d &gt; \tau^{2n} a$ then the interval of the line corresponding to $W$ is contained in a single tile in $inf^{2n}(\sigma)$ and this tile belongs to a subword $LSL$ of $inf^{2n}(\sigma)$. But then $W$ will be a subword of the $2n$-th deflation of that interval $LSL \subset inf^{2n}(\sigma)$, which is $C_{2n}$.
-<p></p>Or, as Conway would phrase it with respect to Penrose tilings (quote again from Siobhan Roberts’ book)
-<blockquote><p>“Every points is in the cartwheel somewhere. If you jab your finger anywhere, on any point anywhere on teh pattern, you are part of a cartwheel. The whole ting is overlapping cartwheels.”</p></blockquote>
-<p></p>An immediate consequence is the <strong>local isomorphism theorem</strong>: Every subword of a musical sequence $\sigma$ appears infinitely many times as subword of any other musical sequence. That is, one cannot distinguish two tilings of the line with musical sequence codes from each other by looking at finite intervals!
-<p></p>The argument is similar to the one above. The finite interval corresponding to the subword lies in a unique tile of $inf^n(\sigma)$ for $n$ large enough. Now, take another musical sequence $\mu$ and consider any of the infinitely many tiles of the same type  in $inf^n(\mu)$, then $def^n$ of such a tile will contain the subword in $\phi$.
-<p></p>Another time, we’ll see that musical sequences can be produced by the ‘cut-and-project’-method (what I called the ‘windows’-method <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals">before</a>).<br>
-This time we will project parts of the standard $2$-dimensional lattice $\mathbb{Z}^2$ onto the line, which is a lot easier to visualise than de Bruijn’s projection from $\mathbb{R}^5$ to produce Penrose tilings or the projection from six dimensional space to harvest quasicrystals.
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8480 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-noncommutative category-number-theory tag-conway tag-dessins-denfant tag-grothendieck tag-mckay tag-monster tag-moonshine tag-ono tag-stein entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/">Monstrous dessins 1</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 22, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6">Dedekind’s Psi-function</a> $\Psi(n)= n \prod_{p |n}(1 + \frac{1}{p})$ pops up in a number of topics:</p>
+<ul>
+<li>$\Psi(n)$ is the index of the congruence subgroup $\Gamma_0(n)$ in the modular group $\Gamma=PSL_2(\mathbb{Z})$,</li>
+<li>$\Psi(n)$ is the number of points in the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$,</li>
+<li>$\Psi(n)$ is the number of classes of $2$-dimensional lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">Conway’s big picture</a> from the standard lattice $L_1$,</li>
+<li>$\Psi(n)$ is the number of admissible maximal commuting sets of operators in the Pauli group of a single qudit.</li>
+</ul>
+<p>The first and third interpretation have obvious connections with <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous Moonshine</a>.</p>
+<p>Conway’s big picture originated from the desire to better understand the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">Moonshine groups</a>, and <a href="https://arxiv.org/pdf/1411.5354.pdf">Ogg’s Jack Daniels problem</a><br>
+asks for a conceptual interpretation of the fact that the prime numbers such that $\Gamma_0(p)^+$ is a genus zero group are exactly the prime divisors of the order of the Monster simple group.</p>
+<p>Here’s a nice talk by Ken Ono : <a href="https://www.youtube.com/watch?v=Jliw4bpefGU">Can’t you just feel the Moonshine?</a></p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Jliw4bpefGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
+</center>
+<p>For this reason it might be worthwhile to make the connection between these two concepts and the number of points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ as explicit as possible.</p>
+<p>Surely all of this is classical, but it is nicely summarised in the paper by Tatitscheff, He and McKay <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>.</p>
+<p>The ‘monstrous dessins’ from their title refers to the fact that the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from $L_1$ are permuted by the action of the modular groups and so determine a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessin d’enfant</a>. In this paper they describe the dessins corresponding to the $15$ genus zero congruence subgroups $\Gamma_0(n)$, that is when $n=1,2,3,4,5,6,7,8,9,10,12,13,16,18$ or $25$.</p>
+<p>Here’s the ‘monstrous dessin’ for $\Gamma_0(6)$</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
+</center>
+<p>But, one can compute these dessins for arbitrary $n$, describing the ripples in Conway’s big picture, and try to figure out whether they are consistent with the Riemann hypothesis.</p>
+<p>We will get there eventually, but let’s start at an easy pace and try to describe <strong>the points of the projective line $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</strong>.</p>
+<p>Over a field $k$ the points of $\mathbb{P}^1(k)$ correspond to the lines through the origin in the affine plane $\mathbb{A}^2(k)$ and they can represented by projective coordinates $[a:b]$ which are equivalence classes of couples $(a,b) \in k^2- \{ (0,0) \}$ under scalar multiplication with non-zero elements in $k$, so with points $[a:1]$ for all $a \in k$ together with the point at infinity $[1:0]$. When $n=p$ is a prime number we have $\# \mathbb{P}^1(\mathbb{Z}/p\mathbb{Z}) = p+1$. Here are the $8$ lines through the origin in $\mathbb{A}^2(\mathbb{Z}/7\mathbb{Z})$</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/projline7.png" width="60%"><br>
+</center>
+<p>Over an arbitrary (commutative) ring $R$ the points of $\mathbb{P}^1(R)$ again represent equivalence classes, this time of pairs<br>
+\[<br>
+(a,b) \in R^2~:~aR+bR=R \]<br>
+with respect to scalar multiplication by units in $R$, that is<br>
+\[<br>
+(a,b) \sim (c,d)~\quad~\text{iff}~\qquad \exists \lambda \in R^*~:~a=\lambda c, b = \lambda d \]<br>
+For $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ we have to find all pairs of integers $(a,b) \in \mathbb{Z}^2$ with $0 \leq a,b Cremona’s trick to test for equivalence:<br>
+\[<br>
+(a,b) = (c,d) \in \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})~\quad \text{iff}~\quad ad-bc \equiv 0~mod~n \]<br>
+The problem is to find a canonical representative in each class in an efficient way because this is used a huge number of times in working with modular symbols.</p>
+<p>Perhaps the best algorithm, for large $n$, is sketched in pages 145-146 of Bill Stein’s <a href="https://wstein.org/books/modform/stein-modform.pdf">Modular forms: a computational approach</a>.</p>
+<p>For small $n$ the algorithm in $\S 1.3$ in the Tatitscheff, He and McKay paper suffices:</p>
+<ul>
+<li>Consider the action of $(\mathbb{Z}/n\mathbb{Z})^*$ on $\{ 0,1,…,n-1 \}=\mathbb{Z}/n\mathbb{Z}$ and let $D$ be the set of the smallest elements in each orbit,</li>
+<li>For each $d \in D$ compute the stabilizer subgroup $G_d$ for this action and let $C_d$ be the set of smallest elements in each $G_d$-orbit on the set of all elements in $\mathbb{Z}/n \mathbb{Z}$ coprime with $d$,</li>
+<li>Then $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})= \{ [c:d]~|~d \in D, c \in C_d \}$.</li>
+</ul>
+<p>Let’s work this out for $n=12$ which will be our running example (the smallest non-squarefree non-primepower):</p>
+<ul>
+<li>$(\mathbb{Z}/12\mathbb{Z})^* = \{ 1,5,7,11 \} \simeq C_2 \times C_2$,</li>
+<li>The orbits on $\{ 0,1,…,11 \}$ are<br>
+\[<br>
+\{ 0 \}, \{ 1,5,7,11 \}, \{ 2,10 \}, \{ 3,9 \}, \{ 4,8 \}, \{ 6 \} \]<br>
+and $D=\{ 0,1,2,3,4,6 \}$,</li>
+<li>$G_0 = C_2 \times C_2$, $G_1 = \{ 1 \}$, $G_2 = \{ 1,7 \}$, $G_3 = \{ 1,5 \}$, $G_4=\{ 1,7 \}$ and $G_6=C_2 \times C_2$,</li>
+<li>$1$ is the only number coprime with $0$, giving us $[1:0]$,</li>
+<li>$\{ 0,1,…,11 \}$ are all coprime with $1$, and we have trivial stabilizer, giving us the points $[0:1],[1:1],…,[11:1]$,</li>
+<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $2$ and under the action of $\{ 1,7 \}$ they split into the orbits<br>
+\[<br>
+\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
+giving us the points $[1:2],[3:2]$ and $[5:2]$,</li>
+<li>$\{ 1,2,4,5,7,8,10,11 \}$ are coprime with $3$, the action of $\{ 1,5 \}$ gives us the orbits<br>
+\[<br>
+\{ 1,5 \},~\{ 2,10 \},~\{ 4,8 \},~\{ 7,11 \} \]<br>
+and additional points $[1:3],[2:3],[4:3]$ and $[7:3]$,</li>
+<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $4$ and under the action of $\{ 1,7 \}$ we get orbits<br>
+\[<br>
+\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
+and points $[1:4],[3:4]$ and $[5,4]$,</li>
+<li>Finally, $\{ 1,5,7,11 \}$ are the only coprimes with $6$ and they form a single orbit under $C_2 \times C_2$ giving us just one additional point $[1:6]$.</li>
+</ul>
+<p>This gives us all $24= \Psi(12)$ points of $\mathbb{P}^1(\mathbb{Z}/12 \mathbb{Z})$ (strangely, op page 43 of the T-H-M paper they use different representants).</p>
+<p>One way to see that $\# \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \Psi(n)$ comes from a consequence of the Chinese Remainder Theorem that for the prime factorization $n = p_1^{e_1} … p_k^{e_k}$ we have<br>
+\[<br>
+\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \mathbb{P}^1(\mathbb{Z}/p_1^{e_1} \mathbb{Z}) \times … \times \mathbb{P}^1(\mathbb{Z}/p_k^{e_k} \mathbb{Z}) \]<br>
+and for a prime power $p^k$ we have canonical representants for $\mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z})$<br>
+\[<br>
+[a:1]~\text{for}~a=0,1,…,p^k-1~\quad \text{and} \quad [1:b]~\text{for}~b=0,p,2p,3p,…,p^k-p \]<br>
+which shows that $\# \mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z}) = (p+1)p^{k-1}= \Psi(p^k)$.</p>
+<p>Next time, we’ll connect $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ to Conway’s big picture and the congruence subgroup $\Gamma_0(n)$.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8125 post type-post status-publish format-standard hentry category-books category-groups category-stories tag-conway tag-roberts tag-singmaster entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/rarer-books-singmasters-notes/">Rarer books: Singmaster’s notes</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 16, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="https://www.speedsolving.com/wiki/index.php/David_Singmaster">David Singmaster</a>‘s “Notes on Rubik’s magic cube” are a collectors item, but it is still possible to <a href="https://www.amazon.com/Notes-Rubiks-Magic-David-Singmaster/dp/0894900439">buy a copy</a>. I own a fifth edition (august 1980).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/singmaster.jpg"></p>
+<p>These notes capture the Rubik craze of those years really well.</p>
+<p>Here’s a Conway story, from Siobhan Roberts’ excellent biography <a href="https://www.amazon.com/Genius-At-Play-Curious-Horton-ebook/dp/B00UX2UR44/r">Genius at Play</a>.</p>
+<p>The ICM in Helsinki in 1978 was Conway’s last shot to get the Fields medal, but this was the last thing on his mind. He just wanted a Rubik cube (then, iron-curtain times, only sold in Hungary), so he kept chasing Hungarians at the meeting, hoping to obtain one. Siobhan writes (p. 239):</p>
+<p>“The Fields Medals went to Pierre Deligne, Charles Fefferman, Grigory Margulis, and Daniel Quillen. The Rubik’s cube went to Conway.”</p>
+<p>After his Notes, David Singmaster produced a follow-up newsletter “The Cubic Circular”. Only 5 magazines were published, of which 3 were double issues, between the Autumn of 1981 and the summer of 1985.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/circular.png"></p>
+<p>These magazines were reproduced on <a href="https://www.jaapsch.net/puzzles/cubic.htm">this page</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/rarer-books-singmasters-notes/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8012 post type-post status-publish format-standard hentry category-books category-personal tag-conway tag-neale tag-writing entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/taking-stock/">taking stock</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 4, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The one thing harder than to start blogging after a long period of silence is to stop when you think you’re still in the flow.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/takingstock.jpg"></p>
+<p>(image credit <a href="https://putnam-consulting.com/philanthropy-411-blog/the-power-of-taking-stock-5-reasons-to-conduct-evaluations/">Putnam Consulting</a>)</p>
+<p>The Januari 1st post <a href="https://lievenlebruyn.github.io/neverendingbooks/a-matharty-2018">a math(arty) 2018</a> was an accident. I only wanted to share this picture, of a garage-door with an uncommon definition of prime numbers, i saw the night before.</p>
+<p>I had been working on a better understanding of Conway’s Big Picture so I had material for a few follow-up posts.</p>
+<p>It was never my intention to start blogging on a daily basis.</p>
+<p>I had other writing plans for 2018.</p>
+<p>For years I’m trying to write a math-book for a larger audience, or at least to give it an honest try.</p>
+<p>My pet peeve with such books is that most of them are either devoid of proper mathematical content, or focus too much on the personal lives of the mathematicians involved.</p>
+<p>An inspiring counter-example is <a href="https://global.oup.com/academic/product/closing-the-gap-9780198788287?cc=be&amp;lang=en&amp;">‘Closing the gap’</a> by Vicky Neal.</p>
+<p>From the excellent review by Colin Beveridge on the <a href="http://aperiodical.com/2018/02/review-closing-the-gap-by-vicky-neale/">Aperiodical Blog</a>:</p>
+<p>“Here’s a clever way to structure a maths book (I have taken copious notes): follow the development of a difficult idea or discovery chronologically, but intersperse the action with background that puts the discovery in context. That’s not a new structure – but it’s tricky to pull off: you have to keep the difficult idea from getting too difficult, and keep the background at a level where an interested reader can follow along and either say “yes, that’s plausible” or better “wait, let me get a pen!”. This is where Closing The Gap excels.”</p>
+<p>So it is possible to publish a math-book worth writing. Or at least, some people can pull it off.</p>
+<p>Problem was I needed to kick myself into writing mode. Feeling forced to post something daily wouldn’t hurt.</p>
+<p>Anyway, I was sure this would have to stop soon. I had plans to disappear for 10 days into the French mountains. Our place there suffers from frequent power- and cellphone-cuts, which can last for days.</p>
+<p>Thank you <a href="https://boutique.orange.fr/tablette-et-cle/coffret-pret-a-surfer-internet-prepaye-4G">Orange.fr</a> for upgrading your network to the remotest of places. At times, it felt like I was working from home.</p>
+<p>I kept on blogging.</p>
+<p>Even now, there’s material lying around.</p>
+<p>I’d love to understand the claim that non-commutative geometry may offer <a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine">some help</a> in explaining moonshine. There was an interesting question on an older post on nimber-arithmetic I feel I should be following up. I’ve given a <a href="https://thefunseminarsghent.wordpress.com/">couple of talks</a> recently on $\mathbb{F}_1$-material, parts of which may be postable. And so on.</p>
+<p>Problem is, I would stick to the same (rather dense) writing style.</p>
+<p>Perhaps it would make more sense to aim for a weekly (or even monthly) post over at <a href="https://medium.com/">Medium</a>.</p>
+<p>Medium offers no MathJax support forcing me to write differently about maths, and for a broader potential audience.</p>
+<p>I may continue to blog here (or not), stick to the current style (or try something differently). I have not the foggiest idea right now.</p>
+<p>If you have suggestions or advice, please leave a comment or email me.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/taking-stock/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7991 post type-post status-publish format-standard hentry category-groups tag-conway tag-monster tag-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-dictates-her-picture/">the monster dictates her picture</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 3, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/the-moonshine-picture-finally">monstrous moonshine picture</a> is a sub-graph of <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">Conway’s Big Picture</a> on 218 vertices. These vertices are the classes of lattices needed in the construction of the 171 moonshine groups. That is, moonshine gives us the shape of the picture.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monsterpicture.jpg"></p>
+<p>(image credit <a href="https://www.adventure-in-a-box.com/friendly-monster-watercolour-blow-art-with-straws/">Friendly Monsters</a>)</p>
+<p>But we can ask to reverse this process. Is the shape of the picture dictated by group-theoretic properties of the <a href="https://en.wikipedia.org/wiki/Monster_group">monster</a>?</p>
+<p>That is, can we reconstruct the 218 lattices and their edges starting from say the conjugacy classes of the monster and some simple rules?</p>
+<p>Look at the the <a href="https://www.gap-system.org/Manuals/doc/ref/chap73.html#X781FAA497E3B4D1A">power maps</a> for the monster. That is, the operation on conjugacy classes sending the class of $g$ to that of $g^k$ for all divisors $k$ of the order of $g$. Or, if you prefer, the $\lambda$-ring structure on the representation ring.</p>
+<p>Rejoice die-hard believers in <a href="https://en.wikipedia.org/wiki/Field_with_one_element">$\mathbb{F}_1$-theory</a>, rejoice!</p>
+<p>Here’s the game to play.</p>
+<p>Let $g$ be a monster element of order $n$ and take $d=gcd(n,24)$.</p>
+<p>(1) : If $d=8$ and a power map of $g$ gives class $8C$ add $(n|4)$ to your list.</p>
+<p>(2) : Otherwise, look at the smallest power of $g$ such that the class is one of $12J,8F,6F,4D, 3C,2B$ or $1A$ and add $(n|e)$ where $e$ is the order of that class, or, if $n &gt; 24$ and $e$ is even add $(n | \frac{e}{2})$.</p>
+<p>A few examples:</p>
+<p>For class 20E, $d=4$ and the power maps give classes 4D and 2B, so we add $(20|2)$.</p>
+<p>For class 32B, $d=8$ but the power map gives 8E so we resort to rule (2). Here the power maps give 8E, 4C and 2B. So, the best class is 4C but as $32 &gt; 24$ we add $(32|2)$.</p>
+<p>For class 93A, $d=3$ and the power map gives 3C and even though $93 &gt; 24$ we add $(93|3)$.</p>
+<p>This gives us a list of instances $(n|e)$ with $n$ the order of a monster element. For $N=n \times e$ look at all divisors $h$ of $24$ such that $h^2$ divides $N$ and add to your list of lattices those of the form $M \frac{g}{h}$ with $g$ strictly smaller than $h$ and $(g,h)=1$ and $M$ a divisor of $\frac{N}{h^2}$.</p>
+<p>This gives us a list of lattices $M \frac{g}{h}$, which is an $h$-th root of unity centered as $L=M \times h$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-moonshine-picture-finally">this post</a>). If we do this for all lattices in the list we can partition the $L$’s in families according to which roots of unity are centered at $L$.</p>
+<p>This gives us the moonshine picture. (modulo mistakes I made)</p>
+<p>The operations we have to do after we have our list of instances $(n|e)$ is pretty straightforward from the rules we used to determine the lattices needed to describe a moonshine group.</p>
+<p>Perhaps the oddest part in the construction are the rules (1) and (2) and the prescribed conjugacy classes used in them.</p>
+<p>One way to look at this is that the classes $8C$ and $12J$ (or $24J$) are special. The other classes are just the power-maps of $12J$.</p>
+<p>Another ‘rationale’ behind these classes may come from the notion of harmonics (see the original <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">Monstrous moonshine</a> paper page 312) of the identity element and the two classes of involutions, 2A (the Fischer involutions) and 2B (the Conway involutions).</p>
+<p>For 1A these are : 1A,3C</p>
+<p>For 2A these are : 2A,4B,8C</p>
+<p>For 2B these are : 2B,4D,6F,8F,12J,24J</p>
+<p>These are exactly the classes that we used in (1) and (2), if we add the power-classes of 8C.</p>
+<p>Perhaps I should take some time to write all this down more formally.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-dictates-her-picture/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -376,7 +441,7 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/26/">26</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -392,7 +457,7 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8955</span>
+        <span class="ssp-id" style="display:none">7991</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

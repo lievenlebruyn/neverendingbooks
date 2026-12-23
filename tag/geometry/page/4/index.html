@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,223 +147,171 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10968 post type-post status-publish format-standard hentry category-gbrain category-geometry tag-category-theory tag-connes tag-gauthier-lafaye tag-gbrain tag-geometry tag-hier-lafaye tag-languages tag-lawvere tag-shape tag-sibony tag-the tag-topos entry">
+	<div class="post-4906 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-geometry tag-grothendieck tag-groups tag-kapranov tag-knots tag-manin tag-mathoverflow tag-mazur tag-mumford tag-nonsense tag-primes tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-shape-of-languages/">The shape of languages</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy/">Who dreamed up the primes=knots analogy?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 3, 2023 by lieven	</p>
+		Published May 16, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams">the topology of dreams</a> we looked at Sibony’s idea to view dream-interpretations as sections in a fibered space.</p>
-<p>The ‘points’ in the base-space and fibers consisting of chunks of text, perhaps connected by links. The topology and shape of this fibered space is still shrouded in mystery.</p>
-<p>Let’s look at a simple approach to turn a large number of texts into a topos, and define a loose metric on it.</p>
-<p>There’s this paper <a href="https://arxiv.org/abs/2106.07890">An enriched category theory of language: from syntax to semantics</a> by Tai-Danae Bradley, John Terilla and Yiannis Vlassopoulos.</p>
-<p><a href="https://www.math3ma.com/about">Tai-Danae Bradley</a> is an excellent communicator of everything category related, so probably it is more fun to read her own blogposts on this paper:</p>
-<ul>
-<li><a href="https://www.math3ma.com/blog/language-statistics-category-theory-part-1">Language, Statistics, &amp; Category Theory, Part 1</a></li>
-<li><a href="https://www.math3ma.com/blog/language-statistics-category-theory-part-2">Language, Statistics, &amp; Category Theory, Part 2</a></li>
-<li><a href="https://www.math3ma.com/blog/language-statistics-category-theory-part-3">Language, Statistics, &amp; Category Theory, Part 3</a></li>
-</ul>
-<p>or to watch her Categories for AI talk: ‘Category Theory Inspired by LLMs’:</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/_LgWD3UTKfw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></p>
-<p>Let’s start with a collection of notes. In the paper, they consider all possible texts written in some language, but it may be a set of webpages to train a language model, or a set of recollections by someone.</p>
-<p>Next, shred these notes into chunks of text, and point one of these to all the texts obtained by deleting some words at the start and/or end of it. For example, the note ‘a red rose’ will point to ‘a red’, ‘red rose’, ‘a’, ‘red’ and ‘rose’ (but not to ‘a rose’).</p>
-<p>You may call this a category, to me it is just as a poset $(\mathcal{L},\leq)$. The maximal elements are the individual words, the minimal elements are the notes, or websites, we started from.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/languageposet.png" width="60%"><br>
-</center>
-<p>A down-set $A$ of this poset $(\mathcal{L},\leq)$ is a subset of $\mathcal{L}$ closed under taking smaller elements, that is, if $a \in A$ and $b \leq a$, then $b \in A$.</p>
-<p>The intersection of two down-sets is again a down-set (or empty), and the union of down-sets is again a downset. That is, down-sets define a topology on our collection of text-snippets, or if you want, on language-fragments.</p>
-<p>For example, the open determined by the word ‘red’ is the collection of all text-fragments containing this word.</p>
-<p>The corresponding presheaf topos $\widehat{\mathcal{L}}$ is then just the category of all (set-valued) presheaves on this topological space.<br>
-As an example, the Yoneda-presheaf $\mathcal{Y}(p)$ of a text-snippet $p$ is the contra-variant functor</p>
-<p>$$(\mathcal{L},\leq) \rightarrow \mathbf{Sets}$$</p>
-<p>sending any $q \leq p$ to the unique map $\ast$ from $q$ to $p$, and if $q \not\leq p$ then we map it to $\emptyset$. If $A$ is a down-set (an open of over topological space) then the sections of $\mathcal{Y}(p)$ over $A$ are $\{ \ast \}$ if for all $a \in A$ we have $a \leq p$, and $\emptyset$ otherwise.</p>
-<p>The presheaf $\mathcal{Y}(p)$ already contains some semantic information about the snippet $p$ as it gives all contexts in which $p$ appears.</p>
-<p>Perhaps interesting is that the ‘points’ of the topos $\widehat{\mathcal{L}}$ are the notes we started from.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams">Recall</a> that Connes and Gauthier-Lafaey want to construct a topos describing someone’s unconscious, and points of that topos should be the connection with that person’s consciousness.</p>
-<p>Suppose you want to unravel your unconscious. You start by writing down a large set of notes containing all relevant facts of your life. Then you construct from these notes the above collection of snippets and its corresponding pre-sheaf topos. Clearly, you wrote your notes consciously, but probably the exact phrasing of these notes, or recurrent themes in them, or some text-combinations are ruled by your unconscious.</p>
-<p>Ok, it’s not much, but perhaps it’s a germ of an potential approach…</p>
-<p></p><center><br>
-<img decoding="async" src="https://wpcdn.us-east-1.vip.tn-cloud.net/www.spiritofchange.org/content/uploads/data-import/b9645d25/brain.jpg" width="60%"><br>
-(<a href="https://www.spiritofchange.org/automatic-brain-the-magic-of-the-unconscious-mind/">Image credit</a>)<br>
-</center>
-<p>Now we come to the interesting part of the paper, the ‘enrichment’ of this poset.</p>
-<p>Surely, some of these text-snippets will occur more frequently than others. For example, in your starting notes the snippet ‘red rose’ may appear ten time more than the snippet ‘red dwarf’, but this is not visible in the poset-structure. So how can we bring in this extra information?</p>
-<p>If we have two text-snippets $p$ and $q$ and $q \leq p$, that is, $p$ is a connected sub-string of $q$. We can compute the conditional probability $\pi(q|p)$ which tells us how likely it is that if we spot an occurrence of $p$ in our starting notes, it is part of the larger sentence $q$. These numbers can be easily computed and from the rules of probability we get that for snippets $r \leq q \leq p$ we have that</p>
-<p>$$\pi(r|p) = \pi(r|q) \times \pi(q|r)$$</p>
-<p>so these numbers (all between $0$ and $1$) behave multiplicative along paths in the poset.</p>
-<p>Nice in theory, but it requires an awful lot of computation. From the paper:</p>
-<blockquote><p>
-The reader might think of these probabilities $\pi(q|p)$ as being most well defined when $q$ is a short extension of $p$. While one may be skeptical about assigning a probability distribution on the set of all possible texts, it’s reasonable to say there is a nonzero probability that cat food will follow I am going to the store to buy a can of and, practically speaking, that probability can be estimated.</p>
-<p>Indeed, existing <a href="https://en.wikipedia.org/wiki/Wikipedia:Large_language_models#:~:text=Large%20language%20models%20(LLMs)%20are,new%20or%20modify%20existing%20text.">LLMs</a> successfully learn these conditional probabilities $\pi(q|p)$ using standard machine learning tools trained on large corpora of texts, which may be viewed as providing a wealth of samples drawn from these conditional probability distributions.
-</p></blockquote>
-<p>It may be easier to have an estimate $\mu(q|p)$ of this conditional probability for immediate successors (that is, if $q$ is obtained from $p$ by adding one word at the beginning or end of it), and then extend this measure to all arrows in the poset by taking the maximum of products along paths. In this way we have for all $r \leq q \leq p$ that</p>
-<p>$$\mu(r|p) \geq \mu(r|q) \times \mu(q|p)$$</p>
-<p>The upshot is that this measure $\mu$ turns our poset (or category) $(\mathcal{L},\leq)$ into a category ‘enriched’ over the unit interval $[ 0,1 ]$ (suitably made into a monoidal category).</p>
-<p>I’ll spare you the details, just want to flash out the corresponding notion of ‘enriched presheaves’ which are the objects of the <em>semantic category</em> $\widehat{\mathcal{L}}^s$ in the paper, which is the enriched version of the presheaf category $\widehat{\mathcal{L}}$.</p>
-<p>An enriched presheaf is a <em>function</em> (not functor)</p>
-<p>$$F~:~\mathcal{L} \rightarrow [0,1]$$</p>
-<p>satisfying the condition that for all text-snippets $r,q \in \mathcal{L}$ we have that</p>
-<p>$$\mu(r|q) \leq [F(q),F(r)] = \begin{cases} \frac{F(r)}{F(q)}~\text{if $F(r) \leq F(q)$} \\ 1~\text{otherwise} \end{cases}$$</p>
-<p>Note that the enriched (or semantic) Yoneda presheaf $\mathcal{Y}^s(p)(q) = \mu(q|p)$ satisfies this condition, and now this data not only records the contexts in which $p$ appears, but also measures how likely it is for $p$ to appear in a certain context.</p>
-<p>Another cute application of the condition on the measure $\mu$ is that it allows us to define a ‘distance function’ (satisfying the triangle inequality) on all text-snippets in $\mathcal{L}$ by</p>
-<p>$$d(q,p) = \begin{cases} -ln(\mu(q|p))~\text{if $q \leq p$} \\<br>
- \infty~\text{otherwise} \end{cases}$$</p>
-<p>So, the higher $\mu(q|p)$ the closer $q$ lies to $p$, and now the snippet $p$ (example ‘red’) not only defines the open set in $\mathcal{L}$ of all texts containing $p$, but now we can structure the snippets in this open set with respect to this ‘distance’.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/reddistance.png" width="60%"><br>
-</center>
-<p>In this way we can turn any language, or a collection of texts in a given language, into what <a href="https://en.wikipedia.org/wiki/William_Lawvere">Lawvere</a> called a ‘generalized metric space’.</p>
-<p>It looks as if we are progressing slowly in our, probably futile, attempt to understand Alain Connes’ and Patrick Gauthier-Lafaye’s claim that ‘the unconscious is structured like a topos’.</p>
-<p>Even if we accept the fact that we can start from a collection of notes, there are a number of changes we need to make to the above approach:</p>
-<ul>
-<li>there will be contextual links between these notes</li>
-<li>we only want to retain the relevant snippets, not all of them</li>
-<li>between these ‘highlights’ there may also be contextual links</li>
-<li>texts can be related without having to be concatenations</li>
-<li>we need to implement changes when new notes are added</li>
-<li>… (much more)</li>
-</ul>
-<p>Perhaps, we should try to work on a specific ‘case’, and explore all technical tools that may help us to make progress.</p>
-<p>(tbc)</p>
-<p><strong>Previously in this series:</strong></p>
-<ul>
-<li><a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams">The topology of dreams</a></li>
-</ul>
-<p><strong>Next:</strong></p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/loading-a-second-brain">Loading a second brain</a></p>
+			<p>One of the more surprising analogies around is that prime numbers can be viewed as knots in the 3-sphere $S^3$. The motivation behind it is that the (etale) fundamental group of $\pmb{spec}(\mathbb{Z}/(p))$ is equal to (the completion) of the fundamental group of a circle $S^1$ and that the embedding</p>
+<p>$\pmb{spec}(\mathbb{Z}/(p)) \subset \pmb{spec}(\mathbb{Z})$</p>
+<p>embeds this circle as a knot in a 3-dimensional simply connected manifold which, after Perelman, has to be $S^3$. For more see the <a href="https://lievenlebruyn.github.io/neverendingbooks/what-is-the-knot-associated-to-a-prime">what is the knot associated to a prime?-post</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/primescircles.jpg"></p>
+<p>In recent months new evidence has come to light allowing us to settle the genesis of this marvelous idea.</p>
+<p><strong>1. The former consensus</strong></p>
+<p>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BarryMazur85.jpg" align="left" hspace="10"> Until now, the generally accepted view (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/mazurs-dictionary.html">the ‘Mazur-dictionary-post’</a> or <a href="http://arxiv.org/abs/0904.3399">Morishita’s expository paper</a>) was that the analogy between knots and primes was first pointed out by <a href="http://en.wikipedia.org/wiki/Barry_Mazur">Barry Mazur</a> in the middle of the 1960’s when preparing for his lectures at the Summer Conference on Algebraic Geometry, at Bowdoin, in 1966. The lecture notes where later published in 1973 in the Annales of the ENS as ‘Notes on etale cohomology of number fields’.</p>
+<p>For further use in this series of posts, please note the acknowledgement at the bottom of the first page, reproduced below : “It gives me pleasure to thank J.-P. Serre for his vigorous editing and his suggestions and corrections, which led to this revised version.”</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Mazur1973.jpg"></p>
+<p>Independently, <a href="http://en.wikipedia.org/wiki/Yuri_I._Manin">Yuri I. Manin</a> spotted the same analogy at around the same time. However, this point of view was quickly forgotten in favor of the more classical one of viewing number fields as analogous to algebraic function fields of one variable. Subsequently, in the mid 1990’s <a href="http://www.math.toronto.edu/kapranov/">Mikhail Kapranov</a> and <a href="http://books.google.com/books?id=nLaWI8Rc9RYC&amp;dq=Alexander+Reznikov&amp;printsec=frontcover&amp;source=bl&amp;ots=GoAknn2TfZ&amp;sig=eHgN5X04za1PgSfIq2_zhM-D-LQ&amp;hl=en&amp;sa=X&amp;oi=book_result&amp;resnum=3&amp;ct=result">Alexander Reznikov</a> took up the analogy between number fields and 3-manifolds again, and called the resulting study <a href="http://en.wikipedia.org/wiki/Arithmetic_topology">arithmetic topology</a>.</p>
+<p><strong>2. The new evidence</strong></p>
+<p>On december 13th 2010, <a href="http://mathoverflow.net/users/10909/david-feldman">David Feldman</a> posted a MathOverflow-question <a href="http://mathoverflow.net/questions/49303/mazurs-unpublished-manuscript-on-primes-and-knots">Mazur’s unpublished manuscript on primes and knots?</a>. He wrote : “The story of the analogy between knots and primes, which now has a literature, started with an unpublished note by Barry Mazur. I’m not absolutely sure this is the one I mean, but in his paper, Analogies between group actions on 3-manifolds and number fields, Adam Sikora cites <strong>B. Mazur, Remarks on the Alexander polynomial, unpublished notes.</strong>“</p>
+<p>Two months later, on february 15th David Feldman suddenly found the missing preprint in his mail-box and made it <a href="http://ifile.it/rodc5is/mazur.pdf">available</a>. The preprint is now also available from Barry Mazur’s <a href="http://www.math.harvard.edu/~mazur/">website</a>. Mazur adds the following comment :</p>
+<p>“In 1963 or 1964 I wrote an article <a href="http://www.math.harvard.edu/~mazur/papers/alexander_polynomial.pdf">Remarks on the Alexander Polynomial [PDF]</a> about the analogy between knots in the three-dimensional sphere and prime numbers (and, correspondingly, the relationship between the Alexander polynomial and Iwasawa Theory). I distributed some copies of my article but never published it, and I misplaced my own copy. In subsequent years I have had many requests for my article and would often try to search through my files to find it, but never did. A few weeks ago Minh-Tri Do asked me for my article, and when I said I had none, he very kindly went on the web and magically found a scanned copy of it. I’m extremely grateful to Minh-Tri Do for his efforts (and many thanks, too, to David Feldman who provided the lead).”</p>
+<p>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DavidMumford.jpg" align="right" hspace="10"><br>
+The opening paragraph of this unpublished preprint contains a major surprise!</p>
+<p> Mazur points to <a href="http://en.wikipedia.org/wiki/David_Mumford">David Mumford</a> as the originator of the ‘primes-are-knots’ idea : “Mumford has suggested a most elegant model as a geometric interpretation of the above situation : $\pmb{spec}(\mathbb{Z}/p\mathbb{Z})$ is like a one-dimensional knot in $\pmb{spec}(\mathbb{Z})$ which is like a simply connected three-manifold.”</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/MazurPreprint.jpg"></p>
+<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthday-of-the-primesknots-analogy"> a later post</a> we will show that one can even pinpoint the time and place when and where this analogy was first dreamed-up to within a few days and a couple of miles.</p>
+<p>For the impatient among you, have a sneak preview of the cradle of birth of the primes=knots idea…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/quizz1.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-shape-of-languages/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-10937 post type-post status-publish format-standard hentry category-books category-gbrain category-geometry category-stories tag-books tag-chatgpt tag-connes tag-dreams tag-fiber tag-freud tag-gauthier-lafaye tag-gbrain tag-geometry tag-grothendieck tag-lacan tag-sheaf tag-sibony tag-stories tag-the tag-topology tag-topos entry">
+	</div><div class="post-5001 post type-post status-publish format-standard hentry category-absolute category-stories tag-arty tag-arxiv tag-connes tag-geometry tag-manin tag-marcolli tag-paintings entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams/">The topology of dreams</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point-2/">Art and the absolute point (2)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 27, 2023 by lieven	</p>
+		Published May 13, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Last May, the meeting <a href="https://sites.google.com/site/dugowsonrecherche/coordinations-colloques/LG">Lacan et Grothendieck, l’impossible rencontre?</a> took place in Paris (see <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-meets-lacan">this post</a>). Video’s of that meeting are now available online.</p>
-<p>Here’s the talk by Alain Connes and Patrick Gauthier-Lafaye on their book <a href="https://www.mollat.com/livres/2624527/alain-connes-a-l-ombre-de-grothendieck-et-de-lacan-un-topos-sur-l-inconscient#"> A l’ombre de Grothendieck et de Lacan : un topos sur l’inconscient ?</a> (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-topos-of-unconsciousness">this post</a> ).</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/yiXPvueGbsI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></p>
-<p>Let’s quickly recall their main ideas:</p>
-<p>1. The unconscious is structured as a topos (<a href="https://en.wikipedia.org/wiki/Jacques_Lacan">Jacques Lacan</a> argued it was structured as a language), because we need a framework allowing logic without the law of the excluded middle for Lacan’s <a href="https://nosubject.com/Sexual_relationship">formulas of sexuation</a> to make some sense at all.</p>
-<p>2. This topos may differs from person to person, so we do not all share the same rules of logic (as observed in real life).</p>
-<p>3. Consciousness is related to the points of the topos (they are not precise on this, neither in the talk, nor the book).</p>
-<p>4. All these individual toposes are ruled by a classifying topos, and they see Lacan’s work as the very first steps towards trying to describe the unconscious by a geometrical theory (though his formulas are not first order).</p>
-<p>Surely these are intriguing ideas, if only we would know how to construct the topos of someone’s unconscious.</p>
-<p>Let’s go looking for clues.</p>
-<p>At the same meeting, there was a talk by <a href="https://fr.wikipedia.org/wiki/Daniel_Sibony">Daniel Sibony</a>: “Mathématiques et inconscient”</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/xzYiReWsGVI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></p>
-<p>Sibony started out as mathematician, then turned to psychiatry in the early 70ties. He was acquainted with both Grothendieck and Lacan, and even brought them together once, over lunch, some day in 1973. He makes a one-line appearance in Grothendieck’s <a href="https://fr.wikipedia.org/wiki/R%C3%A9coltes_et_Semailles">Récoltes et Semailles</a>, when G discribes his friends in <a href="https://fr.wikipedia.org/wiki/Survivre_et_vivre">‘Survivre et Vivre’</a>:</p>
-<blockquote><p>
-“Daniel Sibony (who stayed away from this group, while pursuing its evolution out of the corner of a semi-disdainful, smirking eye)”
-</p></blockquote>
-<p>In his talk, Sibony said he had a similar idea, 50 years before Connes and Gauthier-Lafaye (3.04 into the clip):</p>
-<blockquote><p>
-“At the same time (early 70ties) I did a seminar in Vincennes, where I was a math professor, on the topology of dreams. At the time I didn’t have categories at my disposal, but I used fibered spaces instead. I showed how we could interpret dreams with a fibered space. This is consistent with the Freudian idea, except that Freud says we should take the list of words from the story of the dream and look for associations. For me, these associations were in the fibers, and these thoughts on fibers and sheaves have always followed me. And now, after 50 years I find this pretty book by Alain Connes and Patrick Gauthier-Lafaye on toposes, and see that my thoughts on dreams as sheaves and fibered spaces are but a special case of theirs.”
-</p></blockquote>
-<p>This looks interesting. After all, Freud called dream interpretation the ‘royal road’ to the unconscious. “It is the ‘King’s highway’ along which everyone can travel to discover the truth of unconscious processes for themselves.”</p>
-<p>Sibony clarifies his idea in the interview <a href="https://www.cairn.info/revue-le-journal-des-psychologues-2015-2-page-49.htm">L’utilisation des rêves en psychothérapie</a> with Maryse Siksou.</p>
-<blockquote><p>
-“The dream brings blocks of words, of “compacted” meanings, and we question, according to the good old method, each of these blocks, each of these points and which we associate around (we “unblock” around…), we let each point unfold according to the “fiber” which is its own.</p>
-<p>I introduced this notion of the dream as fibered space in an article in the review Scilicet in 1972, and in a seminar that I gave at the University of Vincennes in 1973 under the title “Topologie et interpretation des rêves”, to which Jacques Lacan and his close retinue attended throughout the year.</p>
-<p>The idea is that the dream is a sheaf, a bundle of fibers, each of which is associated with a “word” of the dream; interpretation makes the fibers appear, and one can pick an element from each, which is of course “displaced” in relation to the word that “produced” the fiber, and these elements are articulated with other elements taken in other fibers, to finally create a message which, once again, does not necessarily say the meaning of the dream because a dream has as many meanings as recipients to whom it is told, but which produces a strong statement, a relevant statement, which can restart the work.”
-</p></blockquote>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dream.png" width="60%"><br>
-</center>
-<p>Key images in the dream (the ‘points’ of the base-space) can stand for entirely different situations in someone’s life (the points in the ‘fiber’ over an image). The therapist’s job is to find a suitable ‘section’ in this ‘sheaf’ to further the theraphy.</p>
-<p>It’s a bit like translating a sentence from one language to another. Every word (point of the base-space) can have several possible translations with subtle differences (the points in the fiber over the word). It’s the translator’s job to find the best ‘section’ in this sheaf of possibilities.</p>
-<p>This translation-analogy is used by Daniel Sibony in his paper <a href="https://www.erudit.org/fr/revues/ttr/1998-v11-n2-ttr1489/037336ar.pdf">Traduire la passe</a>:</p>
-<blockquote><p>
-“It therefore operates just like the dream through articulated choices, from one fiber to another, in a bundle of speaking fibers; it articulates them by seeking the optimal section. In fact, the translation takes place between two fiber bundles, each in a language, but in the starting bundle the choice seems fixed by the initial text. However, more or less consciously, the translator “bursts” each word into a larger fiber, he therefore has a bundle of fibers where the given text seems after the fact a singular choice, which will produce another choice in the bundle of the other language.”
-</p></blockquote>
-<p>This paper also contains a pre-ChatGPT story (we’re in 1998), in which the language model fails because it has far too few alternatives in its fibers:</p>
-<blockquote><p>
-I felt it during a “humor festival” where I was approached by someone (who seemed to have some humor) and who was a robot. We had a brief conversation, very acceptable, beyond the conventional witticisms and knowing sighs he uttered from time to time to complain about the lack of atmosphere, repeating that after all we are not robots.</p>
-<p>I thought at first that it must be a walking walkie-talkie and that in fact I was talking to a guy who was remote control from his cabin. But the object was programmed; the unforeseen effects of meaning were all the more striking. To my question: “Who created you?” he answered with a strange word, a kind of technical god.</p>
-<p>I went on to ask him who he thought created me; his answer was immediate: “Oedipus”. (He knew, having questioned me, that I was a psychoanalyst.) The piquancy of his answer pleased me (without Oedipus, at least on a first level, no analyst). These bursts of meaning that we know in children, psychotics, to whom we attribute divinatory gifts — when they only exist, save their skin, questioning us about our being to defend theirs — , these random strokes of meaning shed light on the classic aftermaths where when a tile arrives, we hook it up to other tiles from the past, it ties up the pain by chaining the meaning.</p>
-<p>Anyway, the conversation continuing, the robot asked me to psychoanalyse him; I asked him what he was suffering from. His answer was immediate: “Oedipus”.</p>
-<p>Disappointing and enlightening: it shows that with each “word” of the interlocutor, the robot makes correspond a signifying constellation, a fiber of elements; choosing a word in each fiber, he then articulates the whole with obvious sequence constraints: a bit of readability and a certain phrasal push that leaves open the game of exchange. And now, in the fiber concerning the “psy” field, chance or constraint had fixed him on the same word, “Oedipus”, which, by repeating itself, closed the scene heavily.
-</p></blockquote>
-<p>Okay, we have a first potential approximation to Connes and Gauthier-Lafaye’s elusive topos, a sheaf of possible interpretation of base-words in a language.</p>
-<p>But, the base-space is still rather discrete, or at best linearly ordered. And also in the fibers, and among the sections, there’s not much of a topology at work.</p>
-<p>Perhaps, we should have a look at applications of topology and/or topos theory in <a href="https://en.wikipedia.org/wiki/Wikipedia:Large_language_models">large language models</a>?</p>
-<p>(tbc)</p>
-<p><strong>Next:</strong></p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-shape-of-languages">The shape of languages</a></p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/absolutpoint.jpg" align="left" hspace="10"> <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/art-and-the-absolute-point.html">Last time</a> we did recall Manin’s comparisons between some approaches to geometry over the absolute point $\pmb{spec}(\mathbb{F}_1)$ and trends in the history of art.</p>
+<p>In the comments to that post, <a href="http://www.ucl.ac.uk/~ucahjlo/">Javier Lopez-Pena</a> wrote that he and <a href="http://www.sci.ccny.cuny.edu/~lorscheid/">Oliver Lorscheid</a> briefly contemplated the idea of extending Manin’s artsy-dictionary to all approaches they did draw on their <a href="http://arxiv.org/abs/0909.0069">Map of $\mathbb{F}_1$-land</a>. </p>
+<p>So this time, we will include here Javier’s and Oliver’s insights on the colored pieces below in their map : CC=Connes-Consani, Generalized torified schemes=Lopez Pena-Lorscheid, Generalized schemes with 0=Durov and, this time, $\Lambda$=Manin-Marcolli.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/F1land2.jpg"></p>
+<p><strong>Durov : romanticism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/romanticism.jpg"></p>
+<p>In his 568 page long Ph.D. thesis <a href="http://arxiv.org/abs/0704.2030">New Approach to Arakelov Geometry</a> Nikolai Durov introduces a vast generalization of classical algebraic geometry in which both Arakelov geometry and a more exotic geometry over $\mathbb{F}_1$ fit naturally. Because there were great hopes and expectations it would lead to a big extension of algebraic geometry, Javier and Oliver associate this approach to <a href="http://en.wikipedia.org/wiki/Romanticism">romantism</a>. From wikipedia : “The modern sense of a romantic character may be expressed in Byronic ideals of a gifted, perhaps misunderstood loner, creatively following the dictates of his inspiration rather than the standard ways of contemporary society.”</p>
+<p><strong>Manin and Marcolli : impressionism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/impressionism.jpg"></p>
+<p>Yuri I. Manin in <a href="http://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1$</a> and Matilde Marcolli in <a href="http://arxiv.org/abs/0901.3167">Cyclotomy and endomotives</a> develop a theory of analytic geometry over $\mathbb{F}_1$ based on analytic functions ‘leaking out of roots of unity’. Javier and Oliver depict such functions as ‘thin, but visible brush strokes at roots of 1’ and therefore associate this approach to <a href="http://en.wikipedia.org/wiki/Impressionism">impressionism</a>. Frow wikipedia : ‘Characteristics of Impressionist paintings include: relatively small, thin, yet visible brush strokes; open composition; emphasis on accurate depiction of light in its changing qualities (often accentuating the effects of the passage of time); common, ordinary subject matter; the inclusion of movement as a crucial element of human perception and experience; and unusual visual angles.’</p>
+<p><strong>Connes and Consani : cubism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cubism.jpg"></p>
+<p>In <a href="http://arxiv.org/abs/0809.2926">On the notion of geometry over $\mathbb{F}_1$</a> Alain Connes and Katia Consani develop their extension of Soule’s approach. A while ago I’ve done a couple of posts on this <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">here</a>, <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">here</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-3.html">here</a>. Javier and Oliver associate this approach to <a href="http://en.wikipedia.org/wiki/Cubism">cubism</a> (a.o. Pablo Picasso and Georges Braque) because of the weird juxtapositions of the simple monoidal pieces in this approach.</p>
+<p><strong>Lopez-Pena and Lorscheid : deconstructivism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/deconstructivism.jpg"></p>
+<p>Torified varieties and schemes were introduced by Javier Lopez-Pena and Oliver Lorscheid in <a href="http://arxiv.org/abs/0903.2173">Torified varieties and their geometries over $\mathbb{F}_1$</a> to get lots of examples of varieties over the absolute point in the sense of both Soule and Connes-Consani. Because they were fragmenting schemes into their “fundamental pieces” they associate their approach to <a href="http://en.wikipedia.org/wiki/Deconstructivism">deconstructivism</a>.</p>
+<p>Another time I’ll sketch my own arty-farty take on all this.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams/#comments">2 Comments</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-10798 post type-post status-publish format-standard hentry category-geometry category-stories category-tbc tag-birthplace tag-borel tag-chevalley tag-chicago tag-dieudonne tag-eckhart-hall tag-geometry tag-lang tag-samuel tag-schemes tag-stories tag-tbc tag-the tag-weil entry">
+	</div><div class="post-4952 post type-post status-publish format-standard hentry category-absolute category-stories tag-arxiv tag-borger tag-f1 tag-geometry tag-grothendieck tag-lambda-rings tag-manin tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthplace-of-schemes/">The birthplace of schemes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point/">Art and the absolute point</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published August 11, 2022 by lieven	</p>
+		Published May 12, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://en.wikipedia.org/wiki/Scheme_(mathematics)">Wikipedia</a> claims:</p>
-<p>“The word scheme was first used in the 1956 Chevalley Seminar, in which Chevalley was pursuing Zariski’s ideas.”</p>
-<p>and refers to the <a href="http://www.numdam.org/item/SHC_1955-1956__8__A5_0.pdf">lecture by Chevalley ‘Les schemas’</a>, given on December 12th, 1955 at the <a href="https://www.ens.psl.eu/en">ENS</a>-based <a href="http://www.numdam.org/actas/SHC/">‘Seminaire Henri Cartan’</a> (in fact, that year it was called the Cartan-Chevalley seminar, and the next year Chevalley set up his <a href="http://www.numdam.org/actas/SCC/">own seminar</a> at the ENS).</p>
-<p><a href="http://archives-bourbaki.ahp-numerique.fr/items/browse?search=&amp;advanced%5B0%5D%5Bjoiner%5D=or&amp;advanced%5B0%5D%5Belement_id%5D=38&amp;advanced%5B0%5D%5Btype%5D=contains&amp;advanced%5B0%5D%5Bterms%5D=1940-1953&amp;advanced%5B1%5D%5Bjoiner%5D=or&amp;advanced%5B1%5D%5Belement_id%5D=38&amp;advanced%5B1%5D%5Btype%5D=contains&amp;advanced%5B1%5D%5Bterms%5D=1953-1960&amp;range=&amp;collection=&amp;type=&amp;user=&amp;tags=&amp;public=&amp;featured=&amp;geolocation-address=&amp;geolocation-latitude=&amp;geolocation-longitude=&amp;geolocation-radius=&amp;exhibit=&amp;item_relations_property_id=&amp;item_relations_comment=&amp;item_relations_clause_part=all&amp;submit_search=Recherches+de+contenus">Items</a> recently <a href="https://lievenlebruyn.github.io/neverendingbooks/the-somewhat-less-secret-bourbaki-archive">added</a> to the online <a href="http://archives-bourbaki.ahp-numerique.fr/">Bourbaki Archive</a> give us new information on time and place of the birth of the concept of schemes.</p>
-<p>From May 30th till June 2nd 1955 the ‘second caucus des Illinois’ Bourbaki-congress was held in ‘le grand salon d’Eckhart Hall’ at the University of Chicago (Weil’s place at that time).</p>
-<p><img decoding="async" src="https://www.lib.uchicago.edu/media/images/Eckhart_hall_sketch_front.original.jpg" width="100%"></p>
-<p>Only six of the Bourbaki members were present:</p>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Jean_Dieudonn%C3%A9">Jean Dieudonne</a> (then 49), the scribe of the Bourbaki-gang.</li>
-<li><a href="https://en.wikipedia.org/wiki/Andr%C3%A9_Weil">Andre Weil</a> (then 49), called ‘Le Pape de Chicago’ in La Tribu, and responsible for his <a href="-%22https://www.ams.org/notices/199908/fea-raynaud.pdf%22">‘Foundations of Algebraic Geometry’</a>.</li>
-<li><a href="https://en.wikipedia.org/wiki/Claude_Chevalley">Claude Chevalley</a> (then 46), who wanted a better, more workable version of algebraic geometry. He was just nominated professor at the Sorbonne, and was prepping for his seminar on algebraic geometry (with Cartan) in the fall.</li>
-<li><a href="https://en.wikipedia.org/wiki/Pierre_Samuel">Pierre Samuel</a> (then 34), who studied in France but got his Ph.D. in 1949 from Princeton under the supervision of <a href="https://en.wikipedia.org/wiki/Oscar_Zariski">Oscar Zariski</a>. He was a Bourbaki-guinea pig in 1945, and from 1947 attended most Bourbaki congresses. He just got his book <a href="https://www.worldcat.org/title/methodes-dalgebre-abstraite-en-geometrie-algebrique/oclc/875388887">Methodes d’algebre abstraite en geometrie algebrique</a> published.</li>
-<li><a href="https://en.wikipedia.org/wiki/Armand_Borel">Armand Borel</a> (then 32), a Swiss mathematician who was in Paris from 1949 and obtained his Ph.D. under <a href="https://en.wikipedia.org/wiki/Jean_Leray">Jean Leray</a> before moving on to the IAS in 1957. He was present at 9 of the Bourbaki congresses between 1955 and 1960.</li>
-<li><a href="https://en.wikipedia.org/wiki/Serge_Lang">Serge Lang</a> (then 28), a French-American mathematician who got his Ph.D. in 1951 from Princeton under <a href="https://en.wikipedia.org/wiki/Emil_Artin">Emil Artin</a>. In 1955, he just got a position at the University of Chicago, which he held until 1971. He attended 7 Bourbaki congresses between 1955 and 1960.</li>
-</ul>
-<p>The <a href="http://archives-bourbaki.ahp-numerique.fr/items/show/866#?c=0&amp;m=0&amp;s=0&amp;cv=0">issue of La Tribu</a> of the Eckhart-Hall congress is entirely devoted to algebraic geometry, and starts off with a bang:</p>
-<p>“The Caucus did not judge the plan of La Ciotat above all reproaches, and proposed a completely different plan.</p>
-<p>I – Schemes<br>
-II – Theory of multiplicities for schemes<br>
-III – Varieties<br>
-IV – Calculation of cycles<br>
-V – Divisors<br>
-VI – Projective geometry<br>
-etc.”</p>
-<p>In the spring of that year (February 27th – March 6th, 1955) a Bourbaki congress was held <a href="https://lievenlebruyn.github.io/neverendingbooks/le-guide-bourbaki-la-ciotat-2">‘Chez Patrice’ at La Ciotat</a>, hosting a different group of Bourbaki members (Samuel was the singleton intersection) : <a href="https://en.wikipedia.org/wiki/Henri_Cartan">Henri Cartan</a> (then 51), <a href="https://en.wikipedia.org/wiki/Jacques_Dixmier">Jacques Dixmier</a> (then 31), <a href="https://en.wikipedia.org/wiki/Jean-Louis_Koszul">Jean-Louis Koszul</a> (then 34), and <a href="https://en.wikipedia.org/wiki/Jean-Pierre_Serre">Jean-Pierre Serre</a> (then 29, and fresh Fields medaillist).</p>
-<p>In the <a href="http://archives-bourbaki.ahp-numerique.fr/files/original/fe0a74e7fa0906cce661b9f2a96895e2.pdf">La Ciotat-Tribu,nr. 35</a> there are also a great number of pages (page 14 – 25) used to explain a general plan to deal with algebraic geometry. Their summary (page 3-4):</p>
-<p>“Algebraic Geometry : She has a very nice face.</p>
-<p>Chap I : Algebraic varieties<br>
-Chap II : The rest of Chap. I<br>
-Chap III : Divisors<br>
-Chap IV : Intersections”</p>
-<p>There’s much more to say comparing these two plans, but that’ll be for another day.</p>
-<p>We’ve just read the word ‘schemes’ for the first (?) time. That unnumbered La Tribu continues on page 3 with “where one explains what a scheme is”:</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tribu36.jpg" width="100%"></p>
-<p>So, what was their first idea of a scheme?</p>
-<p>Well, you had your favourite Dedekind domain $D$, and you considered all rings of finite type over $D$. Sorry, not all rings, just all domains because such a ring $R$ had to have a field of fractions $K$ which was of finite type over $k$ the field of fractions of your Dedekind domain $D$.</p>
-<p>They say that Dedekind domains are the algebraic geometrical equivalent of fields. Yeah well, as they only consider $D$-rings the geometric object associated to $D$ is the terminal object, much like a point if $D$ is an algebraically closed field.</p>
-<p>But then, what is this geometric object associated to a domain $R$?</p>
-<p>In this stage, still under the influence of Weil’s focus on valuations and their specialisations, they (Chevalley?) take as the geometric object $\mathbf{Spec}(R)$, the set of all ‘spots’ (taches), that is, local rings in $K$ which are the localisations of $R$ at prime ideals. So, instead of taking the set of all prime ideals, they prefer to take the set of all stalks of the (coming) structure sheaf.</p>
-<p>But then, speaking about sheaves is rather futile as there is no trace of any topology on this set, then. Also, they make a big fuss about not wanting to define a general schema by gluing together these ‘affine’ schemes, but then they introduce a notion of ‘apparentement’ of spots which basically means the same thing.</p>
-<p>It is still very early days, and there’s a lot more to say on this, but if no further documents come to light, I’d say that the birthplace of ‘schemes’, that is , the place where the first time there was a documented consensus on the notion, is Eckhart Hall in Chicago.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/absolutpoint.jpg" align="left" hspace="10"> In his paper <a href="http://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1$</a> Yuri I. Manin sketches and compares four approaches to the definition of a geometry over $\mathbb{F}_1$, the elusive field with one element.</p>
+<p>He writes : “Preparing a colloquium talk in Paris, I have succumbed to the temptation to associate them with some dominant trends in the history of art.”</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/looking-for-f_un.html">Remember</a>  that the search for the absolute point $\pmb{spec}(\mathbb{F}_1)$ originates from the observation that $\pmb{spec}(\mathbb{Z})$, the set of all prime numbers together with $0$, is too large to serve as the terminal object in Grothendieck’s theory of commutative schemes. The last couple of years have seen a booming industry of proposals, to the extent that Javier Lopez Pena and Oliver Lorscheid decided they had to draw a <a href="http://arxiv.org/abs/0909.0069">map of $\mathbb{F}_1$-land</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/F1land.jpg"></p>
+<p>Manin only discusses the colored proposals (TV=Toen-Vaquie, M=Deitmar, S=Soule and $\Lambda$=Borger) and compares them to these art-history trends.</p>
+<p><strong>Toen and Vaquie : Abstract Expressionism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/abstactexpressionism.jpg"></p>
+<p>In <a href="http://arxiv.org/abs/math/0509684">Under $\pmb{spec}(\mathbb{Z})$</a> Bertrand Toen and Michel Vaquie argue that geometry over $\mathbb{F}_1$ is a special case of algebraic geometry over a symmetric monoidal category, taking the simplest example namely sets and direct products. Probably because of its richness and abstract nature, Manin associates this approach to <a href="http://en.wikipedia.org/wiki/Abstract_expressionism">Abstract Expressionism</a> (a.o. Karel Appel, Jackson Pollock, Mark Rothko, Willem de Kooning).</p>
+<p><strong>Deitmar : Minimalism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/minimalism.jpg"></p>
+<p>Because monoids are the ‘commutative algebras’ in sets with direct products, an equivalent proposal is that of Anton Deitmar in <a href="http://arxiv.org/abs/math/0404185">Schemes over $\mathbb{F}_1$</a> in which the basic affine building blocks are spectra of monoids, topological spaces whose points are submonoids satisfying a primeness property. Because Deitmar himself calls this approach a ‘minimalistic’ one it is only natural to associate to it <a href="http://en.wikipedia.org/wiki/Minimalism">Minimalism</a> where the work is stripped down to its most fundamental features. Prominent artists associated with this movement include Donald Judd, John McLaughlin, Agnes Martin, Dan Flavin, Robert Morris, Anne Truitt, and Frank Stella.</p>
+<p><strong>Soule : Critical Realism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/realism.jpg"></p>
+<p>in <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/library/Soule2004.pdf">Les varietes sur le corps a un element</a> Christophe Soule defines varieties over $\mathbb{F}_1$ to be specific schemes $X$ over $\mathbb{Z}$ together with a form of ‘descent data’ as well as an additional $\mathbb{C}$-algebra, morally the algebra of functions on the real place. Because of this Manin associates to it <a href="http://en.wikipedia.org/wiki/Critical_realism">Critical Realism</a> in philosophy. There are also ‘realism’ movements in art such as <a href="http://en.wikipedia.org/wiki/American_realism">American Realism</a> (o.a. Edward Hopper and John Sloan).</p>
+<p><strong>Borger : Futurism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/futurism.jpg"></p>
+<p>James Borger’s paper <a href="http://arxiv.org/abs/0906.3146">Lambda-rings and the field with one element</a> offers a totally new conception of the descent data from $\mathbb{Z}$ to $\mathbb{F}_1$, namely that of a $\lambda$-ring in the sense of Grothendieck. Because Manin expects this approach to lead to progress in the field, he connects it to <a href="http://en.wikipedia.org/wiki/Futurism">Futurism</a>, an artistic and social movement that originated in Italy in the early 20th century.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthplace-of-schemes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-4856 post type-post status-publish format-standard hentry category-noncommutative category-imath tag-geometry tag-master-class tag-moduli tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-algebra-and-geometry-master-degree/">Noncommutative algebra and geometry master-degree</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 26, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The lecturers, topics and dates of the 6 mini-courses in our ‘advanced master degree 2011 in noncommutative algebra and geometry’ are :</p>
+<p>February 21-25<br>
+<a href="http://maths.dept.shef.ac.uk/maths/staff_info.php?id=1">Vladimir Bavula</a> (University of Sheffield) :<br>
+Localization Theory of Rings and Modules</p>
+<p>March 7-11<br>
+<a href="http://www.mathematik.uni-muenchen.de/~hanssch/index.php">Hans-Jürgen Schneider</a> (University of München) :<br>
+ Nichols Algebra and Root Systems</p>
+<p>April 11-12<br>
+<a href="http://www.math.jussieu.fr/~keller/">Bernhard Keller</a>  (Université Paris VII):<br>
+Cluster Algebra and Quantum Cluster Algebras</p>
+<p>April 18-22<br>
+<a href="http://alev.perso.math.cnrs.fr/">Jacques Alev</a>  (Université Reims):<br>
+Automorphisms of some Basic Algebras</p>
+<p>May 3-8<br>
+<a href="http://www.calpoly.edu/~math/directory.html">Goro Kato</a> (Cal Poly University, San Luis Obispo, US):<br>
+Sheaf Cohomology and Zeta – Functions</p>
+<p>May 9-13<br>
+<a href="http://wmaz.math.uni-wuppertal.de/reineke/">Markus Reineke</a> (University of Wuppertal):<br>
+Moduli Spaces of Representatives</p>
+<p>More information can be found <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/master2011.doc">here</a>. I’ve been told that some limited support is available for foreign graduate students wanting to attend this programme. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-algebra-and-geometry-master-degree/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-4733 post type-post status-publish format-standard hentry category-imath tag-blogging tag-connes tag-games tag-geometry tag-groups tag-mathblogging tag-mathblogs tag-mathieu tag-moonshine tag-noncommutative tag-poll tag-rss-feeds tag-imath entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathblogging-and-poll-results/">mathblogging and poll-results</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 21, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="http://matrix.cmi.ua.ac.be/DATA3/mathblogging.jpg"><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/mathblogging.jpg" alt="" title="mathblogging" width="255" height="128" class="alignleft size-full wp-image-4747"></a> <a href="http://www.mathblogging.org/">Mathblogging.org</a> is a recent initiative and may well become the default starting place to check on the status of the mathematical blogosphere.</p>
+
+<p>Handy, if you want to (re)populate your RSS-aggregator with interesting mathematical blogs, is their graphical presentation of (nearly) all math-blogs <a href="http://www.mathblogging.org/bytype">ordered by type</a> : group blogs, individual researchers, teachers and educators, journalistic writers, communities, institutions and microblogging (twitter). Links to the last 7 posts are given so you can easily determine whether that particular blog is of interest to you.</p>
+<p>The three people behind the project, <a href="http://www.felixbreuer.net/">Felix Breuer</a>, <a href="http://ta.twi.tudelft.nl/wst/users/heymann/">Frederik von Heymann</a> and <a href="http://peter.krautzberger.info/">Peter Krautzberger</a>, welcome you to send them links to (micro)blogs they’ve missed. Surely, there must be a lot more mathematicians with a twitter-account than the few ones listed so far…</p>
+<p>Even more convenient is their <a href="http://www.mathblogging.org/bydate">list of latest posts</a> from their collection, ordered by date. I’ve put that page in my Bookmarks Bar the moment I discovered it! It would be nice, if they could provide an RSS-feed of this list, so that people could place it in their sidebar, replacing old-fashioned and useless blogrolls. The site does provide two feeds, but they are completely useless as they click through to empty pages…</p>
+<p>While we’re on the topic of math-blogging, the results of the ‘What should we write about next?’-poll that ran <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/changes-ahead.html">the previous two days</a> on the entry page. Of all people visiting that page, 2.6% left suggestions.</p>
+<p>The vast majority (67%) wants more posts on <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/tag/noncommutative">noncommutative geometry</a>. Most of you are craving for introductions (and motivation) accessible to undergraduates (as ‘it’s hard to find quality, updated information on this’). In particular, you want posts giving applications in mathematics (especially number theory), or explaining relationships between different approaches. One person knew exactly how I should go about to achieve the hoped-for accessibility : “As a rule, I’d take what you think would be just right for undergrads, and then trim it down a little more.”</p>
+<p>Others want rather specialized posts, such as on ‘connection and parallel transport in noncommutative geometry’ or on ‘trees (per J-L. Loday, M. Aguiar, Connes/Kreimer renormalization (aka Butcher group)), or something completely other tree-related’.</p>
+<p>Fortunately, some of you told me it was fine to write about ‘combinatorial games and cool nim stuff, finite simple groups, mathematical history, number theory, arithmetic geometry’, pushed me to go for ‘anything monstrous and moonshiney’ (as if I would know the secrets of the ‘connection between the Mathieu group M24 and the elliptic genus of K3’…) or wrote that ‘various algebraic geometry related posts are always welcome: posts like <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/mumfords-treasure-map.html">Mumford’s treasure map</a>‘.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathblogging-and-poll-results/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -377,7 +325,7 @@ Chap IV : Intersections”</p>
 <span aria-current="page" class="page-numbers current">4</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/5/">5</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/61/">61</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/37/">37</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/geometry/page/5/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -393,7 +341,7 @@ Chap IV : Intersections”</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">10798</span>
+        <span class="ssp-id" style="display:none">4733</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

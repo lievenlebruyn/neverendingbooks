@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,114 +147,178 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Dedekind</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-63 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-modular tag-noncommutative tag-permutation-representation tag-simples tag-superpotential entry">
+	<div class="post-76 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-geometry tag-google tag-klein tag-noncommutative tag-representations tag-riemann tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-group-and-superpotentials-1/">the modular group and superpotentials (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-noncommutative-manifold-of-a-riemann-surface/">the noncommutative manifold of a Riemann surface</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 26, 2007 by lieven	</p>
+		Published March 16, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here I will go over the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=61">last post</a> at a more leisurely pace, focussing on a couple of far more trivial examples. Here’s the goal : <strong>we want to assign a quiver-superpotential to any subgroup of finite index of the modular group</strong>. So fix such a subgroup $\Gamma’ $ of the modular group $\Gamma=PSL_2(\mathbb{Z}) $ and consider the associated permutation representation of $\Gamma $ on the left-cosets $\Gamma/\Gamma’ $. As $\Gamma \simeq C_2 \ast C_3 $ this representation is determined by the action of the order 2 and order 3 generators of the modular group. There are a number of combinatorial gadgets to control the subgroup $\Gamma’ $ and the associated permutation representation : (generalized) <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbols</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">dessins d’enfants</a>.</p>
-<p>Recall that the modular group acts on the upper-halfplane (the ‘hyperbolic plane’) by Moebius transformations, so to any subgroup $\Gamma’ $ we can associate a fundamental domain for its restricted action. The dessins and the Farey symbols give us a particular choice of these fundamental domains. Let us consider the two most trivial subgroups of all : the modular group itself (so $\Gamma/\Gamma $ is just one element and therefore the associated permutation representation is just the trivial representation) and the unique index two subgroup $\Gamma_2 $ (so there are two cosets $\Gamma/\Gamma_2 $ and the order 2 generator interchanges these two while the order 3 generator acts trivially on them). The fundamental domains of $\Gamma $ (left) and $\Gamma_2 $ (right) are depicted below</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy2.jpg" style="float:left;margin-right:10px;">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy1.jpg" style="float:right;margin-left:10px;"></p>
-<p>In both cases the fundamental domain is bounded by the thick black (hyperbolic) edges. The left-domain consists of two hyperbolic triangles (the upper domain has $\infty $ as the third vertex) and the right-domain has 4 triangles. In general, if the subgroup $\Gamma’ $ has index n, then its fundamental domain will consist of $2n $ hyperbolic triangles. Note that these triangles are part of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> so really depict the action of $PGL_2(\mathbb{Z} $ and any $\Gamma $-hyperbolic triangle consists of one black and one white triangle in Dedekind’s coloring. We will indicate the color of a triangle by a black circle if the corresponding triangle is black. Of course, the bounding edges of the fundamental domain need to be identified and the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> is a notation device to clarify this. The Farey symbols of the above domains are<br>
-[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] and [tex]\xymatrix{\infty \ar@{-}[r]_{\bullet} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] respectively. In both cases this indicates that the two bounding edges on the left are to be identified as are the two bounding edges on the right (so, in particular, after identification $\infty $ coincides with $0 $). Hence, after identification, the $\Gamma $ domain consists of two triangles on the vertices ${ 0,i,\rho } $ (where $\rho=e^{2 \pi i}{6} $) (the blue dots) sharing all three edges, the $\Gamma_2 $ domain consists of 4 triangles on the 4 vertices ${ 0,i,\rho,\rho^2 } $ (the blue dots). In general we have three types of vertices : <strong>cusps</strong> (such as 0 or $\infty $), <strong>even vertices</strong> (such as $i $ where there are 4 hyperbolic edges in the Dedekind tessellation) and <strong>odd vertices</strong> (such as $\rho $ and $\rho^2 $ where there are 6 hyperbolic edges in the tessellation).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessin1.jpg" style="float:left;margin-right:10px;"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessin2.jpg" style="float:right;margin-left:10px;"> Another combinatorial gadget assigned to the fundamental domain is the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">cuboid tree diagram</a> or <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">dessin</a>. It consists of all odd and even vertices on the boundary of the domain, together with all odd and even vertices in the interior. These vertices are then connected with the hyperbolic edges connecting them. If we color the even vertices red and the odds blue we have the indicated dessins for our two examples (the green pictures). An <strong>half-edge</strong> is an edge connecting a red and a blue vertex in the dessin and we number all half-edges. So, the $\Gamma $-dessin has 1 half-edge whereas the $\Gamma_2 $-dessin has two (in general, the number of these half-edges is equal to the index of the subgroup). Observe also that every triangle has exactly one half-edge as one of its three edges. The dessin gives all information to calculate the permutation representation on the coset-set $\Gamma/\Gamma’ $ : the action of the order 2 generator of $\Gamma $ is given by taking for each <strong>internal</strong> red vertex the two-cycle $~(a,b) $ where a and b are the numbers of the two half-edges connected to the red vertex and the action of the order 3 generator is given by taking for every <strong>internal</strong> blue vertex the three cycle $~(c,d,e) $ where c, d and e are the numbers of the three half-edges connected to the blue vertex <strong>in counter-clockwise ordering</strong>. Our two examples above are a bit too simplistic to view this in action. There are no internal blue vertices, so the action of the order 3 generator is trivial in both cases. For $\Gamma $ there is also no red internal vertex, whence this is indeed the trivial representation whereas for $\Gamma_2 $ there is one internal red vertex, so the action of the order 2 generator is given by $~(1,2) $, which is indeed the representation representation on $\Gamma/\Gamma_2 $. In general, if the index of the subgroup $\Gamma’ $ is n, then we call the subgroup of the symmetric group on n letters $S_n $ generated by the action-elements of the order 2 and order 3 generator the <strong>monodromy group</strong> of the permutation representation (or of the subgroup). In the trivial cases here, the monodromy groups are the trivial group (for $\Gamma $) and $C_2 $ (for $\Gamma_2 $).</p>
-<p>As a safety-check let us work out all these concepts in the next simplest examples, those of some subgroups of index 3. Consider the Farey symbols</p>
-<p>[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\circ} &amp; 1 \ar@{-}[r]_{\circ} &amp; \infty}[/tex] and<br>
-[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{1} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy3.jpg" style="float:left;margin-right:10px;"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy4.jpg" style="float:right;margin-left:10px;"> In these cases the fundamental domain consists of 6 triangles with the indicated vertices (the blue dots). The distinction between the two is that in the first case, one identifies the two edges of the left, resp. bottom, resp. right boundary (so, in particular, 0,1 and $\infty $ are identified) whereas in the second one identifies the two edges of the left boundary and identifies the edges of the bottom with those of the right boundary (here, 0 is identified only with $\infty $ but also $1+i $ is indetified with $\frac{1}{2}+\frac{1}{2}i $).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessin3.jpg" style="float:right;margin-left:10px;"> In both cases the dessin seems to be the same (and given by the picture on the right). However, in the first case all three red vertices are distinct hence there are no internal red vertices in this case whereas in the second case we should identify the bottom and right-hand red vertex which then becomes an internal red vertex of the dessin!</p>
-<p>Hence, if we order the three green half-edges 1,2,3 starting with the bottom one and counting counter-clockwise we see that in both cases the action of the order 3-generator of $\Gamma $ is given by the 3-cycle $~(1,2,3) $. The action of the order 2-generator is trivial in the first case, while given by the 2-cycle $~(1,2) $ in the second case. Therefore, the monodromy group is the cylic group $C_3 $ in the first case and is the symmetric group $S_3 $ in the second case.</p>
-<p>Next time we will associate a <strong>quiver</strong> to these vertices and triangles as well as a cubic <strong>superpotential</strong> which will then allow us to define a noncommutative algebra associated to any subgroup of the modular group. The monodromy group of the situation will then reappear as a group of algebra-automorphisms of this noncommutative algebra!</p>
+			<p>The<br>
+natural habitat of this lesson is a bit further down the course, but it<br>
+was called into existence by a comment/question by<br>
+Kea</p>
+<blockquote><p> I don’t yet quite see where the nc<br>
+manifolds are, but I guess that’s coming. </p></blockquote>
+<p>As<br>
+I’m enjoying telling about all sorts of sources of finite dimensional<br>
+representations of $SL_2(\mathbb{Z}) $ (and will carry on doing so for<br>
+some time), more people may begin to wonder where I’m heading. For this<br>
+reason I’ll do a couple of very elementary posts on simple examples of<br>
+noncommutative manifolds.</p>
+<p>I realize it is ‘bon ton’ these days<br>
+to say that noncommutative manifolds are virtual objects associated to<br>
+noncommutative algebras and that the calculation of certain invariants<br>
+of these algebras gives insight into the topology and/or geometry of<br>
+these non-existent spaces. My own attitude to noncommutative geometry is<br>
+different : to me, noncommutative manifolds are genuine sets of points<br>
+equipped with a topology and other structures which I can use as a<br>
+mnemotechnic device to solve the problem of interest to me which is the<br>
+classification of all finite dimensional representations of a smooth<br>
+noncommutative algebra.</p>
+<p>Hence, when I speak of the<br>
+‘noncommutative manifold of $SL_2(\mathbb{Z}) $’ Im after an object<br>
+containing enough information to allow me (at least in principle) to<br>
+classify the isomorphism classes of all finite dimensional<br>
+$SL_2(\mathbb{Z}) $-representations. The whole point of this course is<br>
+to show that such an object exists and that we can make explicit<br>
+calculations with it.  But I’m running far ahead. Let us start with<br>
+an elementary question :</p>
+<p><strong>Riemann surfaces are examples of<br>
+noncommutative manifolds, so what is the noncommutative picture of<br>
+them?</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/noncRiemann.jpg" style="float:left;margin-right:10px;"><br>
+I’ve browsed the Google-pictures a bit and a picture<br>
+coming close to my mental image of the noncommutative manifold of a<br>
+Riemann surface locally looks like  the picture on the left. Here, the checkerboard-surface is part of the Riemann surface<br>
+and the extra structure consists in putting in each point of the Riemann<br>
+surface a sphere, reflecting the local structure of the Riemann surface<br>
+near the point. In fact, my picture is slightly different : I want to<br>
+draw a loop in each point of the Riemann surface, but Ill explain why<br>
+the two pictures are equivalent and why they present a solution to the<br>
+problem of classifying all finite dimensional representations of the<br>
+Riemann surface.  After all why do we draw and study Riemann<br>
+surfaces? Because we are interested in the solutions to equations. For<br>
+example, the points of the _Kleinian quartic Riemann<br>
+surface_  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleincolour.jpg" width='\"200\"' style="float:right;margin-left:10px;">  give us all solutions <a href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/page/4/abc">tex</a> \in<br>
+\mathbb{C}^3 $ to the equation $X^3Y+Y^3Z+Z^3X=0 $. If (a,b,c) is such<br>
+a solution, then so are all scalar multiples $(\lambda a,\lambda<br>
+b,\lambda c) $ so we may as well assume that the Z$coordinate is equal<br>
+to 1 and are then interested in finding the solutions <a href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/page/4/ab">tex</a> \in<br>
+\mathbb{C}^2 $ to the equation $X^3Y+Y^3+X=0 $ which gives us an affine<br>
+patch of the Kleinian quartic (in fact, these solutions give us all<br>
+points except for two, corresponding to the _points at infinity_ needed<br>
+to make the picture compact so that we can hold it in our hand and look<br>
+at it from all sides. These points at infinity correspond to the trivial<br>
+solutions (1,0,0) and (0,1,0)).</p>
+<p>What is the connection<br>
+between points on this Riemann surface and representations? Well, if<br>
+(a,b) is a solution to the equation $X^3Y+Y^3+X=0 $, then we have a<br>
+_one-dimensional representation_ of the affine _coordinate ring_<br>
+$\mathbb{C}[X,Y]/(X^3Y+Y^3+X) $, that is, an algebra<br>
+morphism</p>
+<p>$\mathbb{C}[X,Y]/(X^3Y+Y^3+X) \rightarrow \mathbb{C} $</p>
+<p>defined by sending X to a and Y to b.<br>
+Conversely, any such one-dimensonal representation gives us a solution<br>
+(look at the images of X and Y and these will be the coordinates of<br>
+a solution).  Thus, commutative algebraic geometry of smooth<br>
+curves (that is Riemann surfaces if you look at the ‘real’ picture)<br>
+can be seen as the study of one-dimensional representations of their<br>
+smooth coordinate algebras. In other words, the classical Riemann<br>
+surface gives us already the classifcation of all one-dimensional<br>
+representations, so now we are after the ‘other ones’.</p>
+<p>In<br>
+noncommtative algebra it is not natural to restrict attention to algebra<br>
+maps to $\mathbb{C} $, at least we would also like to include algebra<br>
+maps to $n \times n $ matrices $M_n(\mathbb{C}) $. An n-dimensional<br>
+representation of the coordinate algebra of the Klein quartic is an<br>
+algebra map</p>
+<p>$\mathbb{C}[X,Y]/(X^3Y+Y^3+X) \rightarrow M_n(\mathbb{C}) $</p>
+<p>That is, we want to find all pairs of $n \times n $ matrices A and B satisfying the following<br>
+matrix-identities</p>
+<p>$A.B=B.A $ and $A^3.B+B^3+A=0_n $</p>
+<p>The<br>
+first equation tells us that the two matrices must commute (because we<br>
+took commuting variables X and Y) and the second equation really is<br>
+a set of $n^2 $-equations in the matrix-entries of A and<br>
+B.</p>
+<p>There is a sneaky way to get lots of such matrix-couples<br>
+from a given solution (A,B), namely by _simultaneous conjugation_.<br>
+That is, if $C \in GL_n(\mathbb{C}) $ is any invertible $n \times n $<br>
+matrix, then also the matrix-couple  $~(C^{-1}.A.C,C^{-1}.B.C) $<br>
+satisfies all the required equations (write the equations out and notice<br>
+that middle terms of the form $C.C^{-1} $ cancel out and check that one<br>
+then obtains the matrix-identities </p>
+<p>$C^{-1} A B C = C^{-1} BA C $ and $C^{-1}(A^3B+B^3+A)C = 0_n $</p>
+<p>which are satisfied because<br>
+(A,B) was supposed to be a solution). We then say that these two<br>
+n-dimensional representations are _isomorphic_ and naturally we are<br>
+only interested in classifying the isomorphism classes of all<br>
+representations.</p>
+<p>Using classical commutative algebra theory of<br>
+Dedekind domains (such as the coordinate ring $\mathbb{C}[X,Y]/(X^3Y+Y^3+X) $)<br>
+allows us to give a complete solution to this problem. It says that any<br>
+n-dimensional representation is determined up to isomorphism by the<br>
+following geometric/combinatorial data</p>
+<ul>
+<li>a finite set of points $P_1,P_2,\dots,P_k $ on the Riemann surface with $k \leq n $.   </li>
+<li>a set of positive integers $a_1,a_2,\dots,a_k $ associated to these pointssatisfying $a_1+a_2+\dots_a_k=n $.   </li>
+<li>for each $a_i $ a <a href="http://en.wikipedia.org/wiki/Partition_number_theory">partition</a> of $a_i $ (that is, a decreasing sequence of numbers with total sum<br>
+$a_i $).    </li>
+</ul>
+<p>To encode this classification I’ll use the mental<br>
+picture of associating to every point of the Klein quartic a small<br>
+loop.  $\xymatrix{\vtx{}<br>
+\ar@(ul,ur)} $   Don\’t get over-exited about this<br>
+noncommutative manifold picture of the Klein quartic, I do not mean to<br>
+represent something like closed strings emanating from all points of the<br>
+Riemann surface or any other fanshi-wanshi interpretation. Just as<br>
+Feynman-diagrams allow the initiated to calculate probabilities of<br>
+certain interactions, the <strong>noncommutative manifold</strong> allows the<br>
+initiated to classify finite dimensional representations.</p>
+<p>Our<br>
+mental picture of the noncommutative manifold of the Klein quartic, that<br>
+is : the points of the Klein quartic together with a loop in each point,<br>
+will tell the initiated quite a few things, such as :  The fact<br>
+that there are no arrows between distict points, tells us that the<br>
+classification problem splits into local problems in a finite number of<br>
+points. Technically, this encodes the fact that there are no nontrivial<br>
+extensions between different simples in the commutative case. This will<br>
+drastically change if we enter the noncommutative world…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/noncRiemann2.jpg" style="float:left;margin-right:10px;"> The fact that there is one loop in each point, tells us that<br>
+the local classification problem in that point is the same as that of<br>
+classifying nilpotent matrices upto conjugation (which, by the Jordan<br>
+normal form result, are classified by partitions)     Moreover,<br>
+the fact that there is one loop in each point tells us that the local<br>
+structure of simple representations near that point (that is, the points<br>
+on the Kleinian quartic lying nearby) are classified as the simple<br>
+representations of the polynmial algebra $\mathbb{C}[x] $ (which are the<br>
+points on the complex plane, giving the picture<br>
+of the Riemann sphere in each point reflecting the local<br>
+neighborhood of the point on the Klein quartic)</p>
+<p>In general, the<br>
+noncommutative manifold associated to a noncommutative smooth algebra<br>
+will be of a similar geometric/combinatorial nature. Typically, it will<br>
+consist of a geometric collection of points and arrows and loops between<br>
+these points. This data will then allow us to reduce the classification<br>
+problem to that of _quiver-representations_ and will allow us to give<br>
+local descriptions of our noncommutative manifolds.  Next time,<br>
+I’ll give the details in the first noncommutative example : the<br>
+skew-group algebra of a finite group of automorphisms on a Riemann<br>
+surface (such as the simple group $PSL_2(\mathbb{F}_7) $ acting on the<br>
+Klein quartic). Already in this case, some new phenomena will<br>
+appear…</p>
+<p><strong> ADDED : </strong> While writing this post<br>
+NetNewsWire informed me that over at Noncommutative Geometry they have a<br>
+post on a similar topic : <a href="http://noncommutativegeometry.blogspot.com/2007/03/what-is-noncommutative-space.html">What is a noncommutative space</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-group-and-superpotentials-1/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-61 post type-post status-publish format-standard hentry category-featured tag-arty tag-arxiv tag-calabi-yau tag-dedekind tag-hyperbolic tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-quivers tag-riemann tag-simples tag-superpotential entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/">Superpotentials and Calabi-Yaus</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published December 22, 2007 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Yesterday, <a href="http://www.math.uu.nl/people/stienstra/">Jan Stienstra</a> gave a talk at <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a> entitled “Quivers, superpotentials and Dimer Models”. He started off by telling that the talk was based on a paper he put on the arXiv <a href="http://arxiv.org/abs/0711.0464">Hypergeometric Systems in two Variables, Quivers, Dimers and Dessins d’Enfants</a> but that he was not going to say a thing about dessins but would rather focuss on the connection with superpotentials instead…pleasing some members of the public, while driving others to utter despair.</p>
-<p>Anyway, it gave me the opportunity to figure out for myself what dessins might have to do with <strong>dimers</strong>, whathever these beasts are. Soon enough he put on a slide containing the definition of a dimer and from that moment on I was lost in my own thoughts… realizing that a <strong>dessin d’enfant had to be a dimer for the Dedekind tessellation of its associated Riemann surface!</strong><br>
-and a few minutes later I could slap myself on the head for not having thought of this before :</p>
-<blockquote><p>There is a natural way to associate to a Farey symbol (aka a permutation representation of the modular group) a quiver and a superpotential (aka a necklace) defining (conjecturally) a Calabi-Yau algebra! Moreover, different embeddings of the cuboid tree diagrams in the hyperbolic plane may (again conjecturally) give rise to all sorts of arty-farty fanshi-wanshi dualities…</p></blockquote>
-<p>I’ll give here the details of the simplest example I worked out during the talk and will come back to general procedure later, when I’ve done a reference check. I don’t claim any originality here and probably all of this is contained in Stienstra’s paper or in some physics-paper, so if you know of a reference, please leave a comment. Okay, remember the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> ?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif"></p>
-<p>So, all hyperbolic triangles we will encounter below are colored black or white. Now, take a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> and consider its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> in the hyperbolic plane. If we start with the Farey symbol</p>
-<p>[tex]\xymatrix{\infty \ar@{-}_{(1)}[r] &amp; 0 \ar@{-}_{\bullet}[r] &amp; 1 \ar@{-}_{(1)}[r] &amp; \infty} [/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimer.jpg" style="float:left;margin-right:10px;"> we get the special polygonal region bounded by the thick edges, the vertical edges are identified as are the two bottom edges. Hence, this fundamental domain has 6 vertices (the 5 blue dots and the point at $i \infty $) and 8 hyperbolic triangles (4 colored black, indicated by a black dot, and 4 white ones).</p>
-<p>Right, now let us associate a <strong>quiver</strong> to this triangulation (which embeds the quiver in the corresponding Riemann surface). The vertices of the triangulation are also the vertices of the quiver (so in our case we are going for a quiver with 6 vertices). Every hyperbolic edge in the triangulation gives one arrow in the quiver between the corresponding vertices. The orientation of the arrow is determined by the color of a triangle of which it is an edge : if the triangle is black, we run around its edges counter-clockwise and if the triangle is white we run over its edges clockwise (that is, the orientation of the arrow is independent of the choice of triangles to determine it). In our example, there is one arrows directed from the vertex at $i $ to the vertex at $0 $, whether you use the black triangle on the left to determine the orientation or the white triangle on the right. If we do this for all edges in the triangulation we arrive at the quiver below</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimerquiver.jpg" width="500"></p>
-<p>where x,y and z are the three finite vertices on the $\frac{1}{2} $-axis from bottom to top and where I’ve used the physics-convention for double arrows, that is there are two F-arrows, two G-arrows and two H-arrows. Observe that the quiver is of <strong>Calabi-Yau type</strong> meaning that there are as much arrows coming into a vertex as there are arrows leaving the vertex.</p>
-<p>Now that we have our quiver we determine the <strong>superpotential</strong> as follows. Fix an orientation on the Riemann surface (for example counter-clockwise) and sum over all black triangles the product of the edge-arrows counterclockwise <strong>MINUS</strong> sum over all white triangles<br>
-the product of the edge arrows counterclockwise. So, in our example we have the cubic superpotential</p>
-<p>$IH’B+HAG+G’DF+FEC-BHI-H’G’A-GFD-CEF’ $</p>
-<p>From this we get the associated noncommutative algebra, which is the quotient of the path algebra of the above quiver modulo the following ‘commutativity relations’</p>
-<p>$\begin{cases} GH &amp;=G’H’ \\ IH’ &amp;= IH \\ FE &amp;= F’E \\ F’G’ &amp;= FG \\ CF &amp;= CF’ \\ EC &amp;= GD \\ G’D &amp;= EC \\ HA &amp;= DF \\ DF’ &amp;= H’A \\ AG &amp;= BI \\ BI &amp;= AG’ \end{cases} $</p>
-<p>and <strong>morally</strong> this should be a Calabi-Yau algebra (( can someone who knows more about CYs verify this? )). This concludes the walk through of the procedure. Summarizing : <strong>to every Farey-symbol one associates a Calabi-Yau quiver and superpotential, possibly giving a Calabi-Yau algebra!</strong></p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-42 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-riemann entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/">the iguanodon dissected</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published November 9, 2007 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Here the details of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=41">iguanodon series</a>. Start with the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequence</a> $F(n) $of order n which is the sequence of completely reduced fractions between 0 and 1 which, when in lowest terms, have denominators less than or equal to n, arranged in order of increasing size. Here are the first eight Fareys</p>
-<p>F(1) = {0⁄1, 1⁄1} <br>
-F(2) = {0⁄1, 1⁄2, 1⁄1} <br>
-F(3) = {0⁄1, 1⁄3, 1⁄2, 2⁄3, 1⁄1} <br>
-F(4) = {0⁄1, 1⁄4, 1⁄3, 1⁄2, 2⁄3, 3⁄4, 1⁄1}<br>
-F(5) = {0⁄1, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 1⁄1}<br>
-F(6) = {0⁄1, 1⁄6, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 5⁄6, 1⁄1}<br>
-F(7) = {0⁄1, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 1⁄1}<br>
-F(8) = {0⁄1, 1⁄8, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 3⁄8, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 5⁄8, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 7⁄8, 1⁄1}</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/landau.jpg" style="float:left;margin-right:10px;"> Farey sequences have plenty of mysterious properties. For example, in 1924 J. Franel and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Landau.html">Edmund Landau</a> proved that an asymptotic density result about Farey sequences is equivalent to the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis</a>.<br>
-More precisely, let a(n) be the number of terms in the Farey sequence F(n) (that is, a(1)=2,a(2)=3,…,a(8)=23 etc. This is sequence <a href="http://www.research.att.com/~njas/sequences/A005728">A005728</a> in the online integer sequences catalog).<br>
-Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equivalent to the Riemann hypothesis</p>
-<p>For every $\epsilon &gt; 0 $ there is a constant C depending on $\epsilon $ such that</p>
-<p>$\sum_{j=1}^{a(n)} | F(n)_j – \frac{j}{a(n)} | &lt; C n^{\frac{1}{2}+\epsilon} $</p>
-<p>when n goes to infinity. Anyway, let us continue our construction. Farey sequences are clearly symmetric around 1/2 so let us just take half of them, so we jump to 1 when we have reached 1/2. Let us extend this halved Farey on both sides with $\infty $ and call it the <strong>modified Farey sequence</strong> f(n). For example,</p>
-<p>$f(3) = {~\infty,0,\frac{1}{3},\frac{1}{2},1,\infty } $</p>
-<p>Now consider the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> in which we identify the two sides connected to $\infty $ and mark two consecutive Farey numbers as</p>
-<p>[tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex]</p>
-<p>That is, the Farey code associated to the modified sequence f(3) is</p>
-<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">earlier</a> that to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics for the sequence f(3)).</p>
-<p>Next, we can associate to this special polygon a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">cuboid tree diagram</a> by considering all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the left picture below. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. The obtained cuboid tree diagram is depicted on the right below.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif"></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuquilt.gif" style="float:left;margin-right:10px;"> Finally, identifying the red points (as they lie on geodesics connected to $\infty $ which are identified in the Farey code), adding even points on the remaining geodesics and numbering the obtained half-lines we obtain the dessin d’enfant given on the left hand side. To such a dessin we can associate its monodromy group which is a permutation group on the half-lines generated by an order two element indicating which half-lines make up a line and an order three element indicating which half-lines one encounters by walking counter-clockwise around a three-valent vertex. For the dessin on the left the group is therefore the subgroup of $S_{12} $ generated by the elements</p>
-<p>$\alpha = (1,2)(3,4)(5,6)(7,8)(9,10)(11,12) $</p>
-<p>$\beta = (1,2,3)(4,5,7)(8,9,11) $</p>
-<p>and a verification with GAP tells us that this group is the sporadic Mathieu group $M_{12} $. This concludes the description of the second member of the Iguanodon series. If you like to check that the first 8 iguanodons are indeed the simple groups</p>
-<p>$L_2(7), M_{12}, A_{16}, M_{24}, A_{28}, A_{40}, A_{48}, A_{60}, \ldots $</p>
-<p>the following dissection of the Iguanodon may prove useful</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo2.gif"></p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-noncommutative-manifold-of-a-riemann-surface/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -265,10 +329,7 @@ Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equ
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/page/3/">3</a>
-<span aria-current="page" class="page-numbers current">4</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/page/5/">5</a>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/page/6/">6</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dedekind/page/5/">Next</a></div>
+<span aria-current="page" class="page-numbers current">4</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -283,7 +344,7 @@ Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equ
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">42</span>
+        <span class="ssp-id" style="display:none">76</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

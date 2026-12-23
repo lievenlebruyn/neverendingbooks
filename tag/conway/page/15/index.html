@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,159 +147,227 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Conway</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-960 post type-post status-publish format-standard hentry category-featured category-games category-number-theory tag-conway tag-games tag-simples entry">
+	<div class="post-167 post type-post status-publish format-standard hentry category-stories tag-conway entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/on2-conways-nim-arithmetics/">On2 : Conway’s nim-arithmetics</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nymphomation/">nymphomation</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 26, 2009 by lieven	</p>
+		Published September 26, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/Conway1P.jpg" style="float:right;margin-left:10px;"><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/on2-transfinite-number-hacking.html">Last time</a> we did recall Cantor’s addition and multiplication on ordinal numbers. Note that we can identify an ordinal number $\alpha $ with (the order type of) the set of all strictly smaller ordinals, that is, $\alpha = { \alpha’~:~\alpha’ &lt; \alpha } $. Given two ordinals $\alpha $ and $\beta $ we will denote their Cantor-sums and products as $[ \alpha + \beta] $ and $[\alpha . \beta] $.</p>
-<p>The reason for these square brackets is that <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> constructed a well behaved nim-addition and nim-multiplication on all ordinals $\mathbf{On}_2 $ by imposing the ‘simplest’ rules which make $\mathbf{On}_2 $ into a field. By this we mean that, in order to define the addition $\alpha + \beta $ we must have constructed before all sums $\alpha’ + \beta $ and $\alpha + \beta’ $ with $\alpha’ &lt; \alpha $ and $\beta’ &lt; \beta $. If + is going to be a well-defined addition on $\mathbf{On}_2 $ clearly $\alpha + \beta $ cannot be equal to one of these previously constructed sums and the ‘simplicity rule’ asserts that we should take $\alpha+\beta $ the least ordinal different from all these sums $\alpha’+\beta $ and $\alpha+\beta’ $. In symbols, we define</p>
-<p>$\alpha+ \beta = \mathbf{mex} { \alpha’+\beta,\alpha+ \beta’~|~\alpha’ &lt; \alpha, \beta’ &lt; \beta } $</p>
-<p>where $\mathbf{mex} $ stands for ‘minimal excluded value’. If you’d ever played the <a href="http://en.wikipedia.org/wiki/Nim">game of Nim</a> you will recognize this as the Nim-addition, at least when $\alpha $ and $\beta $ are finite ordinals (that is, natural numbers) (to nim-add two numbers n and m write them out in binary digits and add without carrying). Alternatively, the nim-sum n+m can be found applying the following two rules :</p>
-<ul>
-<li>the nim-sum of a number of distinct 2-powers is their ordinary sum (e.g. $8+4+1=13 $, and,  </li>
-<li>the nim-sum of two equal numbers is 0.  </li>
-</ul>
-<p>So, all we have to do is to write numbers n and m as sums of two powers, scratch equal terms and add normally. For example, $13+7=(8+4+1)+(4+2+1)=8+2=10 $ (of course this is just digital sum without carry in disguise).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nimaddition.jpg" style="float:left;margin-right:10px;"> Here’s the beginning of the nim-addition table on ordinals. For example, to define $13+7 $ we have to look at all values in the first 7 entries of the row of 13 (that is, ${ 13,12,15,14,9,8,11 } $) and the first 13 entries in the column of 7 (that is, ${ 7,6,5,4,3,2,1,0,15,14,13,12,11 } $) and find the first number not included in these two sets (which is indeed $10 $).</p>
-<p>In fact, the above two rules allow us to compute the nim-sum of any two ordinals. Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/on2-transfinite-number-hacking.html">last time</a> that every ordinal can be written uniquely as as a finite sum of (ordinal) 2-powers :<br>
-$\alpha = [2^{\alpha_0} + 2^{\alpha_1} + \ldots + 2^{\alpha_k}] $, so to determine the nim-sum $\alpha+\beta $ we write both ordinals as sums of ordinal 2-powers, delete powers appearing twice and take the Cantor ordinal sum of the remaining sum.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nimmultiplication.jpg" style="float:left;margin-right:10px;">Nim-multiplication of ordinals is a bit more complicated. Here’s the definition as a minimal excluded value</p>
-<p>$\alpha.\beta = \mathbf{mex} { \alpha’.\beta + \alpha.\beta’ – \alpha’.\beta’ } $</p>
-<p>for all $\alpha’ &lt; \alpha, \beta’ &lt; \beta $. The rationale behind this being that both $\alpha-\alpha’ $ and $\beta – \beta’ $ are non-zero elements, so if $\mathbf{On}_2 $ is going to be a field under nim-multiplication, their product should be non-zero (and hence strictly greater than 0), that is, $~(\alpha-\alpha’).(\beta-\beta’) &gt; 0 $. Rewriting this we get $\alpha.\beta &gt; \alpha’.\beta+\alpha.\beta’-\alpha’.\beta’ $ and again the ‘simplicity rule’ asserts that $\alpha.\beta $ should be the least ordinal satisfying all these inequalities, leading to the $\mathbf{mex} $-definition above. The table gives the beginning of the nim-multiplication table for ordinals. For finite ordinals n and m there is a simple 2 line procedure to compute their nim-product, similar to the addition-rules mentioned before :</p>
-<ul>
-<li>the nim-product of a number of distinct Fermat 2-powers (that is, numbers of the form $2^{2^n} $) is their ordinary product (for example, $16.4.2=128 $), and,  </li>
-<li>the square of a Fermat 2-power is its sesquimultiple (that is, the number obtained by multiplying with $1\frac{1}{2} $ in the ordinary sense). That is, $2^2=3,4^2=6,16^2=24,… $  </li>
-</ul>
-<p>Using these rules, associativity and distributivity and our addition rules it is now easy to work out the nim-multiplication $n.m $ : write out n and m as sums of (multiplications by 2-powers) of Fermat 2-powers and apply the rules. Here’s an example</p>
-<p>$5.9=(4+1).(4.2+1)=4^2.2+4.2+4+1=6.2+8+4+1=(4+2).2+13=4.2+2^2+13=8+3+13=6 $</p>
-<p>Clearly, we’d love to have a similar procedure to calculate the nim-product $\alpha.\beta $ of arbitrary ordinals, or at least those smaller than $\omega^{\omega^{\omega}} $ (recall that Conway proved that this ordinal is isomorphic to the algebraic closure $\overline{\mathbb{F}}_2 $ of the field of two elements). From now on we restrict to such ‘small’ ordinals and we introduce the following special elements :</p>
-<p>$\kappa_{2^n} = [2^{2^{n-1}}] $ (these are the Fermat 2-powers) and for all primes $p &gt; 2 $ we define<br>
-$\kappa_{p^n} = [\omega^{\omega^{k-1}.p^{n-1}}] $ where $k $ is the number of primes strictly smaller than $p $ (that is, for p=3 we have k=1, for p=5, k=2 etc.).</p>
-<p>Again by associativity and distributivity we will be able to multiply two ordinals $&lt; \omega^{\omega^{\omega}} $ if we know how to multiply a product</p>
-<p>$[\omega^{\alpha}.2^{n_0}].[\omega^{\beta}.2^{m_0}] $ with $\alpha,\beta &lt; [\omega^{\omega}] $ and $n_0,m_0 \in \mathbb{N} $.</p>
-<p>Now, $\alpha $ can be written uniquely as $[\omega^t.n_t+\omega^{t-1}.n_{t-1}+\ldots+\omega.n_2 + n_1] $ with t and all $n_i $ natural numbers. Write each $n_k $ in base $p $ where $p $ is the $k+1 $-th prime number, that is, we have for $n_0,n_1,\ldots,n_t $ an expression</p>
-<p>$n_k=[\sum_j p^j.m(j,k)] $ with $0 \leq m(j,k) &lt; p $</p>
-<p>The point of all this is that any of the special elements we want to multiply can be written as a unique expression as a decreasing product</p>
-<p>$[\omega^{\alpha}.2^{n_0}] = [ \prod_q \kappa_q^m(q) ] $</p>
-<p>where $q $ runs over all prime powers. The crucial fact now is that for this decreasing product we have a rule similar to addition of 2-powers, that is Conway-products coincide with the Cantor-products</p>
-<p>$[ \prod_q \kappa_q^m(q) ] = \prod_q \kappa_q^m(q) $</p>
-<p>But then, using associativity and commutativity of the Conway-product we can ‘nearly’ describe all products $[\omega^{\alpha}.2^{n_0}].[\omega^{\beta}.2^{m_0}] $. The remaining problem being that it may happen that for some q we will end up with an exponent $m(q)+m(q’)&gt;p $. But this can be solved if we know how to take p-powers. The rules for this are as follows</p>
-<p>$~(\kappa_{2^n})^2 = \kappa_{2^n} + \prod_{1 \leq i &lt; n} \kappa_{2^i} $, for 2-powers, and,</p>
-<p>$~(\kappa_{p^n})^p = \kappa_{p^{n-1}} $ for a prime $p &gt; 2 $ and for $n \geq 2 $, and finally</p>
-<p>$~(\kappa_p)^p = \alpha_p $ for a prime $p &gt; 2 $, where $\alpha_p $ is the smallest ordinal $&lt; \kappa_p $ which cannot be written as a p-power $\beta^p $ with $\beta &lt; \kappa_p $. Summarizing : if we will be able to find these mysterious elements $\alpha_p $ for all prime numbers p, we are able to multiply in $[\omega^{\omega^{\omega}}]=\overline{\mathbb{F}}_2 $.</p>
-<p>Let us determine the first one. We have that $\kappa_3 = \omega $ so we are looking for the smallest natural number $n &lt; \omega $ which cannot be written in num-multiplication as $n=m^3 $ for $m &lt; \omega $ (that is, also $m $ a natural number). Clearly $1=1^3 $ but what about 2? Can 2 be a third root of a natural number wrt. nim-multiplication? From the tabel above we see that 2 has order 3 whence its cube root must be an element of order 9. Now, the only finite ordinals that are subfields of $\mathbf{On}_2 $ are precisely the Fermat 2-powers, so if there is a finite cube root of 2, it must be contained in one of the finite fields $[2^{2^n}] $ (of which the mutiplicative group has order $2^{2^n}-1 $ and one easily shows that 9 cannot be a divisor of any of the numbers $2^{2^n}-1 $, that is, 2 doesn’t have a finte 3-th root in nim! Phrased differently, we found our first mystery number $\alpha_3 = 2 $. That is, we have the marvelous identity in nim-arithmetic</p>
-<p>$\omega^3 = 2 $</p>
-<p>Okay, so what is $\alpha_5 $? Well, we have $\kappa_5 = [\omega^{\omega}] $ and we have to look for the smallest ordinal which cannot be written as a 5-th root. By inspection of the finite nim-table we see that 1,2 and 3 have 5-th roots in $\omega $ but 4 does not! The reason being that 4 has order 15 (check in the finite field [16]) and 25 cannot divide any number of the form $2^{2^n}-1 $. That is, $\alpha_5=4 $ giving another crazy nim-identity</p>
-<p>$~(\omega^{\omega})^5 = 4 $</p>
-<p>And, surprises continue to pop up… Conway showed that $\alpha_7 = \omega+1 $ giving the nim-identity $~(\omega^{\omega^2})^7 = \omega+1 $. The proof of this already uses some clever finite field arguments. Because 7 doesn’t divide any number $2^{2^n}-1 $, none of the finite subfields $[2^{2^n}] $ contains a 7-th root of unity, so the 7-power map is injective whence surjective, so all finite ordinal have finite 7-th roots! That is, $\alpha_7 \geq \omega $. Because $\omega $ lies in a cubic extension of the finite field [4], the field generated by $\omega $ has  64 elements and so its multiplicative group is cyclic of order 63 and as $\omega $ has order 9, it must be a 7-th power in this field. But, as the only 7th powers in that field are precisely the powers of $\omega $ and by inspection $\omega+1 $ is not a 7-th power in that field (and hence also not in any field extension obtained by adjoining square, cube and fifth roots) so $\alpha_7=\omega +1 $.</p>
-<p>Conway did stop at $\alpha_7 $ but I’ve always been intrigued by that one line in ONAG p.61 : “Hendrik Lenstra has computed $\alpha_p $ for $p \leq 43 $”. Next time we will see how Lenstra managed to do this and we will use sage to extend his list a bit further, including the first open case  :  $\alpha_{47}= \omega^{\omega^7}+1 $.</p>
-<p>For an enjoyable video on all of this, see Conway’s MSRI lecture on <a href="http://www.msri.org/communications/ln/msri/2000/gametheory/conway/1/index.html">Infinite Games</a>. The nim-arithmetic part is towards the end of the lecture but watching the whole video is a genuine treat!</p>
+			<p>If you prefer Neal Stephenson’s <a href="http://en.wikipedia.org/wiki/Snow_Crash">Snow crash</a> to his bestseller <a href="http://en.wikipedia.org/wiki/Cryptonomicon">Cryptonomicon</a> you may have a fun time reading through <a href="http://en.wikipedia.org/wiki/Jeff_Noon">Jeff Noon</a>’s  <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0552144797/ref=ase_125/202-3736662-9061465">Nymphomation</a>.</p>
+<p>In a<br>
+‘parallel’ 1999’s Manchester, <a href="http://headlesschicken.ca/cyborgblog/2004/11/jeff-noons-nymphomation.html">blurbflies</a> (blurb stands for Bio-logical-Ultra-Robotic-Broadcasting-System) fill the air chanting their slogans, especially for _DominoBones_, the new lottery game which is on a year trial run in Manchester before going National.</p>
+<p>A group of mathematics students are searching for the hidden mysteries behind the game. Their promotor is Prof. Max(imus) Hackle who has written a series of psychedelic sixties papers in a `journal’ called _Number Gumbo: A Mathemagical Grimoire_ with titles like “The No-Win Labyrinth: A solution to any such Hackle maze”, “Maze Dynamics and DNA Codings, a special theory of<br>
+Nymphomation” and “Fourth-Dimensional Orgasms and the Casanova Effect.”</p>
+<p>He is also keen on using fun-terminology defining processes happening in the ‘Hackle maze’ and as such is a bit like <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Conway.html">John Conway</a>. In fact, Conway’s <a href="http://www.bitstorm.org/gameoflife/">Game of Life</a> is a lot like Hackle’s maze.</p>
+<p>There is some statistics and game theory in the book but the plot and ending are that of a good <a href="http://en.wikipedia.org/wiki/Postcyberpunk">Postcyberpunk</a><br>
+novel, that is rather chaotic depending on possible future technological advances rather than the logical and unescapable ending of a good whodunnit.</p>
+<p>After reading Nymphomation, a fly or a game of dominoes will never seem quite the same again.</p>
+<p>Another nice feature are the non-sensical beginning sentences of every ‘chapter’. To <a href="http://math.cofc.edu/faculty/kasman/MATHFICT/mfview.php?callnumber=mf122">some</a> they seem like the rantings of a mad mathematician. To me they sound like a tribute to <a href="http://www.trentu.ca/jjoyce/">Finnegan’s Wake</a>…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/on2-conways-nim-arithmetics/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nymphomation/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-895 post type-post status-publish format-standard hentry category-games category-number-theory tag-connes tag-conway tag-cryptography tag-galois tag-games tag-geometry entry">
+	</div><div class="post-196 post type-post status-publish format-standard hentry category-featured tag-conway tag-geometry tag-puzzle tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/on2-transfinite-number-hacking/">On2 : transfinite number hacking</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/quintominal-dodecahedra/">quintominal dodecahedra</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 8, 2009 by lieven	</p>
+		Published December 15, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In ONAG, John Conway proves that the symmetric version of his recursive definition of addition and multiplcation on the surreal numbers make the class On of all Cantor’s ordinal numbers into an algebraically closed Field of characteristic two : On2 (pronounced ‘Onto’), and, in particular, he identifies a subfield<br>
-with the algebraic closure of the field of two elements. What makes all of this somewhat confusing is that Cantor had already defined a (badly behaving) addition, multiplication and exponentiation on ordinal numbers.</p>
-<p>Over the last week I’ve been playing a bit with <a href="http://www.sagemath.org/">sage</a> to prove a few exotic identities involving <a href="http://en.wikipedia.org/wiki/Ordinal_number">ordinal numbers</a>. Here’s one of them ($\omega $ is the first infinite ordinal number, that is, $\omega={ 0,1,2,\ldots } $),</p>
-<p>$~(\omega^{\omega^{13}})^{47} = \omega^{\omega^7} + 1 $</p>
-<p>answering a question in Hendrik Lenstra’s paper <a href="https://openaccess.leidenuniv.nl/dspace/bitstream/1887/2125/1/346_027.pdf">Nim multiplication</a>.</p>
-<p>However, it will take us a couple of posts before we get there. Let’s begin by trying to explain what brought this on. On september 24th 2008 there was a meeting, intended for a general public, called <a href="http://www.ihes.fr/jsp/site/Portal.jsp?document_id=1610&amp;portlet_id=826">a la rencontre des dechiffeurs</a>, celebrating the 50th birthday of the IHES.</p>
-<p>One of the speakers was Alain Connes and the official title of his talk was “L’ange de la géométrie, le diable de l’algèbre et le corps à un élément” (the angel of geometry, the devil of algebra and the field with one element). Instead, he talked about a seemingly trivial problem : what is the algebraic closure of $\mathbb{F}_2 $, the field with two elements? My only information about the actual content of the talk comes from the following YouTube-blurb</p>
-<p><object width="680" height="418"><param name="movie" value="http://www.youtube.com/v/obEi7BkR3V0&amp;hl=en&amp;fs=1"><param name="allowFullScreen" value="true"><param name="allowscriptaccess" value="always"><embed src="http://www.youtube.com/v/obEi7BkR3V0&amp;hl=en&amp;fs=1" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="680" height="418"></object></p>
-<p>Alain argues that we do not have a satisfactory description of $\overline{\mathbb{F}}_2 $, the algebraic closure of $\mathbb{F}_2 $. Naturally, it is the union (or rather, limit) of all finite fields $\mathbb{F}_{2^n} $, but, there are too many non-canonical choices to make here.</p>
-<p>Recall that $\mathbb{F}_{2^k} $ is a subfield of $\mathbb{F}_{2^l} $ if and only if $k $ is a divisor of $l $ and so we would have to take the direct limit over the integers with respect to the divisibility relation… Of course, we can replace this by an increasing sequence of a selection of cofinal fields such as</p>
-<p>$\mathbb{F}_{2^{1!}} \subset \mathbb{F}_{2^{2!}} \subset \mathbb{F}_{2^{3!}} \subset \ldots  $</p>
-<p>But then, there are several such suitable sequences! Another ambiguity comes from the description of $\mathbb{F}_{2^n} $. Clearly it is of the form $\mathbb{F}_2[x]/(f(x)) $ where $f(x) $ is a monic irreducible polynomial of degree $n $, but again, there are several such polynomials. An attempt to make a canonical choice of polynomial is to take the ‘first’ suitable one with respect to some natural ordering on the polynomials. This leads to the so called <a href="http://www.math.rwth-aachen.de/~Frank.Luebeck/data/ConwayPol/index.html">Conway polynomials</a>.</p>
-<p>Conway polynomials for the prime $2 $ have only been <a href="http://www.math.rwth-aachen.de/~Frank.Luebeck/data/ConwayPol/CP2.html">determined</a> up to degree 400-something, so in the increasing sequence above we would already be stuck at the sixth term $\mathbb{F}_{2^{6!}} $…</p>
-<p>So, what Alain Connes sets as a problem is to find another, more canonical, description of $\overline{\mathbb{F}}_2 $. The problem is not without real-life interest as most finite fields appearing in cryptography or coding theory are subfields of $\overline{\mathbb{F}}_2 $.</p>
-<p>(My guess is that Alain originally wanted to talk about the action of the Galois group on the roots of unity, which would be the corresponding problem over the field with one element and would explain the title of the talk, but decided against it. If anyone knows what ‘coupling-problem’ he is referring to, please drop a comment.)</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/CantorP.jpg" style="float:right;margin-left:10px;"> Surely, Connes is aware of the fact that there exists a nice canonical recursive construction of $\overline{\mathbb{F}}_2 $ due to John Conway, using <a href="http://en.wikipedia.org/wiki/Georg_Cantor">Georg Cantor’s</a> ordinal numbers.</p>
-<p>In fact, in chapter 6 of his book <a href="http://en.wikipedia.org/wiki/On_Numbers_and_Games">On Numbers And Games</a>, John Conway proves that the symmetric version of his recursive definition of addition and multiplcation on the <a href="http://en.wikipedia.org/wiki/Surreal_number">surreal numbers</a> make the class $\mathbf{On} $ of all Cantor’s ordinal numbers into an algebraically closed Field of characteristic two : $\mathbf{On}_2 $ (pronounced ‘Onto’), and, in particular, he identifies a subfield</p>
-<p>$\overline{\mathbb{F}}_2 \simeq [ \omega^{\omega^{\omega}} ] $</p>
-<p>with the algebraic closure of $\mathbb{F}_2 $. What makes all of this somewhat confusing is that Cantor had already defined a (badly behaving) addition, multiplication and exponentiation on ordinal numbers. To distinguish between the Cantor/Conway arithmetics, Conway (and later Lenstra) adopt the convention that any expression between square brackets refers to Cantor-arithmetic and un-squared  ones to Conway’s. So, in the description of the algebraic closure just given $[ \omega^{\omega^{\omega}} ] $ is the ordinal defined by Cantor-exponentiation, whereas the exotic identity we started out with refers to Conway’s arithmetic on ordinal numbers.</p>
-<p>Let’s recall briefly Cantor’s ordinal arithmetic. An ordinal number $\alpha $ is the order-type of a totally ordered set, that is, if there is an order preserving bijection between two totally ordered sets then they have the same ordinal number (or you might view $\alpha $ itself as a totally ordered set, namely the set of all strictly smaller ordinal numbers, so e.g. $0= \emptyset,1= { 0 },2={ 0,1 },\ldots $).</p>
-<p>For two ordinals $\alpha $ and $\beta $, the addition $[\alpha + \beta ] $ is the order-type of the totally ordered set $\alpha \sqcup \beta $ (the disjoint union) ordered compatible with the total orders in $\alpha $ and $\beta $ and such that every element of $\beta $ is strictly greater than any element from $\alpha $. Observe that this definition depends on the order of the two factors. For example,$ [1 + \omega] = \omega $ as there is an order preserving bijection ${ \tilde{0},0,1,2,\ldots } \rightarrow { 0,1,2,3,\ldots } $ by $\tilde{0} \mapsto 0,n \mapsto n+1 $. However, $\omega \not= [\omega + 1] $ as there can be no order preserving bijection ${ 0,1,2,\ldots } \rightarrow { 0,1,2,\ldots,0_{max} } $ as the first set has no maximal element whereas the second one does. So, Cantor’s addition has the bad property that it may be that $[\alpha + \beta] \not= [\beta + \alpha] $.</p>
-<p>The Cantor-multiplication $ \alpha . \beta $ is the order-type of the product-set $\alpha \times \beta $ ordered via the last differing coordinate. Again, this product has the bad property that it may happen that $[\alpha . \beta] \not= [\beta . \alpha] $ (for example $[2 . \omega ] \not=[ \omega . 2 ] $). Finally, the exponential $\beta^{\alpha} $ is the order type of the set of all maps $f~:~\alpha \rightarrow \beta $ such that $f(a) \not=0 $ for only finitely many $a \in \alpha $, and ordered via the last differing function-value.</p>
-<p>Cantor’s arithmetic allows normal-forms for ordinal numbers. More precisely, with respect to any ordinal number $\gamma \geq 2 $, every ordinal number $\alpha \geq 1 $ has a unique expression as</p>
-<p>$\alpha = [ \gamma^{\alpha_0}.\eta_0 + \gamma^{\alpha_1}.\eta_1 + \ldots + \gamma^{\alpha_m}.\eta_m] $</p>
-<p>for some natural number $m $ and such that $\alpha \geq \alpha_0 &gt; \alpha_1 &gt; \ldots &gt; \alpha_m \geq 0 $ and all $1 \leq \eta_i &lt; \gamma $. In particular, taking the special cases $\gamma = 2 $ and $\gamma = \omega $, we have the following two canonical forms for any ordinal number $\alpha $</p>
-<p>$[ 2^{\alpha_0} + 2^{\alpha_1} + \ldots + 2^{\alpha_m}] = \alpha = [ \omega^{\beta_0}.n_0 + \omega^{\beta_1}.n_1 + \ldots + \omega^{\beta_k}.n_k] $</p>
-<p>with $m,k,n_i $ natural numbers and $\alpha \geq \alpha_0 &gt; \alpha_1 &gt; \ldots &gt; \alpha_m \geq 0 $ and $\alpha \geq \beta_0 &gt; \beta_1 &gt; \ldots &gt; \beta_k \geq 0 $. Both canonical forms will be important when we consider the (better behaved) Conway-arithmetic on $\mathbf{On}_2 $, next time.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/missing.jpg" alt="" style="float:left;margin-right:10px;"><br>
+A _quintomino_ is a regular pentagon having all its sides<br>
+colored by five different colours. Two quintominoes are the same if they<br>
+can be transformed into each other by a symmetry of the pentagon (that<br>
+is, a cyclic rotation or a flip of the two faces). It is easy to see<br>
+that there are exactly 12 different quintominoes. On the other hand,<br>
+there are also exactly 12 pentagonal faces of a <a href="http://mathworld.wolfram.com/Dodecahedron.html">dodecahedron</a><br>
+whence the puzzling question whether the 12 quintominoes can be joined<br>
+together (colours mathching) into a dodecahedron. <br> According to<br>
+the <a href="http://www.recreomath.qc.ca/dict_quintomino.htm">Dictionnaire de<br>
+mathematiques recreatives</a> this can be done and John Conway found 3<br>
+basic solutions in 1959. These 3 solutions can be found from the<br>
+diagrams below, taken from page 921 of the reprinted <a href="http://www.amazon.co.uk/exec/obidos/ASIN/1568811446/qid%3D1103110022/026-3923724-4530018">Winning Ways for your Mathematical<br>
+Plays (volume 4)</a> where they are called _the_ three<br>
+quintominal dodecahedra giving the impression that there are just 3<br>
+solutions to the puzzle (up to symmetries of the dodecahedron). Here are<br>
+the 3 Conway solutions  </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quintominoes.jpg" alt=""></p>
+<p>One projects the dodecahedron down from the top face which is<br>
+supposed to be the quintomino where the five colours red (1), blue (2),<br>
+yellow (3), green (4) and black(5) are ordered to form the quintomino of<br>
+type A=12345. Using the other quintomino-codes it is then easy to work<br>
+out how the quintominoes fit together to form a coloured dodecahedron.<br>
+<br> In preparing to explain this puzzle for my geometry-101 course I<br>
+spend a couple of hours working out a possible method to prove that<br>
+these are indeed the only three solutions. The method is simple : take<br>
+one or two of the bottom pentagons and fill then with mathching<br>
+quintominoes, then these more or less fix all the other sides and<br>
+usually one quickly runs into a contradiction. <br> However, along the<br>
+way I found one case (see top picture) which seems to be a _new_<br>
+quintominal dodecahedron. It can&apos;t be one of the three Conway-types<br>
+as the central quintomino is of type F. Possibly I did something wrong<br>
+(but what?) or there are just more solutions and Conway stopped after<br>
+finding the first three of them… <br> Update (with help from <a href="http://alpha.luc.ac.be/Research/Algebra/Members/michel_id.html"><br>
+Michel Van den Bergh</a>) Here is an elegant way to construct<br>
+&apos;new&apos; solutions from existing ones, take a permutation $\\sigma<br>
+\\in S_5$ permuting the five colours and look on the resulting colored<br>
+dodecahedron (which again is a solution) for the (new) face of type A<br>
+and project from it to get a new diagram. Probably the correct statement<br>
+of the quintominal-dodecahedron-problem is : find all solutions up to<br>
+symmetries of the dodecahedron _and_ permutations of the colours.<br>
+Likely, the 3 Conway solutions represent the different orbits under this<br>
+larger group action. Remains the problem : to which orbit belongs the<br>
+top picture??</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/on2-transfinite-number-hacking/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/quintominal-dodecahedra/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-439 post type-post status-publish format-standard hentry category-games category-groups tag-apple tag-blackjack tag-conway tag-games tag-mac tag-mathieu tag-osx tag-puzzle entry">
+	</div><div class="post-276 post type-post status-publish format-standard hentry category-featured tag-conway tag-monster tag-moonshine tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/sporadic-simple-games/">sporadic simple games</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/simple-groups/">simple groups</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 13, 2008 by lieven	</p>
+		Published October 24, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>About a year ago I did a series of posts on games associated to the Mathieu sporadic group $M_{12} $, starting with a post on <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/conways-puzzle-m13.html">Conway’s puzzle M(13)</a>, and, continuing with a discussion of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/mathieus-blackjack-1.html">mathematical blackjack</a>. The idea at the time was to write a book for a general audience, as discussed at the start of the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/conways-puzzle-m13.html">M(13)-post</a>, ending with a series of new challenging mathematical games. I asked : “What kind of puzzles should we promote for mathematical thinking to have a fighting chance to survive in the near future?”</p>
-<p>Now, Scientific American has (no doubt independently) taken up this lead. Their July 2008 issue features the article <a href="http://www.sciam.com/article.cfm?id=simple-groups-at-play">Rubik’s Cube Inspired Puzzles Demonstrate Math’s “Simple Groups”</a> written by Igor Kriz and Paul Siegel.</p>
-<p>By far the nicest thing about this article is that it comes with <a href="http://www.sciam.com/article.cfm?id=puzzles-simple-groups-at-play">three online games</a> based on the sporadic simple groups, the Mathieu groups $M_{12} $, $M_{24} $ and the Conway group $.0 $.</p>
-<p><strong>the M(12) game</strong></p>
-<p>Scrambles to an arbitrary permutation in $M_{12} $ and need to use the two generators $INVERT=(1,12)(2,11)(3,10)(4,9)(5,8)(6,7) $ and $MERGE=(2,12,7,4,11,6,10,8,9,5,3) $ to return to starting position.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m12game.jpg"><br>
-</center>
-<p>Here is the help-screen :</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m12gamehelp.jpg" width="650"><br>
-</center>
-<p>They promise the solution by july 27th, but a few-line GAP-program cracks the puzzle instantly.</p>
-<p><strong>the M(24) game</strong></p>
-<p>Similar in nature, again using two generators of $M_{24} $. GAP-solution as before.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m24game.jpg"><br>
-</center>
-<p>This time, they offer this help-screen :</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m24gamehelp.jpg"><br>
-</center>
-<p><strong>the .0 game</strong></p>
-<p>Their most original game is based on Conway’s $.0 $ (dotto) group. Unfortunately, they offer only a Windows-executable version, so I had to install <a href="http://www.apple.com/macosx/features/bootcamp.html">Bootcamp</a> and struggle a bit with taking screenshots on a MacBook to show you the game’s starting position :</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dottogame.jpg"><br>
-</center>
-<blockquote><p>
-Dotto: </p>
-<p></p>
-Dotto, our final puzzle, represents the Conway group Co0, published in 1968 by mathematician John H. Conway of Princeton University. Co0 contains the sporadic simple group Co1 and has exactly twice as many members as Co1. Conway is too modest to name Co0 after himself, so he denotes the group “.0” (hence the pronunciation “dotto”).
-<p></p>
-<p>In Dotto, there are four moves. This puzzle includes the M24 puzzle. Look at the yellow/blue row in the bottom. This is, in fact, M24, but the numbers are arranged in a row instead of a circle. The R move is the “circle rotation to the right”: the column above the number 0 stays put, but the column above the number 1 moves to the column over the number 2 etc. up to the column over the number 23, which moves to the column over the number 1. You may also click on a column number and then on another column number in the bottom row, and the “circle rotation” moving the first column to the second occurs. The M move is the switch, in each group of 4 columns separated by vertical lines (called tetrads) the “yellow” columns switch and the “blue” columns switch. The sign change move (S) changes signs of the first 8 columns (first two tetrads). The tetrad move (T) is the most complicated: Subtract in each row from each tetrad 1/2 times the sum of the numbers in that tetrad. Then in addition to that, reverse the signs of the columns in the first tetrad.</p>
-<p></p>
-<p>Strategy hints: Notice that the sum of squares of the numbers in each row doesn’t change. (This sum of squares is 64 in the first row, 32 in every other row.) If you manage to get an “8”in the first row, you have almost reduced the game to M24 except those signs. To have the original position, signs of all numbers on the diagonal must be +. Hint on signs: if the only thing wrong are signs on the diagonal, and only 8 signs are wrong, those 8 columns can be moved to the first 8 columns by using only the M24 moves (M,R).
-</p></blockquote>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/simplelarge.jpg">  </p>
+<p>I<br>
+found an old copy (Vol 2 Number 4 1980) of the <a href="http://www.springeronline.com/sgw/cda/frontpage/0,10735,5-40012-70%0A-1042774-0,00.html">The Mathematical Intelligencer</a> with on its front<br>
+cover the list of the 26 _known_ sporadic groups together with a<br>
+starred added in proof saying   </p>
+<blockquote>
+<ul>
+<li>added in<br>
+proof … the classification of finite simple groups is complete.<br>
+there are no other sporadic groups.  </li>
+</ul>
+</blockquote>
+<p>(click on the left picture to see a larger scanned image). In it is a<br>
+beautiful paper by <a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Conway.html">John Conway</a> “Monsters and moonshine” on the<br>
+classification project. Along the way he describes the simplest<br>
+non-trivial simple group $A_5 $ as the icosahedral group. as well as<br>
+other interpretations as Lie groups over finite fields. He also gives a<br>
+nice introduction to representation theory and the properties of the<br>
+character table allowing to reconstruct $A_5 $ only knowing that there<br>
+must be a simple group of order 60. <br> A more technical account<br>
+of the classification project (sketching the main steps in precise<br>
+formulations) can be found online in the paper by Ron Solomon <a href="http://www.ams.org/notices/199502/solomon.pdf">On finite simple<br>
+groups and their classification</a>. In addition to the posts by <a href="http://math.ucr.edu/home/baez/README.html">John Baez</a> mentioned<br>
+in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=46">this<br>
+post</a> he has a few more columns on Platonic solids and <a href="http://math.ucr.edu/home/baez/week62.html">their relation to Lie<br>
+algebras</a>, continued <a href="http://math.ucr.edu/home/baez/week63.html">here</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/sporadic-simple-games/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/simple-groups/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-152 post type-post status-publish format-standard hentry category-stories tag-borcherds tag-conway tag-geometry tag-modular tag-monster tag-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/capita-selecta/">capita selecta</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 22, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/funddomain.jpg" style="float:left;margin-right:10px;"><br>
+Rather than going to the <a href="http://www.ml.kva.se/NOGIII_program.html" target="_blank" rel="noopener">NOG<br>
+III Workshop</a> I think it is more fun to give a talk for the <i>Capita<br>
+Selecta</i>-course for 2nd year students on “Monstrous Moonshine”. If<br>
+I manage to explain to them at least something, I think I am in good<br>
+shape for next year\’s Baby Geometry (first year) course. Besides,<br>
+afterwards I may decide to give some details of <a href="http://math.berkeley.edu/~reb/" target="_blank" rel="noopener">Borcherds</a>\’ solution next year in my 3rd year<br>
+Geometry-course…(but this may just be a little bit<br>
+over-optimistic).<br> Anyway, this is what I plan to do in my<br>
+lecture : explain both sides of the McKay-observation<br>
+that</p>
+<blockquote><p>196 884 = 196 883  + 1</p></blockquote>
+<p>that is, I\’ll give<br>
+the action of the modular group on the upper-half plane and prove that<br>
+its fundamental domain is just C using the modular j-function (left hand<br>
+side) and sketch the importance of the Monster group and its<br>
+representation theory (right hand side). Then I\’ll mention Ogg\’s<br>
+observation that the only subgroups <b>Gamma(0,p)+</b> of <b>SL(2,Z)</b><br>
+for which the fundamental domain has genus zero are the prime divisors<br>
+<b>p</b> of teh order of the Monster and I\’ll come to moonshine<br>
+conjecture of Conway and Norton (for those students who did hear my talk<br>
+on <i>Antwerp sprouts</i>, yes both Conway and Simon Norton (via his<br>
+SNORT-go) did appear there too…) and if time allows it, I\’ll sketch<br>
+the main idea of the proof. Fortunately, Richard Borcherds has written<br>
+some excellent expository papers I can use (see his <a href="http://math.berkeley.edu/~reb/papers/" target="_blank" rel="noopener">papers-page</a> and I also discovered a beautiful<br>
+<a href="http://hverrill.net/pages~helena/seminar/seminar1.html" target="_blank" rel="noopener">moonshine-page</a> by <a href="http://hverrill.net/" target="_blank" rel="noopener">Helena Verrill</a> which will make my job a lot<br>
+easier.<br> Btw. yesterday\’s Monster was taken from her other <a href="http://hverrill.net/pages~helena/monster/" target="_blank" rel="noopener">monster</a> story…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/capita-selecta/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-130 post type-post status-publish format-standard hentry category-featured tag-conway entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/fox-geese/">Fox &amp; Geese</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 14, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/foxandgeese.jpg" style="float:left;margin-right:10px;"><br>
+The game of <a href="http://www.osv.org/FoxGeese/" target="_blank" rel="noopener">Fox and Geese</a> is usually played on a cross-like<br>
+board. I learned about it from the second volume of the first edition of<br>
+<a href="http://www.amazon.co.uk/exec/obidos/ASIN/1568811438/ref=sr_aps_books_1_1/202-0268397-6830218" target="_blank" rel="noopener">Winning Ways<br>
+for your Mathematical Plays</a> which is now reprinted as number 3 of<br>
+the series. In the first edition, <a href="http://math.berkeley.edu/~berlek/" target="_blank" rel="noopener">Elwyn Berlekamp</a>,<br>
+<a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Conway.html" target="_blank" rel="noopener">John Conway</a> and<br>
+<a href="http://web.grinnell.edu/publicrelations/releases/2000/noyce.html" target="_blank" rel="noopener">Richard Guy</a> claimed that the value of their<br>
+starting position (they play it on an 8×8 chess board with the Geese on<br>
+places a1,c1,e1 and g1 and the Fox at place e8) has exact value </p>
+<pre>1 +
+1/on</pre>
+<p>where <b>on</b> is the <i>class</i> of all ordinal numbers so<br>
+<b>1/on</b> is by far the smallest infinitesimal number you can think<br>
+of. In this second edition which I bought a week ago, they write about<br>
+this : </p>
+<blockquote><p>We remained steadfast in that belief until we heard<br>
+objections from <a href="http://homepages.cwi.nl/~tromp/" target="_blank" rel="noopener">John Tromp</a>. We then also received correspondence<br>
+from Jonathan Weldon, who seemed to prove to somewhat higher standards<br>
+of rigor that<br> “The value of Fox-and-Geese is 2  +<br>
+1/on”</p></blockquote>
+<p> Oops! But of course they try to talk themselves out<br>
+of it </p>
+<blockquote><p>Who was right? As often happens when good folks<br>
+disagree, the answer is “both!” because it turns out that the parties<br>
+are thinking of different things. The <i>Winning Ways</i> argument<br>
+supposed an indefinitely long board, while Welton more reasonably<br>
+considered the standard 8×8 checkerboard.</p></blockquote>
+<p> Anyway, let us be<br>
+happy that the matter is settled now and even more because they add an<br>
+enormous amount of new material on the game to this second edition (in<br>
+chapter 20; btw. if after yesterday you are still interested in <a href="http://mathforum.org/epigone/geometry-research/37" target="_blank" rel="noopener">the game of sprouts</a> you might be interested in<br>
+chapter 17 of the same volume). Most of the calculations were done with<br>
+the <a href="http://cgsuite.sourceforge.net/" target="_blank" rel="noopener">combinatorial game suite</a> program of Aaron<br>
+Siegel. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/fox-geese/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -312,8 +380,6 @@ Dotto, our final puzzle, represents the Conway group Co0, published in 1968 by m
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/14/">14</a>
 <span aria-current="page" class="page-numbers current">15</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/16/">16</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/26/">26</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/16/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -329,7 +395,7 @@ Dotto, our final puzzle, represents the Conway group Co0, published in 1968 by m
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">439</span>
+        <span class="ssp-id" style="display:none">130</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
