@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -323,6 +323,148 @@ K &amp; 0<br>
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-island-of-two-truths/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-11674 post type-post status-publish format-standard hentry category-books category-games category-math category-noncommutative tag-books tag-cvetko-vah tag-games tag-hemelaer tag-heyting tag-math tag-noncommutative tag-skew tag-smullyan tag-some tag-stumpers entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/some-skew-smullyan-stumpers/">some skew Smullyan stumpers</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 21, 2023 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://static01.nyt.com/images/2017/02/12/us/12smullyan-obit/12smullyan-obit-superJumbo.jpg" width="100%"></p>
+<p><a href="https://en.wikipedia.org/wiki/Raymond_Smullyan">Raymond Smullyan</a>‘s logic puzzles are legendary. Among his best known are his Knights (who always tell the truth) and Knaves (who always lie) puzzles. Here’s a classic example.</p>
+<p>“On the day of his arrival, the anthropologist Edgar Abercrombie came across three inhabitants, whom we will call $A$, $B$ and $C$. He asked $A$: “Are you a Knight or a Knave?” $A$ answered, but so indistinctly that Abercrombie could not understand what he said.</p>
+<p>He then asked $B$: “What did he say?” $B$ replies: “He said that he is a knave.” At this point, $C$ piped up and said: “Don’t believe that; it’s a lie!”</p>
+<p>Was $C$ a Knight or a Knave?”</p>
+<p>If you are stumped by this, try to figure out what kind of inhabitant can say “I am a Knave”.</p>
+<p>Some years ago, my friend and co-author <a href="https://si.linkedin.com/in/karin-cvetko-vah-8430a350">Karin Cvetko-Vah</a> wrote about a much stranger island, <a href="https://mathsandbeyond.blogspot.com/2020/06/oscar-on-island-of-two-truths.html">the island of two truths</a>.</p>
+<p>“The island was ruled by a queen and a king. It is important to stress that the queen was neither inferior nor superior to the king. Rather than as a married couple one should think of the queen and the king as two parallel powers, somewhat like the Queen of the Night and the King Sarastro in Mozart’s famous opera The Magic Flute. The queen and the king had their own castle each, each of them had their own court, their own advisers and servants, and most importantly each of them even had their own truth value.</p>
+<p>On the island, a proposition p is either FALSE, Q-TRUE or K-TRUE; in each of the cases we say that p has value 0, Q or K, respectively. The queen finds the truth value Q to be superior, while the king values the most the value K. The queen and the king have their opinions on all issues, while other residents typically have their opinions on some issues but not all.”</p>
+<p>The logic of the island of two truths is the easiest example of what Karin and I called a non-commutative frame or skew Heyting algebra (see <a href="https://arxiv.org/abs/1702.04949">here</a>), a notion we then used, jointly with <a href="https://jenshemelaer.com/">Jens Hemelaer</a>, to define the notion of a <a href="https://arxiv.org/abs/1705.02831">non-commutative topos</a>.</p>
+<p><img decoding="async" src="https://elle.metropolitan.si/media/cache/upload/Photo/2014/10/22/s43_40_cvetko-vah-karin_fbimage.jpg" width="100%"></p>
+<p>If you take our general definitions, and take Q as the distinguished top-element, then the truth tables for the island of two truths are these ones (value of first term on the left, that of the second on top):</p>
+<p>\[<br>
+\begin{array}{c|ccc}<br>
+\wedge &amp; 0 &amp; Q &amp; K \\<br>
+\hline<br>
+0 &amp; 0 &amp; 0 &amp; 0 \\<br>
+Q &amp; 0 &amp; Q &amp; Q \\<br>
+K &amp; 0 &amp; K &amp; K<br>
+\end{array} \quad<br>
+\begin{array}{c|ccc}<br>
+\vee &amp; 0 &amp; Q &amp; K \\<br>
+\hline<br>
+0 &amp; 0 &amp; Q &amp; K \\<br>
+Q &amp; Q &amp; Q &amp; K \\<br>
+K &amp; K &amp; Q &amp; K<br>
+\end{array} \quad<br>
+\begin{array}{c|ccc}<br>
+\rightarrow &amp; 0 &amp; Q &amp; K \\<br>
+\hline<br>
+0 &amp; Q &amp; Q &amp; K \\<br>
+Q &amp; 0 &amp; Q &amp; K \\<br>
+K &amp; 0 &amp; Q &amp; K<br>
+\end{array} \quad<br>
+\begin{array}{c|c}<br>
+ &amp; \neg  \\<br>
+\hline<br>
+0 &amp; Q \\<br>
+Q &amp; 0 \\<br>
+K &amp; 0<br>
+\end{array}<br>
+\]</p>
+<p>Note that on this island the order of statements is important! That is, the truth value of $p \wedge q$ may differ from that of $q \wedge p$ (and similarly for $\vee$).</p>
+<p>Let’s reconsider Smullyan’s puzzle at the beginning of this post, but now on an island of two truths, where every inhabitant is either of Knave, or a Q-Knight (uttering only Q-valued statements), or a K-Knight (saying only K-valued statements).</p>
+<p>Again, can you determine what type $C$ is?</p>
+<p>Well, if you forget about the distinction between Q- and K-valued sentences, then we’re back to classical logic (or more generally, if you divide out Green’s equivalence relation from any skew Heyting algebra you obtain an ordinary Heyting algebra), and we have seen that then $B$ must be a Knave and $C$ a Knight, so in our new setting we know that $C$ is either a Q-Knight or a K-Knight, but which of the two?</p>
+<p>Now, $C$ claims the negation of what $B$ said, so the truth value is $\neg 0 = Q$, and therefore $C$ must be a Q-Knight.</p>
+<p>Recall that in <a href="https://si.linkedin.com/in/karin-cvetko-vah-8430a350">Karin Cvetko-Vah</a>‘s island of two truths all sentences have a unique value which can be either $0$ (false) or one of the non-false values Q or K, and the value of combined statements is given by the truth tables above. The Queen and King both have an opinion on all statements, which may or may not coincide with the actual value of that statement. However, if the Queen assigns value $0$ to a statement, then so does the King, and conversely.</p>
+<p>Other inhabitants of the island have only their opinion about a subset of all statements (which may be empty). Two inhabitants <em>agree</em> on a statement if they both have an opinion on it and assign the same value to it.</p>
+<p>Now, each inhabitant is either <em>loyal</em> to the Queen or to the King (or both), meaning that they agree with the Queen (resp. King) on all statements they have an opinion of. An inhabitant loyal to the Queen is said to <em>believe</em> a sentence when she assigns value $Q$ to it (and symmetric for those loyal to the King), and <em>knows</em> the statement if she believes it and that value coincides with the actual value of that statement.</p>
+<p>Further, if A is loyal to the Queen, then the value of the statement ‘A is loyal to the Queen’ is Q, and if A is not loyal to the Queen, then the value of the sentence ‘A is loyal to the Queen’ is $0$ (and similarly for statements about loyalty to the King).</p>
+<p>These notions are enough for the first batch of ten puzzles in Karin’s posts</p>
+<ul>
+<li><a href="https://mathsandbeyond.blogspot.com/2020/06/oscar-on-island-of-two-truths.html">Oscar on the island of two truths</a></li>
+<li><a href="https://mathsandbeyond.blogspot.com/2020/06/pointex.html">Pointex</a></li>
+</ul>
+<p>Just one example:</p>
+<p>Show that if anybody on the island knows that A is not loyal to the Queen, then everybody that has an opinion about the sentence ‘A is loyal to the Queen’ knows that.</p>
+<p>After these two posts, Karin decided that it was more fun to blog about the use of non-commutative frames in data analysis.</p>
+<p>But, she once gave me a text containing many more puzzles (as well as all the answers), so perhaps I’ll share these in a follow-up post.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/some-skew-smullyan-stumpers/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-11638 post type-post status-publish format-standard hentry category-math tag-plane tag-lam tag-math tag-odlyzko tag-order tag-plain tag-projective tag-sloan tag-ten entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-projective-plain-plane-of-order-ten/">A projective plain (plane) of order ten</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 19, 2023 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A projective plane of order $n$ is a collection of $n^2+n+1$ lines and $n^2+n+1$ points satisfying:</p>
+<ul>
+<li>every line contains exactly $n+1$ points</li>
+<li>every point lies on exactly $n+1$ lines</li>
+<li>any two distinct lines meet at exactly one point</li>
+<li>any two distinct points lie on exactly one line</li>
+</ul>
+<p>Clearly, if $q=p^k$ is a pure prime power, then the projective plane over $\mathbb{F}_q$, $\mathbb{P}^2(\mathbb{F}_q)$ (that is, all nonzero triples of elements from the finite field $\mathbb{F}_q$ up to simultaneous multiplication with a non-zero element from $\mathbb{F}_q$) is a projective plane of order $q$.</p>
+<p>The easiest example being $\mathbb{P}^2(\mathbb{F}_2)$ consisting of seven points and lines</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/planeorder2.png" width="100%"></p>
+<p>But, there are others. A triangle is a projective plane of order $1$, which is not of the above form, unless you believe in the field with one element $\mathbb{F}_1$…</p>
+<p>And, apart from $\mathbb{P}^2(\mathbb{F}_{3^2})$, there are three other, non-isomorphic, projective planes of order $9$.</p>
+<p>It is clear then that for all $n 
+</p><p>In 1938, <a href="https://en.wikipedia.org/wiki/Raj_Chandra_Bose">Raj Chandra Bose</a> showed that there is <strong>no</strong> plane of order $6$ as there cannot be $5$ mutually orthogonal Latin squares of order $6$, when even the problem of two orthogonal squares of order $6$ (see <a href="http://www.ams.org/publicoutreach/feature-column/fcarc-latinii1">Euler’s problem of the $36$ officers</a>) is impossible.</p>
+<p>Yeah yeah Bob,  I know it has a <a href="https://www.quantamagazine.org/eulers-243-year-old-impossible-puzzle-gets-a-quantum-solution-20220110/">quantum solution</a>.</p>
+<p>Anyway by May 1977, when Lenstra’s Festschrift ‘Een pak met een korte broek’ (<a href="https://lievenlebruyn.github.io/neverendingbooks/a-suit-with-shorts">a suit with shorts</a>) was published, the existence of a projective plane of order $10$ was still wide open.</p>
+<p>That’s when <a href="https://en.wikipedia.org/wiki/Andrew_Odlyzko">Andrew Odlyzko</a> (probably known best for his numerical work on the Riemann zeta function) and <a href="https://en.wikipedia.org/wiki/Neil_Sloane">Neil Sloane</a> (probably best known as the creator of the <a href="https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences">On-Line Encyclopedia of Integer Sequences</a>) joined forces to publish in Lenstra’s festschrift a note claiming (jokingly) the existence of a projective plane of order ten, as they were able to find a finite field of ten elements.</p>
+<p></p><center><br>
+<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Andrew_Odlyzko.jpg/440px-Andrew_Odlyzko.jpg" width="57%">  <img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/N._J._A._Sloane.jpg/440px-N._J._A._Sloane.jpg" width="39.5%"><br>
+</center>
+<p>Here’s a transcript:</p>
+<p><strong>A PROJECTIVE PLAIN OF ORDER TEN</strong></p>
+<p><strong>A. M. Odlyzko and N.J.A. Sloane</strong></p>
+<p>This note settles in the affirmative the notorious question of the existence of a projective plain of order ten.</p>
+<p>It is well-known that if a finite field $F$ is given containing $n$ elements, then the projective plain of order $n$ can be immediately constructed (see M. Hall Jr., Combinatorial Theory, Blaisdell, Waltham, Mass. 1967 and D.R. Hughes and F.C. Piper, Projective Planes, Springer-Verlag, N.Y., 1970).</p>
+<p>For example, the points of the plane are represented by the nonzero triples $(\alpha,\beta,\gamma)$ of elements of $F$, with the convention that $(\alpha,\beta,\gamma)$ and $(r\alpha, r\beta, r\gamma)$ represent the same point, for all nonzero $r \in F$.</p>
+<p>Furthermore this plain even has the desirable property that Desargues’ theorem holds there.</p>
+<p>What makes this note possible is our recent discovery of a field containing exactly ten elements: we call it the <strong>digital field</strong>.</p>
+<p>We first show that this field exists, and then give a childishly simple construction which the reader can easily verify.</p>
+<p><strong>The Existence Proof</strong></p>
+<p>Since every real number can be written in the decimal system we conclude that</p>
+<p>\[<br>
+\mathbb{R} = GF(10^{\omega}) \]</p>
+<p>Now $\omega = 1.\omega$, so $1$ divides $\omega$. Therefore by a standard theorem from field theory (e.g. B. L. van der Waerden, Modern Algebra, Ungar, N.Y., 1953, 2nd edition, Volume 1, p. 117) $\mathbb{R}$ contains a subfield $GF(10)$. This completes the proof.</p>
+<p><strong>The Construction</strong></p>
+<p>The elements of this digital field are shown in Fig. 1.</p>
+<p>They are labelled $Left_1, Left_2, \dots, Left_5, Right_1, \dots, Right_5$ in the natural ordering (reading from left to right).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/digital1.png" width="40%"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/digital2.png" width="50%"><br>
+</center>
+<p>Addition is performed by counting, again in the natural way. An example is shown in Fig. 2, and for further details the reader can consult any kindergarten student.</p>
+<p>In all digital systems the rules for multiplication can be written down immediately once addition has been defined; for example $2 \times n = n+n$. The reader will easily verify the rest of the details.</p>
+<p>Since this field plainly contains ten elements (see Fig. 1) we conclude that there <strong>is</strong> a projective plain of order ten.</p>
+<p>So far, the transcript.</p>
+<p>More seriously now, the non-existence of a projective plane of order ten was only established in 1988, heavily depending on computer-calculations. A nice account is given in</p>
+<p>C. M. H. Lam, <a href="https://maa.org/sites/default/files/pdf/upload_library/22/Ford/Lam305-318.pdf">“The Search for a Finite Projective Plane of Order 10”.</a></p>
+<p>Now that recent iPhones nearly have the computing powers of former Cray’s, one might hope for easier proofs.</p>
+<p>Fortunately, such a proof now exists, see <a href="https://arxiv.org/abs/2012.04715">A SAT-based Resolution of Lam’s Problem</a> by Curtis Bright, Kevin K. H. Cheung, Brett Stevens, Ilias Kotsireas, Vijay Ganesh</p>
+<p>David Roberts, aka the HigherGeometer, did a nice post on this <a href="https://thehighergeometer.wordpress.com/2023/08/09/no-order-10-projective-planes-via-sat/"><br>
+No order-10 projective planes via SAT</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-projective-plain-plane-of-order-ten/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -330,8 +472,6 @@ K &amp; 0<br>
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/math/page/2/">2</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/math/page/4/">4</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/math/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -347,7 +487,7 @@ K &amp; 0<br>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">11699</span>
+        <span class="ssp-id" style="display:none">11638</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
