@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -322,15 +322,108 @@ Sociologist : For any inhabitants $A$ and $B$, there is an inhabitant $C$ who te
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-8045 post type-post status-publish format-standard hentry category-games tag-heyting tag-rosenhouse tag-smullyan entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/heyting-smullyanesque-problems/">Heyting Smullyanesque problems</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 10, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Raymond Smullyan brought <a href="https://en.wikipedia.org/wiki/Knights_and_Knaves">Knights and Knaves puzzles</a> to a high art in his books. Here’s the setting:</p>
+<p>On Smullyan’s islands there are Knights, who always tell true statements, Knaves, who always lie, and sometimes also Normals, who sometimes tell the truth and sometimes lie.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Smullyan2.jpg"><br>
+(image credit <a href="https://www.chess.com/article/view/can-you-solve-these-5-easy-retrograde-puzzles">MikeKlein</a>)</p>
+<p>Problems of this sort can be solved by classical propositional logic, replacing every sentence $P$ told by inhabitant $A$ by the formula $k_A \leftrightarrow P$ where $k_A$ is the sentence “A is a Knight”.</p>
+<p>Some time ago I <a href="https://lievenlebruyn.github.io/neverendingbooks/knights-and-knaves-the-heyting-way">asked</a> for Smullyanesque problems in a non-classical logic, where we replace the usual truth-values $T$ (true) and $F$ (false) of propositional logic by elements of an <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a>.</p>
+<p>Jason Rosenhouse wrote a paper <a href="http://www.jstor.org/stable/10.4169/college.math.j.45.4.297">Knights, Knaves, Normals, and Neutrals</a> for The College Mathematics Journal, containing more information than in his <a href="http://scienceblogs.com/evolutionblog/2014/03/26/non-classical-knights-and-knaves/">blog post</a>, as well as some nice challenging puzzles. Here’s Rosenhouse’s setting:</p>
+<p>Apart from Knights, Knaves and Normals there’s also the tribe of Neutrals (which he describes as a sort of trans-Knights or trans-Knaves) who can only tell sentences with truth value $N$ in the Heyting algebra $\{ T,N,F \}$ with logical connectives</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/knights2.png" width="100%"></p>
+<p>A typical sentence of truth value $N$ is “A is a Knight” or “A is a Knave” whereas, in reality, $A$ is Neutral. Here are the truth values of sentences about a person (the column headings) with respect to the actual situation (the row headings)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/knights1.png" width="100%"></p>
+<p>A good way into such problems is to focus on sentence like “A is a Neutral” as they have only classical truth values $T$ or $F$ and to remember that Neutrals can never say a sentence with classical truth value. Here’s an example (only Knights,Knaves or Neutrals present):</p>
+<p><strong>Problem 1</strong>: Suppose you meet three people, named Dave, Evan and Ford. They make the following statements:</p>
+<p>Dave: Evan is a knight.<br>
+Evan: Ford is a knave.<br>
+Ford: Dave is a neutral.</p>
+<p>Can you determine the types of all three people?</p>
+<p>Solution: Ford’s sentence has value $T$ or $F$, so Ford cannot be Neutral so must be a Knight or Knave. But then Evan’s sentence also has classical truth value, so he can’t be Neutral either, and by the same reasoning also Dave cannot be neutral. So, we know that all three people must be either Knights or Knaves and then it follows at once that Ford is a Knave (because he lied) and that Evan and Dave must be knights.</p>
+<p>These puzzles become more interesting once we use logical connectives.</p>
+<p><strong>Problem 2</strong>: What can you conclude from this dialog?</p>
+<p>Mimi: Olaf is a Knight and Olaf is not a Knight.<br>
+Nate: Olaf is a Knave or Olaf is not a Knave.<br>
+Olaf: Mimi is a Knight or Nate is a Knave or I am Neutral.</p>
+<p>Solution: Mimi’s sentence can only have truth value $F$ or $N$ so she can’t be a Knight. Nate’s sentence has value $T$ or $N$ so he cannot be a Knave.<br>
+The two first parts of Olaf’s line cannot be $T$ so must be either $N$ or $F$. So, Olav’s line has total value $T$ only if the last part ‘I am Neutral’ is $T$. So, Olaf can neither be a Knight (because then the last part is $F$) nor Neutral (because then the line would have value $T$ and Neutrals can only speak $N$-sentences). So, Olaf must be a knave. Nate must then be a Knight and Mimi a Knave (because the first part of her line is $F$ and so must be the whole sentence).</p>
+<p>The situation becomes even more complicated when we allow Normals (who sometimes lie and sometimes tell the truth but never say sentences with value $N$) to be present. Here’s Rosenhouse’s ‘Grand Finale’:</p>
+<p><strong>Problem 3</strong>: One day a visitor encountered eight people, among them exactly two Knights, two Knaves, two Normals and two Neutrals. What can you conclude from this dialog:</p>
+<p>Sara: Walt is a Neutral or Vera is a Neutral.<br>
+Todd: Xara is a Knave and Yoav is a Knave.<br>
+Ursa: If Sara is a Knight, then Todd and Yoav are Normals.<br>
+Vera: I am not a Neutral.<br>
+Walt: If Vera is not a Neutral, then neither is Todd.<br>
+Xara: Todd is a Knight if and only if Zack is a Neutral.<br>
+Zack: Xara is a Neutral if and only if Walt is not a Normal.</p>
+<p>You will solve this problem much quicker than to read through the long explanation in <a href="http://www.jstor.org/stable/10.4169/college.math.j.45.4.297">Rosenhouse’s paper</a>.</p>
+<p>These puzzles beg to be generalised to more complicated Heyting algebras.</p>
+<p>What about a book on “Knights, Knaves and Knols”? A <a href="https://en.wikipedia.org/wiki/Knol">Knol</a> (or $X$-Knol) has knowledge limited to sentences with truth value $X$, an element in the Heyting algebra.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/heyting-smullyanesque-problems/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7812 post type-post status-publish format-standard hentry category-books category-games category-math tag-heyting tag-logic tag-rosenhouse tag-smullyan entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/knights-and-knaves-the-heyting-way/">Knights and Knaves, the Heyting way</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 22, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/smullyanbooks.jpg"></p>
+<p>(image credit: Joe Blitzstein <a href="https://twitter.com/stat110/status/830125547854450694">via Twitter</a>)</p>
+<p>Smullyan’s Knights and Knaves problems are classics. On an island all inhabitants are either Knights (who only tell true things) and Knaves (who always lie). You have to determine their nature from a few statements. Here’s a very simple problem:</p>
+<p>“Abercrombie met just two inhabitants, A and B. A made the following statement: “Both of us are Knaves.” What is A and what is B?”</p>
+<p>Now, this one is simple enough to solve, but for more complicated problems a generic way to solve the puzzles is to use propositional calculas, as explained in Smullyan’s <a href="http://logic-books.info/sites/default/files/logical_labirints.pdf">Logical Labyrinths”</a>, chapter 8 “Liars, truth-tellers and propositional logic’.</p>
+<p>If an inhabitants $A$ asserts a proposition $P$, and if $k_A$ is the assertion ‘$A$ is a Knight’, then the statement can be rephrased as</p>
+<p>\[<br>
+k_A \Leftrightarrow P \]</p>
+<p>for if $A$ is a Knight, $P$ must be true and if $A$ is a Knave $P$ must be false.</p>
+<p>Usually, one can express $P$ as a propositional statement involving $k_A,k_B,k_C,\dots$.<br>
+The example above can be rephrased as</p>
+<p>\[<br>
+k_A \Leftrightarrow (\neg k_A \wedge \neg k_B) \]</p>
+<p>Assigning truth values to $k_A$ and $k_B$ and setting up the truth-table for this sentence, one sees that the only possibility for this to be true is that $k_A$ equals $0$ and $k_B$ equals $1$. So, $A$ is a Knave and $B$ is a Knight.</p>
+<p>Clearly, one only requires this approach for far more difficult problems.</p>
+<p>In almost all Smullyan puzzles, the only truth values are $0$ and $1$. There’s a short excursion to Boolean algebras (sorry, Boolean islands) in chapter 9 ‘Variable Liars’ in Logical Labyrinths. But then, the type of problems are about finding equivalent notions of Boolean algebras, rather that generalised Knights&amp;Knaves puzzles.</p>
+<p><strong>Did anyone pursue the idea of Smullyanesque puzzles with truth values in a proper <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a>?</strong></p>
+<p>I only found one blog-post on this: <a href="http://scienceblogs.com/evolutionblog/2014/03/26/non-classical-knights-and-knaves/">Non-Classical Knights and Knaves</a> by Jason Rosenhouse.</p>
+<p>He considers three valued logic (the Heyting algebra corresponding to the poset 0-N-1, and logical connectives as in the example on the Wiki-page on Heyting algebras.</p>
+<p>On his island the natives cycle, repeatedly and unpredictably, between the two states. They are knights for a while, then they enter a transitional phase during which they are partly knight and partly knave, and then they emerge on the other side as knaves.</p>
+<p>“If Joe is in the transitional phase, and you say, “Joe is a knight,” or “Joe is a knave,” what truth value should we assign to your statement? Since Joe is partly knight and partly knave, neither of the classical truth values seems appropriate. So we shall assign a third truth value, “N” to such statements. Think of N as standing for “neutral” or “neither true nor false.” On the island, vague statements are assigned the truth value N.</p>
+<p>Just to be clear, it’s not just any statement that can be assigned the truth value N. It is only vague statements that receive that truth value, and for now our only examples of such statements are attributions of knight-hood and knave-hood to people in the transitional phase.</p>
+<p>For the natives, entering the transitional phase implied a disconcerting loss of identity. Uncertain of how to behave, they hedged their bets by only making statements with truth value N. People in the transitional phase were referred to as neutrals. So there are now three kinds of people: Knights, who only make true statements; Knaves, who only make false statements; and Neutrals, who only make statements with the truth value N.”</p>
+<p>He gives one example of a possible problem:</p>
+<p>“Suppose you meet three people, named Dave, Evan and Ford. They make the following statements:</p>
+<p>Dave: Evan is a knight.<br>
+Evan: Ford is a knave.<br>
+Ford: Dave is a neutral.</p>
+<p>Can you determine the types of all three people?”</p>
+<p>If you know of more of these Smullanesque problems using Heyting algebras, please leave a comment.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/knights-and-knaves-the-heyting-way/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
-
-	<nav class="navigation pagination" aria-label="Posts pagination">
-		<h2 class="screen-reader-text">Posts pagination</h2>
-		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/heyting/page/2/">2</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/heyting/page/2/">Next</a></div>
-	</nav></section><!-- .main -->
+</section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
 		<span>
@@ -344,7 +437,7 @@ Sociologist : For any inhabitants $A$ and $B$, there is an inhabitant $C$ who te
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">9129</span>
+        <span class="ssp-id" style="display:none">7812</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
