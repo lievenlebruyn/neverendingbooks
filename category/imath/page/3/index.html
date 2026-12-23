@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,120 +147,329 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>web</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9078 post type-post status-publish format-standard hentry category-math category-rants category-stories category-imath tag-borcherds tag-grover tag-koblitz tag-menezes tag-quantum-comuters tag-shor entry">
+	<div class="post-8288 post type-post status-publish format-standard hentry category-math category-stories category-imath tag-grothendieck entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/teapot-supremacy/">Teapot supremacy</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-2-grothendieck/">G+ recovery 2 : Grothendieck</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 13, 2021 by lieven	</p>
+		Published February 3, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>No, this is not another timely post about the British Royal family.</p>
-<p>It’s about Richard Borcherds’ “teapot test” for <a href="https://en.wikipedia.org/wiki/Quantum_computing">quantum computers</a>.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/teapot.jpg" width="100%"><br>
-</center>
-<p>A lot of money is being thrown at the quantum computing hype, causing people to leave academia for quantum computing firms. A recent example (<a href="https://press.vub.ac.be/vub-alumnus-bob-coecke-to-head-cambridge-quantum-computing">hitting the press</a> even in Belgium) being the <a href="https://www.prnewswire.com/news-releases/cambridge-quantum-computing-appoints-oxford-university-professor-bob-coecke-as-chief-scientist-301200425.html">move of Bob Coecke</a> from Oxford University to <a href="https://cambridgequantum.com/">Cambridge Quantum Computing</a>.</p>
-<p>Sure, quantum computing is an enticing idea, and we have fantastic quantum algorithms such as <a href="https://en.wikipedia.org/wiki/Shor%27s_algorithm">Shor’s factorisation algorithm</a> and <a href="https://en.wikipedia.org/wiki/Grover%27s_algorithm">Grover’s search algorithm</a>.</p>
-<p>The (engineering) problem is building quantum computers with a large enough number of qubits, which is very difficult due to <a href="https://en.wikipedia.org/wiki/Quantum_decoherence">quantum decoherence</a>. To an outsider it may appear that the number of qubits in a working quantum computer is growing at best linearly, if not logarithmic, in sharp contrast to <a href="https://en.wikipedia.org/wiki/Moore%27s_law">Moore’s law</a> for classical computers, stating that the number of transistors in an integrated circuit doubles every two years.</p>
-<p>Quantum computing evangelists assure us that this is nonsense, and that we should replace Moore’s law by <a href="https://hackernoon.com/nevens-law-paradigm-shift-in-quantum-computers-e6c429ccd1fc">Neven’s law</a> claiming that the computing power of quantum computers will grow not just exponentially, but doubly exponentially!</p>
-<p>What is behind these exaggerated claims?</p>
-<p>In 2015 the NSA released a policy statement on the need for <a href="https://en.wikipedia.org/wiki/Post-quantum_cryptography">post-quantum cryptography</a>. In the paper <a href="https://eprint.iacr.org/2015/1018.pdf">“A riddle wrapped in an enigma”</a>, <a href="https://en.wikipedia.org/wiki/Neal_Koblitz">Neil Koblitz</a> and <a href="https://en.wikipedia.org/wiki/Alfred_Menezes">Alfred Menezes</a> carefully examined NSA’s possible strategies behind this assertion.</p>
-<p>Can the NSA break <a href="https://csrc.nist.gov/projects/post-quantum-cryptography">PQC</a>? Can the NSA break <a href="https://en.wikipedia.org/wiki/RSA_(cryptosystem)">RSA</a>? Does the NSA believes that <a href="https://crypto.stackexchange.com/questions/35343/rsa-3072-is-65-536-more-difficult-to-factor-than-2048">RSA-3072</a> is much more quantum-resistant than <a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">ECC-256</a> and even ECC-384?, and so on.</p>
-<p>Perhaps the most plausible of all explanations is this one : the NSA is using a diversion strategy aimed at Russia and China.</p>
-<blockquote><p>Suppose that the NSA believes that, although a large-scale quantum computer might eventually be built, it will be hugely expensive. From a cost standpoint it will be less analogous to Alan Turing’s bombe than to the Manhattan Project or the Apollo program, and it will be within the capabilities of only a small number of nation-states and huge corporations.</p>
-<p>Suppose also that, in thinking about the somewhat adversarial relationship that still exists between the U.S. and both China and Russia, especially in the area of cybersecurity, the NSA asked itself “How did we win the Cold War? The main strategy was to goad the Soviet Union into an arms race that it could not afford, essentially bankrupting it. Their GNP was so much less than ours, what was a minor set-back for our economy was a major disaster for theirs. It was a great strategy. Let’s try it again.”</p></blockquote>
-<p>This brings us to the claim of <a href="https://en.wikipedia.org/wiki/Quantum_supremacy">quantum supremacy</a>, that is, demonstrating that a programmable quantum device can solve a problem that no classical computer can solve in any feasible amount of time.</p>
-<p>In 2019, Google claimed “to have reached quantum supremacy with an array of 54 qubits out of which 53 were functional, which were used to perform a series of operations in 200 seconds that would take a supercomputer about 10,000 years to complete”. In December 2020, a group based in USTC reached quantum supremacy by implementing a type of Boson sampling on 76 photons with their photonic quantum computer. They stated that to generate the number of samples the quantum computer generates in 20 seconds, a classical supercomputer would require 600 million years of computation.</p>
-<p>Richard Borcherds rants against the type of problems used to claim quantum ‘supremacy’. He proposes the ‘teapot problem’ which a teapot can solve instantaneously, but will be impossibly hard for classical (and even quantum) computers. That is, any teapot achieves ‘teapot supremacy’ over classical and quantum computers!</p>
-<p>Another point of contention are the ‘real-life applications’ quantum computers are said to be used for. Probably he is referring to <a href="https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-optimizes-traffic-flow-with-quantum-computers-5507">Volkswagen’s plan for traffic optimization with a D-Wave quantum computer in Lisbon</a>.</p>
-<blockquote><p>“You could give these guys a time machine and all they’d use it for was going back to watch some episodes of some soap opera they missed”</p></blockquote>
-<p>Enjoy!</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/sFhhQRxWTIM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+			<p>My Google+ account is going away on April 2, 2019, so i’ll try to rescue here some posts, in chronological order and around one theme. Here’s <a href="https://lievenlebruyn.github.io/neverendingbooks/tag/grothendieck">Grothendieck</a>-stuff, part two.</p>
+<p><strong>March 18th, 2014</strong></p>
+<p><strong>crowd-funding Grothendiecks biography?</strong>   </p>
+<p>+John Baez has <a href="http://bit.ly/1mfKpca">a post out</a> at the n-cat-cafe on Leila Schneps’s quest to raise $6000 to translate Scharlau’s 3-volume biography of Grothendieck.</p>
+<p>If you care to contribute : go <a href="http://www.gofundme.com/7ldiwo">here</a>.</p>
+<p>Lots of good stuff in volume 3 on Groths hippy/eco/weirdo years. I’ve plundered Scharlau’s text last year trying to pinpoint the location of <a href="http://bit.ly/1dlV6BN">Groths hideout</a> in the French Pyrenees.</p>
+<p>As far as i know, part 2 (the most interesting part on Groths mathematical years) is still under construction and will be compiled by the jolly group called the <a href="http://bit.ly/PMvnxA">“Grothendieck circle”</a>.</p>
+<p>There’s a nice series of G-recollections out <a href="http://bit.ly/1hxgt5u">here</a> (a.o. by Illusie, Karoubi, Cartier, Raynaud, Mumford, Hartshorne, Murre, Oort, Manin, Cartier).</p>
+<p>I’m pretty sure Groth himself would prefer we’d try to get his <a href="http://bit.ly/Nrh9QG">Recoltes et Semailles</a> translated into English, or <a href="http://bit.ly/1fFA01i">La Clef des Songes</a>.</p>
+<p><strong>November 18th, 2014</strong></p>
+<p><strong>Grothendieck’s last hideout</strong></p>
+<p>The past ten days I’ve been up in the French mountains (without internet access), not that far from the Ariege, so I’m just now catching up with all (blog)posts related to Grothendieck’s death.</p>
+<p>At our place, the morning of thursday november 13th was glorious!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Groth13Nov.gif"></p>
+<p>Even though FranceInter kept telling horror stories about flooding in more southern departements, I can only hope that Grothendieck passed away in that morning sun.<br>
+About a year ago, on the occasion of Groth’s 85th birthday, I ran a series of posts on places where he used to live, ending with his <a href="https://lievenlebruyn.github.io/neverendingbooks/le-petit-village-de-lariege">last known hideout</a></p>
+<p>At the time I didn’t include the precise location of his house, but now that pictures of it are in the French press I feel free to suggest (if you are interested to know where Grothendieck spend his later years) to point your Google-earth or Google-maps (in streetview!) to:<br>
+lat 43.068254  lon 1.169080</p>
+<p><strong>November 18th, 2014</strong></p>
+<p><strong>Mormoiron and Lasserre acknowledge Grothendieck</strong></p>
+<p>In the series of post on Grothendieck-places I wrote a year ago (see <a href="http://goo.gl/ykd3Hg">here</a> and links at the end) I tried to convince these French villages to update their Wikipedia page to acknowledge the existence of Grothendieck under the heading ‘Personnalités liées à la commune’, without much success.</p>
+<p>Today it is nice to see that <a href="http://goo.gl/Xb6XTa">Lasserre</a> added Grothendieck to their page:</p>
+<p>“Alexandre Grothendieck (1928-2014), considéré comme un des plus grands mathématiciens du xxe siècle, y a vécu en quasi-ermite de 1990 à sa mort.”</p>
+<p>Also <a href="http://goo.gl/E8wnP6">Mormoiron</a>, where Grothendieck lived in the 80ties (see picture below) has updated its page:</p>
+<p>“Alexandre Grothendieck a habité temporairement à Mormoiron (“Les Aumettes”)”</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothMormoiron.gif"></p>
+<p>French villages who still have to follow suit:<br>
+– <a href="https://lievenlebruyn.github.io/neverendingbooks/g-spots-vendargues">Vendargues</a><br>
+– <a href="https://lievenlebruyn.github.io/neverendingbooks/g-spots-massy">Massy</a><br>
+– <a href="https://lievenlebruyn.github.io/neverendingbooks/g-spots-olmet-et-villecun">Olmet-et-Villecun</a></p>
+<p><strong>November 19th, 2014</strong></p>
+<p><strong>Please keep an eye on the GrothendieckCircle for updates</strong></p>
+<p>+Leila Schneps invested a lot of time over the years setting up the <a href="%C2%A0http://www.grothendieckcircle.org/">Grothendieck Circle website</a>.</p>
+<p>Some material had to be removed a few years ago as per Groth’s request.</p>
+<p>I’m sure many of you will be as thrilled as I was to get this message from Leila:</p>
+<p>“I have already started modifying the Grothendieck circle website and it will of course eventually return completely.  Plus many things will be added, as we will now have access to Grothendieck’s correspondence and many other papers.”</p>
+<p>Leila already began to update the site, for example there’s this new page on <a href="http://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Lasserre.html">Groth’s life in Lasserre</a>.</p>
+<p>I understand Leila is traveling to Lasserre tomorrow, presumably for Grothendieck’s funeral. Hopefully she will eventually post something about it on the GrothendieckCircle (or, why not here on G+).</p>
+<p><strong>December 4th, 2014</strong></p>
+<p>  <br>
+Nicolas Bourbaki is temporarily resurrected to announce the death of Grothendieck in the French newspaper Le Monde.</p>
+<p>You may recall that Bourbaki passed away on november 11th 1968, see +Peter Luschny’s <a href="https://plus.google.com/u/0/102899428891193778097/posts/cYcF3mj2VWx">post</a> on his death announcement.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothDeath.jpg"></p>
+<p><strong>December 6th, 2014</strong></p>
+<p>The ‘avis de décès’ released by Grothendieck’s family and friends, published in the local French newspaper ‘La Depeche’, on saturday november 15th.</p>
+<p>It announces Grothendieck’s cremation, on november 17th at 11.30h in the village of Pamiers, bordering the ‘Camp du Vernet’, where Grothendieck’s father Sasha was imprisoned, before being deported to Auschwitz and murdered by the Nazis in 1942. </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothAvis.jpg"></p>
+<p><strong>June 12th, 2015</strong></p>
+<p><strong>Grothendieck’s later writings</strong>  </p>
+<p>Next week there’s a <a href="http://goo.gl/dAJGoR">Grothendieck conference</a> at Montpellier. George Maltsiniotis will give a talk thursday afternoon with the  exciting title “Grothendieck’s manuscripts in Lasserre” (hat tip +Pieter Belmans ).</p>
+<p>You may recall that G’s <a href="https://goo.gl/MyDGH3">last hideout</a> was in the Pyrenean village of Lasserre.</p>
+<p>After a bit of sleuthing around I’ve heard some great news.</p>
+<p>Grothendieck’s family have donated all of his later writings (apart from his correspondences and other family-related stuff) to the Bibliotheque Nationale. The BNF have expressed their intention of scanning all this material (thousands of pages it seems) and making them (eventually) available online!</p>
+<p>Rumour has it that the donation consists of 41 large folders containing G’s reflections, kept in the form of a diary (a bit like <a href="http://goo.gl/pdy0q8">‘Clef des Songes’</a>), on G’s usual suspects (evil, Satan, the cosmos), but 2 or 3 of these folders contain mathematics (of sorts).</p>
+<p>Probably, Maltsiniotis will give a preview on this material. To anyone lucky enough to be able to go down south next week and to attend his talk, please keep me in the loop…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothConference.jpg"></p>
+<p><strong>June 19th, 2015</strong></p>
+<p><strong>Maltsiniotis’ talk on Grothendieck’s Lasserre-gribouillis</strong></p>
+<p>Yesterday, George Maltsiniotis gave a talk at the Gothendieck conference in Montpellier with title <a href="http://www.i3m.univ-montp2.fr/files/COMM/GROTHENDIECK/GROTHENDIECK2015schedule.pdf">“Grothendieck’s manuscripts in Lasserre”</a>.</p>
+<p>This morning, +David Roberts  asked for more information on its content, and earlier i gave a <a href="https://plus.google.com/+DavidRoberts/posts/Nn5CxhFudrZ">short reply</a> on what i learned, but perhaps this matter deserves a more careful write-up.</p>
+<p>+Damien Calaque  attended George’s talk and all info below is based on his recollections. Damien stresses that he didn’t take notes so there might be minor errors in the titles and order of the parts mentioned below.</p>
+<p>EDIT: based on info i got from +Pieter Belmans  in the comments below (followed up by the picture he got via +Adeel Khan  taken by Edouard Balzin) i’ve corrected the order and added additional info.</p>
+<p>The talk was videotaped and should become public soon.</p>
+<p>As i <a href="https://plus.google.com/+lievenlebruyn/posts/eUikTH73JBg">mentioned last week</a> Grothendieck’s family has handed over all non-family related material to the Bibliotheque Nationale. Two days ago, Le Monde <a href="http://www.lemonde.fr/sciences/article/2015/06/17/des-milliers-de-manuscrits-du-genie-des-maths-alexandre-grothendieck-bientot-numerises_4656174_1650684.html">wrote</a> that the legacy consists of some 50.000 pages.</p>
+<p>Maltsiniotis insisted that the BNF wants to make these notes available to the academic community, after they made an inventory (which may take some time).</p>
+<p>I guess from the blackboard-picture i got from Pieter, the person responsible at the BNF is <a href="http://www.bnf.fr/documents/organigramme.pdf">Isabelle le Masme de Chermont</a>.</p>
+<p>The Lasserre-griboillis themselves consists of 5 parts:</p>
+<p>1. Géométrie élémentaire schématique. (August 1992)<br>
+This is about quadratic forms and seems to be really elementary.</p>
+<p>2. Structure de la psyché. (12/10/1992-28/09/1993) 3600 pages<br>
+This one is about some combinatorics of oriented graphs with extra-structure (part of the structure are successor and predecessor operators on the set of arrows).</p>
+<p>3. Psyché et structures (26/03/93-20/06/93) 700 pages<br>
+This one is non-mathematical.</p>
+<p>4. Maxwell equations.<br>
+Maltsiniotis mentioned that he was surprised to see that there was at best one mathematics book in G’s home, but plenty of physics books.</p>
+<p>5. Le problème du mal. (1993-1998) <br>
+This one is huge (30.000 pages) and is non-mathematical.</p>
+<p>Note that also the Mormoiron-gribouillis will be made <a href="http://www.liberation.fr/sciences/2015/06/17/les-gribouillis-d-alexandre-grothendieck-enfin-sauvegardes_1331465">public by the University of Montpellier</a>, or if you prefer <a href="http://france3-regions.francetvinfo.fr/languedoc-roussillon/2015/06/17/les-notes-manuscrites-d-alexander-grothendieck-seront-archivees-montpellier-750077.html">video</a>.</p>
+<p>Finally, is the photo below what you think it is? Yep!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothCases.jpg"></p>
+<p><strong>January 20th, 2016</strong></p>
+<p><strong>where are the videos of the Grothendieck conference?</strong></p>
+<p>Mid june 2015 a conference “Mathematics of the 21st century: the vision of Alexander Grothendieck” was held in Montpellier. In a comment to a post here on Maltsiniotis’ talk i mentioned that most of the talks were video-taped and that they would soon be made public.</p>
+<p>When they failed to surface on the Montpellier website, i asked +Damien Calaque  for more information. Some months ago Damien told me the strange (and worrying) tale of their fate.</p>
+<p>At that moment Damien was in a process of trying to recover the videos. Two weeks ago he told me things were looking good, so i now feel free to post about it.</p>
+<p>Michael Wright is the head of the <a href="http://www.archmathsci.org/">Archive for Mathematical Sciences &amp; Philosophy</a>. He arranged with the organizers of the conference that he would send someone over to video-tape the lectures and that he would make them available on his Archive. He also promised to send a copy of the videos to Montpellier, but he never did. Nor did the tapes appear on his site.</p>
+<p>Damien Calague emailed Wright asking for more information and eventually got a reply. It appears that Wright will not be able to edit the videos nor put them online in a reasonable time.</p>
+<p>They agreed that Damien would send him a large capacity USB-drive. Wright would copy the videos on it and send it back. Damien will arrange for the videos to be edited and the University of Montpellier will put them online. Hopefully everything will work out smoothly.</p>
+<p>So please keep an eye on the website of <a href="http://www.i3m.univ-montp2.fr/">l’Institut Montpelliérain Alexander Grothendieck</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothCape.jpg"></p>
+<p><strong>May 6th, 2017</strong></p>
+<p><strong>Grothendieck’s Montpellier notes will hit the net May 10th</strong></p>
+<p>At last there is an agreement between the university at Montpellier and Grothendieck’s children to release the ‘Montpellier gribouillis’ (about 28000 pages will hit the net soon).<br>
+Another 65000 pages, found at Lasserre after Grothendieck’s death, might one day end up at the IHES or the Bibliotheque Nationale.<br>
+If you are interested in the history of Grothendieck’s notes, there is <a href="">this old post on my blog</a>.</p>
+<p>(h/t Theo Raedschelders for the Liberation link)</p>
+<p><strong>May 11th, 2017</strong></p>
+<p><strong>Buy a Grothendieck painting to get the Lasserre notes online!</strong></p>
+<p>As of yesterday, most of Grothendieck’s Montpellier notes are freely available at <a href="https://grothendieck.umontpellier.fr/">this site</a>.</p>
+<p>There’s much to say about the presentation (eg. It is not possible to link directly to a given page/article, it is scanned at only 400 dpi etc. etc.) but hey, here they are at last, for everyone to study.</p>
+<p>By far the most colourful (in my first browsing of the archive) is cote No. 154, on ‘systeme de pseudo-droites’. You can download it in full (a mere 173 Mb).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Groth154.jpg"></p>
+<p>As you know, the Montpellier notes are only a fraction of the material Grothendieck left behind. By far the largest (though probably not the most interesting, mathematically) are the Lasserre notes, which to the best of my knowledge are in the care of a Parisian bookseller.</p>
+<p>Here’s an idea:<br>
+almost every page of No. 154 (written on ancient computer-output) looks like a painting. No doubt, most math departments in the world would love to acquire one framed page of it. Perhaps this can raise enough money to safeguard the Lasserre notes…</p>
+<p><strong>July 13th, 2017</strong></p>
+<p><strong>le Tour de France in Grothendieck’s backyard</strong></p>
+<p>If you want to see the scenery Grothendieck enjoyed in his later years, watch the Tour de France tomorrow.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothTour.jpg"></p>
+<p>It starts in Saint-Girons where he went to the weekly market (and died in hospital, november 13th 2014), ending in Foix with 3 category 1 climbs along the way (familiar to anyone familiar with Julia Stagg’s expat-lit set at <a href="http://www.jstagg.com/photos.html">‘Fogas’</a> or you can read my <a href="https://lievenlebruyn.github.io/neverendingbooks/where-is-fogas">own post on Fogas</a>).</p>
+<p>It will not pass through Lasserre (where G spend the final 20 years of his life) which is just to the north of Saint-Girons.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/teapot-supremacy/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-2-grothendieck/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9113 post type-post status-publish format-standard hentry category-books category-stories category-imath tag-gibson tag-google tag-hadoop tag-murakami tag-robin-sloan tag-stephemson entry">
+	</div><div class="post-8279 post type-post status-publish format-standard hentry category-math category-stories category-imath tag-grothendieck entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-penumbra/">Lockdown reading : Penumbra</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-1-grothendieck/">G+ recovery 1 : Grothendieck</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 7, 2021 by lieven	</p>
+		Published February 3, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In this series I’ll mention some books I found entertaining, stimulating or comforting during these Corona times. Read them at your own risk.</p>
-<p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/en/b/b6/Mr_Penumbra%27s_24-Hour_Bookstore.jpg" width="50%"><br>
-</center>
-<p>It’s difficult to admit, but Amazon’s blurb lured me into reading <a href="https://en.wikipedia.org/wiki/Mr._Penumbra%27s_24-Hour_Bookstore">Mr. Penumbra’s 24-Hour Bookstore</a> by <a href="https://en.wikipedia.org/wiki/Robin_Sloan">Robin Sloan</a>:</p>
-<blockquote><p>“With irresistible brio and dazzling intelligence, Robin Sloan has crafted a literary adventure story for the 21st century, evoking both the fairy-tale charm of Haruki Murakami and the enthusiastic novel-of-ideas wizardry of Neal Stephenson or a young Umberto Eco, but with a unique and feisty sensibility that’s rare to the world of literary fiction.” (<a href="https://www.amazon.com/Mr-Penumbras-24-Hour-Bookstore-audiobook/dp/B009KF05D8">Amazon’s blurb</a>)</p></blockquote>
-<p>I’m a fan of Murakami’s later books (such as <a href="https://en.wikipedia.org/wiki/1Q84">1Q84</a> or <a href="https://en.wikipedia.org/wiki/Killing_Commendatore">Killing Commendatore</a>), and Stephenson’s earlier ones (such as <a href="https://en.wikipedia.org/wiki/Snow_Crash">Snow Crash</a> or <a href="https://en.wikipedia.org/wiki/Cryptonomicon">Cryptonomicon</a>), so if someone wrote the perfect blend, I’m in. Reading Penumbra’s bookstore, I discovered that these ‘comparisons’ were borrowed from the book itself, leaving out a few other good suggestions:</p>
-<blockquote><p>One cold Tuesday morning, he strolls into the store with a cup of coffee in one hand and his mystery e-reader in the other, and I show him what I’ve added to the shelves:</p>
-<p>“<a href="https://en.wikipedia.org/wiki/Neal_Stephenson">Stephenson</a>, <a href="https://en.wikipedia.org/wiki/Haruki_Murakami">Murakami</a>, the latest <a href="https://en.wikipedia.org/wiki/William_Gibson">Gibson</a>, <a href="https://en.wikipedia.org/wiki/The_Information_(novel)">The Information</a>, <a href="https://en.wikipedia.org/wiki/House_of_Leaves">House of Leaves</a>, fresh editions of <a href="https://readingmapofpenumbras24hourbookstore.wordpress.com/dragon-song-chronicles/">Moffat</a>” – I point them out as I go.</p>
-<p>(from “Mr Penumbra’s 24-Hour Bookstore”)</p></blockquote>
-<p>This trailer gives a good impression of what the book is about.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/zfKiVF-EoT0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>Why might you want to read this book?</p>
-<ul>
-<li>If you have a weak spot for a bad ass Googler girl and her tecchy wizardry.</li>
-<li>If you are interested in the possibilities and limitations of Google’s tools.</li>
-<li>If you don’t know what a <a href="https://en.wikipedia.org/wiki/Apache_Hadoop">Hadoop job</a> is or how to combine it with a <a href="https://en.wikipedia.org/wiki/Amazon_Mechanical_Turk">Mechanical Turk</a> to find a marker on a building somewhere in New-York.</li>
-<li>If you never heard of the <a href="https://readingmapofpenumbras24hourbookstore.wordpress.com/font-love/">Gerritszoon font</a>, preinstalled on every Mac.</li>
-</ul>
-<p>As you see, Google features prominently in the book, so it is kind of funny to watch the author, Robin Sloan, give a talk at Google.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/DBBhA_j_CIA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>Some years later, Sloan wrote a (shorter) prequel <a href="https://www.goodreads.com/book/show/18657790-ajax-penumbra-1969">Ajax Penumbra 1969</a>, which is also a good read but does not involve fancy technology, unless you count tunnel construction among those.</p>
-<p></p><center><br>
-<img decoding="async" src="https://m.media-amazon.com/images/I/51n6xq5bH1L.jpg" width="50%"><br>
-</center>
-<p>Read it if you want to know how Penumbra ended up in his bookstore and how he recovered the last surviving copy of the book “Techne Tycheon”.</p>
-<p>More information (together with reading suggestions) can be found at <a href="https://readingmapofpenumbras24hourbookstore.wordpress.com/">Mr Penumbra’s 24-hour bookstore: a reading map</a>.</p>
+			<p>My Google+ account is going away on April 2, 2019, and all attempts to automatically backup my G+ posts seem to fail so far. So i’ll try to rescue here some of them, in chronological order and around one theme. Today, <a href="https://lievenlebruyn.github.io/neverendingbooks/tag/grothendieck">Grothendieck</a>-stuff, part one.</p>
+<p><strong>May 30th, 2013</strong></p>
+<p><a href="http://cds.cern.ch/record/912518?ln=en">Recordings</a> of a 1972 talk by Grothendieck at Cern “Réflexions sur la science- responsabilité du savant”.<br>
+If you don’t have time to listen to all 138 minutes, try to grab from part1 the fragment 29:10 – 30:40 on “the strange ritual of inviting experts to give a talk on some esoteric subject for an audience of 50 to 100 people, one or two of whom will perhaps be able to painfully understand a few bits and pieces, and all others find themselves in a position of humiliation, as they gave in to social pressure to be there, even though the topic itself didn’t interest them at all” (poor translation on my part)<br>
+These recordings are illustrative for Grothendieck’s talks in his ‘Survivre’ period, early 70ties. <br>
+(h/t Matilde Marcolli on FB)</p>
+<p><strong>June 8th, 2013</strong></p>
+<p><strong>Grothendieck’s christmas tree</strong></p>
+<p><img decoding="async" width="100%" src="http://matrix.cmi.ua.ac.be/DATA3/GrothChristmas.jpg"></p>
+<p>In the <a href="http://goo.gl/Cehs5">pdf-version of “Recoltes et Semailles”</a> Grothendieck writes on page 463 in the Yin-Yang chapter:</p>
+<p>“j’ai fini par aboutir à un diagramme, vaguement en forme d’arbre de Noël”</p>
+<p>Here’s the actual diagram, from the original typescript of “Les portes sur l’univers”, the appendix to the ‘Clef du Yin et du Yang’.</p>
+<p>Sadly, this appendix (and the many drawings contained in it) didn’t make it into the pdf-release of RecS…</p>
+<p><strong>June 9th, 2013</strong></p>
+<p><strong>Grothendieck’s yin-yang sunflower</strong></p>
+<p><img decoding="async" width="100%" src="http://matrix.cmi.ua.ac.be/DATA3/GrothYingYang.jpg"></p>
+<p>Grothendieck’s ‘Les Portes sur l’Univers’ (Gateways to the Universe(?)) is a truly fascinating text, containing several mysterious drawings (and even a bit of icosahedral-math towards the end).</p>
+<p>On PU46, he draws the sunflower of yin and yang, having 12 leafs (he claims, corresponding to 12 yin-terms on the inner circle, 12 yang-terms on the outer circle, as well as to the 12 signs of the zodiac…).</p>
+<p>He continues: “On l’appellera, au choix, l’accordeon cosmique, ou l’harmonica cosmique, ou (pour mettre tout le monde d’accord) l’harmonium cosmique”.<br>
+(One might call it, as one prefers, the cosmic accordion, or the cosmic harmonica, or (in order to seek general consensus) the *cosmic harmony*).</p>
+<p><strong>June 10th, 2013</strong></p>
+<p><strong>Grothendieck’s icosahedral theorem</strong></p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothIcosahedral.jpg"></p>
+<p>On april 12th 1986, Grothendieck decides to add a mathematical annexe to his esoteric text ‘Les portes sur l’univers’. </p>
+<p>“Par contre, c’est peu pour mon ardeur de mathématicien, laquelle s’est a nouveau réveillée ces jours derniers – et voila repartie ma réflexion sur l’icosaèdre, cet amour mathématique de mon âge mur! Je vais donc peut-être rajouter a ces notes quelques compléments sur la combinatoire de l’icosaèdre et sur la géométrie des ensembles a six éléments…”</p>
+<p>He starts with a set S of 6 elements (the vertices), any pair of elements is an edge and any triple a triangle. He then calls a set of triangles F an *icosahedral structure* provided every edge is contained in exactly two triangles in F.</p>
+<p>His main result is that all such icosahedral structures are isomorphic (and has exactly 60 isomorphisms), an icosahedral structure consist of exactly 10 triangles and a choice of triangle determines the structure uniquely. Moreover, there are exactly 12 different such octahedral structures and there is an involution on this set coming from ‘complementary’ structures.</p>
+<p>At a first glance, Grothendieck’s result appears to be closely related to one of the surprises in finite group theory: the outer automorphism of the symmetric group on 6 letters.</p>
+<p>For more on this and related mathematical mysteries of the octahedron, try:</p>
+<p>+John Baez  <a href="http://goo.gl/UPt5p">‘Some Thoughts on the Number 6’</a>  </p>
+<p>+Noah Snyder  <a href="http://goo.gl/UPbbB">‘The Outer Automorphism of S_6’</a></p>
+<p>my own <a href="http://goo.gl/BHHSB">‘Klein’s dessins d’enfant and the buckyball’</a></p>
+<p><string>December 18th, 2013</string></p>
+<p><strong>for Grothendieck aficionados</strong></p>
+<p>a chance discovery last month en route from Les Vans – Lablachere (in the Ardeche region), a ‘ferronnerie d’art’ (a wrought-iron workshop) called ‘La Clef des Songes’.</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothClef1.jpg"></p>
+<p>All 315 pages of this Grothendieck meditation from 1987 can be found <a href="http://goo.gl/AcPC5A">here</a>.</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothClef3.jpg"></p>
+<p>The 691 pages of ‘Notes pour la clef des songes’ are a bit harder to get. Fortunately, the mysterious website ‘l’astree’ offers them as a series of 23 pdfs <a href="http://goo.gl/Oy0qvC">here</a>. Enjoy the read!</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothClef2.jpg"></p>
+<p><strong>January 3rd, 2014</strong></p>
+<p><strong>Why did Grothendieck quit mathematics?</strong></p>
+<p>After <a href="http://goo.gl/v1QeyP">yesterday’s post</a> on the striking similarities between the lives of Grothendieck and JD Salinger it sure felt weird to stumble upon this footnote in <a href="http://goo.gl/AcPC5A">“La Clef des Songes”</a>  </p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothWriter.jpg"></p>
+<p>Probably I’m reading way too much into it, but it appears to indicate that Grothendieck stopped doing mathematics to become … a writer!</p>
+<p><strong>April 23rd, 2014</strong></p>
+<p><strong>Grothendieck documentary available on DVD</strong></p>
+<p>+catherine aira and Yves Le Pestipon made a 90 minute long documentary “Alexander Grothendieck, sur les routes d’un genie” which had successful showings in universities, at the Novela science festival, on Toulouse television, and elsewhere. It will be shown in Nantes, Toulouse, Montpellier, and Montreal.</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothFilm"></p>
+<p>Yves Le Pestipon is one of the people behind the mysterious website <a href="http://www.lastree.net/">lastree.net</a> which has (among many other things) posts on Grothendieck containing hints to his present whereabouts…</p>
+<p>Here are some YouTube clips:<br>
+<a href="https://www.youtube.com/watch?v=UO5KgnTY_fU">clip1</a></p>
+<p><a href="https://www.youtube.com/watch?v=SQHEAFKP2Gc&amp;list=UU4qvhVPvQwDDdjbMVX6UmBA">clip2</a></p>
+<p>Here’s the <a href="http://grothendiecklefilm.tumblr.com/">tumblr page</a> of the project:</p>
+<p>All of us who cannot attend the viewings can still order the DVD for 25 Euros (20 Euros in France) by sending an email to catherine.aira@gmail.com.</p>
+<p>A new release of the DVD, containing English subtitles, will be available soon.</p>
+<p>Thanks to +Adeel Khan Yusufzai +David Roberts and +catherine aira </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-penumbra/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/g-recovery-1-grothendieck/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8902 post type-post status-publish format-standard hentry category-books category-stories category-imath tag-carls tag-hank-green entry">
+	</div><div class="post-7345 post type-post status-publish format-standard hentry category-books category-number-theory category-imath entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-the-carls/">Lockdown reading : the Carls</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathematics-in-times-of-internet/">Mathematics in times of internet</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 28, 2021 by lieven	</p>
+		Published November 26, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In this series I’ll mention some books I found entertaining, stimulating or comforting during these Corona times. Read them at your own risk.</p>
-<p><a href="https://en.wikipedia.org/wiki/An_Absolutely_Remarkable_Thing">An Absolutely Remarkable Thing</a> (AART for the fans) by <a href="https://en.wikipedia.org/wiki/Hank_Green">Hank Green</a> came out in 2018, and recently I reread it when its sequel <a href="https://en.wikipedia.org/wiki/A_Beautifully_Foolish_Endeavor">A Beautifully Foolish Endeavor</a> appeared last summer.</p>
-<p></p><center><img decoding="async" src="https://upload.wikimedia.org/wikipedia/en/d/d0/The_cover_of_%22An_Absolutely_Remarkable_Thing%22_by_Hank_Green.png" width="40%"><br>
-</center>
-<blockquote><p>“Protagonist April May discovers a large robot sculpture in Midtown Manhattan. She and her friend Andy Skampt decide to film it and post the video online, which goes viral and makes April an overnight celebrity. All over the world identical structures—known as “Carls”—have appeared in major cities at exactly the same time.” (Wikipedia)</p></blockquote>
-<p>Here’s an artist’s impression of said video, followed by the ‘Queen sequence’ (one of many puzzles in the book). On an audio fragment a faint trace of Queen’s “Don’t Stop Me Now” is heard, and April discovers the code “IAMU” after fixing a series of typos in the <a href="https://en.wikipedia.org/wiki/Don%27t_Stop_Me_Now">Wikipedia article</a> about that song.</p>
-<p><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/DDQkcSAM9rQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>Three reasons why you might want to read this book now:</p>
-<ol>
-<li>It’s about the dangers and pitfalls of <strong>social media</strong> and <a href="https://www.bbc.com/news/entertainment-arts-45653469">online fame</a>. (Something Hank Green is familiar with as he runs with his brother the YouTube channel <a href="https://en.wikipedia.org/wiki/Vlogbrothers">Vlogbrothers</a>.)</li>
-<li>It’s about a <strong>global pandemic</strong>. (Not caused by a virus, but by a contagious dream, containing 4096 ‘sequences’=puzzles, each resulting in an HEX-sequence to be combined into a vector-image.)</li>
-<li>It’s about the consequences of <strong>hate speech</strong>. (It’s hard not to draw parallels between ‘Peter Petrawicki’ and a former president, and between the actions of the ‘Defenders’ and the events of January 6th.) </li>
-</ol>
-<p>AART doesn’t end well for April May, and it was hard to image Hank Green ever writing a sequel without doing a <a href="https://www.mentalfloss.com/article/79815/bad-dreams-when-bobby-ewing-returned-dallas">Bobby Ewing shower scene</a> (showing my age here). And yes, the book ends with a two word text message from April: “Knock Knock”.</p>
+			<p>A few weeks more of (heavy) teaching ahead, and then I finally hope to start on a project, slumbering for way too long: to write a book for a broader audience.</p>
+<p>Prepping for this I try to read most of the popular math-books hitting the market.</p>
+<p>The latest two explore how the internet changed the way we discuss, learn and do mathematics. Think <a href="http://mathblogging.org/posts.html">Math-Blogs</a>, <a href="https://mathoverflow.net/">MathOverflow</a> and <a href="https://polymathprojects.org/">Polymath</a>.</p>
+<p><strong>‘Gina says’, Adventures in the Blogosphere String War</strong></p>
 <p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/en/d/db/A_Beautifully_Foolish_Endeavour_%28Hank_Green%29.png" width="40%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GinaSays.jpg"><br>
 </center>
-<p>The sequel ‘A Beautifully Foolish Endeavour’ is perhaps even more enjoyable than AART. The Dream is now replaced by a Magic Book, and the storytelling (at first) no longer done by April herself but by her four evangelists (Maya, Andy, Miranda and Robin), Green’s very own <a href="http://peterchrisp.blogspot.com/2014/02/mamalujo-1924.html">Mamalujo</a> so to speak.</p>
+<p>The ‘string wars’ started with the publication of the books by Peter Woit:</p>
+<p><a href="https://www.amazon.com/Not-Even-Wrong-Failure-Physical/dp/0465092764">Not even wrong: the failure of string theory and the search for unity in physical law</a></p>
+<p>and Lee Smolin:</p>
+<p><a href="https://www.amazon.com/Trouble-Physics-String-Theory-Science/dp/061891868X/">The trouble with physics: the rise of string theory, the fall of a science, and what comes next</a>.</p>
+<p>In the summer of 2006, <a href="http://www.ma.huji.ac.il/~kalai/">Gil Kalai</a> got himself an extra gmail acount, invented the fictitious ‘Gina’ and started commenting (some would argue trolling) on blogs such as Peter Woit’s own <a href="http://www.math.columbia.edu/~woit/wordpress/">Not Even Wring</a>, John Baez and Co.’s <a href="https://golem.ph.utexas.edu/category/">the n-Category Cafe</a> and Clifford Johnson’s <a href="http://asymptotia.com/">Asymptotia</a>.</p>
+<p>Gil then copy-pasted Gina’s comments, and the replies they provoked, into a leaflet and put it on his own blog in June 2009: <a href="http://gilkalai.wordpress.com/2009/06/23/my-book-gina-says-adventures-in-the-blogsphere-string-war/">“Gina says”, Adventures in the Blogosphere String War</a>.</p>
+<p>Back then, it was fun to waste an afternoon re-reading all of this, and I wrote about it here:</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/now-heres-an-idea">Now here’s an idea</a> (June 2009)</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/gina-says-continued">Gina says, continued</a> (August 2009)</p>
+<p>With only minor editing, and including some drawings by Gil’s daughter, these leaflets have now resurfaced as a book…?!</p>
+<p>After more than 10 years I had hoped that Gil would have taken this test-case to say some smart things about the math-blogging scene and its potential to attract more people to mathematics, or whatever.</p>
+<p>In 2009 I wrote:</p>
+<p>“Having read the first 20 odd pages in full and skimmed the rest, two remarks : (1) it shouldn’t be too difficult to borrow this idea and make a much better book out of it and (2) it raises the question about copyrights on blog-comments…”</p>
+<p><strong>Closing the gap: the quest to understand prime numbers</strong></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/ClosingtheGap.jpg"><br>
+</center>
+<p>I can hear you sigh, but no, this is <strong>not</strong> yet another prime number book.</p>
+<p>In May 2013, <a href="https://en.wikipedia.org/wiki/Yitang_Zhang">Yitang Zhang</a> startled the mathematical world by proving that there are infinitely many prime pairs, each no more than 70.000.000 apart.</p>
+<p>Perhaps a small step towards the <a href="https://en.wikipedia.org/wiki/Twin_prime">twin prime conjecture</a> but it was the first time someone put a bound on this prime gap.</p>
+<p><a href="http://people.maths.ox.ac.uk/neale/index.html">Vicky Neal</a>‘s book tells the story of closing this gap. In less than a year the bound of 70.000.000 was brought down to 246.</p>
+<p>If you’ve read all popular prime books, there are a handful of places in the book where you might sigh: ‘oh no, not that story again’, but by far the larger part of the book explains exciting results on prime number progressions, not found anywhere else.</p>
+<p>Want to know about sieve methods?</p>
+<p>Which results made <a href="https://gowers.wordpress.com/">Tim Gowers</a> or <a href="https://terrytao.wordpress.com/">Terry Tao</a> famous?</p>
+<p>What is <a href="https://en.wikipedia.org/wiki/Szemer%C3%A9di%27s_theorem">Szemeredi’s theorem</a> or the <a href="https://en.wikipedia.org/wiki/Hardy%E2%80%93Littlewood_circle_method">Hardy-Littlewood circle method</a>?</p>
+<p>Ever heard about the Elliot-Halberstam or the Erdos-Turan conjecture? The work by Tao on Erdos discrepancy problem or that of James Maynard (and Tao) on closing the prime gap?</p>
+<p><a href="https://global.oup.com/academic/product/closing-the-gap-9780198788287?cc=be&amp;lang=en&amp;">Closing the gap</a> is the book to read about all of this.</p>
+<p>But it is much more.</p>
+<p>It tells about the origins and successes of the <a href="https://polymathprojects.org/">Polymath project</a>, and details the progress made by Polymath8 on closing the gap, it gives an insight into how mathematics is done, what role conferences, talks and research institutes a la Oberwolfach play, and more.</p>
+<p>Looking for a gift for that niece of yours interested in maths? Look no further. Closing the gap is a great book!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-the-carls/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathematics-in-times-of-internet/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7290 post type-post status-publish format-standard hentry category-rants category-imath tag-mysql tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-joys-of-having-a-wordpress-blog/">The joys of running a WordPress blog</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 21, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Earlier today, John Duncan (of moonshine fame) emailed he was unable to post a comment to the <a href="https://lievenlebruyn.github.io/neverendingbooks/pariah-moonshine-and-math-writing">previous post</a>:<br>
+“I went to post a comment but somehow couldn’t convince the website to cooperate.”</p>
+<p>There’s little point in maintaining a self-hosted blog if people cannot comment on it. If you tried, you got this scary message:</p>
+<p><strong>Catchable fatal error: Object of class WP_Error could not be converted to string in /wp-includes/formatting.php on line 1031</strong></p>
+<p>The days I meddled with wordpress core php-files are long gone, and a quick Google search didn’t come up with anything helpful.</p>
+<p>In despair, there’s always the database to consider.</p>
+<p>Here’s a screenshot of this blog’s database in <a href="">phpMyAdmin</a>:</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg" alt="" width="1000" height="389" class="alignnone size-full wp-image-7293"></a></p>
+<p>No surprise you cannot comment here, there isn’t even a <strong>wp_comments</strong> table in the database! (though surprisingly, there’s a table wp_commentmeta…)</p>
+<p>Two weeks ago I moved this blog to a new iMac. Perhaps the database got corrupted in the process, or the quick export option of phpMyAdmin doesn’t include comments (unlikely), or whatever.</p>
+<p>Here’s what I did to get things working again. It may solve your problem if you don’t have a backup of another wordpress-blog with a functional wp_comments table.</p>
+<p>1. Set up a new WordPress blog in the <a href="https://codex.wordpress.org/Installing_WordPress">usual way</a>, including a new database, let’s call it ‘newblog’.</p>
+<p>2. In phpMyAdmin drop all tables in newblog except for wp_comments.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg" alt="" width="1000" height="525" class="alignnone size-full wp-image-7296"></a></p>
+<p>3. Export your blog’s database, say ‘oldblog’, via the ‘quick export’ option in phpMyAdmin to get a file oldblog.sql.</p>
+<p>4. If this file is small you can use phpMyAdmin to import it into newblog. If not you need to do it with this terminal-command</p>
+<p><strong>mysql -h localhost -u root – p newblog </strong></p>
+<p>and have the patience for this to finish.</p>
+<p>5. Change in your wp-config file the oldblog database to newblog.</p>
+<p>Happy commenting!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-joys-of-having-a-wordpress-blog/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7098 post type-post status-publish format-standard hentry category-stories category-imath entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gallery-no-154/">Grothendieck’s gallery No. 154</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 25, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Since mid May the Montpellier part of <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2">Grothendieck’s gribouillis</a> are online and for everyone available at the <a href="https://grothendieck.umontpellier.fr/archives-grothendieck/">Archives Grothendieck</a>.</p>
+<p>The story is well-known.</p>
+<p>End of June 1990, Grothendieck phoned <a href="https://www.youtube.com/watch?v=l5PQwbIu1eA">Jean Malgoire</a> warning him to come asap if he wanted to safeguard the better part of G’s mathematical archive, for he was making a bonfire…</p>
+<p>A second handover apparently took place on July 28th 1995.</p>
+<p>Malgoire kept these notes (in huge <a href="https://en.wikipedia.org/wiki/Pampers">Pampers</a> boxes!) until 2010 when he got cold feet as a result of <a href="https://sbseminar.wordpress.com/2010/02/09/grothendiecks-letter/">Grothendieck’s letter</a>. He then donated the boxes to the University of Montpellier in 2012.</p>
+<p>After Grothendieck’s death in 2014, Montpellier started a project to scan each and every page and put them online, with the backing of Grothendieck’s children (and generous financial support from the local authorities).</p>
+<p>So here we are now, and… nobody seems to care.</p>
+<p>I’m aware only of this <a href="https://mathoverflow.net/questions/273395/rights-to-edit-archives-grothendieck">post on MathOverflow</a> by someone who wants to LaTex some of the material on motives.</p>
+<p>Perhaps this is due to the less than optimal presentation of the material, or more likely, Grothendieck’s terrible handwriting. Perhaps the University of Montpellier should partner up with the (older generation of) French pharmacists.</p>
+<p>But then, there’s this artistic gem in the archive: cote 154 systemes the pseudo-droites written in 1983-84.</p>
+<p>It is written on ancient matrix-plotter page. Here’s a typical example</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/G154d.jpg" alt="" class="alignnone size-full wp-image-7194"></p>
+<p>Which mathematical department wouldn’t want to acquire a framed version of one of these original pages?</p>
+<p>That’s the point I wanted to make early may in this G+-post, hoping to raise money to safeguard the <a href="https://lievenlebruyn.github.io/neverendingbooks/where-are-grothendiecks-writings-2">Lasserre part of Grothendieck’s gribouillis</a>.</p>
+<p><!-- Place this tag where you want the widget to render. --></p>
+<div class="g-post" data-href="https://plus.google.com/+lievenlebruyn/posts/cMX77igSQ7V"></div>
+<p>When in need for a header picture, I’ll use a page of Grothendieck’s gallery No 154 from now on.</p>
+<p>Here’s evidence that Grothendieck was working on <a href="https://en.wikipedia.org/wiki/Grand_Unified_Theory">GUTS!</a> (literally).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/G154z5.jpg" alt="" class="alignnone size-full wp-image-7197"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gallery-no-154/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -273,7 +482,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/63/">63</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/38/">38</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -289,7 +498,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8902</span>
+        <span class="ssp-id" style="display:none">7098</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

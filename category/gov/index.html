@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -533,6 +533,157 @@ It then follows that $K_1(0,y)+K_2(0,y)+K_3(0,y)+K_4(0,y) = 1$ or $3$ between th
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/de-bruijns-pentagrids/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-9183 post type-post status-publish format-standard hentry category-games category-geometry category-gov tag-bertman tag-conway tag-gardner tag-p2-tiles tag-p3-tiles tag-penrose tag-penrose-tiling tag-rhombic-tiling tag-ritter entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/penroses-aperiodic-tilings/">Penrose’s aperiodic tilings</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 9, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Around 1975 <a href="https://en.wikipedia.org/wiki/Roger_Penrose">Sir Roger Penrose</a> discovered his <a href="https://en.wikipedia.org/wiki/Penrose_tiling">aperiodic P2 tilings</a> of the plane, using only two puzzle pieces: Kites (K) and Darts (D)</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/KitesDarts.jpg" width="50%"><br>
+</center>
+<p>The inner angles of these pieces are all multiples of $36^o = \tfrac{180^o}{5}$, the short edges have length $1$, and the long edges have length $\tau = \tfrac{1+\sqrt{5}}{2}$, the golden ratio. These pieces must be joined together so that the colours match up (if we do not use this rule it is easy to get periodic tilings with these two pieces).</p>
+<p>There is plenty of excellent online material available:</p>
+<ul>
+<li>The two original <a href="https://www.maa.org/sites/default/files/pdf/pubs/focus/Gardner_PenroseTilings1-1977.pdf">Martin Gardner Scientific American</a> articles on Penrose tiles have been made available by the MAA, and were reprinted in <a href="https://www.amazon.com/Penrose-Tiles-Trapdoor-Ciphers-Spectrum/dp/0883855216">“Penrose Tiles to Trapdoor Ciphers”</a>. They contain most of Conway’s early discoveries about these tilings, but without proofs.</li>
+<li>A <a href="http://www.mrbertman.com/penroseTilings.html">JavaScript application</a> by Kevin Bertman to play around with these tilings. You can deflate and inflate tilings, find forced tiles and much more. Beneath the app-window there’s a detailed explanation of all the basics, including inflation and deflation of the P2-tiles, the seven types of local vertex configurations (naming by Conway, of course),<br>
+<center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/vertex1.jpg" width="70%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/vertex2.jpg" width="70%"><br>
+</center><br>
+proofs of aperiodicity (similar to the one for <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences">Conway’s musical sequences</a>), that every tile lies within an ace (similar to the LSL-subword in musical sequences) with application to local isomorphism (again similar to the $1$-dimensional case).
+</li>
+<li>Course notes of an Oxford masterclass in geometry <a href="https://people.maths.ox.ac.uk/ritter/masterclasses/ritter-lectures-on-penrose-tilings.pdf">Lectures on Penrose tilings</a> by Alexander Ritter, again with proofs of all of the above and a discussion about the Cartwheel tilings (similar to that in the post on musical sequences), giving an algorithm to decide whether or not a partial tiling can be extended to the entire plane, or not.
+</li>
+</ul>
+<p>There’s no point copying this material here. Rather, I’d like to use some time in this <a href="https://lievenlebruyn.github.io/neverendingbooks/category/gov">GoV series of posts</a> to talk about de Bruijn’s pentagrid results. For this reason, I now need to make the connection with Penrose’s ‘other’ tilings, the P3 tiles of ‘thin’ and ‘thick’ rhombi (sometimes called ‘skinny’ and ‘fat’ rhombi).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rhombsmatching.jpg" width="30%"><br>
+</center>
+<p>Every Penrose P2-tiling can be turned into a P3-rhombic tiling, and conversely.</p>
+<p>From kites and darts to rhombi: divide every kite in two halves along its line of reflection. Then combine darts and half-kites into rhombi where a <strong>fat rhombus</strong> consists of a dart and two half-kites, joined at a long edge, and a <strong>skinny rhombus</strong> is made of two half-kites, joined at a short edge. This can always be done preserving the gluing conditions. It suffices to verify this for the deflated kite and dart (on the left below) and we see that the matching colour-conditions are those of the rhombi.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P2toP3a.jpg" width="60%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P2toP3b.jpg" width="50%"><br>
+</center>
+<p>From rhombi to kites and darts: divide every fat rhombus into a dart (placed at the red acute angle) and two half-kites, joined at a long edge, and divide every skinny rhombus into two half-kites along its short diagonal.</p>
+<p>All results holding for Kites and Darts tilings have therefore their versions for Rhombic tilings. For example, we have rhombic deflation and inflation rules</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3a.jpg" width="50%"><br>
+</center>
+<p>A Rhombic tiling can be seen as an intermediate step in the inflation process of a Penrose tiling $P$. Start by dividing all kites in two halves along their long diagonal and all darts in two halves along their short diagonal (the purple lines below).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3b.jpg" width="70%"><br>
+</center>
+<p>If we consider all original black lines together with the new purple ones, we get a tiling of the plane by  triangles and we call this the $A$-tiling. There are two triangles, s small triangle $S_A$ (the whiter ones, with two small edges ofd length $1$ and one edge of length $\tau$) and a large triangle $L_A$ (the greyer ones, with two edges of length $\tau$ and one edge of length $1$).</p>
+<p>Next, we remove the black lines joining an $S_A$-triangle with an $L_A$-triangle, and get another tiling with triangles, the $B$-tiling, with two pieces, a large triangle $L_B$ with two sides of length $\tau$ and one side of length $1+\tau$ (the white ones) (the union of an $L_A$ and a $S_A$), and a small triangle $S_B$ which has the same form as $L_A$ (the greyer ones). If we now join two white triangles $L_B$ along their common longer edge, and two greyer triangles $S_B$ along their common smaller edge, we obtain the Rhombic tiling $R$ corresponding to $P$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3c.jpg" width="60%"><br>
+</center>
+<p>We can repeat this process starting with the Rhombic tiling $R$. We divide all fat rhombi in two along their long diagonals, and the skinny rhombi in two along their short diagonals (the purple lines). We obtain a tiling of the plane by triangles, which is of course just the $B$-tiling above.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3d.jpg" width="50%"><br>
+</center>
+<p>Remove the edge joining a small $S_B$ with a large $L_B$ triangle, then we get a new tiling by triangles, the $\tau A$-tiling consisting of large triangles $L_{\tau A}$ (the white ones) with two long edges of length $1+\tau$ and one short edge of length $\tau$ (note that $L_{\tau A}$ is $\tau$ times the triangle $L_A$), and a smaller one $S_{\tau A}$ (the grey ones) having two short edges of length $\tau$ and one long edge of length $1+\tau$ (again $S_{\tau A}$ is $\tau$ times the triangle $S_A$). If we join two $L_{\tau A}$-triangles sharing a common long edge we obtain a Kite ($\tau$-times larger than the original Kite) and if we joint two $S_{\tau A}$-triangles along their common small edge we get a Dart ($\tau$ times larger than the original Dart). The Penrose tiling we obtain is the inflation $inf(P)$ of the original $P$.</p>
+<p>If we repeat the whole procedure starting from $inf(P)$ instead of $P$ we get, in turn, triangle tilings of the plane, subsequently the $\tau B$-tiling, the $\tau^2 A$-tiling, the $\tau^2 B$-tiling and so on, the triangles in a $\tau^n A$-tiling being of size $\tau^2$-times those of the $A$-tiling, and those in the $\tau^n B$-tiling $\tau^n$-times as large as those of the $B$-tiling.</p>
+<p>The upshot of this is that we can associate to a Penrose tiling $P$ of the plane a sequence of $0$’s and $1$’s. Starting from $P$ we have an infinite sequence of associated triangle tilings<br>
+\[<br>
+A,~B,~\tau A,~\tau B,~\tau^2 A, \dots,~\tau^n A,~\tau^n B,~\tau^{n+1} A, \dots \]<br>
+with larger and larger triangle tiles. Let $p$ be a point of the plane lying in the interior of an $A$-tile, then we define its index sequence<br>
+\[<br>
+i(P,p) = (x_0,x_1,x_2,\dots ) \quad x_{2n} = \begin{cases} 0~\text{if $p \in L_{\tau^n A}$} \\ 1~\text{if $p \in S_{\tau^n A}$} \end{cases}~ x_{2n+1} = \begin{cases} 0~\text{if $p \in L_{\tau^n B}$} \\ 1~\text{if $p \in S_{\tau^n B}$} \end{cases} \]<br>
+That is, $x_0=1$ if $p$ lies in a small triangle of the $A$-tiling and $x_0=1$ if it lies in a large triangle, $x_1=1$ if $p$ lies in a small triangle of the $B$-tiling and is $0$ if it lies in a large $B$-triangle, and so on.</p>
+<p>The beauty of this is that every infinite sequence $(x_0,x_1,x_2,\dots )$ whose terms are $0$ or $1$, and in which no two consecutive terms are equal to $1$, is the index sequence $i(P,p)$ of some Penrose tiling $P$ in some point $p$ of the plane.</p>
+<p>From the construction of the sequence of triangle-tilings it follows that a small triangle is part of a large triangle in the next tiling. For this reason an index sequence can never have two consecutive ones. An index sequence gives explicit instructions as to how the Penrose tiling is constructed. In each step add a large or small triangle as to fit the sequence, together with the matching triangle (the other half of a Penrose or Rhombic tile). Next, look at the patches $P_i$ of Kites and Darts (in the $\tau^i A$ tiling), for $i=0,1,\dots$, then $P_{i-k}$ is contained in the $k$-times inflated $P_i$, $i^k(P_i)$ (without rescaling), for each $i$ and all $1 \leq k \leq i$. But then, we have a concentric series of patches<br>
+\[<br>
+P_0 \subset i(P_1) \subset i^2(P_2) \subset \dots \]<br>
+filling the entire plane.</p>
+<p></p><center><br>
+<img decoding="async" src="https://img.etimg.com/thumb/msid-78600704,width-640,resizemode-4,imgsize-108254/patterns-of-penrose.jpg" width="80%"><br>
+</center>
+<p>The index sequence depends on the choice of point $p$ in the plane. If $p’$ is another point, then as the triangle tiles increase is size at each step, $p$ and $p’$ will lie in the same triangle-tile at some stage, and after that moment their index sequences will be the same.</p>
+<p>As a result, there exists an uncountable infinity of distinct Penrose tilings of the plane.</p>
+<p>From the discussions we see that a Penrose tiling is determined by the index-sequence in any point in the plane $(x_0,x_1,\dots )$ consisting of $0$’s and $1$’s having no two consecutive $1$’s, and that another such sequence $(x’_0,x’_1,\dots )$ determines the same Penrose tilings if $x_n=x’_n$ for all $n \geq N$ for some number $N$. That is, the Penrose tiling is determined by the  the equivalence class of such sequences, and it is easy to see that there are uncountably many such equivalence classes.</p>
+<p>If you want to play a bit with Penrose tiles, you can order the <a href="https://www.cherryarbordesign.com/product/penrose-p2-2/">P2 tiles</a> or the <a href="https://www.cherryarbordesign.com/product/penrose-p3-2/">P3 tiles</a> from<br>
+<a href="https://www.cherryarbordesign.com/">Cherry Arbor Design</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/penroses-aperiodic-tilings/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9083 post type-post status-publish format-standard hentry category-geometry category-gov tag-aperiodic-tiling tag-conway tag-cut-and-project tag-tiling entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2/">Conway’s musical sequences (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 3, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences">Conway musical sequence</a> is an infinite word in $L$ and $S$, containing no two consecutive $S$’s nor three consecutive $L$’s, such that all its inflations remain musical sequences.</p>
+<p>We’ve seen that such musical sequences encode an aperiodic tiling of the line in short ($S$) and long ($L$) intervals, and that such tilings are all finite locally isomorphic.</p>
+<p>But, apart from the middle $C$-sequences (the one-dimensional cartwheel tilings) we gave no examples of such tilings (or musical sequences). Let’s remedy this!</p>
+<p>Take any real number $c$ as long as it is not an integral combination of $1$ and $\tfrac{1}{\tau}$ (with $\tau$ the <a href="https://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a>) and assign to any integer $a \in \mathbb{Z}$ a tile<br>
+\[<br>
+P_c(a) = \begin{cases} S \\ L \end{cases} ~\text{iff}~\lceil c+(a+1)\frac{1}{\tau} \rceil – \lceil c+a \frac{1}{\tau} \rceil = \begin{cases} 0 \\ 1 \end{cases} \]<br>
+(instead of ceilings we might have taken floors, because of the restriction on $c$).</p>
+<p>With a little bit of work we see that the deflated word determined by $P_c$ is again of this type, more precisely $def(P_c) = P_{-(c-\lfloor c \rfloor)\frac{1}{\tau}}$. But then it also follows that inflated words are of this type, meaning that all $P_c$ define a musical sequence.</p>
+<p>Let’s just check that these sequences satisfy the gluing restrictions. If there is no integer between $c+a\tfrac{1}{\tau}$ and $c+(a+1)\tfrac{1}{\tau}$, because $2 \tfrac{1}{\tau} \approx 1.236$ there must be an interval in the preceding and the following $\tfrac{1}{\tau}$-interval, showing that an $S$ in the sequence has an $L$ on its left and right, so there are no two consecutive $S$’s in the sequences.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap4.jpg" width="90%"><br>
+</center>
+<p>Similarly, if two consecutive $\tfrac{1}{\tau}$-intervals have an integer in them, the next interval cannot contain an integer as $3 \tfrac{1}{\tau} \approx 1.854 <br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap5.jpg" width="90%"><br>
+</p>
+<p>Now we come to the essential point: these sequences can be obtained by the <a href="https://tilings.math.uni-bielefeld.de/glossary/cut-and-project/">cut-and-project method</a>.</p>
+<p>Take the line $L$ through the origin with slope $\tfrac{1}{\tau}$ and $L^{\perp}$ the line perpendicular it.</p>
+<p>Consider the unit square $H$ and $H_{\vec{\gamma}}=H + \vec{\gamma}$ its translation under a shift vector $\vec{\gamma}=(\gamma_x,\gamma_y)$ and let $\pi$ (or $\pi^{\perp}$) be the orthogonal projection of the plane onto $L$ (or onto $L^{\perp}$). One quickly computes that<br>
+\[<br>
+\pi(a,b) = (\frac{\tau^2 a + \tau b}{1+\tau^2},\frac{\tau a + b}{1+\tau^2}) \quad \text{and} \quad<br>
+\pi^{\perp}(a,b) = (\frac{a-\tau b}{1+\tau^2},\frac{\tau^2b-\tau a}{1+\tau^2}) \]<br>
+In the picture, we take $\vec{\gamma}=(c,-\tau c)$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap1.jpg" width="70%"><br>
+</center>
+<p>The <strong>window</strong> $W$ will be the strip, parallel with $L$ with basis $\pi^{\perp}(H_{\vec{\gamma}})$.</p>
+<p>We <strong>cut</strong> the standard lattice $\mathbb{Z}^2$, of all points with integer coordinates in the plane, by retricting to the window $\mathcal{P}=\mathbb{Z}^2 \cap W$.</p>
+<p>Next, we <strong>project</strong> $\mathcal{P}$ onto the line $L$, and we get a set of endpoints of intervals which divide the line $L$ into short intervals of length $\tfrac{1}{\sqrt{1+\tau^2}}$ and long intervals of length $\tfrac{\tau}{\sqrt{1+\tau^2}}$.</p>
+<p>For $(a,b) \in W$, the interval will be short if $(a,b+1) \in W$ and long if $(a+1,b) \in W$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap2.jpg" width="80%"><br>
+</center>
+<p>Because these intervals differ by a factor $\tau$ in length, we get a tiling of the line by short intervals $S$ and long intervals $L$. It is easy to see that they satisfy the gluing restrictions (remember, no two consecutive short intervals and no three consecutive long intervals): the horizontal width of the window $W$ is $1+\tau \approx 2.618$ (so there cannot be three consecutive long intervals in the projection) and the vertical width of the window $W$ is $1+\tfrac{1}{\tau} = \tau \approx 1.618$ so there cannot be two consecutive short intervals in the projection.</p>
+<p>Ready for the punchline?</p>
+<p>The sequence obtained from projecting $\mathcal{P}$ is equal to the sequence $P_{(1+\tau^2)c}$. So, we get all musical sequences of this form from the cut-and-project method!</p>
+<p>On $L^{\perp}$ the two end-points of the window are<br>
+\[<br>
+\begin{cases}<br>
+\pi^{\perp}(c+1,-\tau c) = (\frac{(1+\tau^2)c+1}{1+\tau^2},- \tau \frac{(1+\tau^2)c+1}{1+\tau^2}) \\<br>
+ \pi^{\perp}(c,-\tau c+1) = (\frac{(1+\tau^2)c-\tau}{1+\tau^2},-\tau \frac{(1+\tau^2)c-\tau}{1+\tau^2})<br>
+ \end{cases} \]<br>
+Therefore, a point $(a,b) \in \mathbb{Z}^2$ lies in the window $W$ if and only if<br>
+\[<br>
+(1+\tau^2)c-\tau <br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap6.jpg" width="90%"><br>
+</p>
+<p>and from the inequalities above this implies that both $(a+1,b+1)$ and $(a+1,b+2)$ are in $W$, giving a short interval $S$ in the projection.</p>
+<p>(2) : If $\lceil (1+\tau^2)c + (b+1)\tau \rceil – \lceil (1+\tau^2)c+b \tau \rceil =1$, then there must be an integer $a$ such that $(1+\tau^2)c+b \tau <br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap7.jpg" width="90%"><br>
+</p>
+<p>giving from the inequalities that both $(a+1,b+1)$ and $(a+2,b+1)$ are in $W$, giving a long interval $L$ in the projection, finishing the proof.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -540,7 +691,6 @@ It then follows that $K_1(0,y)+K_2(0,y)+K_3(0,y)+K_4(0,y) = 1$ or $3$ between th
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/gov/page/2/">2</a>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/gov/page/3/">3</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/gov/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -556,7 +706,7 @@ It then follows that $K_1(0,y)+K_2(0,y)+K_3(0,y)+K_4(0,y) = 1$ or $3$ between th
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">9227</span>
+        <span class="ssp-id" style="display:none">9083</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

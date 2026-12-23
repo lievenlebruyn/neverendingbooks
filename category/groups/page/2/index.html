@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,211 +147,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>groups</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10369 post type-post status-publish format-standard hentry category-games category-geometry category-groups category-math tag-johnstone tag-noll tag-popoff tag-triads entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/from-mamuth-to-elephant/">From Mamuth to Elephant</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published March 7, 2022 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Here, <em>MaMuTh</em> stands for <a href="https://en.wikipedia.org/wiki/Music_and_mathematics">Mathematical Music Theory</a> which analyses the pitch, timing, and structure of works of music.</p>
-<p>The <em>Elephant</em> is the nickname for the ‘bible’ of topos theory, <a href="https://www.amazon.com/Sketches-Elephant-Theory-Compendium-Oxford/dp/019852496X">Sketches of an Elephant: A Topos Theory Compendium</a>, a two (three?) volume book, written by Peter Johnstone.</p>
-<p>How can we get as quickly as possible from the MaMuth to the Elephant, musical illiterates such as myself?</p>
-<p>What Mamuth-ers call a <a href="https://en.wikipedia.org/wiki/Pitch_class">pitch class</a> (sounds that are a whole number of octaves apart), is for us a residue modulo $12$, as an octave is usually divided into twelve (half)tones.</p>
-<p>We’ll just denote them by numbers from $0$ to $11$, or view them as the vertices of a regular $12$-gon, and forget the funny names given to them, as there are several such encodings, and we don’t know a $G$ from a $D\#$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/mamuth1.png" width="60%"><br>
-</center>
-<p>Our regular $12$-gon has exactly $24$ symmetries. Twelve rotations, which they call <em>transpositions</em>, given by the affine transformations<br>
-\[<br>
-T_k~:~x \mapsto x+k~\text{mod}~12 \]<br>
-and twelve reflexions, which they call <em>involutions</em>, given by<br>
-\[<br>
-I_k~:~x \mapsto -x+k~\text{mod}~12 \]<br>
-What for us is the dihedral group $D_{12}$ (all symmetries of the $12$-gon), is for them the $T/I$-group (for transpositions/involutions).</p>
-<p>Let’s move from individual notes (or pitch classes) to chords (or <a href="https://en.wikipedia.org/wiki/Triad_(music)">triads</a>), that is, three notes played together.</p>
-<p>Not all triples of notes sound nice when played together, that’s why the most commonly played chords are among the <em>major</em> and <em>minor</em> triads.</p>
-<p>A <a href="https://en.wikipedia.org/wiki/Major_chord">major triad</a> is an ordered triple of elements from $\mathbb{Z}_{12}$ of the form<br>
-\[<br>
-(n,n+4~\text{mod}~12,n+7~\text{mod}~12) \]<br>
-and a <a href="https://en.wikipedia.org/wiki/Minor_chord">minor triad</a> is an ordered triple of the form<br>
-\[<br>
-(n,n+3~\text{mod}~12,n+7~\text{mod}~12) \]<br>
-where the first entry $n$ is called the <em>root</em> of the triad (or chord) and its funny name is then also the name of that chord.</p>
-<p>For us, it is best to view a triad as an inscribed triangle in our regular $12$-gon. The triangles of major and minor triads have edges of different lengths, a small one, a middle, and a large one.</p>
-<p>Starting from the root, and moving clockwise, we encounter in a major chord-triangle first the middle edge, then the small edge, and finally the large edge. For a minor chord-triangle, we have first the small edge, then the middle one, and finally the large edge.</p>
-<p>On the left, two major triads, one with root $0$, the other with root $6$. On the right, two minor triads, also with roots $0$ and $6$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/mamuth2.png" width="100%"><br>
-</center>
-<p>(Btw. if you are interested in the full musical story, I strongly recommend the <a href="https://alpof.wordpress.com/">alpof blog</a> by Alexandre Popoff, from which the above picture is taken.)</p>
-<p>Clearly, there are $12$ major triads (one for each root), and $12$ minor triads.</p>
-<p>From the shape of the triad-triangles it is also clear that rotations (transpositions) send major triads to major triads (and minors to minors), and that reflexions (involutions) interchange major with minor triads.</p>
-<p>That is, the dihedral group $D_{12}$ (or if you prefer the $T/I$-group) acts on the set of $24$ major and minor triads, and this action is transitive (an element stabilising a triad-triangle must preserve its type (so is a rotation) and its root (so must be the identity)).</p>
-<p>Can we hear the action of the very special group element $T_6$ (the unique non-trivial central element of $D_{12}$) on the chords?</p>
-<p>This action is not only the transposition by three full tones, but also a point-reflexion with respect to the center of the $12$-gon (see two examples in the picture above). This point reflexion can be compositionally meaningful to refer to two very different upside-down worlds.</p>
-<p>In <a href="https://alpof.wordpress.com/2020/12/06/its-t6-day/">It’s $T_6$-day</a>, Alexandre Popoff gives several examples. Here’s one of them, the Ark theme in Indiana Jones – Raiders of the Lost Ark.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/gFDM7JGHGYo?start=160" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>“The $T_6$ transformation is heard throughout the map room scene (in particular at 2:47 in the video): that the ark is a dreadful object from a very different world is well rendered by the $T_6$ transposition, with its inherent tritone and point reflection.”</p>
-<p>Let’s move on in the direction of the Elephant.</p>
-<p>We saw that the only affine map of the form $x \mapsto \pm x + k$ fixing say the major $0$-triad $(0,4,7)$ is the identity map.</p>
-<p>But, we can ask for the collection of all affine maps $x \mapsto a x + b$ fixing this major $0$-triad <em>set-wise</em>, that is, such that<br>
-\[<br>
-\{ b, 4a+b~\text{mod}~12, 7a+b~\text{mod}~2 \} \subseteq \{ 0,4,7 \} \]</p>
-<p>A quick case-by-case analysis shows that there are just eight such maps: the identity and the constant maps<br>
-\[<br>
-x \mapsto x,~x \mapsto 0,~x \mapsto 4, ~x \mapsto 7 \]<br>
-and the four maps<br>
-\[<br>
-\underbrace{x \mapsto 3x+7}_a,~\underbrace{x \mapsto 8x+4}_b,~x \mapsto 9x+4,~x \mapsto 4x \]</p>
-<p>Compositions of such maps again preserve the set $\{ 0,4,7 \}$ so they form a <em>monoid</em>, and a quick inspection with GAP learns that $a$ and $b$ generate this monoid.</p>
-<p><code><br>
-gap&gt; a:=Transformation([10,1,4,7,10,1,4,7,10,1,4,7]);;<br>
-gap&gt; b:=Transformation([12,8,4,12,8,4,12,8,4,12,8,4]);;<br>
-gap&gt; gens:=[a,b];;<br>
-gap&gt; T:=Monoid(gens);<br>
-<transformation monoid of degree with generators>
-gap&gt; Size(T);<br>
-8<br>
-</transformation></code></p>
-<p>The monoid $T$ is the <em>triadic monoid</em> of Thomas Noll’s paper <a href="https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.134.5669&amp;rep=rep1&amp;type=pdf">The topos of triads</a>.</p>
-<p>The monoid $T$ can be seen as a one-object category (with endomorphisms the elements of $T$). The corresponding presheaf topos is then the category of all sets equipped with a right $T$-action.</p>
-<p>Actually, Noll considers just one such presheaf (and its sub-presheaves) namely $\mathcal{F}=\mathbb{Z}_{12}$ with the action of $T$ by affine maps described before.</p>
-<p>He is interested in the sheafifications of these presheaves with respect to Grothendieck topologies, so we have to describe those.</p>
-<p>For any monoid category, the subobject classifier $\Omega$ is the set of all right ideals in the monoid.</p>
-<p>Using the <a href="https://www.gap-system.org/Packages/sgpviz.html">GAP sgpviz package</a> we can draw its Cayley graph (red coloured vertices are idempotents in the monoid, the blue vertex is the identity map).</p>
-<p><code><br>
-gap&gt; DrawCayleyGraph(T);<br>
-</code></p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/mamuth3.png" width="100%"><br>
-</center>
-<p>The elements of $T$ (vertices) which can be connected by oriented paths (in both ways) in the Cayley graph, such as here $\{ 2,4 \}$, $\{ 3,7 \}$ and $\{ 5,6,8 \}$, will generate the same right ideal in $T$, so distinct right ideals are determined by unidirectional arrows, such as from $1$ to $2$ and $3$ or from $\{ 2,4 \}$ to $5$, or from $\{ 3,7 \}$ to $6$.</p>
-<p>This gives us that $\Omega$ consists of the following six elements:</p>
-<ul>
-<li>$0 = \emptyset$</li>
-<li>$C = \{ 5,6,8 \} = a.T \wedge b.T$</li>
-<li>$L = \{ 2,4,5,6,8 \}=a.T$</li>
-<li>$R = \{ 3,7,5,6,8 \}=b.T$</li>
-<li>$P = \{ 2,3,4,5,6,7,8 \}=a.T \vee b.T$</li>
-<li>$1 = T$</li>
-</ul>
-<p>As a subobject classifier $\Omega$ is itself a presheaf, so wat is the action of the triad monoid $T$ on it? For all $A \in \Omega$, and $s \in T$ the action is given by $A.s = \{ t \in T | s.t \in A \}$ and it can be read off from the Cayley-graph.</p>
-<p>$\Omega$ is a Heyting algebra of which the inclusions, and logical operations can be summarised in the picture below, using the <a href="https://lievenlebruyn.github.io/neverendingbooks/hexboards-and-heytings">Hexboards and Heytings-post</a>.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting3.png" width="60%"><br>
-</center>
-<p>In this case, Grothendieck topologies coincide with Lawvere-Tierney topologies, which come from closure operators $j~:~\Omega \rightarrow \Omega$ which are order-increasing, idempotent, and compatible with the $T$-action and with the $\wedge$, that is,</p>
-<ul>
-<li>if $A \leq B$, then $j(A) \leq j(B)$</li>
-<li>$j(j(A)) = j(A)$</li>
-<li>$j(A).t=j(A.t)$</li>
-<li>$j(A \wedge B) = j(A) \wedge j(B)$</li>
-</ul>
-<p>Colouring all cells with the same $j$-value alike, and remaining cells $A$ with $j(A)=A$ coloured yellow, we have six such closure operations $j$, that is, Grothendieck topologies.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/mamuth5.png" width="100%"><br>
-</center>
-<p>The triadic monoid $T$ acts via affine transformations on the set of pitch classes $\mathbb{Z}_{12}$ and we’ve defined it such that it preserves the notes $\{ 0,4,7 \}$ of the major $(0,4,7)$-chord, that is, $\{ 0,4,7 \}$ is a subobject of $\mathbb{Z}_{12}$ in the topos of $T$-sets.</p>
-<p>The point of the subobject classifier $\Omega$ is that morphisms to it classify subobjects, so there must be a $T$-equivariant map $\chi$ making the diagram commute (vertical arrows are the natural inclusions)<br>
-\[<br>
-\xymatrix{\{ 0,4,7 \} \ar[r] \ar[d] &amp; 1 \ar[d] \\ \mathbb{Z}_{12} \ar[r]^{\chi} &amp; \Omega} \]</p>
-<p>What does the morphism $\chi$ do on the other pitch classes? Well, it send an element $k \in \mathbb{Z}_{12} = \{ 1,2,\dots,12=0 \}$ to</p>
-<ul>
-<li>$1$ iff $k \in \{ 0,4,7 \}$</li>
-<li>$P$ iff $a(k)$ and $b(k)$ are in $\{ 0,4,7 \}$</li>
-<li>$L$ iff $a(k) \in \{ 0,4,7 \}$ but $b(k)$ is not</li>
-<li>$R$ iff $b(k) \in \{ 0,4,7 \}$ but $a(k)$ is not</li>
-<li>$C$ iff neither $a(k)$ nor $b(k)$ is in $\{ 0,4,7 \}$</li>
-</ul>
-<p>Remember that $a$ and $b$ are the transformations (images of $(1,2,\dots,12)$)<br>
-<code><br>
-a:=Transformation([10,1,4,7,10,1,4,7,10,1,4,7]);;<br>
-b:=Transformation([12,8,4,12,8,4,12,8,4,12,8,4]);;<br>
-</code><br>
-so we see that</p>
-<ul>
-<li>$0,1,4$ are mapped to $1$</li>
-<li>$3$ is mapped to $P$</li>
-<li>$8,11$ are mapped to $L$</li>
-<li>$1,6,9,10$ are mapped to $R$</li>
-<li>$2,5$ are mapped to $C$</li>
-</ul>
-<p>Finally, we can compute the sheafification of the sub-presheaf $\{ 0,4,7 \}$ of $\mathbb{Z}$ with respect to a Grothendieck topology $j$: it consists of the set of those $k \in \mathbb{Z}_{12}$ such that $j(\chi(k)) = 1$.</p>
-<p>The musically interesting Grothendieck topologies are $j_P, j_L$ and $j_R$ with corresponding sheaves:</p>
-<ul>
-<li>For $j_P$ we get the sheaf $\{ 0,3,4,7 \}$ which Mamuth-ers call a <em>Major-Minor Mixture</em> as these are the notes of both the major and minor $0$-triads</li>
-<li>For $j_L$ we get $\{ 0,3,4,7,8,11 \}$ which is an example of an <a href="https://en.wikipedia.org/wiki/Hexatonic_scale">Hexatonic scale</a> (six notes), here they are the notes of the major and minor $0,~4$ and $8$-triads</li>
-<li>For $j_R$ we get $\{ 0,1,3,4,6,7,9,10 \}$ which is an example of an <a href="https://en.wikipedia.org/wiki/Octatonic_scale">Octatonic scale</a> (eight notes), here they are the notes of the major and minor $0,~3,~6$ and $9$-triads</li>
-</ul>
-<p>We could have played the same game starting with the three notes of any other major triad.</p>
-<p>Those in the know will have noticed that so far I’ve avoided another incarnation of the dihedral $D_{12}$ group in music, namely the $PLR$-group, which explains the notation for the elements of the subobject classifier $\Omega$, but this post is already way too long.</p>
-<p>(to be <a href="https://lievenlebruyn.github.io/neverendingbooks/mamuth-to-elephant-2">continued</a>…)</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/from-mamuth-to-elephant/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-9903 post type-post status-publish format-standard hentry category-absolute category-geometry category-groups category-noncommutative category-number-theory tag-almkvist tag-connes tag-consani tag-manin tag-marcolli tag-witt entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/do-we-need-the-sphere-spectrum/">Do we need the sphere spectrum?</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published December 31, 2021 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/alain-connes-on-his-rh-project">Last time</a> I mentioned the talk <a href="https://www.dropbox.com/s/vqksoc02ci4q7dz/ConnesSlides.pdf?dl=0">“From noncommutative geometry to the tropical geometry of the scaling site”</a> by Alain Connes, culminating in the canonical isomorphism (last slide of the talk)<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/Data3/wittsphere.png" width="75%"><br>
-</center>
-<p>Or rather, what is actually proved in his paper with Caterina Consani <a href="https://arxiv.org/abs/2112.08820">BC-system, absolute cyclotomy and the quantized calculus</a> (and which they conjectured previously to be the case in <a href="https://arxiv.org/abs/2004.08879">Segal’s Gamma rings and universal arithmetic</a>), is a canonical isomorphism between the $\lambda$-rings<br>
-\[<br>
-\mathbb{Z}[\mathbb{Q}/\mathbb{Z}] \simeq \mathbb{W}_0(\overline{\mathbb{S}}) \]<br>
-The left hand side is the integral groupring of the additive quotient-group $\mathbb{Q}/\mathbb{Z}$, or if you prefer, $\mathbb{Z}[\mathbf{\mu}_{\infty}]$ the integral groupring of the multiplicative group of all roots of unity $\mathbf{\mu}_{\infty}$.</p>
-<p>The power maps on $\mathbf{\mu}_{\infty}$ equip $\mathbb{Z}[\mathbf{\mu}_{\infty}]$ with a $\lambda$-ring structure, that is, a family of commuting endomorphisms $\sigma_n$ with $\sigma_n(\zeta) = \zeta^n$ for all $\zeta \in \mathbf{\mu}_{\infty}$, and a family of linear maps $\rho_n$ induced by requiring for all $\zeta \in \mathbf{\mu}_{\infty}$ that<br>
-\[<br>
-\rho_n(\zeta) = \sum_{\mu^n=\zeta} \mu \]<br>
-The maps $\sigma_n$ and $\rho_n$ are used to construct an integral version of the Bost-Connes algebra describing the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes sytem</a>, a quantum statistical dynamical system.</p>
-<p>On the right hand side, $\mathbb{S}$ is the <a href="https://en.wikipedia.org/wiki/Sphere_spectrum">sphere spectrum</a> (an object from stable homotopy theory) and $\overline{\mathbb{S}}$ its ‘algebraic closure’, that is, adding all abstract roots of unity.</p>
-<p>The ring $\mathbb{W}_0(\overline{\mathbb{S}})$ is a generalisation to the world of spectra of the Almkvist-ring $\mathbb{W}_0(R)$ defined for any commutative ring $R$, constructed from pairs $(E,f)$ where $E$ is a projective $R$-module of finite rank and $f$ an $R$-endomorphism on it. Addition and multiplication are coming from direct sums and tensor products of such pairs, with zero element the pair $(0,0)$ and unit element the pair $(R,1_R)$. The ring $\mathbb{W}_0(R)$ is then the quotient-ring obtained by dividing out the ideal consisting of all zero-pairs $(E,0)$.</p>
-<p>The ring $\mathbb{W}_0(R)$ becomes a $\lambda$-ring via the Frobenius endomorphisms $F_n$ sending a pair $(E,f)$ to the pair $(E,f^n)$, and we also have a collection of linear maps on $\mathbb{W}_0(R)$, the ‘Verschiebung’-maps which send a pair $(E,f)$ to the pair $(E^{\oplus n},F)$ with<br>
-\[<br>
-F = \begin{bmatrix} 0 &amp; 0 &amp; 0 &amp; \cdots &amp; f \\<br>
-1 &amp; 0 &amp; 0 &amp; \cdots &amp; 0 \\<br>
-0 &amp; 1 &amp; 0 &amp; \cdots &amp; 0 \\<br>
-\vdots &amp; \vdots &amp; \vdots &amp; &amp; \vdots \\<br>
-0 &amp; 0 &amp; 0 &amp; \cdots &amp; 1 \end{bmatrix} \]<br>
-Connes and Consani define a notion of modules and their endomorphisms for $\mathbb{S}$ and $\overline{\mathbb{S}}$, allowing them to define in a similar way the rings $\mathbb{W}_0(\mathbb{S})$ and $\mathbb{W}_0(\overline{\mathbb{S}})$, with corresponding maps $F_n$ and $V_n$. They then establish an isomorphism with $\mathbb{Z}[\mathbb{Q}/\mathbb{Z}]$ such that the maps $(F_n,V_n)$ correspond to $(\sigma_n,\rho_n)$.</p>
-<p>But, do we really have the go to spectra to achieve this?</p>
-<p>All this reminds me of an old idea of <a href="https://en.wikipedia.org/wiki/Yuri_Manin">Yuri Manin</a> mentioned in the introduction of his paper <a href="https://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1$</a>, and later elaborated in section two of his paper with Matilde Marcolli <a href="https://arxiv.org/abs/1806.10801">Homotopy types and geometries below $\mathbf{Spec}(\mathbb{Z})$</a>.</p>
-<p>Take a manifold $M$ with a diffeomorphism $f$ and consider the corresponding discrete dynamical system by iterating the diffeomorphism. In such situations it is important to investigate the periodic orbits, or the fix-points $Fix(M,f^n)$ for all $n$. If we are in a situation that the number of fixed points is finite we can package these numbers in the Artin-Mazur zeta function<br>
-\[<br>
-\zeta_{AM}(M,f) = exp(\sum_{n=1}^{\infty} \frac{\# Fix(M,f^n)}{n}t^n) \]<br>
-and investigate the properties of this function.</p>
-<p>To connect this type of problem to Almkvist-like rings, Manin considers the <a href="https://en.wikipedia.org/wiki/Morse%E2%80%93Smale_system">Morse-Smale dynamical systems</a>, a structural stable diffeomorphism $f$, having a finite number of non-wandering points on a compact manifold $M$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/MorseSmale.png" width="75%"><br>
-From <a href="https://arxiv.org/abs/1710.08292">Topological classification of Morse-Smale diffeomorphisms on 3-manifolds</a><br>
-</center>
-<p>In such a situation $f_{\ast}$ acts on homology $H_k(M,\mathbb{Z})$, which are free $\mathbb{Z}$-modules of finite rank, as a matrix $M_f$ having only roots of unity as its eigenvalues.</p>
-<p>Manin argues that this action is similar to the action of the Frobenius on etale cohomology groups, in which case the eigenvalues are Weil numbers. That is, one might view roots of unity as Weil numbers in characteristic one.</p>
-<p>Clearly, all relevant data $(H_k(M,\mathbb{Z}),f_{\ast})$ belongs to the $\lambda$-subring of $\mathbb{W}_0(\mathbb{Z})$ generated by all pairs $(E,f)$ such that $M_f$ is diagonalisable and all its eigenvalues are either $0$ or roots of unity.</p>
-<p>If we denote for any ring $R$ by $\mathbb{W}_1(R)$ this $\lambda$-subring of $\mathbb{W}_0(R)$, probably one would obtain canonical isomorphisms</p>
-<p>– between $\mathbb{W}_1(\mathbb{Z})$ and the invariant part of the integral groupring $\mathbb{Z}[\mathbb{Q}/\mathbb{Z}]$ for the action of the group $Aut(\mathbb{Q}/\mathbb{Z}) = \widehat{\mathbb{Z}}^*$, and</p>
-<p>– between $\mathbb{Z}[\mathbb{Q}/\mathbb{Z}]$ and $\mathbb{W}_1(\mathbb{Z}(\mathbf{\mu}_{\infty}))$ where $\mathbb{Z}(\mathbf{\mu}_{\infty})$ is the ring obtained by adjoining to $\mathbb{Z}$ all roots of unity.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/do-we-need-the-sphere-spectrum/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-9823 post type-post status-publish format-standard hentry category-designermaths category-geometry category-groups category-math tag-conway tag-doyle tag-escher tag-gilman tag-penrose tag-thurston entry">
+	<div class="post-9823 post type-post status-publish format-standard hentry category-designermaths category-geometry category-groups category-math tag-conway tag-doyle tag-escher tag-gilman tag-penrose tag-thurston entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
@@ -408,6 +204,236 @@ A_{13}=A_{31} Once again, if you have suggestions for more material to be includ
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/imagination-and-the-impossible/#comments">One Comment</a></span>		</div>
 	</article>
+	</div><div class="post-9753 post type-post status-publish format-standard hentry category-books category-groups category-stories tag-atlas tag-conway tag-masters tag-monstrous-moonshine tag-noton tag-siobhan-roberts tag-snort entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-snort/">Lockdown reading : SNORT</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 2, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In this series I’ll mention some books I found entertaining, stimulating or comforting during these Corona times. Read them at your own risk.</p>
+<p></p><center><br>
+<img decoding="async" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1448216604l/12110017._SY475_.jpg" width="50%"><br>
+</center>
+<p>This must have been the third time I’ve read <a href="https://www.theguardian.com/books/2011/aug/24/genius-in-my-basement-review">The genius in by basement – The biography of a happy man</a> by <a href="https://en.wikipedia.org/wiki/Alexander_Masters">Alexander masters</a>.</p>
+<p>I first read it when it came out in 2011.</p>
+<p>Then, in conjunction with <a href="https://www.bloomsbury.com/us/genius-at-play-9781620405932/">Genius at play – The Curious Mind of John Horton Conway</a> Conway’s biography by <a href="https://en.wikipedia.org/wiki/Siobhan_Roberts">Siobhan Roberts</a>, in <a href="https://lievenlebruyn.github.io/neverendingbooks/life-on-gaussian-primes">july 2017</a>, which is probably the best way to read this book.</p>
+<p>And, then again last week, as <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Simon Norton</a>‘s work pops up wherever I look, as in <a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice">the previous post</a>.</p>
+<p>It takes some time to get used to the rather chaotic style (probably used because that’s how Masters perceives Norton), and all attempts at explaining Simon’s mathematics can better be skipped.</p>
+<p>The book tries to find an answer as to why a child prodigy and genius like Simon Norton failed to secure a safe place in academics.</p>
+<p>Page 328:</p>
+<blockquote><p>Simon’s second explanation of his loss of mathematical direction is heartbreaking. Now that Conway has fled to America, there is no one in the mathematical world who will work with him.</p>
+<p>They say he is too peculiar, too shabby, too old.</p>
+<p>His interests are fixed in mathematics that has had its day. His brilliance is frigid. His talent, perfectly suited to an extraordinary moment in algebraic history (the symmetry work at Cambridge during the early 1970s and 1980s) is out of fashion.
+</p></blockquote>
+<p>This may give the impression that Norton stopped doing good math after Conway left for Princeton in 1985. This is far from true.</p>
+<p>Norton’s <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Wikipedia page</a> mentions only post 1995 publications, which in itself is deplorable, as it leaves out his contributions to the <a href="https://en.wikipedia.org/wiki/ATLAS_of_Finite_Groups">ATLAS</a> and his seminal paper with Conway on Monstrous moonshine.</p>
+<p>Here’s Alexander Masters talking about ‘Genius in my basement’</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/j9Fyf9JG22A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>I’ll leave you with a nice quote, comparing Monstrous Moonshine to a Sainsbury’s bag on Jupiter.</p>
+<p>Page 334:</p>
+<blockquote><p>This much I do know: Monstrous Moonshine links the Monster to distant mathematics and the structure of space in ways that are as awe-inspiring to a man like Simon as it would be to an astronaut to step out of his space machine on Jupiter, and find a Sainsbury’s bag floating past. That’s why it’s called ‘Moonshine’, because mathematicians can even now hardly believe it.</p>
+<p>‘I think’, said Simon, standing up from his berth and shaking crumbs and clotted blobs of oil and fish off his T-shirt onto the covers, ‘I can explain to you what Moonshine is in one sentence.’</p>
+<p>When he really tries, Simon can be a model of clarity.</p>
+<p>‘It is,’ he said, ‘the voice of God.’
+</p></blockquote>
+<p>Ps, wrt. <a href="https://lievenlebruyn.github.io/neverendingbooks/a-snortgo-endgame">SNORT</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-snort/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9722 post type-post status-publish format-standard hentry category-geometry category-groups category-number-theory tag-borcherds tag-carnahan tag-conway tag-lattice tag-leech tag-niemeier tag-norton tag-vetex-algebra entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice/">a monstrous unimodular lattice</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 30, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>An integral $n$-dimensional lattice $L$ is the set of all integral linear combinations<br>
+\[<br>
+L = \mathbb{Z} \lambda_1 \oplus \dots \oplus \mathbb{Z} \lambda_n \]<br>
+of base vectors $\{ \lambda_1,\dots,\lambda_n \}$ of $\mathbb{R}^n$, equipped with the usual (positive definite) inner product, satisfying<br>
+\[<br>
+(\lambda, \mu ) \in \mathbb{Z} \quad \text{for all $\lambda,\mu \in \mathbb{Z}$.} \]<br>
+But then, $L$ is contained in its dual lattice $L^* = Hom_{\mathbb{Z}}(L,\mathbb{Z})$, and if $L = L^*$ we say that $L$ is <em>unimodular</em>.</p>
+<p>If all $(\lambda,\lambda) \in 2 \mathbb{Z}$, we say that $L$ is an <em>even</em> lattice. Even unimodular lattices (such as the <a href="https://en.wikipedia.org/wiki/E8_lattice">$E_8$-lattice</a> or the $24$ <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>) are wonderful objects, but they can only live in dimensions $n$ which are multiples of $8$.</p>
+<p>Just like the <a href="https://en.wikipedia.org/wiki/Conway_group">Conway group</a> $Co_0 = .0$ is the group of rotations of the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> $\Lambda$, one might ask whether there is a very special lattice on which the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a> $\mathbb{M}$ acts faithfully by rotations. If such a lattice exists, it must live in dimension at least $196883$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://i.guim.co.uk/img/media/bc95794cf65cea461c38998357310576053a8cf9/0_55_1024_614/master/1024.jpg?width=445&amp;quality=45&amp;auto=format&amp;fit=max&amp;dpr=2&amp;s=48bd9bddca846a7afae589fd4fea01a3" width="100%"><br>
+Simon Norton (1952-2019) – <a href="https://www.theguardian.com/education/2019/feb/22/simon-norton-obituary">Photo Credit</a><br>
+</center>
+<p>A first hint of such a lattice is in Conway’s original paper <a href="https://eudml.org/doc/143210">A simple construction for the Fischer-Griess monster group</a> (but not in the corresponding chapter 29 of <a href="http://neilsloane.com/doc/splag.html">SPLAG</a>).</p>
+<p>Conway writes that <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Simon Norton</a> showed ‘by a very simple computations that does not even require knowledge of the conjugacy classes, that any $198883$-dimensional representation of the Monster must support an invariant algebra’, which, after adding an identity element $1$, we now know as the $196884$-dimensional <a href="https://en.wikipedia.org/wiki/Griess_algebra">Griess algebra</a>.</p>
+<p>Further, on page 529, Conway writes:</p>
+<blockquote><p>Norton has shown that the lattice $L$ spanned by vectors of the form $1,t,t \ast t’$, where $t$ and $t’$ are transposition vectors, is closed under the algebra multiplication and integral with respect to the doubled inner product $2(u,v)$. The dual quotient $L^*/L$ is cyclic of order some power of $4$, and we believe that in fact $L$ is unimodular.</p></blockquote>
+<p>Here, transposition vectors correspond to transpositions in $\mathbb{M}$, that is, elements of conjugacy class $2A$.</p>
+<p>I only learned about this lattice yesterday via the MathOverflow-post <a href="https://mathoverflow.net/questions/363373/a-lattice-with-monster-group-symmetries">A lattice with Monster group symmetries</a> by <a href="https://mathoverflow.net/users/39521/adam-p-goucher">Adam P. Goucher</a>.</p>
+<p>In his post, Adam considers the $196883$-dimensional lattice $L’ = L \cap 1^{\perp}$ (which has $\mathbb{M}$ as its rotation symmetry group), and asks for the minimal norm (squared) of a lattice point, which he believes is $448$, and for the number of minimal vectors in the lattice, which might be<br>
+\[<br>
+2639459181687194563957260000000 = 9723946114200918600 \times 27143910000 \]<br>
+the number of oriented arcs in the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">Monster graph</a>.</p>
+<p>Here, the Monster graph has as its vertices the elements of $\mathbb{M}$ in conjugacy class $2A$ (which has $9723946114200918600$ elements) and with an edge between two vertices if their product in $\mathbb{M}$ again belongs to class $2A$, so the valency of the graph must be $27143910000$, as explained in  that old post <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">the monster graph and McKay’s observation</a>.</p>
+<p>When I asked Adam whether he had more information about his lattice, he kindly informed me that Borcherds told him that the Norton lattice $L$ didn’t turn out to be unimodular after all, but that a unimodular lattice with monstrous symmetry had been constructed by <a href="http://www.math.tsukuba.ac.jp/~carnahan/">Scott Carnahan</a> in the paper <a href="https://www.emis.de/journals/SIGMA/2019/030/sigma19-030.pdf">A Self-Dual Integral Form of the Moonshine Module</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="http://www.math.tsukuba.ac.jp/~carnahan/board.jpeg" width="100%"><br>
+Scott Carnahan – <a href="http://www.math.tsukuba.ac.jp/~carnahan/">Photo Credit</a><br>
+</center>
+<p>The major steps (or better, the little bit of it I could grasp in this short time) in the construction of this unimodular $196884$-dimensional monstrous lattice might put a smile on your face if you are an affine scheme aficionado.</p>
+<p>Already in his paper <a href="https://math.berkeley.edu/~reb/papers/va/va.pdf">Vertex algebras, Kac-Moody algebras, and the Monster</a>, Richard Borcherds described an integral form of any lattice vertex algebra. We’ll be interested in the lattice vertex algebra $V_{\Lambda}$ constructed from the Leech lattice $\Lambda$ and call its integral form $(V_{\Lambda})_{\mathbb{Z}}$.</p>
+<p>One constructs the <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine#The_monster_module">Moonshine module</a> $V^{\sharp}$ from $V_{\Lambda}$ by a process called ‘cyclic orbifolding’, a generalisation of the <a href="https://www.elsevier.com/books/vertex-operator-algebras-and-the-monster/frenkel/978-0-12-267065-7">original construction</a> by Frenkel, Lepowsky and Meurman. In fact, there are now no less than <a href="https://arxiv.org/abs/1707.02954">51 constructions of the moonshine module</a>.</p>
+<p>One starts with a fixed point free rotation $r_p$ of $\Lambda$ in $Co_0$ of prime order $p \in \{ 2,3,5,7,13 \}$, which one can lift to an automorphism $g_p$ of the vertex algebra $V_{\Lambda}$ of order $p$ giving an isomorphism $V_{\Lambda}/g_p \simeq V^{\sharp}$ of vertex operator algebras over $\mathbb{C}$.</p>
+<p>For two distinct primes $p,p’ \in \{ 2,3,5,7,13 \}$ if $Co_0$ has an element of order $p.p’$ one can find one such $r_{pp’}$ such that $r_{pp’}^p=r_{p’}$ and $r_{pp’}^{p’}=r_p$, and one can lift $r_{pp’}$ to an automorphism $g_{pp’}$ of $V_{\Lambda}$ such that $V_{\Lambda}/g_{pp’} \simeq V_{\Lambda}$ as vertex operator algebras over $\mathbb{C}$.</p>
+<p>Problem is that these lifts of automorphisms and the isomorphisms are not compatible with the integral form $(V_{\Lambda})_{\mathbb{Z}}$ of $V_{\Lambda}$, but ‘essentially’, they can be performed on<br>
+\[<br>
+(V_{\Lambda})_{\mathbb{Z}} \otimes_{\mathbb{Z}} \mathbb{Z}[\frac{1}{pp’},\zeta_{2pp’}] \]<br>
+where $\zeta_{2pp’}$ is a primitive $2pp’$-th root of unity. These then give a $\mathbb{Z}[\tfrac{1}{pp’},\zeta_{2pp’}]$-form on $V^{\sharp}$.</p>
+<p>Next, one uses a lot of subgroup information about $\mathbb{M}$ to prove that these $\mathbb{Z}[\tfrac{1}{pp’},\zeta_{2pp’}]$-forms of $V^{\sharp}$ have $\mathbb{M}$ as their automorphism group.</p>
+<p>Then, using all his for different triples in $\{ 2,3,5,7,13 \}$ one can glue and use faithfully flat descent to get an integral form $V^{\sharp}_{\mathbb{Z}}$ of the moonshine module with monstrous symmetry and such that the inner product on $V^{\sharp}_{\mathbb{Z}}$ is positive definite.</p>
+<p>Finally, one looks at the weight $2$ subspace of $V^{\sharp}_{\mathbb{Z}}$ which gives us <del datetime="2021-04-30T15:00:49+00:00">our</del> <em>Carnahan’s</em> $196884$-dimensional unimodular lattice with monstrous symmetry!</p>
+<p>Beautiful as this is, I guess it will be a heck of a project to deduce even the simplest of facts about this wonderful lattice from running through this construction.</p>
+<p>For example, what is the minimal length of vectors? What is the number of minimal length vectors? And so on. All info you might have is very welcome.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9422 post type-post status-publish format-standard hentry category-geometry category-groups tag-kneser tag-leech tag-niemeier entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/know-thy-neighbours/">Know thy neighbours</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 24, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Two lattices $L$ and $L’$ in the same vector space are called <strong>neighbours</strong> if their intersection $L \cap L’$ is of index two in both $L$ and $L’$.</p>
+<p>In 1957, <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Martin Kneser</a> gave a method to find all unimodular lattices (of the same dimension and signature) starting from one such unimodular lattice, finding all its neighbours, and repeating this with the new lattices obtained.</p>
+<p>In other words, <strong>Kneser’s neighbourhood graph</strong>, with vertices the unimodular lattices (of fixed dimension and signature) and edges between them whenever the lattices are neighbours, is connected.</p>
+<p></p><center><br>
+<img decoding="async" src="https://opc.mfo.de/photoNormal?id=19761" width="60%"><br>
+Martin Kneser (1928-2004) – <a href="https://opc.mfo.de/detail?photo_id=19761">Photo Credit</a><br>
+</center>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour">Last time</a>, we’ve constructed the Niemeier lattice $(A_1^{24})^+$ from the binary Golay code $\mathcal{C}_{24}$<br>
+\[<br>
+L = (A_1^{24})^+ = \mathcal{C}_{24} \underset{\mathbb{F}_2}{\times} (A_1^{24})^* = \{ \tfrac{1}{\sqrt{2}} \vec{v} ~|~\vec{v} \in \mathbb{Z}^{\oplus 24},~v=\vec{v}~mod~2 \in \mathcal{C}_{24} \} \]<br>
+With hindsight, we know that $(A_1^{24})^+$ is the unique neighbour of the Leech lattice in the Kneser neighbourhood graph of the positive definite, even unimodular $24$-dimensional lattices, aka the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>.</p>
+<p>Let’s try to construct the Leech lattice $\Lambda$ from $L=(A_1^{24})^+$ by Kneser’s neighbour-finding trick.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/NeighbourGraph24.jpg" width="60%"><br>
+</center>
+<p>Sublattices of $L$ of index two are in one-to-one correspondence with non-zero elements in $L/2L$. Take $l \in L – 2L$ and $m \in L$ such that the inner product  $l.m$ is odd, then<br>
+\[<br>
+L_l = \{ x \in L~|~l.x~\text{is even} \} \]<br>
+is an index two sublattice because $L = L_l \sqcup (L_l+m)$. By definition $l.x$ is even for all $x \in L_l$ and therefore $\frac{l}{2} \in L_l^*$. We have this situation<br>
+\[<br>
+L_l \subsetneq L = L^* \subsetneq L_l^* \]<br>
+and $L_l^*/L_l \simeq \mathbb{F}_2 \oplus \mathbb{F}_2$, with the non-zero elements represented by $\{ \frac{l}{2}, m, \frac{l}{2}+m \}$. That is,<br>
+\[<br>
+L_l^* = L_l \sqcup (L_l+m) \sqcup (L_l+\frac{l}{2}) \sqcup (L_l+(\frac{l}{2}+m)) \]<br>
+This gives us three lattices<br>
+\[<br>
+\begin{cases}<br>
+M_1 &amp;= L_l \sqcup (L_l+m) = L \\<br>
+M_2 &amp;= L_l \sqcup (L_l+\frac{l}{2}) \\<br>
+M_3 &amp;= L_l \sqcup (L_l+(\frac{l}{2}+m))<br>
+\end{cases}<br>
+\]<br>
+and all three of them are unimodular because<br>
+\[<br>
+L_l \subsetneq M_i \subseteq M_i^* \subsetneq L_l^* \]<br>
+and $L_l$ is of index $4$ in $L_l^*$.</p>
+<p>Now, let’s assume the norm of $l$, that is, $l.l \in 4 \mathbb{Z}$. Then, either the norm of $\frac{l}{2}$ is odd (but then the norm of $\frac{l}{2}+m$ must be even), or the norm of $\frac{l}{2}$ is even, in which case the norm of $\frac{l}{2}+m$ is odd.</p>
+<p>That is, either $M_2$ or $M_3$ is an even unimodular lattice, the other one being an odd unimodular lattice.</p>
+<p>Let’s take for $l$ and $m$ the vectors $\lambda = \frac{1}{\sqrt{2}} (1,1,\dots,1) \in L – 2L$ and $\mu = \sqrt{2}(1,0,\dots,0) \in L$, then<br>
+\[<br>
+\lambda.\lambda = \frac{1}{2}\times 24 = 12 \quad \text{and} \quad \mu.\lambda = 1 \]<br>
+Because $\frac{\lambda}{2}.\frac{\lambda}{2} = \frac{12}{4}=3$ is odd, we have that<br>
+\[<br>
+\Lambda = L_{\lambda} \sqcup (L_{\lambda} + (\frac{\lambda}{2} + \mu)) \]<br>
+is an even unimodular lattice, which is the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a>, and<br>
+\[<br>
+\Lambda_{odd} = L_{\lambda} \sqcup (L_{\lambda} + \frac{\lambda}{2}) \]<br>
+is an odd unimodular lattice, called the <a href="http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/oddLeech.html">odd Leech lattice</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://mathshistory.st-andrews.ac.uk/Biographies/Leech/Leech.jpeg" width="50%"><br>
+John Leech (1926-1992) – <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Leech/pictdisplay/">Photo Credit</a><br>
+</center>
+<p>Let’s check that these are indeed the Leech lattices, meaning that they do not contain roots (vectors of norm two).</p>
+<p>The only roots in $L = (A_1^{24})^+$ are the $48$ roots of $A_1^{24}$ and they are of the form $\pm \sqrt{2} [ 1, 0^{23} ]$, but none of them lies in $L_{\lambda}$ as their inproduct with $\lambda$ is one. So, all non-zero vectors in $L_{\lambda}$ have norm $\geq 4$.</p>
+<p>As for the other part of $\Lambda$ and $\Lambda_{odd}$<br>
+\[<br>
+(L_{\lambda} + \frac{\lambda}{2}) \sqcup (L_{\lambda} + \mu + \frac{\lambda}{2}) = (L_{\lambda} \sqcup (L_{\lambda}+\mu))+\frac{\lambda}{2} = L + \frac{\lambda}{2} \]<br>
+From the description of $L=(A_1^{24})^+$ it follows that every coordinate of a vector in $L + \frac{\lambda}{2}$ is of the form<br>
+\[<br>
+\frac{1}{\sqrt{2}}(v+\frac{1}{2}) \quad \text{or} \quad \frac{1}{\sqrt{2}}(v+\frac{3}{2}) \]<br>
+with $v \in 2 \mathbb{Z}$, with the second case instances forming a codeword in $\mathcal{C}_{24}$. In either case, the square of each of the $24$ coordinates is $\geq \frac{1}{8}$, so the norm of such a vector must be $\geq 3$, showing that there are no roots in this region either.</p>
+<p>If one takes for $l$ a vector of the form $\frac{1}{\sqrt{2}} v = \frac{1}{\sqrt{2}}[1^a,0^{24-a}]$ where $a=8,12$ or $16$ and $v \in \mathcal{C}_{24}$, takes $m=\mu$ as before, and repeats the construction, one gets the other Niemeier-neighbours of $(A_1^{24})^+$, that is, the lattices $(A_2^{12})^+$, $(A_3^8)^+$ and $(D_4^6)^+$.</p>
+<p>For $a=12$ one needs a slightly different argument, see section 0.2 of <a href="https://math.berkeley.edu/~reb/papers/thesis/thesis.pdf">Richard Borcherds’ Ph.D. thesis</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/know-thy-neighbours/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9394 post type-post status-publish format-standard hentry category-geometry category-groups tag-conway tag-hamming tag-kneser tag-leech tag-niemeier tag-pless tag-sloan tag-steiner tag-witt entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour/">The Leech lattice neighbour</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 23, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here’s the upper part of <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Kneser</a>‘s neighbourhood graph of the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>:</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/A124Leech.jpg" width="80%"><br>
+</center>
+<p>The <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> has a unique neighbour, that is, among the $23$ remaining Niemeier lattices there is a unique one, $(A_1^{24})^+$, sharing an index two sub-lattice with the Leech.</p>
+<p>How would you try to construct $(A_1^{24})^+$, an even unimodular lattice having the same roots as $A_1^{24}$?</p>
+<p>The root lattice $A_1$ is $\sqrt{2} \mathbb{Z}$. It has two roots $\pm \sqrt{2}$, determinant $2$, its dual lattice is $A_1^* = \tfrac{1}{\sqrt{2}} \mathbb{Z}$ and we have $A_1^*/A_1 \simeq C_2 \simeq \mathbb{F}_2$.</p>
+<p>Thus, $A_1^{24}= \sqrt{2} \mathbb{Z}^{\oplus 24}$ has $48$ roots, determinant $2^{24}$, its dual lattice is $(A_1^{24})^* = \tfrac{1}{\sqrt{2}} \mathbb{Z}^{\oplus 24}$ and the quotient group $(A_1^{24})^*/A_1^{24}$ is $C_2^{24}$ isomorphic to the additive subgroup of $\mathbb{F}_2^{\oplus 24}$.</p>
+<p>A larger lattice $A_1^{24} \subseteq L$ of index $k$ gives for the dual lattices an extension $L^* \subseteq (A_1^{24})^*$, also of index $k$. If $L$ were unimodular, then the index has to be $2^{12}$ because we have the situation<br>
+\[<br>
+A_1^{24} \subseteq L = L^* \subseteq (A_1^{24})^* \]<br>
+So, Kneser’s glue vectors form a $12$-dimensional subspace $\mathcal{C}$ in $\mathbb{F}_2^{\oplus 24}$, that is,<br>
+\[<br>
+L = \mathcal{C} \underset{\mathbb{F}_2}{\times} (A_1^{24})^* = \{ \tfrac{1}{\sqrt{2}} \vec{v} ~|~\vec{v} \in \mathbb{Z}^{\oplus 24},~v=\vec{v}~mod~2 \in \mathcal{C} \} \]<br>
+Because $L = L^*$, the linear code $\mathcal{C}$ must be self-dual meaning that $v.w = 0$ (in $\mathbb{F}_2$) for all $v,w \in \mathcal{C}$. Further, we want that the roots of $A_1^{24}$ and $L$ are the same, so the minimal number of non-zero coordinates in $v \in \mathcal{C}$ must be $8$.</p>
+<p>That is, $\mathcal{C}$ must be a <a href="https://en.wikipedia.org/wiki/Dual_code#:~:text=A%20self%2Ddual%20code%20is,which%20are%20not%20doubly%20even.">self-dual</a> binary code of length $24$ with <a href="https://en.wikipedia.org/wiki/Hamming_distance">Hamming distance</a> $8$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://www.tuencyclopedie.nl/images/thumb/b/b9/Lemma_71_Foto_1.jpg/300px-Lemma_71_Foto_1.jpg" width="80%"><br>
+Marcel Golay (1902-1989) – <a href="https://www.tuencyclopedie.nl/index.php?title=Golay_M.J.E.">Photo Credit</a><br>
+</center>
+<p>We now know that there is a unique such code, the (extended) <a href="https://en.wikipedia.org/wiki/Binary_Golay_code#:~:text=In%20mathematics%20and%20electronics%20engineering,finite%20sporadic%20groups%20in%20mathematics.">binary Golay code</a>, $\mathcal{C}_{24}$, which has</p>
+<ul>
+<li>one vector of weight $0$</li>
+<li>$759$ vectors of weight $8$ (called ‘octads’)</li>
+<li>$2576$ vectors of weight $12$ (called ‘dodecads’)</li>
+<li>$759$ vectors of weight $16$</li>
+<li>one vector of weight $24$</li>
+</ul>
+<p>The $759$ octads form a <a href="https://en.wikipedia.org/wiki/Steiner_system#:~:text=A%20Steiner%20system%20with%20parameters,contained%20in%20exactly%20one%20block.">Steiner system</a> $S(5,8,24)$ (that is, for any $5$-subset $S$ of the $24$-coordinates there is a unique octad having its non-zero coordinates containing $S$).</p>
+<p>Witt constructed a Steiner system $S(5,8,24)$ in his 1938 paper “Die $5$-fach transitiven Gruppen von Mathieu”, so it is not unthinkable that he checked the subspace of $\mathbb{F}_2^{\oplus 24}$ spanned by his $759$ octads to be $12$-dimensional and self-dual, thereby constructing the Niemeier-lattice $(A_1^{24})^+$  <a href="https://lievenlebruyn.github.io/neverendingbooks/witt-and-his-niemeier-lattices">on that sunday in 1940</a>.</p>
+<p>John Conway classified all nine self-dual codes of length $24$ in which the weight<br>
+of every codeword is a multiple of $4$. Each one of these codes $\mathcal{C}$ gives a Niemeier lattice $\mathcal{C} \underset{\mathbb{F}_2}{\times} (A_1^{24})^*$, all but one of them having more roots than $A_1^{24}$.</p>
+<p><a href="https://en.wikipedia.org/wiki/Vera_Pless">Vera Pless</a> and <a href="https://en.wikipedia.org/wiki/Neil_Sloane">Neil Sloan</a> classified all $26$ <a href="https://www.researchgate.net/publication/251812065_Binary_self-dual_codes_of_length_24">binary self-dual codes of length $24$</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -418,7 +444,7 @@ A_{13}=A_{31} Once again, if you have suggestions for more material to be includ
 <span aria-current="page" class="page-numbers current">2</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/3/">3</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/24/">24</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/14/">14</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/3/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -434,7 +460,7 @@ A_{13}=A_{31} Once again, if you have suggestions for more material to be includ
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">9823</span>
+        <span class="ssp-id" style="display:none">9394</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

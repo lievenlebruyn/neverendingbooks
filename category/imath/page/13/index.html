@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,108 +147,160 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>web</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-3276 post type-post status-publish format-standard hentry category-imath tag-paintings entry">
+	<div class="post-419 post type-post status-publish format-standard hentry category-imath entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/pd1-goes-youtube/">PD1 goes YouTube</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/bib2html/">bib2html</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published September 14, 2010 by lieven	</p>
+		Published April 16, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>If you like <a href="http://www.youtube.com/watch?v=4sF3ocdYD8A">this</a>, please spread it (or let <a href="http://www.gittte.be/">her</a> know).</p>
-<p><iframe title="YouTube video player" width="576" height="459" src="http://www.youtube.com/embed/4sF3ocdYD8A" frameborder="0" allowfullscreen></iframe></p>
-<p>UPDATE : the clip won the <a href="http://www.haff.nl/nl/programma/az-per-programmaonderdeel/competitie-hafftube/">International Holland Animation Film Festival 2010 HAFFTube competition</a>.</p>
-<p>Winner international competition web animation HAFFTube 2010!<br>Silver Junkie: Maria by Gitte Le Bruyn</p>
-<p>14th Holland Animation Film Festival, 3 – 7 November 2010 in Utrecht, <a href="http://www.msplinks.com/MDFodHRwOi8vd3d3LmhhZmYubmw=" target="_blank" rel="noopener">www.haff.nl</a><br>The winner of the international competition web animation HAFFTube 2010 is Silver Junkie: Maria, by the Belgian visual artist Gitte Le Bruyn (1985).</p>
-<blockquote><p>She created a series of oil paintings on glass, which she lit and photographed, inspired by the music of the Belgian band Silver Junkie (Tino Biddeloo). Full of contrast in black-and-white, intense, with generous brushstrokes, unruly and hopeful. Gitte Le Bruyn graduated as a visual artist in 2008 from the Royal Academy of Fine Arts in Antwerp.</p>
-<p>The web competition HAFFTube has been open for entries for a few months. The channel filled up with an international state of the art selection of contemporary animated films from all over the world with a maximum length of 5 minutes. At the set limit of 50 films, the voting began. An international jury of filmmakers selected Silver Junkie: Maria out of the shortlist of 50 titles. Gitte Le Bruyn will be hosted at the Holland Animation Film Festival next year, with a festival pass and arranged stay in a hotel.
+			<p>One computer and one system-upgrade ago, I tried to convince people to set up their own <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/make-your-own-mopp.html">MOPP</a> (My Online Publications Page).</p>
+<p>The essence of such pages is that they need an update, once in a while… I’m a bit embarrassed to admit it, but, I failed to re-install the package, following my own instructions.</p>
+<p>Fortunately, there are plenty of good alternatives around, today. After playing a bit with <a href="http://www.lri.fr/~filliatr/bibtex2html/">bibtex2html</a>, Ive settled for the <a href="http://www.cs.cmu.edu/~pfr/misc_software/index.html">bib2html perl script</a> by Patrick Riley.</p>
+<p>Included are well documented directions. The most important being that you have to do a</p>
+<p><strong>sudo ln -s /usr/bin/perl /usr/local/bin/perl5</strong> (( thank you Rupert, via the comments ))</p>
+<p>and change the user-specific entries in the bib2html.conf configuration file (if you have already key.pdf files around, you can just drop them in the output-directory and set . as the paperfiledirlist, and they will be found and linked to automatically. If not, you can always include links in the bib-file). Further, if you want to link to web-pages of your coauthors, remember that the script expects you to use :  <strong>LastName, FirstName   |   http://webpage</strong>  even if you used a different convention in your bib-file.</p>
+<p>The result can be seen <a href="http://www.math.ua.ac.be/~lebruyn/sort_date.html">here</a>. For ebook-download-junks : Ive included again full PDF-files of all versions of my book (starting with version 1 from 1999 to the final published version of last year). They can best be found using the <a href="http://www.math.ua.ac.be/~lebruyn/class_type.html">sort-by-type page</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/bib2html/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-395 post type-post status-publish format-standard hentry category-imath tag-gtd entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/decryptable-only-on-fridays/">Decryptable, only on fridays</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 29, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The mini-post <strong>Bill Gates’ favourite prime number</strong>, encrypted below, can only be read on a <a href="http://www.isitfriday.biz/">friday</a>. Here’s <a href="http://thrind.xamai.ca/2008/02/22/continuing-with-that-idea-presenting-urlcrypt/">why</a>.</p>
+<p>[BEGIN URLCRYPT decode at lce.xamai.ca/urlcrypt.php]</p>
+<p>cScSYXdhkQUWRwVOMHzMMFdHwVdCU3VU5LcSNgXc<br>
+1VB2plVn7jPqxmJD51UWFETGVWUTR2XNNmH89EBH<br>
+M3EYxUAKcxOPoEVwcjJgUCGX4Bdd0xTkAFW2YVGi<br>
+YoEqs1FulUWaZRQCalJRd0Ix0iNq4BnAdERckxfE<br>
+VEMYpRGwM1MUIlJSN0Sd2VVXETUdFTZwUDq6IEVe<br>
+Z1EZFDFVlUIDx0Y+ZRYXQyWCREGWs0RIVzPItGGh<br>
+MDLSZFEXZFWqAWXFpSVUN2VjU1R4FGVCdlFdlVLM<br>
+VUl8czJlZCWDBRXc9jFhoFRrYVGmAFZhplViMRXd<br>
+x0SOFTGVoVM10zNgAhUYl1RTglKUIEKZh1N8dFIU<br>
+sVLGZnM1ITz6UnXBcXc1FncGwQBJYgACQ3BJUHC1<br>
+tweDMnBAcnBEsQ3KkwBk0VUmcSJ8N9eQoAEDlzOP<br>
+ljQF3CELZCUpEUWhZlKdFlSIdRZLBVMkA4Al9CXe<br>
+J3EW5VMvRRHoEFVqEVIQZ115YFWYYVc98kM4c9Zr<br>
+12drRURBB0EJL1KVFBaZl0YeECjUQUNdFFTLZFWh<br>
+gNGZRSMqAiLRNlXrZUVWMyWRcDRQRC5bBCFSlyRQ<br>
+sUWYM/Wu0lQlZTJl9GXQbVXaB1UhUVShglWZYiWw<br>
+QRWoMxVWBZUMl1NXZVZ2ESIpbDXU5lWTIELUsgyo<br>
+EFVqEVIQZVOWJIWYYVUXATXXhCMgoSZwk1XE5FQe<br>
+9iF6lmYukXYklmcmxHdpNXauc3d39yLmrDc0RHaA<br>
+5FQTYV5TZDFEtSSZ0yVss0QXkCVZBFGL5lYMtEQp<br>
+ADIq4CESh1BHNBUqQxEoEFXzAvQlQxUzYlXagRX5<br>
+8lFa8DSPlEIuk1rFB0EUUEIAB1AQIbT20lJVdBOS<br>
+NEGTdFTXETUdFTZ3QSVrABWYR0EfgCQZNladt0Jf<br>
+cTWYYSQo+lFdVFW2gET3YiprpWeANERbtxaitkRU<br>
+lSUcFTUXQhU+3iUVpnGjdxOaVRXhAyLmICWXMkUE<br>
+dqFoEVR3kkSjdFLkD0FtJAAIoAGR1ymYkVKkISZm<br>
+g1QQkYXaZxKRlFMQ0kNjBnT50DTCUQAA4w5CoXAB<br>
+IXd2NneDAJAJsQBCEXDJMHBOAQdEM3BFM3CIoQyM<br>
+EAAxpQB0Znc8NrdIAAET4gF14DPF4UPRdzWzQha5<br>
+YlOEdxYIh2P+50JnEDLxISXr12SWJkHwQxQhYkVj<br>
+ZVIa5VmnYFVY0lTFdzWV0NJlNyKqMkQQw1RbZEPG<br>
+JFZV9UMHdyEUQFKHBUUURlUidlVaVWIhYjISdxQ+<br>
+IFRWASWUxyUqNW5GpSUaRCVRZVW1p1FxwUXiwiFl<br>
+9SUfNUWUplcldkFwYlqWBTX2clXMkTPy8aNFowfF<br>
+gAe4lHeH4XDK0gDOsAeJwQq51AB+9QeJoAfOkUDF<br>
+UQBKgUNHByJjmCMtAhUdpVQGVmGRVULCxELEViUX<br>
+EsZAVFTZ93FuQFXdcgC</p>
+<p>[END URLCRYPT]</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/decryptable-only-on-fridays/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-393 post type-post status-publish format-standard hentry category-imath tag-arty tag-blogging tag-connes tag-games tag-latex tag-latexrender tag-markdown tag-mathieu tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/writing-blogging/">Writing &amp; Blogging</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 27, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Terry Tao is <a href="http://terrytao.wordpress.com/2008/01/25/book-version-of-the-blog/">reworking</a> some of his better blogposts into a book, to be published by the AMS (here’s a <a href="http://terrytao.files.wordpress.com/2008/01/whatsnew.pdf">preliminary version</a> of the book “What’s New?”)</p>
+<blockquote><p>After some thought, I decided not to transcribe all of my posts from last year (there are 93 of them!), but instead to restrict attention to those articles which (a) have significant mathematical content, (b) are not announcements of material that will be published elsewhere, and (c) are not primarily based on a talk given by someone else. As it turns out, this still leaves about 33 articles from 2007, leading to a decent-sized book of a couple hundred pages in length.</p></blockquote>
+<p>If you have a blog and want to turn it into a LaTeX-book, there’s no need to transcribe or copy every single post, thanks to the <a href="http://xhtml-css.com/wptex/index.html">WPTeX tool</a>. Note that this is NOT a WP-plugin, but a (simple at that) php-program which turns all posts into a <strong>bookcontent.tex</strong> file. This file can then be edited further into a proper book.</p>
+<p>Unfortunately, the present version chokes on <a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXrender</a>-code (which is easy enough to solve doing a global ‘find-and-replace’ of the tex-tags by dollar-signs) but worse, on <a href="http://daringfireball.net/projects/markdown/">Markdown</a>-code… But then, someone fluent in php-regex will have no problems extending the <strong>libs/functions.php</strong> file (I hope…).</p>
+<p>At the moment I’m considering turning the Mathieu-games-posts into a booklet. A possible title might be <strong>Math<font color="red">i</font>e<font color="red">u</font>matical Games</strong>. Rereading them (and other posts) I regret to be such an impatient blogger. Often I’m interested in something and start writing posts about it without knowing where or when I’ll land. This makes my posts a lot harder to get through than they might have been, if I would blog only after having digested the material myself… Typical recent examples are the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/key-compression.html">tori-crypto-posts</a> and the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-bost-connes-coset-space.html">Bost-Connes algebra posts</a>.</p>
+<p>So, I still have a lot to learn from other bloggers I admire, such as <a href="http://www.jenniferouellette-writes.com/">Jennifer Ouellette</a> who maintains the <a href="http://twistedphysics.typepad.com/cocktail_party_physics/">Coctail Party Physics blog</a>. At the moment, Jennifer is resident blogger-journalist at the <a href="http://www.kitp.ucsb.edu/">Kavli Institute</a> where she is running a <a href="http://www.kitp.ucsb.edu/activities/journalist/current_talks.php">“Journal Club” workshop</a> giving ideas on how to write better about science.</p>
+<blockquote><p>But the KITP is also committed to fostering scientific communication. That’s where I come in. Each Friday through April 26th, I’ll be presiding over a “Journal Club” meeting focusing on some aspect of communicating science.
 </p></blockquote>
-<p>Check Silver Junkie: Maria here: <a href="http://www.msplinks.com/MDFodHRwOi8vd3d3LmhhZmYubmwvZW4vZmlsbXMvc2lsdmVyLWp1bmtpZS1tYXJpYQ==" target="_blank" rel="noopener">http://www.haff.nl/en/films/silver-junkie-maria</a></p></div>
-<p>UPDATE 2 : The video made it into the december 2010 volume of <a href="http://www.stashmedia.tv/latest/">Stash Magazine</a>, the online video library of animation, VFX and motion design.</p>
-<p>UPDATE 3 : The clip made it to Belgian National TV : <a href="http://www.cobra.be/cm/cobra/cobra-mediaplayer/muziek/1.953051">Cobra TV</a>.</p>
-<p><iframe width="425" height="349" src="http://www.youtube.com/embed/3O3WAKvyiGc?rel=0" frameborder="0" allowfullscreen></iframe></p>
-<p>UPDATE 4 : The clip made it to the 18th Stuttgart Festival of Animated Film (Germany)<br>
-May 3-8, 2011</p>
+<p>Her most recent talk was entitled <a href="http://online.itp.ucsb.edu/online/resident/ouellette2/">To Blog or Not to Blog? That is the Question</a> and you can find  the slides as well as a QuickTime movie of her talk. They even plan to set up a blog for the participants of the workshop. I will surely follow the rest of her course with keen interest!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/pd1-goes-youtube/#respond">Leave a Comment</a></span>		</article></div>
-	
-	</div><div class="post-2987 post type-post status-publish format-standard hentry category-imath tag-analytics tag-blogging tag-google tag-mathblogs tag-wordpress entry">
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/writing-blogging/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-391 post type-post status-publish format-standard hentry category-imath tag-itouch tag-jailbreak tag-leopard tag-mac tag-warwalking entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/neb-not-among-50-best-math-blogs/">NeB not among 50 best math blogs</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/itouch-as-network-sniffer/">iTouch as network sniffer</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 1, 2010 by lieven	</p>
+		Published February 22, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Via <a href="http://blog.tanyakhovanova.com/?p=237">Tanya Khovanova</a> I learned yesterday of <a href="http://www.onlinedegree.net/50-best-blogs-for-math-majors/">the 50 best math blogs for math-majors list</a> by OnlineDegree.net. Tanya’s blog got in 2nd (congrats!) and most of the blogs I sort of follow made it to the list : <a href="http://ncategory.wordpress.com/">the n-category cafe</a> (5), <a href="http://www.math.columbia.edu/~woit/wordpress/">not even wrong</a> (6), <a href="http://gowers.wordpress.com/">Gowers</a> (12), <a href="http://terrytao.wordpress.com/">Tao</a> (13), <a href="http://scienceblogs.com/goodmath/">good math bad math</a> (14), <a href="http://rigtriv.wordpress.com/">rigorous trivialities</a> (18), <a href="http://sbseminar.wordpress.com/">the secret blogging seminar</a> (20), <a href="http://kea-monad.blogspot.com/">arcadian functor</a> (28) (btw. Kea’s new blog is now at <a href="http://pseudomonad.blogspot.com/">arcadian pseudofunctor</a>), etc., etc. . Sincere congrats to you all!</p>
-<p>NeverEndingBooks didn’t make it to the list, and I can live with that. For reasons only relevant to myself, posting has slowed down over the last year and the most recent post dates back from february!</p>
-<p>More puzzling to me was the fact that <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/">F-un mathematics</a> got in place 26! OnlineDegree had this to say about F-un Math : “Any students studying math must bookmark this blog, which provides readers with a broad selection of undergraduate and graduate concerns, quotes, research, webcasts, and much, much more.” Well, personally I wouldn’t bother to bookmark this site as prospects for upcoming posts are virtually  inexistent…</p>
-<p>As I am privy to both sites’ admin-pages, let me explain my confusion by comparing their monthly hits. Here’s the full F-un history</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/historyFUN.jpg"><br>
-</center>
-<p>After a flurry of activity in the fall of 2008, both posting and attendance rates dropped, and presently the site gets roughly 50 hits-a-day. Compare this to the (partial) NeB history</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/historyNeB.jpg"><br>
-</center>
-<p>The whopping 45000 visits in january 2008 were (i think) deserved at the time as there was then a new post almost every other day. On the other hand, the green bars to the right are a mystery to me. It appears one is rewarded for not posting at all…</p>
-<p>The only explanation I can offer is that perhaps more and more people are recovering from the late 2008-depression and do again enjoy reading blog-posts. Google then helps blogs having a larger archive (500 NeB-posts compared to about 20 genuine Fun-posts) to attract  a larger audience, even though the blog is dormant.</p>
-<p>But this still doesn’t explain why FunMath made it to the top 50-list and NeB did not. Perhaps the fault is entirely mine and a consequence of a bad choice of blog-title. ‘NeverEndingBooks’ does not ring like a math-blog, does it?</p>
-<p>Still, I’m not going to change the title into something more math-related. NeverEndingBooks will be around for some time (unless my hard-disk breaks down). On the other hand, I plan to start something entirely new and learn from the mistakes I made over the past 6 years. Regulars of this blog will have a pretty good idea of the intended launch date, not?</p>
-<p>Until then, my online activity will be limited to  <a href="http://www.twitter.com/lievenlb">tweets</a>.</p>
+			<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/itouch-warwalking.html">iTouch warwalking post</a> I was considering trying to gain access to closed networks for innocent purposes such as checking mail, rather than stealing secret passwords from people allowing you free access to their wireless network, but still, I should have thought of the following possibility</p>
+<p><object width="425" height="355"><param name="movie" value="http://www.youtube.com/v/1koHEpoHL_g&amp;rel=1"><param name="wmode" value="transparent"><embed src="http://www.youtube.com/v/1koHEpoHL_g&amp;rel=1" type="application/x-shockwave-flash" wmode="transparent" width="425" height="355"></object></p>
+<p>Here’s a walk-through :</p>
+<ul>
+<li>type the following command into your iTouch Terminal.app (assuming you’ve installed the BSD subsystem) :</li>
+</ul>
+<p class="alert">tcpdump -v -s 65535 -w log.txt</p>
+<ul>
+<li>
+<p>once you’ve collected enough packets, cancel the command (ctrl c), <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/first-things-first-jailbreak.html">AFPd</a> the file from the iTouch to your Mac and open it with <a href="http://www.finkconsulting.com/page7.php">Wireshark</a> (this is the most convenient way to install binaries under Leopard as well as an updated version of X11. For other platforms, or source code, <a href="http://www.wireshark.org/download.html">see here</a>)</p>
+</li>
+<li>
+<p>do whatever black magic you feel you have to perform using Wireshark (the new name for <a href="http://www.ethereal.com/">Ethereal</a>) or <a href="http://sectools.org/crackers.html">other password crackers</a></p>
+</li>
+</ul>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/neb-not-among-50-best-math-blogs/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/itouch-as-network-sniffer/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-2965 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-blogging tag-latex tag-mac tag-python tag-wordpress entry">
+	</div><div class="post-388 post type-post status-publish format-standard hentry category-imath entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/return-to-latex/">Return to LaTeX</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/good-morning-math/">good morning math</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 12, 2010 by lieven	</p>
+		Published February 20, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p></p><p>
-To most mathematicians, a good LaTeX-frontend (such as <a href="http://www.uoregon.edu/~koch/texshop/">TeXShop</a> for Mac-users) is the crucial tool to get the work done. We use it to draft ideas, write papers and courses, or even to take notes during lectures.</p>
-<p>
-However, after six years of blogging, my own LaTeX-routine became rusty. I rarely open a new tex-document, and when I do, I’d rather copy-paste the long preamble from an old file than to start from scratch with a minimal list of packages and definitions needed for the job at hand. The few times I put a paper on the arXiv, the resulting text resembles a blog-post more than a mathematical paper, here’s <a href="http://arxiv.org/abs/0803.3601">an example</a>.</p>
-<p>
-As I desperately need to get some math-writing done, I need to pull myself away from the lure of an ever-open <a href="http://wordpress.org/">WordPress</a> admin browser-screen and reacquaint myself with the far more efficient LaTeX-environment.</p>
-<p>
-Perhaps even my blogging will benefit from the change. Whereas I used to keep on adding to most of my tex-files in order to keep them up-to-date, I rarely edit a blog-post after hitting the ’publish’ button. If I really want to turn some of my better posts into a book, I need them in a format suitable for neverending polishing, without annoying the many RSS-feed aggregators out there.</p>
-<p>
-Who better than Terry Tao to teach me a more proficient way of blogging? A few days ago, Terry <a href="http://terrytao.wordpress.com/2010/02/07/an-epsilon-of-room-pages-from-year-three-of-a-mathematical-blog/">announced</a> he will soon have his 5th (!!) book out, after three years of blogging…</p>
-<p>
-How does he manage to do this? Well, as far as I know, Terry blogs in LaTeX and then uses a python-script called <a href="http://lucatrevisan.wordpress.com/latex-to-wordpress/">LaTeX2WP</a> ’a program that converts a LaTeX file into something that is ready to be cut and pasted into WordPress. This way, you can write, and preview, your post in LaTeX, then run LaTeX2WP, and post into WordPress whatever comes out.’ More importantly, one retains a pure-tex-file of the post on which one can keep on editing to get it into a (book)-publishable form, eventually.</p>
-<p>
-Nice, but one can do even better, as Eric from <a href="http://curiousreasoning.wordpress.com/tag/latex/">Curious Reasoning</a> worked out. He suggests to install two useful python-packages : <a href="http://www.blackbirdblog.it/programmazione/progetti/28#english">WordPressLib</a> “with this library you can control remotely a WordPress installation. Use of library is very simple, you can write a small scripts or full applications that allows you to automate publishing of articles on your blog/site powered by WordPress” and <a href="http://plastex.sourceforge.net/">plasTeX</a> “plasTeX is a LaTeX document processing framework written entirely in Python. It currently comes bundled with an XHTML renderer (including multiple themes), as well as a way to simply dump the document to a generic form of XML”. Installation is easy : download and extract the files somewhere, go there and issue a **sudo python setup.py install** to add the packages to your python.</p>
-<p>
-Finally, get Eric’s own <a href="http://curiousreasoning.wordpress.com/2010/01/30/overview-of-wplatex-4/">wplatex</a> package and install it as explained there. WpLaTeX has all the features of LaTeX2WP and much more : one can add titles, tags and categories automatically and publish the post from the command-line without ever having to enter the taboo WordPress-admin page! Here’s what I’ve written by now in TeXShop</p>
-<p></p><p align="center"> <img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/Return2Latex.jpg"> </p>
-<p>
-I’ve added the screenshot and the script will know where to find it online for the blog-version as well as on my hard-disk for the tex-version. Very handy is the iftex … fi versus ifblog … fi alternative which allows you to add pure HTML to get the desired effect, when needed. Remains only to go into Terminal and issue the command</p>
-<p>
-wplpost -x https://lievenlebruyn.github.io/neverendingbooks/xmlrpc.php ReturnToLatex.tex</p>
-<p>
-(if your blog is on WordPress.com it even suffices to give its name, rather than this work-around for stand-alone wordpress blogs). The script asks for my username and password and will convert the tex-file and post it automatic.</p>
+			<p>As if we don’t lie awake enough at night thinking about maths, the <a href="http://www.cheaphack.net/2008/01/turing-alarm-clock.html">Turing Alarm Clock</a> forces us to solve silly counting problems before we can turn the bloody alarm off… (via <a href="http://www.vervloesem.eu/qed/?p=640">QED</a>).</p>
+<p><object height="355" width="425"><param name="movie" value="http://www.youtube.com/v/1ajut1IglzQ&amp;rel=1"><param name="wmode" value="transparent"><embed src="http://www.youtube.com/v/1ajut1IglzQ&amp;rel=1" type="application/x-shockwave-flash" wmode="transparent" height="355" width="425"></object></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/return-to-latex/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/good-morning-math/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div></section></div>
+	</div></div>
 
 
 	<nav class="navigation pagination" aria-label="Posts pagination">
@@ -260,9 +312,9 @@ wplpost -x https://lievenlebruyn.github.io/neverendingbooks/xmlrpc.php ReturnToL
 <span aria-current="page" class="page-numbers current">13</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/14/">14</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/63/">63</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/38/">38</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/14/">Next</a></div>
-	</nav><!-- .main -->
+	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
 		<span>
@@ -270,13 +322,13 @@ wplpost -x https://lievenlebruyn.github.io/neverendingbooks/xmlrpc.php ReturnToL
 </footer>
 
 </div>
-<!-- .overflow-container -->
+</div><!-- .overflow-container -->
 
 
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">2965</span>
+        <span class="ssp-id" style="display:none">388</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

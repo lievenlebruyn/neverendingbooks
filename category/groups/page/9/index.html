@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,248 +147,197 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>groups</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8536 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-belyi tag-dessins tag-ellenberg tag-grothendieck tag-manin tag-marcolli tag-monodromy tag-wood entry">
+	<div class="post-7728 post type-post status-publish format-standard hentry category-groups tag-monster tag-moonshine entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/">Dessinflateurs</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda/">Moonshine’s green anaconda</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published August 10, 2019 by lieven	</p>
+		Published January 18, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>I’m trying to get into the latest Manin-Marcolli paper <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a> on how to create from <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessins d’enfant</a> a quantum system, generalising the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a> to the non-Abelian part of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
-<p>In doing so they want to extend the action of the multiplicative monoid $\mathbb{N}_{\times}$ by power maps on the roots of unity to the action of a larger monoid on all dessins d’enfants.</p>
-<p>Here they use an idea, originally due to Jordan Ellenberg, worked out by <a href="https://math.berkeley.edu/~mmwood/">Melanie Wood</a> in her paper <a href="https://arxiv.org/abs/math/0304489">Belyi-extending maps and the Galois action on dessins d’enfants</a>.</p>
-<p></p><center><br>
-<img decoding="async" src="https://math.berkeley.edu/~mmwood/Pictures/Melanie_Wood.jpg"><br>
-</center>
-<p>To grasp this, it’s best to remember what dessins have to do with Belyi maps, which are maps defined over $\overline{\mathbb{Q}}$<br>
-\[<br>
-\pi : \Sigma \rightarrow \mathbb{P}^1 \]<br>
-from a Riemann surface $\Sigma$ to the complex projective line (aka the 2-sphere), ramified only in $0,1$ and $\infty$. The dessin determining $\pi$ is the 2-coloured graph on the surface $\Sigma$ with as black vertices the pre-images of $0$, white vertices the pre-images of $1$ and these vertices are joined by the lifts of the closed interval $[0,1]$, so the number of edges is equal to the degree $d$ of the map.</p>
-<p>Wood considers a very special subclass of these maps, which she calls Belyi-extender maps, of the form<br>
-\[<br>
-\gamma : \mathbb{P}^1 \rightarrow \mathbb{P}^1 \]<br>
-defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,1,\infty \}$ into $\{ 0,1,\infty \}$.</p>
-<p>The upshot being that post-compositions of Belyi’s with Belyi-extenders $\gamma \circ \pi$ are again Belyi maps, and if two Belyi’s $\pi$ and $\pi’$ lie in the same Galois orbit, then so must all $\gamma \circ \pi$ and $\gamma \circ \pi’$.</p>
-<p>The crucial Ellenberg-Wood idea is then to construct “new Galois invariants” of dessins by checking existing and easily computable Galois invariants on the dessins of the Belyi’s $\gamma \circ \pi$.</p>
-<p>For this we need to know how to draw the dessin of $\gamma \circ \pi$ on $\Sigma$ if we know the dessins of $\pi$ and of the Belyi-extender $\gamma$. Here’s the procedure</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DessinInf.jpg" width="70%"><br>
-</center>
-<p>Here, the middle dessin is that of the Belyi-extender $\gamma$ (which in this case is the power map $t \rightarrow t^4$) and the upper graph is the unmarked dessin of $\pi$.</p>
-<p>One has to replace each of the black-white edges in the dessin of $\pi$ by the dessin of the expander $\gamma$, but one must be very careful in respecting the orientations on the two dessins. In the upper picture just one edge is replaced and one has to do this for all edges in a compatible manner.</p>
-<p>Thus, a Belyi-expander $\gamma$ inflates the dessin $\pi$ with factor the degree of $\gamma$. For this reason i prefer to call them <strong>dessinflateurs</strong>, a contraction of dessin+inflator.</p>
-<p>In her paper, Melanie Wood says she can separate dessins for which all known Galois invariants were the same, such as these two dessins,</p>
-<p></p><center><br>
-<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/testdessins.jpg"><br>
-</center>
-<p>by inflating them with a suitable Belyi-extender and computing the monodromy group of the inflated dessin.</p>
-<p>This monodromy group is the permutation group generated by two elements, the first one gives the permutation on the edges given by walking counter-clockwise around all black vertices, the second by walking around all white vertices.</p>
-<p>For example, by labelling the edges of $\Delta$, its monodromy is generated by the permutations $(2,3,5,4)(1,6)(8,10,9)$ and $(1,3,2)(4,7,5,8)(9,10)$ and GAP tells us that the order of this group is $1814400$. For $\Omega$ the generating permutations are $(1,2)(3,6,4,7)(8,9,10)$ and $(1,2,4,3)(5,6)(7,9,8)$, giving an isomorphic group.</p>
-<p>Let’s inflate these dessins using the Belyi-extender $\gamma(t) = -\frac{27}{4}(t^3-t^2)$ with corresponding dessin</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging1.jpg" width="50%"><br>
-</center>
-<p>It took me a couple of attempts before I got the inflated dessins correct (as i knew from Wood that this simple extender would not separate the dessins). Inflated $\Omega$ on top:</p>
-<p></p><center><br>
-<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Dessinflateurs.jpg"><br>
-</center>
-<p>Both dessins give a monodromy group of order $35838544379904000000$.</p>
-<p>Now we’re ready to do serious work.</p>
-<p>Melanie Wood uses in her paper the extender $\zeta(t)=\frac{27 t^2(t-1)^2}{4(t^2-t+1)^3}$ with associated dessin</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging2.jpg" width="50%"><br>
-</center>
-<p>and says she can now separate the inflated dessins by the order of their monodromy groups. She gets for the inflated $\Delta$ the order $19752284160000$ and for inflated $\Omega$ the order $214066877211724763979841536000000000000$.</p>
-<p>It’s very easy to make mistakes in these computations, so probably I did something horribly wrong but I get for both $\Delta$ and $\Omega$ that the order of the monodromy group of the inflated dessin is $214066877211724763979841536000000000000$.</p>
-<p>I’d be very happy when someone would be able to spot the error!</p>
-<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BerekeningDelta.jpg"></p>
+			<p>The <a href="https://en.wikipedia.org/wiki/List_of_largest_snakes">largest snake</a> in the moonshine picture determines the moonshine group $(24|12)$ and is associated to conjugacy class $24J$ of the monster.</p>
+<p>It contains $70$ lattices, about one third of the total number of lattices in the  <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-1">moonshine picture</a>.</p>
+<p>The anaconda’s backbone is the $(288|1)$ thread below (edges in the $2$-tree are black, those in the $3$-tree red and coloured numbers are symmetric with respect to the $(24|12)$-spine and have the same local snake-structure.</p>
+<p>\[<br>
+\xymatrix{9 \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{green}{18} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{yellow}{36} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{yellow}{72} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{green}{144} \ar@{-}[r] \ar@[red]@{-}[d] &amp; 288 \ar@[red]@{-}[d] \\<br>
+3 \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{blue}{6} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{red}{12} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{red}{24} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{blue}{48} \ar@{-}[r] \ar@[red]@{-}[d] &amp; 96 \ar@[red]@{-}[d] \\<br>
+1 \ar@{-}[r] &amp; \color{green}{2} \ar@{-}[r] &amp; \color{yellow}{4} \ar@{-}[r] &amp; \color{yellow}{8} \ar@{-}[r] &amp; \color{green}{16} \ar@{-}[r] &amp; 32 } \]</p>
+<p>These are the only number-lattices in the anaconda. The remaining lattices are number-like, that is of the form $M \frac{g}{h}$ with $M$ an integer and $1 \leq g There are</p>
+<p>– $12$ with $h=2$ and $M$ a divisor of $72$.</p>
+<p>– $12$ with $h=3$ and $M$ a divisor of $32$.</p>
+<p>– $12$ with $h=4$ and $M$ a divisor of $18$.</p>
+<p>– $8$ with $h=6$ and $M$ a divisor of $8$.</p>
+<p>– $8$ with $h=12$ and $M=1,2$.</p>
+<p>The non-number lattices in the snake are locally in the coloured numbers:</p>
+<p>In $2,16,18,144=2M$</p>
+<p>\[<br>
+\xymatrix{&amp; \color{green}{2M} \ar@{-}[r] &amp; M \frac{1}{2}} \]</p>
+<p>In $4,8,36,72=4M$</p>
+<p>\[<br>
+\xymatrix{M \frac{1}{2} \ar@{-}[d] &amp; &amp; M \frac{1}{4} \ar@{-}[d] \\<br>
+2M \ar@{-}[r] &amp; \color{yellow}{4M} \ar@{-}[r] &amp; 2M \frac{1}{2} \ar@{-}[d] \\<br>
+&amp; &amp; M \frac{3}{4}} \]</p>
+<p>In $6,48=6M$</p>
+<p>\[<br>
+\xymatrix{M \frac{1}{3} \ar@[red]@{-}[d] &amp; 2M \frac{1}{3} &amp; M \frac{1}{6} \ar@[red]@{-}[d] &amp; \\<br>
+3M \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{blue}{6M} \ar@{-}[r] \ar@[red]@{-}[u] \ar@[red]@{-}[d] &amp; 3M \frac{1}{2} \ar@[red]@{-}[r] \ar@[red]@{-}[d] &amp; M \frac{5}{6} \\<br>
+M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
+<p>In $12,24=12M$ the local structure looks like</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/anaconda.jpg"></p>
+<p>Here, we used the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">commutation relations</a> to reach all lattices at distance $log(6)$ and $log(12)$ by first walking the $2$-adic tree and postpone the last step for the $3$-tree.</p>
+<p>Perhaps this is also a good strategy to get a grip on the full <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-1">moonshine picture</a>:</p>
+<p>First determine subsets of the <a href="https://lievenlebruyn.github.io/neverendingbooks/chomp-and-the-moonshine-thread">moonshine thread</a> with the same local structure, and then determine for each class this local structure.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8516 post type-post status-publish format-standard hentry category-groups category-math category-number-theory tag-congruence-subgroup tag-dessins-denfant tag-farey tag-kulkarni tag-monstrous tag-sage entry">
+	</div><div class="post-7671 post type-post status-publish format-standard hentry category-art category-groups tag-conway tag-coxeter tag-escher entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/">Monstrous dessins 3</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coxeter-on-eschers-circle-limits/">Coxeter on Escher’s Circle Limits</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published August 3, 2019 by lieven	</p>
+		Published January 15, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2">A long while ago</a> I promised to take you from the action by the modular group $\Gamma=PSL_2(\mathbb{Z})$ on the lattices at hyperdistance $n$ from the standard orthogonal laatice $L_1$ to the corresponding ‘monstrous’ Grothendieck dessin d’enfant.</p>
-<p>Speaking of dessins d’enfant, let me point you to the latest intriguing paper by Yuri I. Manin and Matilde Marcolli, ArXived a few days ago <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a>, on how to build a quantum system for the absolute Galois group from dessins d’enfant (more on this, I promise, later).</p>
-<p>Where were we?</p>
-<p>We’ve seen natural one-to-one correspondences between (a) points on the projective line over $\mathbb{Z}/n\mathbb{Z}$, (b) lattices at hyperdistance $n$ from $L_1$, and (c) coset classes of the congruence subgroup $\Gamma_0(n)$ in $\Gamma$.</p>
-<p>How to get from there to a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">dessin d’enfant</a>?</p>
-<p>The short answer is: it’s all in Ravi S. Kulkarni’s paper, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1135.</p>
-<p>It is a complete mystery to me why Tatitscheff, He and McKay don’t mention Kulkarni’s paper in <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>. Because all they do (and much more) is in Kulkarni.</p>
-<p>I’ve blogged about Kulkarni’s paper years ago:</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">the Dedekind tessalation</a> it was all about assigning special polygons to subgroups of finite index of $\Gamma$.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams">Modular quilts and cuboid tree diagram</a> it did go on assigning (multiple) cuboid trees to a (conjugacy class) of such finite index subgroup.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons">Hyperbolic Mathieu polygons</a> the story continued on a finite-to-one connection between special hyperbolic polygons and cuboid trees.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes">Farey codes</a> it was shown how to encode such polygons by a Farey-sequence.</p>
-<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups">Generators of modular subgroups</a> it was shown how to get generators of the finite index subgroups from this Farey sequence.</p>
-<p>The modular group is a free product<br>
-\[<br>
-\Gamma = C_2 \ast C_3 = \langle s,u~|~s^2=1=u^3 \rangle \]<br>
-with lifts of $s$ and $u$ to $SL_2(\mathbb{Z})$ given by the matrices<br>
-\[<br>
-S=\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix},~\qquad U= \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; -1 \end{bmatrix} \]</p>
-<p>As a result, any permutation representation of $\Gamma$ on a set $E$ can be represented by a $2$-coloured graph (with black and white vertices) and edges corresponding to the elements of the set $E$.</p>
-<p>Each white vertex has two (or one) edges connected to it and every black vertex has three (or one). These edges are the elements of $E$ permuted by $s$ (for white vertices) and $u$ (for black ones), the order of the 3-cycle determined by going counterclockwise round the vertex.</p>
+			<p>Conway’s <a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere">orbifold notation</a> gives a uniform notation for all discrete groups of isometries of the sphere, the Euclidian plane as well as the hyperbolic plane.</p>
+<p>This includes the groups of symmetries of Escher’s Circle Limit drawings. Here’s <a href="https://en.wikipedia.org/wiki/Circle_Limit_III">Circle Limit III</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/EscherIII.png"></p>
+<p>And ‘Angels and Devils’ aka Circle Limit IV:</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/EscherIV.png"></p>
+<p>If one crawls along a mirror of this pattern until one hits another mirror and then turns right along this mirror and continues like this, you get a quadrilateral path with four corners $\frac{\pi}{3}$, whose center seems to be a $4$-fold gyration point. So, it appears to have symmetry $4 \ast 3$.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/EscherIV.png"><br>
+(image credit: <a href="http://cloud.crm2.uhp-nancy.fr/pdf/Manila/Hyde_2.pdf">MathCryst</a>)</p>
+<p>However, looking more closely, every fourth figure (either devil or angel) is facing away rather than towards us, so there’s no gyration point, and the group drops to $\ast 3333$.</p>
+<p><a href="https://en.wikipedia.org/wiki/Harold_Scott_MacDonald_Coxeter">Harold S. M. Coxeter</a> met Escher in Amsterdam at the ICM 1954.</p>
+<p>The interaction between the two led to Escher’s construction of the Circle Limits, see <a href="http://www.ams.org/samplings/feature-column/fcarc-circle-limit">How did Escher do it?</a></p>
+<p>Here’s an old lecture by Coxeter on the symmetry of the Circle Limits:</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rulesGamma.jpg" width="100%"><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JkhuMvFQWz4" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
 </center>
-<p>Clearly, if there’s just one edge connected to a vertex, it gives a fixed point (or 1-cycle) in the corresponding permutation.</p>
-<p>The ‘monstrous dessin’ for the congruence subgroup $\Gamma_0(n)$ is the picture one gets from the permutation $\Gamma$-action on the points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$, or equivalently, on the coset classes or on the lattices at hyperdistance $n$.</p>
-<p>Kulkarni’s paper (or the blogposts above) tell you how to get at this picture starting from a fundamental domain of $\Gamma_0(n)$ acting on teh upper half-plane by Moebius transformations.</p>
-<p>Sage gives a nice image of this fundamental domain via the command</p>
-<p><code><br>
-FareySymbol(Gamma0(n)).fundamental_domain()<br>
-</code></p>
-<p>Here’s the image for $n=6$:</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg" width="60%"><br>
-</center>
-<p>The boundary points (on the halflines through $0$ and $1$ and the $4$ half-circles need to be identified which is indicaed by matching colours. So the 2 halflines are identified as are the two blue (and green) half-circles (in opposite direction).</p>
-<p>To get the dessin from this, let’s first look at the interior points. A white vertex is a point in the interior where two black and two white tiles meet, a black vertex corresponds to an interior points where three black and three white tiles meet.</p>
-<p>Points on the boundary where tiles meet are coloured red, and after identification two of these reds give one white or black vertex. Here’s the intermediate picture</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi6.jpg" width="60%"><br>
-</center>
-<p>The two top red points are identified giving a white vertex as do the two reds on the blue half-circles and the two reds on the green half-circles, because after identification two black and two white tiles meet there.</p>
-<p>This then gives us the ‘monstrous’ modular dessin for $n=6$ of the Tatitscheff, He and McKay paper:</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
-</center>
-<p>Let’s try a more difficult example: $n=12$. Sage gives us as fundamental domain</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.jpg" width="60%"><br>
-</center>
-<p>giving us the intermediate picture</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi12.jpg" width="60%"><br>
-</center>
-<p>and spotting the correct identifications, this gives us the ‘monstrous’ dessin for $\Gamma_0(12)$ from the THM-paper:</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"></p>
-<p>In general there are several of these 2-coloured graphs giving the same permutation representation, so the obtained ‘monstrous dessin’ depends on the choice of fundamental domain.</p>
-<p>You’ll have noticed that the domain for $\Gamma_0(6)$ was symmetric, whereas the one Sage provides for $\Gamma_0(12)$ is not.</p>
-<p>This is caused by Sage using the Farey-code<br>
-\[<br>
-\xymatrix{<br>
-0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_1 &amp; \frac{1}{5} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; 1}<br>
-\]</p>
-<p>One of the nice results from Kulkarni’s paper is that for any $n$ there is a symmetric Farey-code, giving a perfectly symmetric fundamental domain for $\Gamma_0(n)$. For $n=12$ this symmetric code is</p>
-<p>\[<br>
-\xymatrix{<br>
-0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; \frac{5}{6} \ar@{-}[r]_1 &amp; 1}<br>
-\]</p>
-<p>It would be nice to see whether using these symmetric Farey-codes gives other ‘monstrous dessins’ than in the THM-paper.</p>
-<p>Remains to identify the edges in the dessin with the lattices at hyperdistance $n$ from $L_1$.</p>
-<p>Using the tricks from the previous post it is quite easy to check that for any $n$ the monstrous dessin for $\Gamma_0(n)$ starts off with the lattices $L_{M,\frac{g}{h}} = M,\frac{g}{h}$ as below</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/startdessin.jpg" width="50%"><br>
-</center>
-<p>Let’s do a sample computation showing that the action of $s$ on $L_n$ gives $L_{\frac{1}{n}}$:</p>
-<p>\[<br>
-L_n.s = \begin{bmatrix} n &amp; 0 \\ 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} \]</p>
-<p>and then, as last time, to determine the class of the lattice spanned by the rows of this matrix we have to compute</p>
-<p>\[<br>
-\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -n \end{bmatrix} \]</p>
-<p>which is class $L_{\frac{1}{n}}$. And similarly for the other edges.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/#comments">2 Comments</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coxeter-on-eschers-circle-limits/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8489 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-big-picture tag-conway tag-modular-group tag-monstrous-moonshine entry">
+	</div><div class="post-7694 post type-post status-publish format-standard hentry category-groups category-noncommutative tag-bost tag-connes entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/">Monstrous dessins 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/roots-of-unity-and-the-big-picture/">Roots of unity and the Big Picture</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 24, 2019 by lieven	</p>
+		Published January 14, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Let’s try to identify the $\Psi(n) = n \prod_{p|n}(1+\frac{1}{p})$ <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</a> with the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from the standard lattice $L_1$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</p>
-<p>Here are all $24=\Psi(12)$ lattices at hyperdistance $12$ from $L_1$ (the boundary lattices):</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12.jpg" width="100%"></p>
-<p>You can also see the $4 = \Psi(3)$ lattices at hyperdistance $3$ (those connected to $1$ with a red arrow) as well as the intermediate $12 = \Psi(6)$ lattices at hyperdistance $6$.</p>
-<p>The vertices of Conway’s Big Picture are the projective classes of integral sublattices of the standard lattice $\mathbb{Z}^2=\mathbb{Z} e_1 \oplus \mathbb{Z} e_2$.</p>
-<p>Let’s say our sublattice is generated by the integral vectors $v=(v_1,v_2)$ and $w=(w_1.w_2)$. How do we determine its class $L_{M,\frac{g}{h}}$ where $M \in \mathbb{Q}_+$ is a strictly positive rational number and $0 \leq \frac{g}{h} 
-Here’s an example: the sublattice (the thick dots) is spanned by the vectors $v=(2,1)$ and $w=(1,4)$</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/sublattice2114.jpg" width="60%"><br>
-</center>
-<p>Well, we try to find a basechange matrix in $SL_2(\mathbb{Z})$ such that the new 2nd base vector is of the form $(0,z)$. To do this take coprime $(c,d) \in \mathbb{Z}^2$ such that $cv_1+dw_1=0$ and complete with $(a,b)$ satisfying $ad-bc=1$ via <a href="https://en.wikipedia.org/wiki/B%C3%A9zout%27s_theorem">Bezout</a> to a matrix in $SL_2(\mathbb{Z})$ such that<br>
+			<p>All lattices in the moonshine picture are <em>number-like</em>, that is of the form $M \frac{g}{h}$ with $M$ a positive integer and $0 \leq g action of the Bost-Connes algebra on the Big Picture it is sometimes better to view the lattice $M \frac{g}{h}$ as a primitive $h$-th root of unity, centered at $hM$.</p>
+<p>The distance from $M$ to any of the lattices $M \frac{g}{h}$ is equal to $2 log(h)$, and the distances from $M$ and $M \frac{g}{h}$ to $hM$ are all equal to $log(h)$.</p>
+<p>For a prime value $h$, these $h$ lattices are among the $h+1$ lattices branching off at $hM$ in the $h$-adic tree (the remaining one being $h^2M$).</p>
+<p>For general $h$ the situation is more complex. Here’s the picture for $h=6$ with edges in the $2$-adic tree painted blue, those in the $3$-adic tree red.</p>
+<p>\[<br>
+\xymatrix{&amp; &amp; M \frac{1}{2} \ar@[blue]@{-}[d] &amp; \\<br>
+&amp; M \ar@[blue]@{-}[r] \ar@[red]@{-}[d] &amp; 2M \ar@[red]@{-}[d] &amp; M \frac{1}{6} \ar@[red]@{-}[d] \\<br>
+M \frac{1}{3} \ar@[red]@{-}[r] &amp; 3M \ar@[blue]@{-}[r] \ar@[red]@{-}[d] &amp; \boxed{6 M} \ar@[blue]@{-}[r] &amp; 3M \frac{1}{2} \ar@[red]@{-}[d]  \\ &amp; M \frac{2}{3} &amp; &amp; M \frac{5}{6}} \]</p>
+<p>To describe the moonshine group $(n|h)+e,f,\dots$ (an example was worked out in the <a href="https://lievenlebruyn.github.io/neverendingbooks/a-tetrahedral-snake">tetrahedral snake</a> post), we need to study the action of base-change with the matrix<br>
 \[<br>
-\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \begin{bmatrix} v_1 &amp; v_2 \\ w_1 &amp; w_2 \end{bmatrix} = \begin{bmatrix} x &amp; y \\ 0 &amp; z \end{bmatrix} \]<br>
-then the sublattice is of class $L_{\frac{x}{z},\frac{y}{z}~mod~1}$.</p>
-<p>In the example, we have<br>
-\[<br>
-\begin{bmatrix} 0 &amp; 1 \\ -1 &amp; 2 \end{bmatrix} \begin{bmatrix} 2 &amp; 1 \\ 1  &amp; 4 \end{bmatrix} = \begin{bmatrix} 1 &amp; 4 \\ 0 &amp; 7 \end{bmatrix} \]<br>
-so this sublattice is of class $L_{\frac{1}{7},\frac{4}{7}}$.</p>
-<p>Starting from a class $L_{M,\frac{g}{h}}$ it is easy to work out its hyperdistance from $L_1$: let $d$ be the smallest natural number making the corresponding matrix integral<br>
-\[<br>
-d. \begin{bmatrix} M &amp; \frac{g}{h} \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} u &amp; v \\ 0 &amp; w \end{bmatrix} \in M_2(\mathbb{Z}) \]<br>
-then $L_{M,\frac{g}{h}}$ is at hyperdistance $u . w$ from $L_1$.</p>
-<p>Now that we know how to find the lattice class of any sublattice of $\mathbb{Z}^2$, let us assign a class to any point $[c:d]$ of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
-<p>As $gcd(c,d)=1$, by Bezout we can find a integral matrix with determinant $1$<br>
-\[<br>
-S_{[c:d]} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \]<br>
-But then the matrix<br>
-\[<br>
-\begin{bmatrix} a.n &amp; b.n \\ c &amp; d \end{bmatrix} \]<br>
-has determinant $n$.</p>
-<p>Working backwards we see that the class $L_{[c:d]}$ of the sublattice of $\mathbb{Z}^2$ spanned by the vectors $(a.n,b.n)$ and $(c,d)$ is of hyperdistance $n$ from $L_1$.</p>
-<p>This is how the correspondence between points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ and classes in Conway’s big picture at hyperdistance $n$ from $L_1$ works.</p>
-<p>Let’s do an example. Take the point $[7:3] \in \mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">last time</a>), then<br>
-\[<br>
-\begin{bmatrix} -2 &amp; -1 \\ 7 &amp; 3 \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
-so we have to determine the class of the sublattice spanned by $(-24,-12)$ and $(7,3)$. As before we have to compute<br>
-\[<br>
-\begin{bmatrix} -2 &amp; -7 \\ 7 &amp; 24 \end{bmatrix} \begin{bmatrix} -24 &amp; -12 \\ 7 &amp; 3 \end{bmatrix} = \begin{bmatrix} -1 &amp; 3 \\ 0 &amp; -12 \end{bmatrix} \]<br>
-giving us that the class $L_{[7:3]} = L_{\frac{1}{12}\frac{3}{4}}$ (remember that the second term must be taken $mod~1$).</p>
-<p>If you do this for all points in $\mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (and $\mathbb{P}^1(\mathbb{Z}/6\mathbb{Z})$ and $\mathbb{P}^1(\mathbb{Z}/3 \mathbb{Z})$) you get this version of the picture we started with</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12coordinates.jpg" width="100%"><br>
-</center>
-<p>You’ll spot that the preimages of a canonical coordinate of $\mathbb{P}^1(\mathbb{Z}/m\mathbb{Z})$ for $m | n$ are the very same coordinate together with ‘new’ canonical coordinates in $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
-<p>To see that this correspondence is one-to-one and that the index of the congruence subgroup<br>
-\[<br>
-\Gamma_0(n) = \{ \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}~|~n|r~\text{and}~ps-qr=1 \} \]<br>
-in the full modular group $\Gamma = PSL_2(\mathbb{Z})$ is equal to $\Psi(n)$ it is useful to consider the action of $PGL_2(\mathbb{Q})^+$ on the right on the classes of lattices.</p>
-<p>The stabilizer of $L_1$ is the full modular group $\Gamma$ and the stabilizer of any class is a suitable conjugate of $\Gamma$. For example, for the class $L_n$ (that is, of the sublattice spanned by $(n,0)$ and $(0,1)$, which is of hyperdistance $n$ from $L_1$) this stabilizer is<br>
-\[<br>
-Stab(L_n) = \{ \begin{bmatrix} a &amp; \frac{b}{n} \\ c.n &amp; d \end{bmatrix}~|~ad-bc = 1 \} \]<br>
-and a very useful observation is that<br>
-\[<br>
-Stab(L_1) \cap Stab(L_n) = \Gamma_0(n) \]<br>
-This is the way Conway likes us to think about the congruence subgroup $\Gamma_0(n)$: it is the joint stabilizer of the classes $L_1$ and $L_n$ (as well as all classes in the ‘thread’ $L_m$ with $m | n$).</p>
-<p>On the other hand, $\Gamma$ acts by rotations on the big picture: it only fixes $L_1$ and maps a class to another one of the same hyperdistance from $L_1$.The index of $\Gamma_0(n)$ in $\Gamma$ is then the number of classes at hyperdistance $n$.</p>
-<p>To see that this number is $\Psi(n)$, first check that the classes at hyperdistance $p^k$ for $p$ a prime number and for all $k$ for the $p+1$ free valent tree with root $L_1$, so there are exactly $p^{k-1}(p+1)$ classes as hyperdistance $p^k$.</p>
-<p>To get from this that the number of hyperdistance $n$ classes is indeed $\Psi(n) = \prod_{p|n}p^{v_p(n)-1}(p+1)$ we have to use the prime- factorisation of the hyperdistance (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">this post</a>).</p>
-<p>The fundamental domain for the action of $\Gamma_0(12)$ by Moebius tranfos on the upper half plane must then consist of $48=2 \Psi(12)$ black or white hyperbolic triangles<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.png" width="60%"><br>
-</center>
-<p>Next time we’ll see how to deduce the ‘monstrous’ Grothendieck dessin d’enfant for $\Gamma_0(12)$ from it</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"><br>
-</center>
+x = \begin{bmatrix} 1 &amp; \frac{1}{h} \\ 0 &amp; 1 \end{bmatrix} \]<br>
+which sends a lattice of the form $M \frac{g}{h}$ with $0 \leq g These interpretations can be used to spot errors in computing the finite groups $\Gamma_0(n|h)/\Gamma_0(n.h)$.</p>
+<p>Here’s part of the calculation of the action of $y$ on the $(360|1)$-snake (which consists of $60$-lattices).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/606snake.png"></p>
+<p>First I got a group of order roughly $600.000$. After correcting some erroneous cycles, the order went down to 6912.</p>
+<p>Finally I spotted that I mis-numbered two lattices in the description of $x$ and $y$, and the order went down to $48$ as it should, because I knew it had to be equal to $C_2 \times C_2 \times A_4$.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/roots-of-unity-and-the-big-picture/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7649 post type-post status-publish format-standard hentry category-geometry category-groups category-noncommutative tag-bost tag-connes tag-conway tag-marcolli tag-plazas entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/">nc-geometry and moonshine?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 12, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A well-known link between <a href="https://www.google.be/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwinqpa61NLYAhUKK1AKHdfyDoYQFggsMAA&amp;url=https%3A%2F%2Flievenlebruyn.github.io%2Fneverendingbooks%2Fconways-big-picture&amp;usg=AOvVaw1KUQS1klcoUcUa9xlKd7YP">Conway’s Big Picture</a> and non-commutative geometry is given by the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a>.</p>
+<p>This quantum statistical mechanical system encodes the arithmetic properties of cyclotomic extensions of $\mathbb{Q}$.</p>
+<p>The corresponding Bost-Connes algebra encodes the action by the power-maps on the roots of unity.</p>
+<p>It has generators $e_n$ and $e_n^*$ for every natural number $n$ and additional generators $e(\frac{g}{h})$ for every element in the additive group $\mathbb{Q}/\mathbb{Z}$ (which is of course isomorphic to the multiplicative group of roots of unity).</p>
+<p>The defining equations are<br>
+\[<br>
+\begin{cases}<br>
+e_n.e(\frac{g}{h}).e_n^* = \rho_n(e(\frac{g}{h})) \\<br>
+e_n^*.e(\frac{g}{h}) = \Psi^n(e(\frac{g}{h}).e_n^* \\<br>
+e(\frac{g}{h}).e_n = e_n.\Psi^n(e(\frac{g}{h})) \\<br>
+e_n.e_m=e_{nm} \\<br>
+e_n^*.e_m^* = e_{nm}^* \\<br>
+e_n.e_m^* = e_m^*.e_n~\quad~\text{if $(m,n)=1$}<br>
+\end{cases}<br>
+\]</p>
+<p>Here $\Psi^n$ are the power-maps, that is $\Psi^n(e(\frac{g}{h})) = e(\frac{ng}{h}~mod~1)$, and the maps $\rho_n$ are given by<br>
+\[<br>
+\rho_n(e(\frac{g}{h})) = \sum e(\frac{i}{j}) \]<br>
+where the sum is taken over all $\frac{i}{j} \in \mathbb{Q}/\mathbb{Z}$ such that $n.\frac{i}{j}=\frac{g}{h}$.</p>
+<p>Conway’s Big Picture has as its vertices the (equivalence classes of) lattices $M,\frac{g}{h}$ with $M \in \mathbb{Q}_+$ and $\frac{g}{h} \in \mathbb{Q}/\mathbb{Z}$.</p>
+<p>The Bost-Connes algebra acts on the vector-space with basis the vertices of the Big Picture. The action is given by:<br>
+\[<br>
+\begin{cases}<br>
+e_n \ast \frac{c}{d},\frac{g}{h} = \frac{nc}{d},\rho^m(\frac{g}{h})~\quad~\text{with $m=(n,d)$} \\<br>
+e_n^* \ast \frac{c}{d},\frac{g}{h} = (n,c) \times \frac{c}{nd},\Psi^{\frac{n}{m}}(\frac{g}{h})~\quad~\text{with $m=(n,c)$} \\<br>
+e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \frac{g}{h}<br>
+\end{cases}<br>
+\]</p>
+<p>This connection makes one wonder whether non-commutative geometry can shed a new light on monstrous moonshine?</p>
+<p>This question is taken up by <a href="http://scienti.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001544588">Jorge Plazas</a> in his paper <a href="https://arxiv.org/abs/1303.5168">Non-commutative geometry of groups like $\Gamma_0(N)$</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/JorgePlazas.jpeg" width="100%"></p>
+<p>Plazas shows that the bigger Connes-Marcolli $GL_2$-system also acts on the Big Picture. An intriguing quote:</p>
+<p>“Our interest in the $GL_2$-system comes from the fact that its thermodynamic properties encode the arithmetic theory of modular functions to an extend which makes it possible for us to capture aspects of moonshine theory.”</p>
+<p>Looks like the right kind of paper to take along when I disappear next week for some time in the French mountains…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7627 post type-post status-publish format-standard hentry category-geometry category-groups tag-conway tag-doyle tag-gilman tag-huson tag-mckay tag-sebbar tag-thurston entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/">Everything’s wrappable to a sphere</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 11, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>One of the better opening quotes of a paper:</p>
+<p><strong>“Even quite ungainly objects, like chairs and tables, will become almost spherical if you wrap them in enough newspaper.”</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wrap.jpg"></p>
+<p>The paper in question is <a href="https://people.uwm.edu/ancel/files/2017/04/Conway.Orbifold-Notation-for-Surface-Groups.1990-2d6oy2f.pdf">The orbifold notation for surface groups</a> by John Conway.</p>
+<p>Here’s Conway talking leisurely about Thurston’s idea to capture the acting group via the topology of the orbifold space and his own <a href="https://en.wikipedia.org/wiki/Orbifold_notation">notation for such orbifolds</a>.</p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8z6T-7ovA5Q?start=209" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+</center>
+<p>Here’s another version of the paper, with illustrations: <a href="https://www.researchgate.net/publication/263488290_The_Orbifold_Notation_for_Two-Dimensional_Groups">The orbifold notation for two-dimensional groups</a>, by Conway and Daniel H. Huson.</p>
+<p>A very accessible account are these lecture notes:</p>
+<p><a href="https://www.math.dartmouth.edu//~doyle/docs/gi/gi.pdf">A field guide to the orbifolds</a>, notes from class on “Geometry and the Imagination” in Minneapolis, with John Conway, Peter Doyle, Jane Gilman and Bill Thurston, on June 17–28, 1991.</p>
+<p>And, here are notes by Thurston on <a href="http://library.msri.org/books/gt3m/PDF/1.pdf">The Geometry and Topology of Three-Manifolds</a>, including stuff about orbifolds.</p>
+<p>I came across these papers struggling my way through <a href="http://www.ams.org/journals/proc/2004-132-08/S0002-9939-04-07421-0/S0002-9939-04-07421-0.pdf">On the discrete groups of moonshine</a> by Conway, McKay and Sebbar.</p>
+<p>On the genus $0$ property of moonshine groups they have this to say:</p>
+<p>“As for groups of the form $(n|h)+e,f,\dots$, the genus can be determined from the fundamental regions using the <a href="https://en.wikipedia.org/wiki/Riemann%E2%80%93Hurwitz_formula">Riemann-Hurwitz formula</a>. Since most of the groups are not subgroups of the modular group, the calculations of the genus, <em>which cannot be produced here because of their length</em>, are carried out by finding the elliptic fixed points and the cone points in the orbifolds attached to the fundamental regions. The Euler characteristic of the orbifold determines the genus of the group. See [paper] for more details on orbifold techniques.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -402,7 +351,7 @@ This is the way Conway likes us to think about the congruence subgroup $\Gamma_0
 <span aria-current="page" class="page-numbers current">9</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/10/">10</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/24/">24</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/14/">14</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/10/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -418,7 +367,7 @@ This is the way Conway likes us to think about the congruence subgroup $\Gamma_0
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8489</span>
+        <span class="ssp-id" style="display:none">7627</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

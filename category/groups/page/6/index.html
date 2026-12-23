@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,240 +147,424 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>groups</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8955 post type-post status-publish format-standard hentry category-geometry category-gov category-groups tag-conway tag-cut-and-project tag-musical-sequence tag-penrose tag-penrose-tiling tag-tilings entry">
+	<div class="post-8516 post type-post status-publish format-standard hentry category-groups category-math category-number-theory tag-congruence-subgroup tag-dessins-denfant tag-farey tag-kulkarni tag-monstrous tag-sage entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/">Conway’s musical sequences</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/">Monstrous dessins 3</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 2, 2021 by lieven	</p>
+		Published August 3, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Before we’ll come to applications of <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals">quasicrystals to viruses</a> it is perhaps useful to illustrate essential topics such as deflation, inflation, aperiodicity, local isomorphism and the cut-and project method in the simplest of cases, that of $1$-dimensional tilings.</p>
-<p>We want to tile the line $\mathbb{R}^1$ with two kinds of tiles, short ($S$) and ($L$) long intervals, differing by a <a href="https://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a> factor $\tau=\tfrac{1}{2}(1+\sqrt{5}) \approx 1.618$.<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms1.jpg" width="50%"><br>
-</center>
-<p>Clearly, no two tiles may overlap and we impose a <strong>gluing restriction</strong>: there can be no two consecutive $S$-intervals in the tiling, and no three consecutive $L$-intervals.</p>
-<p>The <strong>code</strong> of a tiling is a doubly infinite word in $S$ and $L$ such that there are no two consecutive $S$’s nor three consecutive $L$’s. For example<br>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2">A long while ago</a> I promised to take you from the action by the modular group $\Gamma=PSL_2(\mathbb{Z})$ on the lattices at hyperdistance $n$ from the standard orthogonal laatice $L_1$ to the corresponding ‘monstrous’ Grothendieck dessin d’enfant.</p>
+<p>Speaking of dessins d’enfant, let me point you to the latest intriguing paper by Yuri I. Manin and Matilde Marcolli, ArXived a few days ago <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a>, on how to build a quantum system for the absolute Galois group from dessins d’enfant (more on this, I promise, later).</p>
+<p>Where were we?</p>
+<p>We’ve seen natural one-to-one correspondences between (a) points on the projective line over $\mathbb{Z}/n\mathbb{Z}$, (b) lattices at hyperdistance $n$ from $L_1$, and (c) coset classes of the congruence subgroup $\Gamma_0(n)$ in $\Gamma$.</p>
+<p>How to get from there to a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">dessin d’enfant</a>?</p>
+<p>The short answer is: it’s all in Ravi S. Kulkarni’s paper, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1135.</p>
+<p>It is a complete mystery to me why Tatitscheff, He and McKay don’t mention Kulkarni’s paper in <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>. Because all they do (and much more) is in Kulkarni.</p>
+<p>I’ve blogged about Kulkarni’s paper years ago:</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">the Dedekind tessalation</a> it was all about assigning special polygons to subgroups of finite index of $\Gamma$.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/modular-quilts-and-cuboid-tree-diagrams">Modular quilts and cuboid tree diagram</a> it did go on assigning (multiple) cuboid trees to a (conjugacy class) of such finite index subgroup.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons">Hyperbolic Mathieu polygons</a> the story continued on a finite-to-one connection between special hyperbolic polygons and cuboid trees.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes">Farey codes</a> it was shown how to encode such polygons by a Farey-sequence.</p>
+<p>– In <a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups">Generators of modular subgroups</a> it was shown how to get generators of the finite index subgroups from this Farey sequence.</p>
+<p>The modular group is a free product<br>
 \[<br>
-\sigma = \dots LSLLSLS\underline{L}LSLLSL \dots \]<br>
-We underline one tile to distinguish the sequence from shifts of it.</p>
-<p><strong>Conway’s musical sequences</strong> will be special codes (or tilings), allowing for the inverse operations of <strong>inflation</strong> and <strong>deflation</strong>, terms coined by <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> in relation to Penrose tilings. The musical sequences are important to understand Conway’s worms (sometimes called “wormholes”) which are strings of Long and Short bow ties in a Penrose tiling, and to measure the distances between Amman bars. In fact, many of the properties of Penrose tilings and $3$-dimensional quasicrystals (for example, local isomorphism) have their counterparts for tilings having a musical sequence as code.</p>
+\Gamma = C_2 \ast C_3 = \langle s,u~|~s^2=1=u^3 \rangle \]<br>
+with lifts of $s$ and $u$ to $SL_2(\mathbb{Z})$ given by the matrices<br>
+\[<br>
+S=\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix},~\qquad U= \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; -1 \end{bmatrix} \]</p>
+<p>As a result, any permutation representation of $\Gamma$ on a set $E$ can be represented by a $2$-coloured graph (with black and white vertices) and edges corresponding to the elements of the set $E$.</p>
+<p>Each white vertex has two (or one) edges connected to it and every black vertex has three (or one). These edges are the elements of $E$ permuted by $s$ (for white vertices) and $u$ (for black ones), the order of the 3-cycle determined by going counterclockwise round the vertex.</p>
 <p></p><center><br>
-<img decoding="async" src="https://static01.nyt.com/images/2020/04/18/obituaries/14Conway1/14Conway1-facebookJumbo.jpg" width="80%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rulesGamma.jpg" width="100%"><br>
 </center>
-<p>Conway’s investigations of Penrose tiles held up work on the <a href="https://en.wikipedia.org/wiki/ATLAS_of_Finite_Groups">ATLAS-project</a> and caused some problems at home:</p>
-<blockquote><p>“In pursuing his investigations, he unsurped some of his wife Eileen’s territory, covering the dining table with an infinite nuisance of tiles. He cut them out himself, causing his right hand to hurt with cramps for days. To Eileen’s dismay, he studied the dining table mosaic for a year, relegating family meals to the kitchen and prohibiting dinner parties.”</p>
-<p>From <a href="https://siobhanroberts.com/genius-at-play/">“Genius at Play – The curious mind of John Horton Conway”</a> by Siobhan Roberts
-</p></blockquote>
-<p>Let’s investigate inflation and deflation of these tilings.</p>
-<p>The point of the golden factor $\tau$ is to allow for <strong>deflation</strong>. That is, we can replace a tiling by another one with tiles $S$ and $L$ both a factor $\tfrac{1}{\tau}=\tau-1 \approx 0.618$ smaller than the original tiles. If the original $S$-tile has length $a$ (and the $L$-tile length $\tau a$), then the new tile $S$ wil have length $\tfrac{1}{\tau}a$ and the new $L$-tile length $a$.<br>
-We do this by replacing each old $S$-tile by a new $L$-tile, and to break up any old $L$-tile in a new $L$ and new $S$-tile, as $\tau a = a + \tfrac{1}{\tau}a$ (note that $\tau^2=\tau+1$)<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms2.jpg" width="70%"><br>
-</center>
-<p>To get the code of the deflated tiling we replace each letter $S$ by a letter $L$ and each $L$ by $LS$. The underlined letter will be the first letter of the deflated underlined letter in the original sequence. The deflated sequence of the one above is<br>
-\[<br>
-def(\sigma) = \dots LSLLSLSLLSL\underline{L}SLSLLSLSLLS \dots \]<br>
-and it is easy to see that the deflated tiling satisfies again the gluing condition.</p>
-<p>Certain of these tilings (not all!) allow for an inverse to deflation, called <strong>inflation</strong>, increasing the size of the tiles by a factor $\tau$.</p>
-<p>Starting from a tiling we divide each $L$-tile in half and these mid-points will be end-points of the tiles in the new tiling, erasing all endpoints of the original one. The inflated tiling will have two sorts of tiles, a new short one $S$ of length $\tau a$ obtained from the end-half of an original $L$-tile, followed b the start-half of an original $L$-tile, and a new long tile $L$ of length $\tau^2 a = (\tau+1) a$, made of the end-half of an original $L$, followed by an original $S$, followed by the start-half of an original $L$.</p>
+<p>Clearly, if there’s just one edge connected to a vertex, it gives a fixed point (or 1-cycle) in the corresponding permutation.</p>
+<p>The ‘monstrous dessin’ for the congruence subgroup $\Gamma_0(n)$ is the picture one gets from the permutation $\Gamma$-action on the points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$, or equivalently, on the coset classes or on the lattices at hyperdistance $n$.</p>
+<p>Kulkarni’s paper (or the blogposts above) tell you how to get at this picture starting from a fundamental domain of $\Gamma_0(n)$ acting on teh upper half-plane by Moebius transformations.</p>
+<p>Sage gives a nice image of this fundamental domain via the command</p>
+<p><code><br>
+FareySymbol(Gamma0(n)).fundamental_domain()<br>
+</code></p>
+<p>Here’s the image for $n=6$:</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms3.jpg" width="70%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg" width="60%"><br>
 </center>
-<p>We get the code of the inflated tiling by replacing first each $L$ by $ll$ and subsequently replace each word $lSl$ by a letter $L$ and each $ll$ by $S$. An example,<br>
-\[<br>
-\sigma = \dots LSLLSLSLLSL\underline{L}SLSLLSLSLLS \dots \\<br>
-\dots llSllllSllSllllSlll\underline{l}SllSllllSllSllllS \dots \\<br>
-inf(\sigma) = \dots (l)LSLLSLS\underline{L}LSLLS(lS) \dots \]</p>
-<p>But, the inflated tiling may no longer satisfy the gluing condition. An example<br>
-\[<br>
-\dots LSLSLSL \dots \mapsto \dots llSllSllSll \dots \mapsto \dots (l)LLL(l) \dots \]</p>
-<p>A <strong>Conway musical sequence</strong> is the code of a tiling $\sigma$ such that all its consecutive inflations $inf^n(\sigma)$ satisfy the gluing condition. For the corresponding <strong>Conway tiling</strong> $\sigma$ we have that<br>
-\[<br>
-def(inf(\sigma))=\sigma=inf(def(\sigma)) \]</p>
-<p>Let’s construct at least two such Conway tilings (later we’ll see that there are uncountably many). Take $C_n=def^n(LS\underline{L})$ and write it in a special form to highlight symmetries.<br>
-\begin{eqnarray*}<br>
-C_0 =&amp; (L.S)\underline{L} \\<br>
-C_1 =&amp; L(S.L)\underline{L}S \\<br>
-C_2 =&amp; LSL(L.S)\underline{L}SL \\<br>
-C_3 =&amp; LSLLSL(S.L)\underline{L}SLLS \\<br>
-C_4 =&amp; LSLLSLSLLSL(L.S)\underline{L}SLLSLSL<br>
-\end{eqnarray*}</p>
-<p>The even terms have middle-part $(L.S)$ and the odd ones $(S.L)$. The remaing left and right parts are each others reflexion (or part of it). This is easily seen by induction as are the inclusions<br>
-\[<br>
-C_0 \subset C_2 \subset C_4 \subset \dots \subset C_{even}  \quad \text{and} \quad C_1 \subset C_3 \subset C_5 \subset \dots \subset C_{odd} \]</p>
-<p>$C_{even}$ and $C_{odd}$ are special Conway musical sequences, called the <strong>middle $C$-sequences</strong>, and are each others inflation and deflation. If you are familiar with Penrose tilings, these are the $1$-dimensional counterparts of the cartwheel Penrose tiling (here with the $10$ Conway worms emanating from the center, and with the borders of the first few cartwheels drawn).</p>
+<p>The boundary points (on the halflines through $0$ and $1$ and the $4$ half-circles need to be identified which is indicaed by matching colours. So the 2 halflines are identified as are the two blue (and green) half-circles (in opposite direction).</p>
+<p>To get the dessin from this, let’s first look at the interior points. A white vertex is a point in the interior where two black and two white tiles meet, a black vertex corresponds to an interior points where three black and three white tiles meet.</p>
+<p>Points on the boundary where tiles meet are coloured red, and after identification two of these reds give one white or black vertex. Here’s the intermediate picture</p>
 <p></p><center><br>
-<img decoding="async" src="https://ksuweb.kennesaw.edu/~sedwar77/tile/aperiodic/penrose2/worms.gif" width="80%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi6.jpg" width="60%"><br>
 </center>
-<p>A direct consequence of inflation on Conway’s musical sequences is that the corresponding tiling is <strong>aperiodic</strong>, that is, it has no translation symmetry.</p>
-<p>For, inflation only depends on the local configuration of tiles, so if translation by $R$ is a symmetry of a musical sequence $\sigma$ then it is also a symmetry of $inf(\sigma)$, and so also of $inf^n(\sigma)$. But for large $n$ we will have that $R Returning to the middle C-sequences, what was the point of starting with $C_0 = LSL$? Well, it follows directly from the gluing restrictions that any letter in a musical sequence is part of a subword $LSL$ of $\sigma$. But then, every finite subword $W$ of $\sigma$ is also a subword of $C_{2n}$ for some large $n$.</p>
-<p></p>For, let $d$ be the length of the interval corresponding to $W$ and choose $n$ such that $d &gt; \tau^{2n} a$ then the interval of the line corresponding to $W$ is contained in a single tile in $inf^{2n}(\sigma)$ and this tile belongs to a subword $LSL$ of $inf^{2n}(\sigma)$. But then $W$ will be a subword of the $2n$-th deflation of that interval $LSL \subset inf^{2n}(\sigma)$, which is $C_{2n}$.
-<p></p>Or, as Conway would phrase it with respect to Penrose tilings (quote again from Siobhan Roberts’ book)
-<blockquote><p>“Every points is in the cartwheel somewhere. If you jab your finger anywhere, on any point anywhere on teh pattern, you are part of a cartwheel. The whole ting is overlapping cartwheels.”</p></blockquote>
-<p></p>An immediate consequence is the <strong>local isomorphism theorem</strong>: Every subword of a musical sequence $\sigma$ appears infinitely many times as subword of any other musical sequence. That is, one cannot distinguish two tilings of the line with musical sequence codes from each other by looking at finite intervals!
-<p></p>The argument is similar to the one above. The finite interval corresponding to the subword lies in a unique tile of $inf^n(\sigma)$ for $n$ large enough. Now, take another musical sequence $\mu$ and consider any of the infinitely many tiles of the same type  in $inf^n(\mu)$, then $def^n$ of such a tile will contain the subword in $\phi$.
-<p></p>Another time, we’ll see that musical sequences can be produced by the ‘cut-and-project’-method (what I called the ‘windows’-method <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals">before</a>).<br>
-This time we will project parts of the standard $2$-dimensional lattice $\mathbb{Z}^2$ onto the line, which is a lot easier to visualise than de Bruijn’s projection from $\mathbb{R}^5$ to produce Penrose tilings or the projection from six dimensional space to harvest quasicrystals.
+<p>The two top red points are identified giving a white vertex as do the two reds on the blue half-circles and the two reds on the green half-circles, because after identification two black and two white tiles meet there.</p>
+<p>This then gives us the ‘monstrous’ modular dessin for $n=6$ of the Tatitscheff, He and McKay paper:</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
+</center>
+<p>Let’s try a more difficult example: $n=12$. Sage gives us as fundamental domain</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.jpg" width="60%"><br>
+</center>
+<p>giving us the intermediate picture</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fundi12.jpg" width="60%"><br>
+</center>
+<p>and spotting the correct identifications, this gives us the ‘monstrous’ dessin for $\Gamma_0(12)$ from the THM-paper:</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"></p>
+<p>In general there are several of these 2-coloured graphs giving the same permutation representation, so the obtained ‘monstrous dessin’ depends on the choice of fundamental domain.</p>
+<p>You’ll have noticed that the domain for $\Gamma_0(6)$ was symmetric, whereas the one Sage provides for $\Gamma_0(12)$ is not.</p>
+<p>This is caused by Sage using the Farey-code<br>
+\[<br>
+\xymatrix{<br>
+0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_1 &amp; \frac{1}{5} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; 1}<br>
+\]</p>
+<p>One of the nice results from Kulkarni’s paper is that for any $n$ there is a symmetric Farey-code, giving a perfectly symmetric fundamental domain for $\Gamma_0(n)$. For $n=12$ this symmetric code is</p>
+<p>\[<br>
+\xymatrix{<br>
+0 \ar@{-}[r]_1 &amp; \frac{1}{6} \ar@{-}[r]_2 &amp; \frac{1}{4} \ar@{-}[r]_3 &amp; \frac{1}{3} \ar@{-}[r]_4 &amp; \frac{1}{2} \ar@{-}[r]_4 &amp; \frac{2}{3} \ar@{-}[r]_3 &amp; \frac{3}{4} \ar@{-}[r]_2 &amp; \frac{5}{6} \ar@{-}[r]_1 &amp; 1}<br>
+\]</p>
+<p>It would be nice to see whether using these symmetric Farey-codes gives other ‘monstrous dessins’ than in the THM-paper.</p>
+<p>Remains to identify the edges in the dessin with the lattices at hyperdistance $n$ from $L_1$.</p>
+<p>Using the tricks from the previous post it is quite easy to check that for any $n$ the monstrous dessin for $\Gamma_0(n)$ starts off with the lattices $L_{M,\frac{g}{h}} = M,\frac{g}{h}$ as below</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/startdessin.jpg" width="50%"><br>
+</center>
+<p>Let’s do a sample computation showing that the action of $s$ on $L_n$ gives $L_{\frac{1}{n}}$:</p>
+<p>\[<br>
+L_n.s = \begin{bmatrix} n &amp; 0 \\ 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} \]</p>
+<p>and then, as last time, to determine the class of the lattice spanned by the rows of this matrix we have to compute</p>
+<p>\[<br>
+\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \begin{bmatrix} 0 &amp; -n \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -n \end{bmatrix} \]</p>
+<p>which is class $L_{\frac{1}{n}}$. And similarly for the other edges.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-3/#comments">2 Comments</a></span>		</div>
 	</article>
-	</div><div class="post-8940 post type-post status-publish format-standard hentry category-geometry category-gov category-groups category-math category-representations tag-de-bruijn tag-penrose tag-quasicrystal tag-twarock tag-zappa entry">
+	</div><div class="post-8489 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-big-picture tag-conway tag-modular-group tag-monstrous-moonshine entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals/">GoV 2 : Viruses and quasi-crystals</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/">Monstrous dessins 2</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 26, 2021 by lieven	</p>
+		Published July 24, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>If you look around for mathematical theories of the structure of viruses, you quickly end up with the work of <a href="https://www.york.ac.uk/maths/staff/reidun-twarock/">Raidun Twarock</a> and her group at the University of York.</p>
+			<p>Let’s try to identify the $\Psi(n) = n \prod_{p|n}(1+\frac{1}{p})$ <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">points of $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</a> with the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from the standard lattice $L_1$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</p>
+<p>Here are all $24=\Psi(12)$ lattices at hyperdistance $12$ from $L_1$ (the boundary lattices):</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12.jpg" width="100%"></p>
+<p>You can also see the $4 = \Psi(3)$ lattices at hyperdistance $3$ (those connected to $1$ with a red arrow) as well as the intermediate $12 = \Psi(6)$ lattices at hyperdistance $6$.</p>
+<p>The vertices of Conway’s Big Picture are the projective classes of integral sublattices of the standard lattice $\mathbb{Z}^2=\mathbb{Z} e_1 \oplus \mathbb{Z} e_2$.</p>
+<p>Let’s say our sublattice is generated by the integral vectors $v=(v_1,v_2)$ and $w=(w_1.w_2)$. How do we determine its class $L_{M,\frac{g}{h}}$ where $M \in \mathbb{Q}_+$ is a strictly positive rational number and $0 \leq \frac{g}{h} 
+Here’s an example: the sublattice (the thick dots) is spanned by the vectors $v=(2,1)$ and $w=(1,4)$</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/virustiling1.jpg" width="70%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/sublattice2114.jpg" width="60%"><br>
 </center>
-<p>We’ve <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-1-geometry-of-viruses">seen</a> her proposal to extend the Caspar-Klug classification of viruses. Her novel idea to distribute proteins on the viral capsid along Penrose-like tilings shouldn’t be taken too literally. The inherent aperiodic nature of <a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tiles</a> doesn’t go together well with perfect tilings of the sphere.</p>
-<p>Instead, the observation that these capsid tilings resemble somewhat Penrose tilings is a side-effect of another great idea of the York group. Recently, they borrowed techniques from the theory of <a href="https://en.wikipedia.org/wiki/Quasicrystal">quasicrystals</a> to gain insight in the inner structure of viruses, in particular on the interaction of the capsid with the genome.</p>
-<p>By the <a href="https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem#:~:text=The%20crystallographic%20restriction%20theorem%20in,fold%2C%20and%206%2Dfold.&amp;text=Crystals%20are%20modeled%20as%20discrete,finite%20translations%20(Coxeter%201989).">crystallographic restriction theorem</a> no $3$-dimensional lattice can have icosahedral symmetry. But, we can construct aperiodic structures (quasicrystals) which have local icosahedral structure, much like Penrose tilings have local $D_5$-symmetry</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/PenroseTiling1.jpg" width="100%"></p>
-<p>This is best explained by <a href="https://en.wikipedia.org/wiki/Nicolaas_Govert_de_Bruijn">de Bruijn</a>‘s theory of pentagrids (more on that another time). Here I’ll just mention the representation-theoretic idea.</p>
-<p>The isometry group of the standard $5$-dimensional lattice $\mathbb{Z}^5$ is the group of all signed permutation $5 \times 5$ matrices $B_5$ (Young’s <a href="https://en.wikipedia.org/wiki/Hyperoctahedral_group">hyperoctahedral group</a>). There are two distinct conjugacy classes of subgroups in $B_5$ isomorphic to $D_5$, one such subgroup generated by the permutation matrices<br>
+<p>Well, we try to find a basechange matrix in $SL_2(\mathbb{Z})$ such that the new 2nd base vector is of the form $(0,z)$. To do this take coprime $(c,d) \in \mathbb{Z}^2$ such that $cv_1+dw_1=0$ and complete with $(a,b)$ satisfying $ad-bc=1$ via <a href="https://en.wikipedia.org/wiki/B%C3%A9zout%27s_theorem">Bezout</a> to a matrix in $SL_2(\mathbb{Z})$ such that<br>
 \[<br>
-x= \begin{bmatrix}<br>
-0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 1 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 \\<br>
-1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \end{bmatrix} \qquad \text{and} \qquad<br>
-y = \begin{bmatrix} 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 \\<br>
-0 &amp; 0 &amp; 0 &amp; 1 &amp; 0 \\<br>
-0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 \\<br>
-0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \end{bmatrix}  \]<br>
-The traces of $x,x^2$ and $y$, together with the <a href="https://people.maths.bris.ac.uk/~matyd/GroupNames/1/D5.html">character table of $D_5$</a> tell us that this $5$-dimensional $D_5$-representation splits as the direct sum of the trivial representation and of the two irreducible $2$-dimensional representations.<br>
+\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \begin{bmatrix} v_1 &amp; v_2 \\ w_1 &amp; w_2 \end{bmatrix} = \begin{bmatrix} x &amp; y \\ 0 &amp; z \end{bmatrix} \]<br>
+then the sublattice is of class $L_{\frac{x}{z},\frac{y}{z}~mod~1}$.</p>
+<p>In the example, we have<br>
 \[<br>
-\mathbb{R}^5 = A \simeq T \oplus W_1 \oplus W_2 \]<br>
-with $T = \mathbb{R} d$, $W_1 = \mathbb{R} u_1 + \mathbb{R} u_2$ and $W_2 = \mathbb{R} w_1 + \mathbb{R} w_2$ where<br>
+\begin{bmatrix} 0 &amp; 1 \\ -1 &amp; 2 \end{bmatrix} \begin{bmatrix} 2 &amp; 1 \\ 1  &amp; 4 \end{bmatrix} = \begin{bmatrix} 1 &amp; 4 \\ 0 &amp; 7 \end{bmatrix} \]<br>
+so this sublattice is of class $L_{\frac{1}{7},\frac{4}{7}}$.</p>
+<p>Starting from a class $L_{M,\frac{g}{h}}$ it is easy to work out its hyperdistance from $L_1$: let $d$ be the smallest natural number making the corresponding matrix integral<br>
 \[<br>
-\begin{cases}<br>
-(1,1,1,1,1)=d \\<br>
-(1,c_1,c_2,c_3,c_4)= u_1 \\<br>
-(0,s_1,s_2,s_3,s_4) = u_2 \\<br>
-(1,c_2,c_4,c1,c3)= w_1 \\<br>
-(0,s_2,s_4,s_1,s_3)= w_2<br>
-\end{cases}<br>
-\]<br>
-and $c_j=cos(2\pi j/5)$ and $s_j=sin(2 \pi/5)$. We have a $D_5$-projection<br>
+d. \begin{bmatrix} M &amp; \frac{g}{h} \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} u &amp; v \\ 0 &amp; w \end{bmatrix} \in M_2(\mathbb{Z}) \]<br>
+then $L_{M,\frac{g}{h}}$ is at hyperdistance $u . w$ from $L_1$.</p>
+<p>Now that we know how to find the lattice class of any sublattice of $\mathbb{Z}^2$, let us assign a class to any point $[c:d]$ of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
+<p>As $gcd(c,d)=1$, by Bezout we can find a integral matrix with determinant $1$<br>
 \[<br>
-\pi : A \rightarrow W_1 \quad (y_0,\dots,y_4) \mapsto \sum_{i=0}^4 y_i(c_i u_1+s_i u_2) \]<br>
-The projection maps the vertices of the $5$-dimensional hypercube to a planar configuration with $D_5$-symmetry.</p>
+S_{[c:d]} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} \]<br>
+But then the matrix<br>
+\[<br>
+\begin{bmatrix} a.n &amp; b.n \\ c &amp; d \end{bmatrix} \]<br>
+has determinant $n$.</p>
+<p>Working backwards we see that the class $L_{[c:d]}$ of the sublattice of $\mathbb{Z}^2$ spanned by the vectors $(a.n,b.n)$ and $(c,d)$ is of hyperdistance $n$ from $L_1$.</p>
+<p>This is how the correspondence between points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ and classes in Conway’s big picture at hyperdistance $n$ from $L_1$ works.</p>
+<p>Let’s do an example. Take the point $[7:3] \in \mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1">last time</a>), then<br>
+\[<br>
+\begin{bmatrix} -2 &amp; -1 \\ 7 &amp; 3 \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
+so we have to determine the class of the sublattice spanned by $(-24,-12)$ and $(7,3)$. As before we have to compute<br>
+\[<br>
+\begin{bmatrix} -2 &amp; -7 \\ 7 &amp; 24 \end{bmatrix} \begin{bmatrix} -24 &amp; -12 \\ 7 &amp; 3 \end{bmatrix} = \begin{bmatrix} -1 &amp; 3 \\ 0 &amp; -12 \end{bmatrix} \]<br>
+giving us that the class $L_{[7:3]} = L_{\frac{1}{12}\frac{3}{4}}$ (remember that the second term must be taken $mod~1$).</p>
+<p>If you do this for all points in $\mathbb{P}^1(\mathbb{Z}/12\mathbb{Z})$ (and $\mathbb{P}^1(\mathbb{Z}/6\mathbb{Z})$ and $\mathbb{P}^1(\mathbb{Z}/3 \mathbb{Z})$) you get this version of the picture we started with</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/5cube.jpg" width="50%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/B12coordinates.jpg" width="100%"><br>
 </center>
-<p>de Bruijn’s results say that if we take suitable ‘windows’ of lattice-points in $\mathbb{Z}^5$ and project them via the $D_5$-equivariant map $\pi$ onto the plane, then the images of these lattice points become the vertices of a <a href="https://en.wikipedia.org/wiki/Penrose_tiling#Rhombus_tiling_(P3)">rhombic Penrose tiling</a> (and we get all such tilings by choosing our window carefully).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Penrosetiling.jpg" width="80%"><br>
-</center>
-<p>This explains why Penrose tilings have a local $D_5$-symmetry. I’ll try to come back to de Bruijn’s papers in future posts.</p>
-<p>But, let’s go back to viruses and the work of Twarock’s group using methods from quasicrystals. Such aperiodic structures with a local icosahedral symmetry can be constructed along similar lines. This time one starts with the standard $6$-dimensional lattice $\mathbb{Z^6}$ with isometry group $B_6$ (signed $6 \times 6$ permutation matrices).</p>
-<p>This group has three conjugacy classes of subgroups isomorphic to $A_5$, but for only one of them this $6$-dimensional representation decomposes as the direct sum of the two irreducible $3$-dimensional <a href="https://people.maths.bris.ac.uk/~matyd/GroupNames/1/A5.html">representations of $A_5$</a> (the decompositions in the two other cases contain an irreducible of dimension $4$ or $5$ together with trivial factor(s)). A representant of the crystallographic relevant case is given by the signed permutation matrices<br>
+<p>You’ll spot that the preimages of a canonical coordinate of $\mathbb{P}^1(\mathbb{Z}/m\mathbb{Z})$ for $m | n$ are the very same coordinate together with ‘new’ canonical coordinates in $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</p>
+<p>To see that this correspondence is one-to-one and that the index of the congruence subgroup<br>
 \[<br>
-x= \begin{bmatrix}<br>
-0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
-1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; -1 &amp; 0 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; -1<br>
-\end{bmatrix} \qquad \text{and} \qquad y=<br>
-\begin{bmatrix}<br>
-0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\<br>
-1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
-0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 \\<br>
-0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1  \\<br>
-0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 &amp; 0<br>
-\end{bmatrix} \]</p>
-<p>Again, using suitable windows of $\mathbb{Z}^6$-lattice points and using the $A_5$-equivariant projection to one of the two $3$-dimensional components, one obtains quasicrystals with local $A_5$-symmetry.</p>
-<p>In this $3$-dimensional case the replacements of the thick and thin rhombi are these four parallellepipeda, known as the Amman blocks<br>
+\Gamma_0(n) = \{ \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}~|~n|r~\text{and}~ps-qr=1 \} \]<br>
+in the full modular group $\Gamma = PSL_2(\mathbb{Z})$ is equal to $\Psi(n)$ it is useful to consider the action of $PGL_2(\mathbb{Q})^+$ on the right on the classes of lattices.</p>
+<p>The stabilizer of $L_1$ is the full modular group $\Gamma$ and the stabilizer of any class is a suitable conjugate of $\Gamma$. For example, for the class $L_n$ (that is, of the sublattice spanned by $(n,0)$ and $(0,1)$, which is of hyperdistance $n$ from $L_1$) this stabilizer is<br>
+\[<br>
+Stab(L_n) = \{ \begin{bmatrix} a &amp; \frac{b}{n} \\ c.n &amp; d \end{bmatrix}~|~ad-bc = 1 \} \]<br>
+and a very useful observation is that<br>
+\[<br>
+Stab(L_1) \cap Stab(L_n) = \Gamma_0(n) \]<br>
+This is the way Conway likes us to think about the congruence subgroup $\Gamma_0(n)$: it is the joint stabilizer of the classes $L_1$ and $L_n$ (as well as all classes in the ‘thread’ $L_m$ with $m | n$).</p>
+<p>On the other hand, $\Gamma$ acts by rotations on the big picture: it only fixes $L_1$ and maps a class to another one of the same hyperdistance from $L_1$.The index of $\Gamma_0(n)$ in $\Gamma$ is then the number of classes at hyperdistance $n$.</p>
+<p>To see that this number is $\Psi(n)$, first check that the classes at hyperdistance $p^k$ for $p$ a prime number and for all $k$ for the $p+1$ free valent tree with root $L_1$, so there are exactly $p^{k-1}(p+1)$ classes as hyperdistance $p^k$.</p>
+<p>To get from this that the number of hyperdistance $n$ classes is indeed $\Psi(n) = \prod_{p|n}p^{v_p(n)-1}(p+1)$ we have to use the prime- factorisation of the hyperdistance (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">this post</a>).</p>
+<p>The fundamental domain for the action of $\Gamma_0(12)$ by Moebius tranfos on the upper half plane must then consist of $48=2 \Psi(12)$ black or white hyperbolic triangles<br>
 </p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/AmmanTiles.jpg" width="60%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/fund12.png" width="60%"><br>
 </center>
-<p>which must be stacked together obeying the gluing condition that dots of the same colour must be adjacent.</p>
-<p>Has anyone looked at a possible connection between the four Amman blocks (which come in pairs) and the four (paired) nucleotides in DNA? Just an idle thought…</p>
-<p>These blocks grow into quasicrystals with local icosahedral symmetry.<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tiling3D2.jpg" width="80%"><br>
-</center>
-<p>The faces on the boundary of such a sphere-like quasicrystal then look a lot like a Penrose tiling.</p>
-<p>How can we connect these group and representation-theoretic ideas to the structure of viruses? Here’s another thought-provoking proposal coming from the York group.</p>
-<p>Take the $A_5$ subgroup of the hyperoctahedral group in six dimensiona $B_6$ generated by the above two matrices (giving a good $A_5$-equivariant projection $\pi$ to three dimensional space) and consider an intermediate group<br>
-\[<br>
-A_5 \subsetneq G \subseteq B_6 \]<br>
-Take a point in $\mathbb{R}^6$ and look at its orbit under the isometries of $G$, then all these points have the same distance from the origin in $\mathbb{R}^6$. Now, project this orbit under $\pi$ to get a collection of points in $\mathbb{R}^3$.</p>
-<p>As $\pi$ is only $A_5$-equivariant (and not $G$-equivariant) the image points may lie in different shells from the origin. We can try to relate these shells of points to observational data on the inner structures of viruses.</p>
-<p>Here’s a pretty convincing instance of such a correlation, taken from the thesis by Emilio Zappa <a href="http://etheses.whiterose.ac.uk/10124/1/Zappa%20PhD%20Thesis%20NEW.pdf">“New group theoretical methods for applications in virology and quasicrystals”</a>.</p>
+<p>Next time we’ll see how to deduce the ‘monstrous’ Grothendieck dessin d’enfant for $\Gamma_0(12)$ from it</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hepatitis.jpg" width="80%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monstrous12.jpg" width="100%"><br>
 </center>
-<p>This is the inner structure of the Hepatitis B virus, showing the envelope (purple), capsid protein (cream) and genome (light blue). The coloured dots are the image points in the different shells around the origin.</p>
-<p>Do viruses invade us from the sixth dimension??</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8923 post type-post status-publish format-standard hentry category-geometry category-gov category-groups category-math tag-caspar tag-covid-19 tag-icosahedron tag-klug tag-penrose tag-twarock tag-virus entry">
+	</div><div class="post-8480 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-noncommutative category-number-theory tag-conway tag-dessins-denfant tag-grothendieck tag-mckay tag-monster tag-moonshine tag-ono tag-stein entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-1-geometry-of-viruses/">GoV 1 : Geometry of viruses</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/">Monstrous dessins 1</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 24, 2021 by lieven	</p>
+		Published July 22, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>As you may have guessed from <a href="https://lievenlebruyn.github.io/neverendingbooks/the-symmetries-of-covid-19">the symmetries of Covid-19</a> post, I did spend some time lately catching up with the literature on the geometric structure and symmetries of viruses. It may be fun to run a little series on this.</p>
-<p>A virus is a parasite, so it cannot reproduce on its own and needs to invade a host cell to replicate. All information needed for this replication process is stored in a fragile DNA or RNA string, the viral genome.</p>
-<p>This genome needs to be protected by a coating made of proteins, the viral capsid. Most viruses have an additional fatty protection layer, the envelope, decorated by virus (glyco)proteins (such as the ‘spikes’ needed to infiltrate the host cell).</p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6">Dedekind’s Psi-function</a> $\Psi(n)= n \prod_{p |n}(1 + \frac{1}{p})$ pops up in a number of topics:</p>
+<ul>
+<li>$\Psi(n)$ is the index of the congruence subgroup $\Gamma_0(n)$ in the modular group $\Gamma=PSL_2(\mathbb{Z})$,</li>
+<li>$\Psi(n)$ is the number of points in the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$,</li>
+<li>$\Psi(n)$ is the number of classes of $2$-dimensional lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">Conway’s big picture</a> from the standard lattice $L_1$,</li>
+<li>$\Psi(n)$ is the number of admissible maximal commuting sets of operators in the Pauli group of a single qudit.</li>
+</ul>
+<p>The first and third interpretation have obvious connections with <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous Moonshine</a>.</p>
+<p>Conway’s big picture originated from the desire to better understand the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">Moonshine groups</a>, and <a href="https://arxiv.org/pdf/1411.5354.pdf">Ogg’s Jack Daniels problem</a><br>
+asks for a conceptual interpretation of the fact that the prime numbers such that $\Gamma_0(p)^+$ is a genus zero group are exactly the prime divisors of the order of the Monster simple group.</p>
+<p>Here’s a nice talk by Ken Ono : <a href="https://www.youtube.com/watch?v=Jliw4bpefGU">Can’t you just feel the Moonshine?</a></p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/virusstructure.jpg" width="60%"><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Jliw4bpefGU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe><br>
 </center>
-<p>Most viruses are extremely small (between 20 and 200nm), our friend the corona-virus measures between 80 and 120nm. So, its genome is also pretty small (the corona genome has around 30.000 base pairs). To maximise its information, the volume of the protective capsid must be as large as possible, and must be formed by just a few different proteins (to free as much space in the code of the genome for other operations) and clusters of them are distributed over the polyhedral capsid, as symmetric as possible.</p>
-<p>This insight led Watson and Crick, the discoverers of the structure of DNA, to the <a href="https://rockedu.rockefeller.edu/component/viral-symmetry-and-genetic-economy/">‘genetic economy’-proposal</a> that most sphere-like viruses will have an icosahedral capsid because the icosahedron is the Platonic solid with the largest volume and rotational symmetry group. They argued that the capsid is most likely constructed from a single subunit (capsomere), which is repeated many times to form the protein shell.</p>
+<p>For this reason it might be worthwhile to make the connection between these two concepts and the number of points of $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$ as explicit as possible.</p>
+<p>Surely all of this is classical, but it is nicely summarised in the paper by Tatitscheff, He and McKay <a href="https://arxiv.org/abs/1812.11752">“Cusps, congruence groups and monstrous dessins”</a>.</p>
+<p>The ‘monstrous dessins’ from their title refers to the fact that the lattices $L_{M \frac{g}{h}}$ at hyperdistance $n$ from $L_1$ are permuted by the action of the modular groups and so determine a <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessin d’enfant</a>. In this paper they describe the dessins corresponding to the $15$ genus zero congruence subgroups $\Gamma_0(n)$, that is when $n=1,2,3,4,5,6,7,8,9,10,12,13,16,18$ or $25$.</p>
+<p>Here’s the ‘monstrous dessin’ for $\Gamma_0(6)$</p>
 <p></p><center><br>
-<img decoding="async" src="https://rockedu.rockefeller.edu/wp-content/uploads/2020/04/economy.jpg" width="100%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dessin6.jpg" width="50%"><br>
 </center>
-<p>Little is known about capsid formation, that is the process in which the capsid proteins self-assemble into an icosahedral shape, nor about the precise interplay between the genome and the capsid proteins. If we would understand these two things better it might open new possibilities for anti-viral drugs, by either blocking the self-assembly process or by breaking the genome-capsid interaction.</p>
-<p>A first proposal for the capsid structure was put forward by Caspar and Klug. Their <a href="https://viralzone.expasy.org/8577#:~:text=The%20Caspar%2DKlug%20Theory%20(CK,center%20of%20each%20triangular%20face.">quasi-equivalence principle</a> asserts that each of the 20 triangular faces of the icosahedron is subdivided in 3 subunits, each consisting of at least one protein.</p>
-<p>Most viruses have much more than 60 proteins in their capsid, so Caspar and Klug introduced their $T$-number giving the number of proteins per subunit. One superimposes the triangulation of the icosahedron with the hexagonal plane lattice, then $T$ is the number of sub-triangles of these hexagons contained in each subunit. For $T = 7$ we have the following situation</p>
+<p>But, one can compute these dessins for arbitrary $n$, describing the ripples in Conway’s big picture, and try to figure out whether they are consistent with the Riemann hypothesis.</p>
+<p>We will get there eventually, but let’s start at an easy pace and try to describe <strong>the points of the projective line $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$</strong>.</p>
+<p>Over a field $k$ the points of $\mathbb{P}^1(k)$ correspond to the lines through the origin in the affine plane $\mathbb{A}^2(k)$ and they can represented by projective coordinates $[a:b]$ which are equivalence classes of couples $(a,b) \in k^2- \{ (0,0) \}$ under scalar multiplication with non-zero elements in $k$, so with points $[a:1]$ for all $a \in k$ together with the point at infinity $[1:0]$. When $n=p$ is a prime number we have $\# \mathbb{P}^1(\mathbb{Z}/p\mathbb{Z}) = p+1$. Here are the $8$ lines through the origin in $\mathbb{A}^2(\mathbb{Z}/7\mathbb{Z})$</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/trianglehexagon.jpg" width="60%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/projline7.png" width="60%"><br>
 </center>
-<p>Folding back the triangulation to form the icosahedron one then obtains a tiling consisting of hexagons (the green regions) and pentagons (the blue regions)</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/T7.jpg" width="35%"><br>
-</center>
-<p>It turned out that many viruses with icosahedral symmetry consist of subunits having a different number of proteins, such as dimers (2 proteins), trimers (3 proteins), or pentamers (5 proteins) and these self-organise around a 2, 3, or 5-fold rotational axis of the icosahedron.</p>
-<p>This led <a href="https://en.wikipedia.org/wiki/Reidun_Twarock">Reidun Twarock</a> around 2000 to propose her virus tiling theory. This is a generalisation of the Caspar-Klug theory in which one superimposese the triangulation of the icosahedron with other tilings of the plane, consisting of two or more non-congruent tiles. Here an example which looks a bit like the aperiodic <a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tilings</a> of the plane.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/virustiling1.jpg" width="70%"><br>
-</center>
-<p>Here’s a recent Quanta-Magazine article on Twarock’s work and potential consequences: <a href="https://www.quantamagazine.org/the-illuminating-geometry-of-viruses-20170719/">The illuminating geometry of viruses</a>.</p>
-<p>And here’s an LMS Popular Lecture, from 2008, by Raidun Twarock herself: “Know your enemy – viruses under the mathematical microscope”.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/dsJCv1DOfto" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>Over an arbitrary (commutative) ring $R$ the points of $\mathbb{P}^1(R)$ again represent equivalence classes, this time of pairs<br>
+\[<br>
+(a,b) \in R^2~:~aR+bR=R \]<br>
+with respect to scalar multiplication by units in $R$, that is<br>
+\[<br>
+(a,b) \sim (c,d)~\quad~\text{iff}~\qquad \exists \lambda \in R^*~:~a=\lambda c, b = \lambda d \]<br>
+For $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ we have to find all pairs of integers $(a,b) \in \mathbb{Z}^2$ with $0 \leq a,b Cremona’s trick to test for equivalence:<br>
+\[<br>
+(a,b) = (c,d) \in \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})~\quad \text{iff}~\quad ad-bc \equiv 0~mod~n \]<br>
+The problem is to find a canonical representative in each class in an efficient way because this is used a huge number of times in working with modular symbols.</p>
+<p>Perhaps the best algorithm, for large $n$, is sketched in pages 145-146 of Bill Stein’s <a href="https://wstein.org/books/modform/stein-modform.pdf">Modular forms: a computational approach</a>.</p>
+<p>For small $n$ the algorithm in $\S 1.3$ in the Tatitscheff, He and McKay paper suffices:</p>
+<ul>
+<li>Consider the action of $(\mathbb{Z}/n\mathbb{Z})^*$ on $\{ 0,1,…,n-1 \}=\mathbb{Z}/n\mathbb{Z}$ and let $D$ be the set of the smallest elements in each orbit,</li>
+<li>For each $d \in D$ compute the stabilizer subgroup $G_d$ for this action and let $C_d$ be the set of smallest elements in each $G_d$-orbit on the set of all elements in $\mathbb{Z}/n \mathbb{Z}$ coprime with $d$,</li>
+<li>Then $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})= \{ [c:d]~|~d \in D, c \in C_d \}$.</li>
+</ul>
+<p>Let’s work this out for $n=12$ which will be our running example (the smallest non-squarefree non-primepower):</p>
+<ul>
+<li>$(\mathbb{Z}/12\mathbb{Z})^* = \{ 1,5,7,11 \} \simeq C_2 \times C_2$,</li>
+<li>The orbits on $\{ 0,1,…,11 \}$ are<br>
+\[<br>
+\{ 0 \}, \{ 1,5,7,11 \}, \{ 2,10 \}, \{ 3,9 \}, \{ 4,8 \}, \{ 6 \} \]<br>
+and $D=\{ 0,1,2,3,4,6 \}$,</li>
+<li>$G_0 = C_2 \times C_2$, $G_1 = \{ 1 \}$, $G_2 = \{ 1,7 \}$, $G_3 = \{ 1,5 \}$, $G_4=\{ 1,7 \}$ and $G_6=C_2 \times C_2$,</li>
+<li>$1$ is the only number coprime with $0$, giving us $[1:0]$,</li>
+<li>$\{ 0,1,…,11 \}$ are all coprime with $1$, and we have trivial stabilizer, giving us the points $[0:1],[1:1],…,[11:1]$,</li>
+<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $2$ and under the action of $\{ 1,7 \}$ they split into the orbits<br>
+\[<br>
+\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
+giving us the points $[1:2],[3:2]$ and $[5:2]$,</li>
+<li>$\{ 1,2,4,5,7,8,10,11 \}$ are coprime with $3$, the action of $\{ 1,5 \}$ gives us the orbits<br>
+\[<br>
+\{ 1,5 \},~\{ 2,10 \},~\{ 4,8 \},~\{ 7,11 \} \]<br>
+and additional points $[1:3],[2:3],[4:3]$ and $[7:3]$,</li>
+<li>$\{ 1,3,5,7,9,11 \}$ are coprime with $4$ and under the action of $\{ 1,7 \}$ we get orbits<br>
+\[<br>
+\{ 1,7 \},~\{ 3,9 \},~\{ 5,11 \} \]<br>
+and points $[1:4],[3:4]$ and $[5,4]$,</li>
+<li>Finally, $\{ 1,5,7,11 \}$ are the only coprimes with $6$ and they form a single orbit under $C_2 \times C_2$ giving us just one additional point $[1:6]$.</li>
+</ul>
+<p>This gives us all $24= \Psi(12)$ points of $\mathbb{P}^1(\mathbb{Z}/12 \mathbb{Z})$ (strangely, op page 43 of the T-H-M paper they use different representants).</p>
+<p>One way to see that $\# \mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \Psi(n)$ comes from a consequence of the Chinese Remainder Theorem that for the prime factorization $n = p_1^{e_1} … p_k^{e_k}$ we have<br>
+\[<br>
+\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z}) = \mathbb{P}^1(\mathbb{Z}/p_1^{e_1} \mathbb{Z}) \times … \times \mathbb{P}^1(\mathbb{Z}/p_k^{e_k} \mathbb{Z}) \]<br>
+and for a prime power $p^k$ we have canonical representants for $\mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z})$<br>
+\[<br>
+[a:1]~\text{for}~a=0,1,…,p^k-1~\quad \text{and} \quad [1:b]~\text{for}~b=0,p,2p,3p,…,p^k-p \]<br>
+which shows that $\# \mathbb{P}^1(\mathbb{Z}/p^k \mathbb{Z}) = (p+1)p^{k-1}= \Psi(p^k)$.</p>
+<p>Next time, we’ll connect $\mathbb{P}^1(\mathbb{Z}/n \mathbb{Z})$ to Conway’s big picture and the congruence subgroup $\Gamma_0(n)$.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-1-geometry-of-viruses/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-dessins-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8430 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative category-number-theory tag-dedekind tag-modular tag-nicolas tag-pauli tag-planat tag-riemann tag-sole entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6/">the Riemann hypothesis and Psi</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 14, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040">Last time</a> we revisited Robin’s theorem saying that 5040 being the largest counterexample to the bound<br>
+\[<br>
+\frac{\sigma(n)}{n~log(log(n))} 
+There’s an industry of similar results using other arithmetic functions. Today, we’ll focus on <a href="https://en.wikipedia.org/wiki/Dedekind_psi_function">Dedekind’s Psi function</a><br>
+\[<br>
+\Psi(n) = n \prod_{p | n}(1 + \frac{1}{p}) \]<br>
+where $p$ runs over the prime divisors of $n$. It is series <a href="https://oeis.org/A001615">A001615</a> in the online encyclopedia of integer sequences and it starts off with</p>
+<p>1, 3, 4, 6, 6, 12, 8, 12, 12, 18, 12, 24, 14, 24, 24, 24, 18, 36, 20, 36, 32, 36, 24, 48, 30, 42, 36, 48, 30, 72, 32, 48, 48, 54, 48, …</p>
+<p>and here’s a plot of its first 1000 values</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DedekindPsi.jpeg"><br>
+</center>
+<p>To understand this behaviour it is best to focus on the ‘slopes’ $\frac{\Psi(n)}{n}=\prod_{p|n}(1+\frac{1}{p})$.</p>
+<p></p>
+So, the red dots of minimal ‘slope’ $\approx 1$ correspond to the prime numbers, and the ‘outliers’ have a maximal number of distinct small prime divisors. Look at $210 = 2 \times 3 \times 5 \times 7$ and its multiples $420,630$ and $840$ in the picture.
+<p></p>For this reason the <a href="https://en.wikipedia.org/wiki/Primorial">primorial numbers</a>, which are the products of the fist $k$ prime numbers, play a special role. This is series <a href="https://oeis.org/A002110">A002110</a> starting off with
+<p>1, 2, 6, 30, 210, 2310, 30030, 510510, 9699690, 223092870,…</p>
+<p>In Patrick Solé and  Michel Planat <a href="https://arxiv.org/abs/1011.1825">Extreme values of the Dedekind $\Psi$ function</a>, it is shown that the primorials play a similar role for Dedekind’s Psi as the <a href="https://en.wikipedia.org/wiki/Superabundant_number">superabundant numbers</a> play for the sum-of-divisors function $\sigma(n)$.</p>
+<p></p>
+That is, if $N_k$ is the $k$-th primorial, then for all $n 
+Another easy, but nice, observation is that for all $n$ we have the inequalities<br>
+\[<br>
+n^2 &gt; \phi(n) \times \psi(n) &gt; \frac{n^2}{\zeta(2)} \]<br>
+where $\phi(n)$ is <a href="https://en.wikipedia.org/wiki/Euler%27s_totient_function">Euler’s totient function</a><br>
+\[<br>
+\phi(n) = n \prod_{p | n}(1 – \frac{1}{p}) \]<br>
+This follows as once from the definitions of $\phi(n)$ and $\Psi(n)$<br>
+\[<br>
+\phi(n) \times \Psi(n) = n^2 \prod_{p|n}(1 – \frac{1}{p^2}) 
+In the proof of his theorem, Guy Robin used a result of his Ph.D. advisor Jean-Louis Nicolas
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Nicolas.jpg" width="50%"><br>
+</center>
+<p>known as Nicolas’ criterion for the Riemann hypothesis: RH is true if and only if for all $k$ we have the inequality for the $k$-th primorial number $N_k$<br>
+\[<br>
+\frac{N_k}{\phi(N_k)~log(log(N_k))} &gt; e^{\gamma} \]<br>
+From the above lower bound on $\phi(n) \times \Psi(n)$ we have for $n=N_k$ that<br>
+\[<br>
+\frac{\Psi(N_k)}{N_k} &gt; \frac{N_k}{\phi(N_k) \zeta(2)} \]<br>
+and combining this with Nicolas’ criterion we get<br>
+\[<br>
+\frac{\Psi(N_k)}{N_k~log(log(N_k))} &gt; \frac{N_k}{\phi(N_k)~log(log(N_k)) \zeta(2)} &gt; \frac{e^{\gamma}}{\zeta(2)} \approx 1.08… \]<br>
+In fact, Patrick Solé and  Michel Planat prove in their paper <a href="https://arxiv.org/abs/1011.1825">Extreme values of the Dedekind $\Psi$ function</a> that RH is equivalent to the lower bound<br>
+\[<br>
+\frac{\Psi(N_k)}{N_k~log(log(N_k))} &gt; \frac{e^{\gamma}}{\zeta(2)} \]<br>
+holding for all $k \geq 3$.</p>
+<p></p>Dedekind’s Psi function pops up in lots of interesting mathematics.
+<p></p>In the theory of modular forms, Dedekind himself used it to describe the index of the congruence subgroup $\Gamma_0(n)$ in the full modular group $\Gamma$.
+<p>In other words, it gives us the number of tiles needed in the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-dedekind-tessellation">Dedekind tessellation</a> to describe the fundamental domain of the action of $\Gamma_0(n)$ on the upper half-plane by Moebius transformations.</p>
+<p><img decoding="async" width="100%" src="https://ethz.ch/services/en/news-and-events/internal-news/archive/2017/11/when-richard-dedekind-invented-real-numbers-at-eth-zurich/_jcr_content/news_content/fullwidthimage/image.imageformat.lightbox.2134429438.jpg"></p>
+<p>When $n=6$ we have $\Psi(6)=12$ and we can view its fundamental domain via these <a href="http://www.sagemath.org/">Sage</a> commands:</p>
+<p><code><br>
+G=Gamma0(6)<br>
+FareySymbol(G).fundamental_domain()<br>
+</code></p>
+<p>giving us the 24 back or white tiles (note that these tiles are each fundamental domains of the extended modular group, so we have twice as many of them as for subgroups of the modular group)</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Gamma06.jpg"><br>
+</center>
+<p>But, there are plenty of other, seemingly unrelated, topics where $\Psi(n)$ appears. To name just a few:</p>
+<ul>
+<li>The number of points on the projective line $\mathbb{P}^1(\mathbb{Z}/n\mathbb{Z})$.</li>
+<li>The number of lattices at hyperdistance $n$ in <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-big-picture">Conway’s big picture</a>.</li>
+<li>The number of admissible maximal commuting sets of operators in the Pauli group for the $n$ qudit.</li>
+</ul>
+<p>and there are explicit natural one-to-one correspondences between all these manifestations of $\Psi(n)$, tbc.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-6/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8397 post type-post status-publish format-standard hentry category-groups category-math category-number-theory category-stories tag-monster tag-nicolas tag-ramanujan tag-riemann-hypothesis tag-robin entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040/">the Riemann hypothesis and 5040</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 7, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Yesterday, there was an interesting post by John Baez at the n-category cafe: <a href="https://golem.ph.utexas.edu/category/2019/07/the_riemann_hypothesis_says_50.html">The Riemann Hypothesis Says 5040 is the Last</a>.</p>
+<p>The 5040 in the title refers to the largest known counterexample to a bound for the sum-of-divisors function<br>
+\[<br>
+\sigma(n) = \sum_{d | n} d = n \sum_{d | n} \frac{1}{d} \]</p>
+<p>In 1983, the french mathematician Guy Robin proved that the Riemann hypothesis is equivalent to<br>
+\[<br>
+\frac{\sigma(n)}{n~log(log(n))}  5040$.</p>
+<p>The other known counterexamples to this bound are the numbers 3,4,5,6,8,9,10,12,16,18,20,24,30,36,48,60,72,84,120,180,240,360,720,840,2520.<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GuyRobin.jpg" width="50%"><br>
+</center><br>
+In Baez’ post there is a nice graph of this function made by Nicolas Tessore, with 5040 indicated with a grey line towards the right and the other counterexamples jumping over the bound 1.78107…<br>
+<center><br>
+<img decoding="async" src="http://math.ucr.edu/home/baez/mathematical/robin's_theorem_nicolas_tessore.png"><br>
+</center><br>
+Robin’s theorem has a remarkable history, starting in 1915 with good old Ramanujan writing a part of this thesis on “highly composite numbers” (numbers divisible by high powers of primes).
+<p>His PhD. adviser Hardy liked his result but called them “in the backwaters of mathematics” and most of it was not published at the time of Ramanujan’s degree ceremony in 1916, due to paper shortage in WW1.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/RamanujanDegree.jpg" width="100%"><br>
+</center>
+<p>When Ramanujan’s paper “Highly Composite Numbers” was first published in 1988 in ‘The lost notebook and other unpublished papers’ it became clear that Ramanujan had already part of Robin’s theorem.</p>
+<p>Ramanujan states that if the Riemann hypothesis is true, then for $n_0$ large enough we must have for all $n &gt; n_0$ that<br>
+\[<br>
+\frac{\sigma(n)}{n~log(log(n))} 
+</p><p>Nicolas: “Soon after discovering the hidden part, I read it and saw the difference between Ramanujan’s result and Robin’s one. Of course, I would have bet that the error was in Robin’s paper, but after recalculating it several times and asking Robin to check, it turned out that there was an error of sign in what Ramanujan had written.”</p>
+<p></p>
+<p>If you are interested in the full story, read the paper by Jean-Louis Nicolas and Jonathan Sondow: <a href="https://arxiv.org/abs/1211.6944">Ramanujan, Robin, Highly Composite Numbers, and the Riemann Hypothesis</a>.</p>
+<p></p>
+<p>What’s the latest on Robin’s inequality? An <a href="https://arxiv.org/search/math?query=Robin%27s+inequality&amp;searchtype=all&amp;abstracts=show&amp;order=-announced_date_first&amp;size=50">arXiv-search for Robin’s inequality</a> shows a flurry of activity.</p>
+<p></p>
+<p>For starters, it has been verified for all numbers smaller that $10^{10^{13}}$…</p>
+<p></p>
+<p>It has been verified, unconditionally, for certain classes of numbers:</p>
+<ul>
+<li>all odd integers $&gt; 9$</li>
+<li>all numbers not divisible by a 25-th power of a prime</li>
+</ul>
+<p></p>
+<p>Rings a bell? Here’s another hint:</p>
+<p></p>
+According to Xiaolong Wu in <a href="https://arxiv.org/abs/1812.00987">A better method than t-free for Robin’s hypothesis</a> one can replace the condition of ‘not divisible by an N-th power of a prime’ by ‘not divisible by an N-th power of 2’.
+<p></p>
+Further, he claims to have an (as yet unpublished) argument that Robin’s inequality holds for all numbers not divisible by $2^{42}$.
+<p></p>
+So, where should we look for counterexamples to the Riemann hypothesis?
+<p></p>
+What about the orders of huge simple groups?
+<p></p>
+The order of the Monster group is too small to be a counterexample (yet, it is divisible by $2^{46}$).
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-riemann-hypothesis-and-5040/#comments">2 Comments</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -394,7 +578,7 @@ Take a point in $\mathbb{R}^6$ and look at its orbit under the isometries of $G$
 <span aria-current="page" class="page-numbers current">6</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/7/">7</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/24/">24</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/14/">14</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/groups/page/7/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -410,7 +594,7 @@ Take a point in $\mathbb{R}^6$ and look at its orbit under the isometries of $G$
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8923</span>
+        <span class="ssp-id" style="display:none">8397</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

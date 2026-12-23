@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,73 +147,328 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>web</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-391 post type-post status-publish format-standard hentry category-imath tag-itouch tag-jailbreak tag-leopard tag-mac tag-warwalking entry">
+	<div class="post-256 post type-post status-publish format-standard hentry category-imath tag-latex tag-mac tag-osx entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/itouch-as-network-sniffer/">iTouch as network sniffer</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/make-your-own-mopp/">make your own mopp</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 22, 2008 by lieven	</p>
+		Published March 23, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/itouch-warwalking.html">iTouch warwalking post</a> I was considering trying to gain access to closed networks for innocent purposes such as checking mail, rather than stealing secret passwords from people allowing you free access to their wireless network, but still, I should have thought of the following possibility</p>
-<p><object width="425" height="355"><param name="movie" value="http://www.youtube.com/v/1koHEpoHL_g&amp;rel=1"><param name="wmode" value="transparent"><embed src="http://www.youtube.com/v/1koHEpoHL_g&amp;rel=1" type="application/x-shockwave-flash" wmode="transparent" width="425" height="355"></object></p>
-<p>Here’s a walk-through :</p>
-<ul>
-<li>type the following command into your iTouch Terminal.app (assuming you’ve installed the BSD subsystem) :</li>
-</ul>
-<p class="alert">tcpdump -v -s 65535 -w log.txt</p>
-<ul>
-<li>
-<p>once you’ve collected enough packets, cancel the command (ctrl c), <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/first-things-first-jailbreak.html">AFPd</a> the file from the iTouch to your Mac and open it with <a href="http://www.finkconsulting.com/page7.php">Wireshark</a> (this is the most convenient way to install binaries under Leopard as well as an updated version of X11. For other platforms, or source code, <a href="http://www.wireshark.org/download.html">see here</a>)</p>
+			<p>If you<br>
+want to make your own ‘My Online Publications Page’ (MOPP) similar<br>
+to <a href="http://www.math.ua.ac.be/~lebruyn/">mine</a> here’s what you have to do :   </p>
+<ol>
+<li>in case you are running<br>
+Linux, all you need is the <a href="http://www.zib.de/koch/mopp/mopp-1.00.tgz">mopp package</a> and<br>
+follow the instruction on <a href="http://www.zib.de/koch/mopp/howto.html">this page</a>.   </li>
+<li>if you are onto Mac OSX you have to get and compile a few more<br>
+packages. To start, go to the <a href="http://www.math.utah.edu/~beebe/software/bibtex-bibliography-tools.html">BibTeX bibliography tools page</a> and<br>
+download the <a href="http://www.math.utah.edu/pub/bibclean">bibclean file</a>. Go to<br>
+the directory, do a <strong>./configure</strong> and a<br>
+<strong>make</strong> and copy the resulting executable bibclean to the<br>
+<strong>bibtools/bin</strong> folder of your mopp-folder (see first<br>
+step).   </li>
+<li>get the latest <a href="http://ftp.gnu.org/gnu/gawk/">gawk package</a>. Do a<br>
+<strong>./configure</strong>, then a <strong>make</strong> and a<br>
+<strong>sudo make install</strong> and gawk gets installed at<br>
+<strong>/usr/local/bin/gawk</strong>. Make a symbolic link (or use a<br>
+bruteforce copy) to <strong>/usr/bin/gawk</strong>.     </li>
+<li>Make a<br>
+symbolic link or a bruteforce <strong>sudo cp /bin/ksh<br>
+/usr/bin/ksh</strong>.   </li>
+<li>If you are using only scanned<br>
+pdf-files it is sufficient to get DjVu-versions of them using the <a href="http://any2djvu.djvuzone.org/">Any2DjVu service</a>. If you want<br>
+to do the conversion from Pdflatex-files yourself, get the <a href="http://djvulibre.djvuzone.org/">DjVuLibre package</a>, configure,<br>
+make and install it as before. All programs get installed under<br>
+<strong>/usr/local/bin</strong>, write down the files in the<br>
+<strong>djvu/bin</strong> folder of the mopp-folder, remove them and<br>
+copy your compiled version of them from /usr/local/bin to the djvu/bin<br>
+directory.   </li>
+<li>Open the <strong>work/mopp.sh</strong> script of<br>
+the mopp-folder in an editor, comment out the <strong>recode</strong><br>
+line and change the <strong>awk</strong> line into<br> awk -v<br>
+THENAME=”$MOPP_NAME” -v<br>
+THELOGO=”$MOPP_LOGO” -f bib2html.awk \<br> (that is<br>
+add a space after the two -v options).   </li>
+<li>You should now be<br>
+able to follow the remaining instruction from the <a href="http://www.zib.de/koch/mopp/howto.html">How to make “My<br>
+Online Publications Page” page</a> to get a mopp-page which looks<br>
+roughly like <a href="http://www.zib.de/groetschel/pubnew/biblio.html">this one</a>.
 </li>
-<li>
-<p>do whatever black magic you feel you have to perform using Wireshark (the new name for <a href="http://www.ethereal.com/">Ethereal</a>) or <a href="http://sectools.org/crackers.html">other password crackers</a></p>
+<li>If you want to change the layout of that page, you should<br>
+modify the <strong>work/bibtex2html.awk</strong> file to fit your taste.<br>
+If you want to have a layout similar to <a href="http://www.math.ua.ac.be/~lebruyn/">mine
+a&gt; email me and I’ll send you my bibtex2html.awk file.
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/make-your-own-mopp/#respond">Leave a Comment</a></span>		</a></li></ol></div>
+	</article>
+	</div><div class="post-254 post type-post status-publish format-standard hentry category-imath tag-geometry tag-latex tag-mac tag-moduli tag-noncommutative tag-osx entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mylife300dpi/">MyLife@300dpi</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 20, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Three years ago I did spend three weeks next to my Canonscan, painstakingly scanning all individual pages of every preprint I ever wrote. Next, I converted every page to PDF, resized it (in order to control the size) and bundled them into PDF-files. A typical preprint would take me roughly three quarters of an hour and the final result was mediocre. For example, here a blown-up sample from the original 1992 ‘Moduli<br>
+spaces of right ideals of the Weyl algebra’ -preprint, resulting in a 1.7Mb PDF-file</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/vroegerscan.jpg"></p>
+<p>Recentlty, the department bought a Ricoh-copier which makes scanning a lot more fun. To scan a preprint at 300dpi and convert it into a single PDF-file takes under a minute (actually, downloading the file using a web-interface takes longer…). For this particular preprint, the resulting PDF-file took up 1.2Mb and looks a lot nicer</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/nuscan.jpg"></p>
+<p>Still, 1.2Mb is a huge file but converting it to a <a href="http://www.djvuzone.org/">DjVu</a>-file (DjVu=deja vu) using the handy <a href="http://any2djvu.djvuzone.org/">Any2DjVu Service</a> gives us a mere 236Kb file which comes a lot closer to the filesize of a PDFLaTeX-file and the output is still very legible</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/djvuscan.jpg"></p>
+<p>So, I decided to rescan my entire life at 300dpi and convert it into DjVu. Next, I got the MOPP-package (MOPP = My Online Publications Page) working using the instructions from <a href="http://www.zib.de/koch/mopp/howto.html">this page</a> and some obvious MacOSX-modifications (if I can do it, so can you but perhaps I’ll write up the details in another post, just to remind myself). You can see the result at my <a href="http://www.math.ua.ac.be/~lebruyn/">homepage</a>. I’ll update the latter one regularly (there are still some preprints missing, as are all my courses etc. and cross-references) and only afterwards I’ll update my homepage again. So far there is 250Mb to download (including all versions of the noncommutative geometry@n book, including the published ones…) so this should keep you busy for a while…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mylife300dpi/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-253 post type-post status-publish format-standard hentry category-imath tag-games tag-mac tag-osx entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/inform/">Inform</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 10, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Once<br>
+upon a time, not so long before the video-games era, people needed the<br>
+command-line and knowledge of esoteric commands like _examine_,<br>
+_look_, _take_, _drop_, _go south_ etc. to<br>
+get into the mysterious worlds of <a href="http://www.wizards.com/default.asp?x=dnd/welcome">dungeons &amp;<br>
+dragons</a>. If you have nostalgia to the heroic times of text-based<br>
+adventure games (nowadays called IF for _interactive fiction_),<br>
+there is a short message : get <a href="http://www.inform-fiction.org/">Inform</a>(ed)!    Here’s a<br>
+slightly longer message for those who have a mac running OSX and want to<br>
+know the quickest way to get to a screen like    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/minster.jpg">    and start<br>
+playing  Christminster (or another of 300 IF-games) (if you’re on a<br>
+different system, things will be just as simple but you’ll have to find<br>
+it out yourself starting from the <a href="http://www.inform-fiction.org/zmachine/interpreters.html">Inform-Z<br>
+machine page</a>).    <strong>step 1 :</strong> Get a<br>
+copy of an inform installation and expand it to get an<br>
+Inform-folder and place this in your Home-folder.    <strong>step 2<br>
+:</strong> Go in the Finder to Inform/Games/MyGame1 and double click on<br>
+the _MyGame1.command_ file. A Terminal window will open and exit<br>
+and you will see that a new file appeared in the Folder :<br>
+_MyGame1.z5_. Double click it and a warning message will appear<br>
+that this is the first time you will open _Zoom_, tell it’s ok<br>
+and Zoom will launch and you can play your first (though primitive)<br>
+Inform game!    <strong>step 3 :</strong> If you want to play other<br>
+games (such as Christminster), go to the <a href="http://www.ifarchive.org/indexes/if-archiveXgamesXzcode.html">Z-<br>
+code archive</a> and pick one of the 346 games. For example, click on<br>
+the <strong>minster.z5 link</strong> and the file will download to your<br>
+Desktop. Place it in the Inform/Games folder (not necessary) double<br>
+click it and you should see the above wellcoming message. That’s it,<br>
+start playing.    <strong>step 4 :</strong> If you don’t know how to<br>
+play such games, there are excellent <a href="http://www.inform-fiction.org/links/tutorials.html">tutorials</a><br>
+available on the Inform site.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/inform/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-286 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-brain tag-foaf tag-geometry tag-google tag-noncommutative tag-tracks entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/get-your-brain-subscribed-to/">get your brain subscribed to</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 8, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In the<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238">‘subscribe<br>
+to my brain’ post</a> I promised to blog on how-to get your own </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png"></p>
+<p>button up and running on your homepage.  It seems rather unlikely<br>
+that I’ll ever keep that promise if I don’t do it right away. So, here<br>
+we go for a quick tour :</p>
+<p><strong>step 1 : set up a rudimentary<br>
+FoaF-file</strong> : read the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/foaf/">FoaF post</a> if<br>
+you dont know what it’s all about. The easiest way to get a simple<br>
+FoaF-file of your own is to go to the <a href="http://www.ldodds.com/foaf/foaf-a-matic.html">FoaF-a-matic<br>
+webpage</a> and fill in the details you feel like broadcasting over the<br>
+web, crucial is your name and email information (for later use) but<br>
+clearly the more details you fill out and the more Friends you add the<br>
+more useful your file becomes. Click on the ‘foaf-me’ button and<br>
+copy the content created. Observe that there is no sign of my email<br>
+adress, it is encrypted in the _mbox_sha1sum_ data. Give this<br>
+file a name like _foaf.rdf_ or _myname.rdf_ and put it on<br>
+your webserver to make it accessible. Also copy your<br>
+_mbox_sha1sum_ info for later <a href="http://rdfweb.org/topic/Smushing">smushing</a>.</p>
+<p><strong>step 2 : subscribe to online services and modify your<br>
+online-life accordingly</strong> : probably you have already a few of<br>
+these accounts, but if not, take a free subscription just for fun and<br>
+(hopefully) later usage to the following sites :</p>
+<ul>
+<li><a href="http://del.icio.us/">del.icio.us</a> a social bookmarks manager
 </li>
+<li><a href="http://www.citeulike.org/">citeUlike</a> a service to<br>
+organise your academic papers  </li>
+<li><a href="http://www.connotea.org/">connotea</a> a reference management<br>
+service for scientists  </li>
+<li><a href="http://www.bloglines.com/">bloglines</a> a web-based personal news<br>
+aggregator  </li>
+<li><a href="http://www.43things.com/">43things</a> a<br>
+‘What do you want to do with your life?’ service  </li>
+<li><a href="http://www.audioscrobbler.net/">audioscrobbler</a> a database that<br>
+tracks listening habits and does wonderful things with statistics  </li>
+<li><a href="http://www.backpackit.com/">backpackit</a> a ‘be better organized’ service (Update october 2017 : Tom Howard emails: “I thought I’d reach out because we’ve just updated our guide which reviews the best alternatives to Backpack. Here’s the <a href="https://blogging.im/backpack-alternatives">link</a>”   </li>
+<li><a href="http://www.flickr.com/">flickr</a> an online photo management and<br>
+sharing application  </li>
+<li><a href="http://www.technorati.com/">technorati</a> a Google-for-weblogs
+</li>
+<li><a href="http://upcoming.org/">upcoming</a> a social event<br>
+calendar  </li>
+<li><a href="http://webjay.org/">webjay</a> a playlist<br>
+community  </li>
 </ul>
+<p>So far, I’m addicted to del.icio.us and use<br>
+citeUlike but hardly any of the others (but I may come back to this<br>
+later). The great thing about these services is that you get more<br>
+value-information back if you feed more into the system. For example, if<br>
+you use del.icio.us as your ‘public’ bookmarks-file you get to<br>
+know how many other people have bookmarked the same site and you can<br>
+access their full bookmarks which often is a far more sensible way to<br>
+get at the information you are after than mindless Googling. So, whereas<br>
+I was at first a bit opposed to the exhibisionist-character of these<br>
+services (after all, anyone with web-access can have a look at<br>
+‘your’ info), I’ve learned that the ‘social’ feature of<br>
+these services can be beneficial to get the right information I want.<br>
+Hence, the hardest part is not to get an account with these services but<br>
+to adopt your surfing behavior in such a way that you maximize this<br>
+added value. And, as I mentioned before, I’m doing badly myself but hope<br>
+that things will improve…</p>
+<p><strong>step 3 : turn these<br>
+accounts into an OPML file</strong> : Knowing the URL of your foaf-file<br>
+and sha1-info (step 1) and your online accounts, go to the <a href="http://www.ldodds.com/foaf/online-account">FOAF Online Account<br>
+Description Generator</a> and feed it with your data. You will then get<br>
+another foaf-file back (save the source in a file such as<br>
+_accounts.rdf_ and put it on your webserver). Read the Lost Boy’s<br>
+posts <a href="http://www.ldodds.com/blog/archives/000217.html">Subscribe to my<br>
+brain</a> and <a href="http://www.ldodds.com/blog/archives/000218.html">foaf:<br>
+OnlineAccount Generator</a> for more background info. Then, use the <a href="http://www.ldodds.com/foaf/brain-subscribe">SubscribeToMyBrain-<br>
+form</a> to get an OPML-file out of the account.rdf file and your sha1.<br>
+Save the source as _mybrain.opml_.</p>
+<p><strong>step 4 :<br>
+add/delete information you want</strong> : The above method uses generic<br>
+schemes to deduce relevant RSS-data from an account name, which works<br>
+for some services, but doesn’t for all. So, if you happen to know the<br>
+URL of RSS-feeds for one of these services, you can always add it<br>
+manually to the OPML-file (or delete data you don’t want to<br>
+publish…). My own attitude is to make all public web-data<br>
+available and to leave it to the subscriber to unsubscribe those parts<br>
+of my brain (s)he is not interested in. I know there are people whoo are<br>
+mainly interested to find out whether I put another paper online, would<br>
+tolerate some weblog-posts but have no interest in my musical tast,<br>
+whereas there are others who would like me to post more on 43things,<br>
+flickr or upcoming and don’t give a damn about my mathematics…<br>
+Apart from these online subscriptions, it is also a good idea to include<br>
+additional RSS-feeds you produce, such as those of your weblog or use my<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=239">Perl<br>
+script</a> to have your own arXiv-feeds.</p>
+<p><strong>step 5 : make<br>
+your ‘subscribe to my brain’-button</strong> : Now, put the<br>
+OPML-file on your webserver, put the button</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png"></p>
+<p>on your<br>
+homepage and link it to the file. Also, add information on your site,<br>
+similar to the one I gave in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238">my own<br>
+subscription post</a> so that your readers know what to do when do want<br>
+to subscribe to (parts of) your brain. Finally, (and optionally though<br>
+I’d wellcome it) send me an email with your URL so that I can subscribe<br>
+(next time you’re in Antwerp I’ll buy you a beer) and for the first few<br>
+who do so and are working in noncommutative geometry and/or<br>
+noncommutative algebra, I’ll send a copy of a <a href="http://www.lulu.com/neverendingbooks">neverending book</a>. Mind<br>
+you, this doesn’t apply to local people, I’m already subscribed to their<br>
+brain on a daily basis…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/itouch-as-network-sniffer/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/get-your-brain-subscribed-to/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-388 post type-post status-publish format-standard hentry category-imath entry">
+	</div><div class="post-285 post type-post status-publish format-standard hentry category-imath tag-foaf entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/good-morning-math/">good morning math</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/meyers-briggs-intj/">Meyers-Briggs INTJ</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 20, 2008 by lieven	</p>
+		Published February 7, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>As if we don’t lie awake enough at night thinking about maths, the <a href="http://www.cheaphack.net/2008/01/turing-alarm-clock.html">Turing Alarm Clock</a> forces us to solve silly counting problems before we can turn the bloody alarm off… (via <a href="http://www.vervloesem.eu/qed/?p=640">QED</a>).</p>
-<p><object height="355" width="425"><param name="movie" value="http://www.youtube.com/v/1ajut1IglzQ&amp;rel=1"><param name="wmode" value="transparent"><embed src="http://www.youtube.com/v/1ajut1IglzQ&amp;rel=1" type="application/x-shockwave-flash" wmode="transparent" height="355" width="425"></object></p>
+			<p>Freewheeling on your interests may lead to interesting discoveries.<br>
+Today I wanted to add some meat to my <a href="http://www.foaf-project.org/">FoaF file</a> and discovered in the<br>
+vocabulary the <a href="http://xmlns.com/foaf/doc/myersBriggs.en">foaf:meyersBriggs<br>
+tag</a>   </p>
+<blockquote><p> The foaf:myersBriggs property represents the<br>
+Myers Briggs (MBTI) approach to personality taxonomy. It is included in<br>
+FOAF as an example of a property that takes certain constrained values,<br>
+and to give some additional detail to the FOAF files of those who choose<br>
+to include it. The foaf:myersBriggs property applies only to the<br>
+foaf:Person class; wherever you see it, you can infer it is being<br>
+applied to a person.<br>  The foaf:myersBriggs property is interesting<br>
+in that it illustrates how FOAF can serve as a carrier for various kinds<br>
+of information, without necessarily being commited to any associated<br>
+worldview. Not everyone will find myersBriggs (or star signs, or blood<br>
+types, or the four humours) a useful perspective on human behaviour and<br>
+personality. The inclusion of a Myers Briggs property doesn’t indicate<br>
+that FOAF endorses the underlying theory, any more than the existence of<br>
+foaf:weblog is an endorsement of soapboxes. </p></blockquote>
+<p>   Okay, but<br>
+how to determine your MB-type (after all there are just 16 such types)?<br>
+Clearly, you can consult the <a href="http://www.myersbriggs.org/">official Myers-Briggs page</a>. You<br>
+can also follow the <a href="http://www.humanmetrics.com/cgi-win/JTypes1.htm">online Test</a>,<br>
+but by far the quickest way to determine your type is to look up <a href="http://www.geocities.com/lifexplore/mbintro.htm">the Myers-Briggs<br>
+intro</a>. One makes four choices between 2 options (pretty obvious, at<br>
+least to me). In a few seconds it was clear to me that I had to be an<br>
+INTJ-personality. But, what does this mean?    There is an excellent<br>
+page <a href="http://www.personalitypage.com/portraits.html">The<br>
+Personality Type Portraits</a> explaining what kind of information is<br>
+contained in your MB-type :    ISTJ – The Duty Fulfillers<br> ESTJ –<br>
+The Guardians<br> ISFJ – The Nurturers<br> ESFJ – The Caregivers<br> ISTP – The Mechanics<br> ESTP – The Doers<br> ESFP – The<br>
+Performers<br> ISFP – The Artists<br> ENTJ – The Executives<br>
+INTJ – The Scientists<br> ENTP – The Visionaries<br> INTP – The<br>
+Thinkers<br> ENFJ – The Givers<br> INFJ – The Protectors<br> ENFP<br>
+– The Inspirers<br> INFP – The Idealists<br>    This may look like a<br>
+self-fulfilling phrophecy but I swear I didn’t know any of these types<br>
+before. Still, let’s have a look how a <a href="http://www.personalitypage.com/INTJ.html">typical INTJ</a> is<br>
+supposed to interact with others   </p>
+<blockquote><p> Other people may have a<br>
+difficult time understanding an INTJ. They may see them as aloof and<br>
+reserved. Indeed, the INTJ is not overly demonstrative of their<br>
+affections, and is likely to not give as much praise or positive support<br>
+as others may need or desire. That doesn’t mean that he or she doesn’t<br>
+truly have affection or regard for others, they simply do not typically<br>
+feel the need to express it. </p></blockquote>
+<p>   sounds familiar? Another<br>
+eye-opener   </p>
+<blockquote><p> When under a great deal of stress, the INTJ<br>
+may become obsessed with mindless repetitive, Sensate activities, such<br>
+as over-drinking. They may also tend to become absorbed with minutia and<br>
+details that they would not normally consider important to their overall<br>
+goal. </p></blockquote>
+<p>   Fortunately, I ended up with a <a href="http://www.personalitypage.com/careers.html">common career</a> for<br>
+my MB-type…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/good-morning-math/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-384 post type-post status-publish format-standard hentry category-imath tag-google entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/blackle/">Blackle</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 11, 2008 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>There seems to be a slight chance that the next US-administration may (finally) be joining the rest of the civilized world and sign the Kyoto-treaty.  Here’s an appeal to Flock and other webbrowsers : please add <a href="http://www.blackle.com/">blackle.com</a> to our Search Engine Preferences!</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/blackle.jpg"></p>
-<p>The idea is simple : you Google as you’d do anyway but … <a href="http://www.treehugger.com/files/2007/05/black_google_sa.php">you save a lot of energy</a>. Via PD2 (for Pseudonymous Daughter 2).</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/blackle/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/meyers-briggs-intj/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -227,7 +482,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <span aria-current="page" class="page-numbers current">22</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/23/">23</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/63/">63</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/38/">38</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/imath/page/23/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -243,7 +498,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">384</span>
+        <span class="ssp-id" style="display:none">285</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

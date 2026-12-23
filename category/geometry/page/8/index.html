@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,151 +147,306 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10296 post type-post status-publish format-standard hentry category-geometry category-math entry">
+	<div class="post-9798 post type-post status-publish format-standard hentry category-art category-designermaths category-geometry category-math tag-architecture tag-burry tag-kappraff entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/learners-logic/">Learners’ logic</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/designer-maths/">Designer Maths</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 22, 2022 by lieven	</p>
+		Published May 22, 2021 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/learners-and-poly">Learners and Poly</a>-post we’ve seen that learners from $A$ to $B$ correspond to set-valued representations of a directed graph $G$ and therefore form a presheaf topos.</p>
-<p>Any topos comes with its Mitchell-Benabou language, allowing us to speak of formulas, propositions and their truth values. Two objects play a special role in this: the <a href="https://en.wikipedia.org/wiki/Initial_and_terminal_objects">terminal object</a> $\mathbf{1}$, and the <a href="https://en.wikipedia.org/wiki/Subobject_classifier">subobject classifier</a> $\mathbf{\Omega}$. It is a fun exercise to determine these special learners.</p>
-<p>$T$ is the free rooted tree with branches sprouting from every node $n \in T_0$ for each element in $A \times B$. $C$ will be our set of colours, one for each element of $Maps(A,B) \times Maps(A \times B,A)$.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/learnerlogic1.png" width="100%"></p>
-<p>For every map $\lambda : T_0 \rightarrow C$ we get a coloured rooted tree $T_{\lambda}$, and for each branch $(a,b)$ from the root we get another rooted sub-tree $T_{\lambda}(a,b)$ which is again of the form $T_{\mu}$ for a certain map $\mu : T_0 \rightarrow C$.</p>
-<p>The directed graph $G$ has a vertex $v_{\lambda} \in V$ for each coloured rooted tree $T_{\lambda}$ and a directed edge $v_{\lambda} \rightarrow v_{\mu}$ if $T_{\mu}$ is the isomorphism class of coloured rooted trees of the subtree $T_{\lambda}(a,b)$ for some $(a,b) \in A \times B$.</p>
-<p>There are exactly $\# A \times B$ directed edges leaving every vertex in $G$, but there may be (many) more incoming edges. We can colour each vertex $v_{\lambda}$ with the colour of the root of $T_{\lambda}$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/learnerlogic2.png" width="70%"><br>
-</center>
-<p>The coloured directed graph $G$ depicts the learning process in a neural network, being trained to find a suitable map $A \rightarrow B$. The colour of a vertex $v_{\lambda}$ gives a map $f \in Maps(A,B)$ (and a request function). If the network now gives as output $b \in B$ for a given input $a \in A$, we can move on to the end-vertex $v_{\mu}$ of the directed edge labeled $(a,b)$ out of $v_{\lambda}$. The colour of $v_{\mu}$ gives us a new (hopefully improved) map $f_{new} \in Maps(A,B)$ (and a new request function). A new training data $(a’,b’)$ brings us to a new vertex and map, and so on.</p>
-<p>Clearly, some parts of $G$ are more efficient to find the desired map than others, and the aim of the game is to distinguish efficient from inefficient learners. A first hint that <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topologies</a> and their corresponding sheafifications will turn out to be important.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/learners-and-poly">We’ve seen</a> that a learner, that is a morphism $Py^P \rightarrow C y^{A \times B}$ in $\mathbf{Poly}$, assigns a set $P_{\lambda}$ to every vertex $v_{\lambda}$ (this set may be empty) and a map $P_{\lambda} \rightarrow P_{\mu}$ to every directed edge $v_{\lambda} \rightarrow v_{\mu}$ in $G$.</p>
-<p>The terminal object $\mathbf{1}$ in this setting assigns to each vertex a singleton $\{ \ast \}$, and the obvious maps for each directed edge. In $\mathbf{Poly}$-speak, the terminal object is the morphism<br>
-\[<br>
-\mathbf{1}~:~V y^V \rightarrow C y^{A \times B} \]<br>
-which sends each vertex $v_{\lambda} \in V$ to its colour $c \in C$, and where the backtrack map $\varphi^{\#}_{v_{\lambda}}[c]$ maps $(a,b)$ to $v_{\mu}$ if this is the end-vertex of the edge labelled $(a,b)$ out of $v_{\lambda}$. That is, $\mathbf{1}$ contains all information about the coloured directed graph $G$.</p>
-<p>The subobject classifier $\mathbf{\Omega}$ assigns to each vertex $v_{\lambda}$ the set $\mathbf{\Omega}(v_{\lambda})$ of all subsets $S$ of directed paths in $G$, starting at $v_{\lambda}$, such that if $p \in S$ then also all prolongated paths belong to $S$. Note that the emptyset $\emptyset$ satisfies this requirement, so is an element of this vertex set. Another special element in $\mathbf{\Omega}(v_{\lambda})$ is the set $\mathbf{1}_{\lambda}$ of all oriented paths starting at $v_{\lambda}$.</p>
-<p>$\mathbf{\Omega}(v_{\lambda})$ is an <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a> with $1=\mathbf{1}_{\lambda}$, $0 = \emptyset$, partially ordered via inclusion, and logical operations $\wedge$ (intersection), $\vee$ (union), $\neg$ (with $\neg S$ the largest $S’ \in \mathbf{\Omega}(v_{\lambda})$ disjoint from $S$) and $\Rightarrow$ defined by $S \Rightarrow S’$ is the union of all $S” \in \mathbf{\Omega}(v_{\lambda})$ such that $S” \cap S \subseteq S’$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/learnerlogic4.png" width="70%"><br>
-</center>
-<p>$S \wedge \neg S$ is not always equal to $1$. Here, the union misses the left edge from the root. So, we will not be able to prove things by contradiction.</p>
-<p>If $v_{\lambda} \rightarrow v_{\mu}$ is the directed edge labeled $(a,b)$, then the corresponding map $\mathbf{\Omega}(v_{\lambda}) \rightarrow \mathbf{\Omega}(v_{\mu})$ takes an $S \in \mathbf{\Omega}(v_{\lambda})$, drops all paths which do not pass through $v_{\mu}$ and removes from those who do the initial edge $(a,b)$. If no paths in $S$ pass through $v_{\mu}$ then $S$ is mapped to $\emptyset \in \mathbf{\Omega}(v_{\mu})$.</p>
-<p>If $\Omega = \bigsqcup_{\lambda} \mathbf{\Omega}(v_{\lambda})$ then the subobject classifier is the morphism in $\mathbf{Poly}$<br>
-\[<br>
-\mathbf{\Omega}~:~\Omega y^{\Omega} \rightarrow C y^{A \times B} \]<br>
-sending a path starting in $v_{\lambda}$ to the colour of $v_{\lambda}$ and the backtrack map of $(a,b)$ the image of the path under the map $\mathbf{\Omega}(v_{\lambda}) \rightarrow \mathbf{\Omega}(v_{\mu})$.</p>
-<p>Ok, let’s define the Learner’s Mitchell-Benabou language.</p>
-<p>We’ll view a learner $Py^P \rightarrow C y^{A \times B}$ as a set-valued representation $P$ of the directed graph $G$ with vertex set $P_{\lambda}$ placed at vertex $v_{\lambda}$.</p>
-<p>A <em>formula</em> $\phi(p)$ of the language with a free variable $p$ is a morphism (of representations of $G$) from a learner $P$ to the subobject classifier<br>
-\[<br>
-\phi~:~P \rightarrow \mathbf{\Omega} \]<br>
-Such a morphism determines a sub-representation of $P$ which we can denote $\{ p | \phi(p) \}$ with vertex sets<br>
-\[<br>
-\{ p | \phi(p) \}_{\lambda} = \{ p \in P_{\lambda}~|~\phi(v_{\lambda})(p) = \mathbf{1}_{\lambda} \} \]</p>
-<p>On formulas we can apply logical connectives to get more formulas. For example, the formula $\phi(p) \Rightarrow \psi(q)$ is the composition<br>
-\[<br>
-P \times Q \rightarrow^{\phi \times \psi} \mathbf{\Omega} \times \mathbf{\Omega} \rightarrow^{\Rightarrow} \mathbf{\Omega} \]</p>
-<p>By quantifying all free variables we get a formula without free variables, and those correspond to morphisms $\mathbf{1} \rightarrow \mathbf{\Omega}$, that is, to sub-representations of the terminal object $\mathbf{1}$.</p>
-<p>For example, if $\phi(p)$ is the formula with free variable $p$ corresponding to the morphism $\phi : P \rightarrow \mathbf{\Omega}$, then we have<br>
-\[<br>
-\forall p : \phi(p) = \{ v_{\lambda} \in V~|~\{ p | \phi(p) \}_{\lambda} = P_{\lambda} \} \]<br>
-and<br>
-\[<br>
-\exists p : \phi (p) = \{ v_{\lambda} \in V~|~\{ p | \phi(p) \}_{\lambda} \not= \emptyset \} \]</p>
-<p>Sub-representations of $\mathbf{1}$ again form a Heyting-algebra in the obvious way, so we can assign a “truth-value” to a formula without free variables as that sub-object of $\mathbf{1}$.</p>
-<p>There’s a lot more to say, so perhaps this will be continued.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/learners-logic/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-10277 post type-post status-publish format-standard hentry category-geometry category-math category-stories entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/yet-more-topos-news/">Yet more topos news</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 18, 2022 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Every topos has its own internal language, the so called Mitchell-Bénabou language, allowing us to speak about formulas and their truth values.</p>
-<p>Sadly, <a href="https://en.wikipedia.org/wiki/Jean_B%C3%A9nabou">Jean Bénabou</a> died last week.</p>
-<p>Here’s a nice interview with Bénabou (in French) on category theory, Grothendieck, logic, and a rant on plagiarism among topos theorists (starting at 1:00:16).</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/biQKcTmsIwY?start=3615" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>Yesterday, France Culture’s ‘La methode scientifique’ hosted Alain Connes, Laurent Lafforgue and Olivia Caramello in a special programme <a href="https://www.franceculture.fr/emissions/la-methode-scientifique/grothendieck-la-moisson">Grothendieck: la moisson</a> (Grothendieck, the harvest), dedicated to the recent publication of <a href="https://fr.wikipedia.org/wiki/R%C3%A9coltes_et_Semailles">‘Récoltes et Semailles’</a>.</p>
-<p>An interesting item is ‘le reportage du jour’ by Céline Loozen in which she manages to have a look at the 60.000 pages of Grothendieck’s Lasserre notes, stocked in the cellars of the <a href="http://www.alainbrieux.com/">Librairie Alain Brieux</a>, and talks to Jean-Bernard Gillot who is commissioned by Grothendieck’s son to appraise the work (starts at 36:40).</p>
-<p><iframe src="https://www.franceculture.fr/player/export-reecouter?content=d1808b9b-1520-4769-9337-b3068a734592" width="100%" height="500px"></iframe></p>
-<p>Perhaps the publication of ‘Récoltes et Semailles’ is part of a deal with the family to make these notes available, at last.</p>
-<p>Towards the end of the programme Connes, Caramello and Lafforgue lament that topos theory is still not taken seriously by the mathematical community at large, whereas it is welcomed warmly by the engineers of Huawei.</p>
-<p>In more topos news, I learn from the <a href="https://aroundtoposes.com/a-course-on-toposes-as-bridges/">blog of Olivia Caramello</a>, that Laurent Lafforgue is going to give an online course on toposes as ‘bridges’ at the University of Warwick, the first talk starts today at 14hrs London time.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/yet-more-topos-news/#comments">2 Comments</a></span>		</div>
-	</article>
-	</div><div class="post-10253 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-number-theory category-rants category-stories tag-f1 tag-gartner tag-iutt tag-joshi tag-topos entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-hype-cycle-of-an-idea/">The hype cycle of an idea</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 13, 2022 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>These three ideas (re)surfaced over the last two decades, claiming to have potential applications to major open problems:</p>
+			<p>This fall, I’ll be teaching ‘Mathematics for Designers’ to first year students in Architecture.</p>
+<p>The past few weeks I’ve been looking around for topics to be included in such as course, relevant to architects/artists (not necessarily to engineers/mathematicians).</p>
+<p>One of the best texts I’ve found on this (perhaps in need of a slight update) is the 1986-paper by <a href="https://en.wikipedia.org/wiki/Jay_Kappraff">Jay Kappraff</a>: <a href="https://core.ac.uk/download/pdf/82088903.pdf">A course in the mathematics of design</a>. He suggests the following list of topics:</p>
 <ul>
-<li>(2000) $\mathbb{F}_1$-geometry tries to view $\mathbf{Spec}(\mathbb{Z})$ as a curve over <a href="https://en.wikipedia.org/wiki/Field_with_one_element">the field with one element</a>, and mimic Weil’s proof of RH for curves over finite fields to prove the Riemann hypothesis.</li>
-<li>(2012) IUTT, for <a href="https://en.wikipedia.org/wiki/Inter-universal_Teichm%C3%BCller_theory">Inter Universal Teichmuller Theory</a>, the machinery behind Mochizuki’s claimed proof of the ABC-conjecture.</li>
-<li>(2014) topos theory : Connes and Consani redirected their RH-attack using arithmetic sites, while Lafforgue advocated the use of <a href="https://www.oliviacaramello.com/Unification/ToposesBridges.html">Caramello’s bridges</a> for unification, in particular the Langlands programme.</li>
+<li>graph theory</li>
+<li>polyhedra</li>
+<li>tilings of the plane</li>
+<li>three dimensional packings</li>
+<li>proportion and the golden mean</li>
+<li>transformations</li>
+<li>symmetry</li>
+<li>vectors</li>
 </ul>
-<p>It is difficult to voice an opinion about the (presumed) current state of such projects without being accused of being either a believer or a skeptic, resorting to group-think or being overly critical.</p>
-<p>We lack the vocabulary to talk about the different phases a mathematical idea might be in.</p>
-<p>Such a vocabulary exists in (information) technology, the five phases of the <a href="https://en.wikipedia.org/wiki/Gartner_hype_cycle">Gartner hype cycle</a> to represent the maturity, adoption, and social application of a certain technology :</p>
-<ol>
-<li>Technology Trigger</li>
-<li>Peak of Inflated Expectations</li>
-<li>Trough of Disillusionment</li>
-<li>Slope of Enlightenment</li>
-<li>Plateau of Productivity</li>
-</ol>
-<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hype-Cycle-General.png/640px-Hype-Cycle-General.png" width="100%"></p>
-<p>This model can then be used to gauge in which phase several emerging technologies are, and to estimate the time it will take them to reach the stable plateau of productivity. Here’s Gartner’s recent Hype Cycle for emerging Artificial Intelligence technologies.</p>
+<p>We all know that an awful lot of math and computation is needed to design a building, but today all of the hardcore use of vectors, equations and transformations is conveniently hidden from the architect’s view by digital design platforms and CAD-programs.</p>
+<p>These computational tools offer new creative possibilities, as illustrated in the beautiful book <a href="https://www.amazon.com/New-Mathematics-Architecture-Jane-Burry/dp/0500290253">The new mathematics of architecture</a> by <a href="https://www.swinburne.edu.au/research/our-research/access-our-research/find-a-researcher-or-supervisor/researcher-profile/?id=jburry">Jane Burry</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/8/https/mcburry.net/">Mark Burry</a>, also available in Dutch with a cover picture of the <a href="https://www.nextroom.at/data/media/med_binary/original/1132572252.pdf">Möbius bridge in Bristol</a></p>
 <p></p><center><br>
-<img decoding="async" src="https://miro.medium.com/max/1400/1*otjihWm7qj4qOORUH7M-AQ.png" width="100%"><br>
-Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai-2021-3c11c1d80358">Gartner Hype Cycle for AI 2021</a><br>
+<img decoding="async" src="https://media.s-bol.com/gJJ0JPlg9OZ3/550x585.jpg" width="80%"><br>
 </center>
-<p>What might these phases be in the hype cycle of a <em>mathematical</em> idea?</p>
-<ol>
-<li>Technology Trigger: a new idea or analogy is dreamed up, marketed to be the new approach to that problem. A small group of enthusiasts embraces the idea, and tries to supply proper definitions and the very first results.</li>
-<li>Peak of Inflated Expectations: the idea spreads via talks, blogposts, mathoverflow and twitter, and now has enough visibility to justify the first conferences devoted to it. However, all this activity does not result in major breakthroughs and doubt creeps in.</li>
-<li>Trough of Disillusionment:  the project ran out of steam. It becomes clear that existing theories will not lead to a solution of the motivating problem. Attempts by key people to keep the idea alive (by lengthy papers, regular meetings or seminars) no longer attract new people to the field.</li>
-<li>Slope of Enlightenment: the optimistic scenario. One abandons the original aim, ditches the myriad of theories leading nowhere, regroups and focusses on the better ideas the project delivered.
-<p>A negative scenario is equally possible. Apart for a few die-hards the idea is abandoned, and on its way to the graveyard of forgotten ideas.</p></li>
-<li>Plateau of Productivity: the polished surviving theory has applications in other branches and becomes a solid tool in mathematics.</li>
-</ol>
-<p>It would be fun so see more knowledgable people draw such a hype cycle graph for recent trends in mathematics.</p>
-<p>Here’s my own (feeble) attempt to gauge where the three ideas mentioned at the start are in their cycles, and here’s why:</p>
+<p>In this book, about 50 recent architectural projects are clustered around these topics:</p>
 <ul>
-<li>IUTT: recent work of Kirti Joshi, for example <a href="https://arxiv.org/abs/2106.11452">this</a>, and <a href="https://arxiv.org/abs/2111.04890">this</a>, and <a href="https://arxiv.org/abs/2111.06771">that</a>, draws from IUTT while using conventional language and not making exaggerated claims.</li>
-<li>$\mathbb{F}_1$: the preliminary programme of <a href="https://funworldseminar.wordpress.com/">their seminar</a> shows little evidence the $\mathbb{F}_1$-community learned from the past 20 years.</li>
-<li>Topos: Developing more general theory is not the way ahead, but concrete examples may carry surprises, even though <a href="https://lievenlebruyn.github.io/neverendingbooks/closing-in-on-gabriels-topos">Gabriel’s topos</a> will remain elusive.</li>
+<li>mathematical surfaces and seriality</li>
+<li>chaos, complexity, emergence</li>
+<li>packings and tilings</li>
+<li>optimization</li>
+<li>topology</li>
+<li>datascapes and multi-dimensionality</li>
 </ul>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/3hypecycles.png" width="100%"></p>
-<p>Clearly, you don’t agree, and that’s fine. We now have a common terminology, and you can point me to results or events I must have missed, forcing me to redraw my graph.</p>
+<p>In the description of the projects, cool math-topics are (sadly only) touched, including</p>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Ammann%E2%80%93Beenker_tiling">Amman tilings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Aperiodic_tiling#:~:text=An%20aperiodic%20tiling%20is%20a,known%20examples%20of%20aperiodic%20tilings.">Aperiodic tilings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Cellular_automaton">Cellular automata</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Chaos_theory">Chaos theory</a></li>
+<li><a href="https://prezi.com/oa4kt6-iby29/danzer-packing/">Danzer packings</a></li>
+<li><a ref="https://en.wikipedia.org/wiki/Fractal">Fractals</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Homology_(mathematics)">Homology</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Knot_theory">Knot theory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Classification_of_manifolds">Higher dimensional manifolds</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Minimal_surface">Minimal surfaces</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline#:~:text=Non%2Duniform%20rational%20basis%20spline,mathematical%20formulae)%20and%20modeled%20shapes.">NURBS</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tilings</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Singularity_theory">Singularity theory</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Voronoi_diagram">Voronoi diagrams</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Seifert_surface">Seifert surfaces</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Quasicrystal#:~:text=A%20quasiperiodic%20crystal%2C%20or%20quasicrystal,but%20it%20lacks%20translational%20symmetry.">Quasicrystals</a></li>
+</ul>
+<p>It will take me some time to find a balance between these two approaches. Common themes clearly are</p>
+<ul>
+<li><strong>Shapes</strong> : what is possible/impossible in 2D and 3D, and how can mathematics help us to find new exciting shapes (think minimal and Seifert surfaces, knot complements, etc.)</li>
+<li><strong>Symmetry</strong> : what is possible/impossible in 2D and 3D, and what can mathematics tell us about new symmetries (think emerging symmetries from aperiodic tilings and quasicrystals)</li>
+</ul>
+<p>Over the coming months I’ll be writing the course notes and may post about it here. For this reason I’ve included a new category <a href="https://lievenlebruyn.github.io/neverendingbooks/category/designermaths">DesignerMaths</a>.</p>
+<p>If you have suggestions, please let me know.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-hype-cycle-of-an-idea/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/designer-maths/#comments">2 Comments</a></span>		</div>
+	</article>
+	</div><div class="post-9722 post type-post status-publish format-standard hentry category-geometry category-groups category-number-theory tag-borcherds tag-carnahan tag-conway tag-lattice tag-leech tag-niemeier tag-norton tag-vetex-algebra entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice/">a monstrous unimodular lattice</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 30, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>An integral $n$-dimensional lattice $L$ is the set of all integral linear combinations<br>
+\[<br>
+L = \mathbb{Z} \lambda_1 \oplus \dots \oplus \mathbb{Z} \lambda_n \]<br>
+of base vectors $\{ \lambda_1,\dots,\lambda_n \}$ of $\mathbb{R}^n$, equipped with the usual (positive definite) inner product, satisfying<br>
+\[<br>
+(\lambda, \mu ) \in \mathbb{Z} \quad \text{for all $\lambda,\mu \in \mathbb{Z}$.} \]<br>
+But then, $L$ is contained in its dual lattice $L^* = Hom_{\mathbb{Z}}(L,\mathbb{Z})$, and if $L = L^*$ we say that $L$ is <em>unimodular</em>.</p>
+<p>If all $(\lambda,\lambda) \in 2 \mathbb{Z}$, we say that $L$ is an <em>even</em> lattice. Even unimodular lattices (such as the <a href="https://en.wikipedia.org/wiki/E8_lattice">$E_8$-lattice</a> or the $24$ <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>) are wonderful objects, but they can only live in dimensions $n$ which are multiples of $8$.</p>
+<p>Just like the <a href="https://en.wikipedia.org/wiki/Conway_group">Conway group</a> $Co_0 = .0$ is the group of rotations of the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> $\Lambda$, one might ask whether there is a very special lattice on which the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a> $\mathbb{M}$ acts faithfully by rotations. If such a lattice exists, it must live in dimension at least $196883$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://i.guim.co.uk/img/media/bc95794cf65cea461c38998357310576053a8cf9/0_55_1024_614/master/1024.jpg?width=445&amp;quality=45&amp;auto=format&amp;fit=max&amp;dpr=2&amp;s=48bd9bddca846a7afae589fd4fea01a3" width="100%"><br>
+Simon Norton (1952-2019) – <a href="https://www.theguardian.com/education/2019/feb/22/simon-norton-obituary">Photo Credit</a><br>
+</center>
+<p>A first hint of such a lattice is in Conway’s original paper <a href="https://eudml.org/doc/143210">A simple construction for the Fischer-Griess monster group</a> (but not in the corresponding chapter 29 of <a href="http://neilsloane.com/doc/splag.html">SPLAG</a>).</p>
+<p>Conway writes that <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Simon Norton</a> showed ‘by a very simple computations that does not even require knowledge of the conjugacy classes, that any $198883$-dimensional representation of the Monster must support an invariant algebra’, which, after adding an identity element $1$, we now know as the $196884$-dimensional <a href="https://en.wikipedia.org/wiki/Griess_algebra">Griess algebra</a>.</p>
+<p>Further, on page 529, Conway writes:</p>
+<blockquote><p>Norton has shown that the lattice $L$ spanned by vectors of the form $1,t,t \ast t’$, where $t$ and $t’$ are transposition vectors, is closed under the algebra multiplication and integral with respect to the doubled inner product $2(u,v)$. The dual quotient $L^*/L$ is cyclic of order some power of $4$, and we believe that in fact $L$ is unimodular.</p></blockquote>
+<p>Here, transposition vectors correspond to transpositions in $\mathbb{M}$, that is, elements of conjugacy class $2A$.</p>
+<p>I only learned about this lattice yesterday via the MathOverflow-post <a href="https://mathoverflow.net/questions/363373/a-lattice-with-monster-group-symmetries">A lattice with Monster group symmetries</a> by <a href="https://mathoverflow.net/users/39521/adam-p-goucher">Adam P. Goucher</a>.</p>
+<p>In his post, Adam considers the $196883$-dimensional lattice $L’ = L \cap 1^{\perp}$ (which has $\mathbb{M}$ as its rotation symmetry group), and asks for the minimal norm (squared) of a lattice point, which he believes is $448$, and for the number of minimal vectors in the lattice, which might be<br>
+\[<br>
+2639459181687194563957260000000 = 9723946114200918600 \times 27143910000 \]<br>
+the number of oriented arcs in the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">Monster graph</a>.</p>
+<p>Here, the Monster graph has as its vertices the elements of $\mathbb{M}$ in conjugacy class $2A$ (which has $9723946114200918600$ elements) and with an edge between two vertices if their product in $\mathbb{M}$ again belongs to class $2A$, so the valency of the graph must be $27143910000$, as explained in  that old post <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">the monster graph and McKay’s observation</a>.</p>
+<p>When I asked Adam whether he had more information about his lattice, he kindly informed me that Borcherds told him that the Norton lattice $L$ didn’t turn out to be unimodular after all, but that a unimodular lattice with monstrous symmetry had been constructed by <a href="http://www.math.tsukuba.ac.jp/~carnahan/">Scott Carnahan</a> in the paper <a href="https://www.emis.de/journals/SIGMA/2019/030/sigma19-030.pdf">A Self-Dual Integral Form of the Moonshine Module</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="http://www.math.tsukuba.ac.jp/~carnahan/board.jpeg" width="100%"><br>
+Scott Carnahan – <a href="http://www.math.tsukuba.ac.jp/~carnahan/">Photo Credit</a><br>
+</center>
+<p>The major steps (or better, the little bit of it I could grasp in this short time) in the construction of this unimodular $196884$-dimensional monstrous lattice might put a smile on your face if you are an affine scheme aficionado.</p>
+<p>Already in his paper <a href="https://math.berkeley.edu/~reb/papers/va/va.pdf">Vertex algebras, Kac-Moody algebras, and the Monster</a>, Richard Borcherds described an integral form of any lattice vertex algebra. We’ll be interested in the lattice vertex algebra $V_{\Lambda}$ constructed from the Leech lattice $\Lambda$ and call its integral form $(V_{\Lambda})_{\mathbb{Z}}$.</p>
+<p>One constructs the <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine#The_monster_module">Moonshine module</a> $V^{\sharp}$ from $V_{\Lambda}$ by a process called ‘cyclic orbifolding’, a generalisation of the <a href="https://www.elsevier.com/books/vertex-operator-algebras-and-the-monster/frenkel/978-0-12-267065-7">original construction</a> by Frenkel, Lepowsky and Meurman. In fact, there are now no less than <a href="https://arxiv.org/abs/1707.02954">51 constructions of the moonshine module</a>.</p>
+<p>One starts with a fixed point free rotation $r_p$ of $\Lambda$ in $Co_0$ of prime order $p \in \{ 2,3,5,7,13 \}$, which one can lift to an automorphism $g_p$ of the vertex algebra $V_{\Lambda}$ of order $p$ giving an isomorphism $V_{\Lambda}/g_p \simeq V^{\sharp}$ of vertex operator algebras over $\mathbb{C}$.</p>
+<p>For two distinct primes $p,p’ \in \{ 2,3,5,7,13 \}$ if $Co_0$ has an element of order $p.p’$ one can find one such $r_{pp’}$ such that $r_{pp’}^p=r_{p’}$ and $r_{pp’}^{p’}=r_p$, and one can lift $r_{pp’}$ to an automorphism $g_{pp’}$ of $V_{\Lambda}$ such that $V_{\Lambda}/g_{pp’} \simeq V_{\Lambda}$ as vertex operator algebras over $\mathbb{C}$.</p>
+<p>Problem is that these lifts of automorphisms and the isomorphisms are not compatible with the integral form $(V_{\Lambda})_{\mathbb{Z}}$ of $V_{\Lambda}$, but ‘essentially’, they can be performed on<br>
+\[<br>
+(V_{\Lambda})_{\mathbb{Z}} \otimes_{\mathbb{Z}} \mathbb{Z}[\frac{1}{pp’},\zeta_{2pp’}] \]<br>
+where $\zeta_{2pp’}$ is a primitive $2pp’$-th root of unity. These then give a $\mathbb{Z}[\tfrac{1}{pp’},\zeta_{2pp’}]$-form on $V^{\sharp}$.</p>
+<p>Next, one uses a lot of subgroup information about $\mathbb{M}$ to prove that these $\mathbb{Z}[\tfrac{1}{pp’},\zeta_{2pp’}]$-forms of $V^{\sharp}$ have $\mathbb{M}$ as their automorphism group.</p>
+<p>Then, using all his for different triples in $\{ 2,3,5,7,13 \}$ one can glue and use faithfully flat descent to get an integral form $V^{\sharp}_{\mathbb{Z}}$ of the moonshine module with monstrous symmetry and such that the inner product on $V^{\sharp}_{\mathbb{Z}}$ is positive definite.</p>
+<p>Finally, one looks at the weight $2$ subspace of $V^{\sharp}_{\mathbb{Z}}$ which gives us <del datetime="2021-04-30T15:00:49+00:00">our</del> <em>Carnahan’s</em> $196884$-dimensional unimodular lattice with monstrous symmetry!</p>
+<p>Beautiful as this is, I guess it will be a heck of a project to deduce even the simplest of facts about this wonderful lattice from running through this construction.</p>
+<p>For example, what is the minimal length of vectors? What is the number of minimal length vectors? And so on. All info you might have is very welcome.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9691 post type-post status-publish format-standard hentry category-art category-geometry category-stories tag-escher tag-impossible-geometry tag-lorentz tag-versteeg entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/eschers-stairs/">Escher’s stairs</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 28, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Stairways feature prominently in several drawings by <a href="https://en.wikipedia.org/wiki/M._C._Escher">Maurits Cornelis (“Mauk”) Escher</a>, for example in this lithograph print <a href="https://en.wikipedia.org/wiki/Relativity_(M._C._Escher)">Relativity</a> from 1953.<br>
+</p><center><br>
+<img decoding="async" src="https://heemkunderenkum.nl/wp-content/uploads/2015/01/escher1.jpg" width="100%"><br>
+Relativity (M. C. Escher) – <a href="https://heemkunderenkum.nl/de-arnhemse-jaren-van-maurits-cornelis-escher-2/">Photo Credit</a><br>
+</center>
+<p>From its <a href="https://en.wikipedia.org/wiki/Relativity_(M._C._Escher)">Wikipedia page</a>:</p>
+<blockquote><p>In the world of ‘Relativity’, there are three sources of gravity, each being orthogonal to the two others.<br>
+Each inhabitant lives in one of the <a href="https://en.wikipedia.org/wiki/Gravitational_potential">gravity wells</a>, where normal physical laws apply.<br>
+There are sixteen characters, spread between each gravity source, six in one and five each in the other two.<br>
+The apparent confusion of the lithograph print comes from the fact that the three gravity sources are depicted in the same space.<br>
+The structure has seven stairways, and each stairway can be used by people who belong to two different gravity sources.</p></blockquote>
+<p>Escher’s inspiration for “Relativity” (h/t <a href="https://twitter.com/GerardWesty31/status/1386374176118874112">Gerard Westendorp on Twitter</a>) were his recollections of the staircases in his old secondary school in Arnhem, the <a href="https://rijksmonumenten.nl/monument/516846/lorentz-hbs/arnhem/">Lorentz HBS</a>.<br>
+The name comes from the Dutch physicist and Nobel prize winner <a href="https://en.wikipedia.org/wiki/Hendrik_Lorentz">Hendrik Antoon Lorentz</a> who attended from 1866 to 1869, the “Hogere Burger School” in Arnhem, then at a different location (Willemsplein).</p>
+<p></p><center><br>
+<img decoding="async" src="https://imgg.rgcdn.nl/2146c26f8703449381776a30b315232a/opener/Inspiratie-van-Escher-verkocht.jpg" width="100%"><br>
+Stairways Lorentz HBS in Arnhem – <a href="https://www.omroepgelderland.nl/nieuws/2019011/Inspiratie-van-Escher-verkocht">Photo Credit</a><br>
+</center>
+<p>Between 1912 and 1918 Mauk Escher attended the Arnhem HBS, located in the Schoolstraat and build in 1904-05 by the architect <a href="https://nl.wikipedia.org/wiki/Gerrit_Versteeg">Gerrit Versteeg</a>. The school building is constructed around a monumental central stairway.</p>
+<p></p><center><br>
+<img decoding="async" src="https://docplayer.nl/docs-images/91/106563182/images/1-0.jpg" width="100%"><br>
+Arnhem HBS – G. Versteeg 1904-05 – <a href="https://docplayer.nl/106563182-Gemeente-arnhem-schoolgebouw-voormalige-lorentz-h-b-s-schoolstraat-35-arnhem-bouwhistorische-quick-scan-en-waardenbepaling.html">Photo Credit</a><br>
+</center>
+<p></p><center><br>
+<img decoding="async" src="https://heemkunderenkum.nl/wp-content/uploads/2015/01/escher7.jpg" width="100%"><br>
+Plan HBS-Arnhem by G. Versteeg – <a href="https://heemkunderenkum.nl/de-arnhemse-jaren-van-maurits-cornelis-escher-2/">Photo Credit</a><br>
+</center>
+<p>If you flip the picture below in the vertical direction, the two side-stairways become accessible to figures living in an opposite gravitation field.</p>
+<p></p><center><br>
+<img decoding="async" src="https://www.museumkijker.nl/wp-content/uploads/2014/11/B-Escher-HBS-Arnhem-centrale-trappenhuis-impressie-Foto-Studio-Gerrit-Schreurs-2014-600x587.jpg" width="100%"><br>
+Central staircase HBS Arnhem – <a href="https://www.museumkijker.nl/de-hel-van-arnhem-van-maurits-escher-voortaan-paleis-lange-voorhout/b-escher-hbs-arnhem-centrale-trappenhuis-impressie-foto-studio-gerrit-schreurs-2014/">Photo Credit</a><br>
+</center>
+<p>There’s an excellent post on the <a href="https://heemkunderenkum.nl/de-arnhemse-jaren-van-maurits-cornelis-escher-2/">Arnhem-years of Mauk Escher</a> by Pieter van der Kuil. Unfortunately (for most of you) in Dutch, but perhaps Google translate can do its magic here.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/eschers-stairs/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9248 post type-post status-publish format-standard hentry category-books category-geometry category-stories tag-boston tag-deutsch tag-haxo tag-mobius tag-paris entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/ghost-metro-stations/">Ghost metro stations</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 1, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways">the strange logic of subways</a> I’ve used a small part of the Parisian metro-map to illustrate some of the bi-Heyting operations on directed graphs.<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/met5.jpg" width="100%"><br>
+</center>
+<p>Little did I know that this metro-map gives only a partial picture of the underground network. The Parisian metro has several <a href="https://en.wikipedia.org/wiki/Ghost_stations_of_the_Paris_M%C3%A9tro">ghost stations</a>, that is, stations that have been closed to the public and are no longer used in commercial service. One of these is the <a href="https://en.wikipedia.org/wiki/Haxo_(Paris_M%C3%A9tro)">Haxo metro station</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://www.affiches-parisiennes.com/content/images/2020/01/09/9624/400483456124b9fef2448b-ld.jpg" width="100%"><br>
+Haxo metro station – <a href="https://www.affiches-parisiennes.com/haxo-le-fantome-oublie-du-grand-paris-9624.html">Photo Credit</a><br>
+</center>
+<p>The station is situated on a line which was constructed in the 1920s between Porte des Lilas (line 3bis) and Pré-Saint-Gervais (line 7bis), see light and dark green on the map above . A single track was built linking Place des Fêtes to Porte des Lilas, known as la voie des Fêtes, with one intermediate station, Haxo.</p>
+<p></p><center><br>
+<img decoding="async" src="http://jcpatat.nerim.net/paris/metro/haxo.gif" width="80%"><br>
+</center>
+<p>For traffic in the other direction, another track was constructed linking Porte des Lilas to Pré Saint-Gervais, with no intermediate station, called la voie navette. Haxo would have been a single-direction station with only one platform.</p>
+<p>But, it was never used, and no access to street level was ever constructed. Occasional special enthusiast trains call at Haxo for <a href="https://www.flickr.com/photos/fcrozat/245840137/in/set-72157594288422194/">photography</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://www.affiches-parisiennes.com/content/images/2020/01/09/9624/1280px-voiesnavette-fetes-plandesvoies-ld.jpg" width="100%"><br>
+</center>
+<p>Apart from the Haxo ‘station morte’ (dead station), these maps show another surprise, a ‘quai mort’ (dead platform) known as <a href="https://www.francetvinfo.fr/culture/cinema/metro-porte-des-lilas-la-station-fantome-reservee-au-cinema_3330561.html">Porte des Lilas – Cinema</a>. You can hire this platform for a mere 200.000 Euro/per day for <a href="https://fr.wikipedia.org/wiki/Porte_des_Lilas_(m%C3%A9tro_de_Paris)#Station_%C2%AB_Cin%C3%A9ma_%C2%BB">film shooting</a>.</p>
+<p>For example, <a href="https://fr.wikipedia.org/wiki/Le_Fabuleux_Destin_d%27Am%C3%A9lie_Poulain">Le fabuleux destin d’Amelie Poulin</a> has a scene shot there. In the film the metro station is called ‘Abbesses’ (3.06 into the clip)</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/WGD78ycQn_8?start=186" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>There is a project to re-open the ghost station Haxo for public transport. From a mathematical perspective, this may be dangerous.</p>
+<p>Remember <a href="https://lievenlebruyn.github.io/neverendingbooks/the-subway-singularity">the subway singularity?</a></p>
+<p>In the famous story <a href="https://openlab.citytech.cuny.edu/elliseng1710sp2018/files/2018/02/AJ-Deutsch-A-Subway-Named-Mobius.pdf">A subway named Mobius</a> by A. J. Deutsch, the Boylston shuttle on the Boiston subway went into service on March 3rd, tying together the seven principal lines, on four different levels. A day later, train 86 went missing on the Cambridge-Dorchester line…</p>
+<p>The Harvard algebraist R. Tupelo suggested the train might have hit a node, a singularity. By adding the <a href="https://en.wikipedia.org/wiki/Boylston_(MBTA_station)">Boylston</a> shuttle, the connectivity of the subway system had become infinite…</p>
+<p>Now that we know of the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways">strange logic of subways</a>, an alternative explanation of this accident might be that by adding the Boylston shuttle, the logic of the Boston subway changed dramatically.</p>
+<p>This can also happen in Paris.</p>
+<p>I know, I’ve linked already to the movie <a href="https://en.wikipedia.org/wiki/Moebius_(1996_film)">‘Moebius’</a> by Gustavo Mosquera, based on Deutsch’s story, set in Buenos Aires.</p>
+<p>But, if you have an hour to spend, here it is again.</p>
+<p> <iframe src="https://player.vimeo.com/video/70886609?title=0&amp;byline=0&amp;portrait=0" width="640" height="512" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/ghost-metro-stations/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-9422 post type-post status-publish format-standard hentry category-geometry category-groups tag-kneser tag-leech tag-niemeier entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/know-thy-neighbours/">Know thy neighbours</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 24, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Two lattices $L$ and $L’$ in the same vector space are called <strong>neighbours</strong> if their intersection $L \cap L’$ is of index two in both $L$ and $L’$.</p>
+<p>In 1957, <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Martin Kneser</a> gave a method to find all unimodular lattices (of the same dimension and signature) starting from one such unimodular lattice, finding all its neighbours, and repeating this with the new lattices obtained.</p>
+<p>In other words, <strong>Kneser’s neighbourhood graph</strong>, with vertices the unimodular lattices (of fixed dimension and signature) and edges between them whenever the lattices are neighbours, is connected.</p>
+<p></p><center><br>
+<img decoding="async" src="https://opc.mfo.de/photoNormal?id=19761" width="60%"><br>
+Martin Kneser (1928-2004) – <a href="https://opc.mfo.de/detail?photo_id=19761">Photo Credit</a><br>
+</center>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour">Last time</a>, we’ve constructed the Niemeier lattice $(A_1^{24})^+$ from the binary Golay code $\mathcal{C}_{24}$<br>
+\[<br>
+L = (A_1^{24})^+ = \mathcal{C}_{24} \underset{\mathbb{F}_2}{\times} (A_1^{24})^* = \{ \tfrac{1}{\sqrt{2}} \vec{v} ~|~\vec{v} \in \mathbb{Z}^{\oplus 24},~v=\vec{v}~mod~2 \in \mathcal{C}_{24} \} \]<br>
+With hindsight, we know that $(A_1^{24})^+$ is the unique neighbour of the Leech lattice in the Kneser neighbourhood graph of the positive definite, even unimodular $24$-dimensional lattices, aka the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>.</p>
+<p>Let’s try to construct the Leech lattice $\Lambda$ from $L=(A_1^{24})^+$ by Kneser’s neighbour-finding trick.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/NeighbourGraph24.jpg" width="60%"><br>
+</center>
+<p>Sublattices of $L$ of index two are in one-to-one correspondence with non-zero elements in $L/2L$. Take $l \in L – 2L$ and $m \in L$ such that the inner product  $l.m$ is odd, then<br>
+\[<br>
+L_l = \{ x \in L~|~l.x~\text{is even} \} \]<br>
+is an index two sublattice because $L = L_l \sqcup (L_l+m)$. By definition $l.x$ is even for all $x \in L_l$ and therefore $\frac{l}{2} \in L_l^*$. We have this situation<br>
+\[<br>
+L_l \subsetneq L = L^* \subsetneq L_l^* \]<br>
+and $L_l^*/L_l \simeq \mathbb{F}_2 \oplus \mathbb{F}_2$, with the non-zero elements represented by $\{ \frac{l}{2}, m, \frac{l}{2}+m \}$. That is,<br>
+\[<br>
+L_l^* = L_l \sqcup (L_l+m) \sqcup (L_l+\frac{l}{2}) \sqcup (L_l+(\frac{l}{2}+m)) \]<br>
+This gives us three lattices<br>
+\[<br>
+\begin{cases}<br>
+M_1 &amp;= L_l \sqcup (L_l+m) = L \\<br>
+M_2 &amp;= L_l \sqcup (L_l+\frac{l}{2}) \\<br>
+M_3 &amp;= L_l \sqcup (L_l+(\frac{l}{2}+m))<br>
+\end{cases}<br>
+\]<br>
+and all three of them are unimodular because<br>
+\[<br>
+L_l \subsetneq M_i \subseteq M_i^* \subsetneq L_l^* \]<br>
+and $L_l$ is of index $4$ in $L_l^*$.</p>
+<p>Now, let’s assume the norm of $l$, that is, $l.l \in 4 \mathbb{Z}$. Then, either the norm of $\frac{l}{2}$ is odd (but then the norm of $\frac{l}{2}+m$ must be even), or the norm of $\frac{l}{2}$ is even, in which case the norm of $\frac{l}{2}+m$ is odd.</p>
+<p>That is, either $M_2$ or $M_3$ is an even unimodular lattice, the other one being an odd unimodular lattice.</p>
+<p>Let’s take for $l$ and $m$ the vectors $\lambda = \frac{1}{\sqrt{2}} (1,1,\dots,1) \in L – 2L$ and $\mu = \sqrt{2}(1,0,\dots,0) \in L$, then<br>
+\[<br>
+\lambda.\lambda = \frac{1}{2}\times 24 = 12 \quad \text{and} \quad \mu.\lambda = 1 \]<br>
+Because $\frac{\lambda}{2}.\frac{\lambda}{2} = \frac{12}{4}=3$ is odd, we have that<br>
+\[<br>
+\Lambda = L_{\lambda} \sqcup (L_{\lambda} + (\frac{\lambda}{2} + \mu)) \]<br>
+is an even unimodular lattice, which is the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a>, and<br>
+\[<br>
+\Lambda_{odd} = L_{\lambda} \sqcup (L_{\lambda} + \frac{\lambda}{2}) \]<br>
+is an odd unimodular lattice, called the <a href="http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/oddLeech.html">odd Leech lattice</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://mathshistory.st-andrews.ac.uk/Biographies/Leech/Leech.jpeg" width="50%"><br>
+John Leech (1926-1992) – <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Leech/pictdisplay/">Photo Credit</a><br>
+</center>
+<p>Let’s check that these are indeed the Leech lattices, meaning that they do not contain roots (vectors of norm two).</p>
+<p>The only roots in $L = (A_1^{24})^+$ are the $48$ roots of $A_1^{24}$ and they are of the form $\pm \sqrt{2} [ 1, 0^{23} ]$, but none of them lies in $L_{\lambda}$ as their inproduct with $\lambda$ is one. So, all non-zero vectors in $L_{\lambda}$ have norm $\geq 4$.</p>
+<p>As for the other part of $\Lambda$ and $\Lambda_{odd}$<br>
+\[<br>
+(L_{\lambda} + \frac{\lambda}{2}) \sqcup (L_{\lambda} + \mu + \frac{\lambda}{2}) = (L_{\lambda} \sqcup (L_{\lambda}+\mu))+\frac{\lambda}{2} = L + \frac{\lambda}{2} \]<br>
+From the description of $L=(A_1^{24})^+$ it follows that every coordinate of a vector in $L + \frac{\lambda}{2}$ is of the form<br>
+\[<br>
+\frac{1}{\sqrt{2}}(v+\frac{1}{2}) \quad \text{or} \quad \frac{1}{\sqrt{2}}(v+\frac{3}{2}) \]<br>
+with $v \in 2 \mathbb{Z}$, with the second case instances forming a codeword in $\mathcal{C}_{24}$. In either case, the square of each of the $24$ coordinates is $\geq \frac{1}{8}$, so the norm of such a vector must be $\geq 3$, showing that there are no roots in this region either.</p>
+<p>If one takes for $l$ a vector of the form $\frac{1}{\sqrt{2}} v = \frac{1}{\sqrt{2}}[1^a,0^{24-a}]$ where $a=8,12$ or $16$ and $v \in \mathcal{C}_{24}$, takes $m=\mu$ as before, and repeats the construction, one gets the other Niemeier-neighbours of $(A_1^{24})^+$, that is, the lattices $(A_2^{12})^+$, $(A_3^8)^+$ and $(D_4^6)^+$.</p>
+<p>For $a=12$ one needs a slightly different argument, see section 0.2 of <a href="https://math.berkeley.edu/~reb/papers/thesis/thesis.pdf">Richard Borcherds’ Ph.D. thesis</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/know-thy-neighbours/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -305,7 +460,7 @@ Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai
 <span aria-current="page" class="page-numbers current">8</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/9/">9</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/34/">34</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/21/">21</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/9/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -321,7 +476,7 @@ Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">10253</span>
+        <span class="ssp-id" style="display:none">9422</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
