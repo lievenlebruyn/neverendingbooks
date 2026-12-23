@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,103 +147,481 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>topology</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-372 post type-post status-publish format-standard hentry category-featured tag-connes tag-galois tag-topology entry">
+	<div class="post-76 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-geometry tag-google tag-klein tag-noncommutative tag-representations tag-riemann tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/adeles-and-ideles/">adeles and ideles</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-noncommutative-manifold-of-a-riemann-surface/">the noncommutative manifold of a Riemann surface</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 29, 2008 by lieven	</p>
+		Published March 16, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Before we can even attempt to describe the adelic description of the Bost-Connes Hecke algebra and its symmetries, we’d probably better recall the construction and properties of adeles and ideles. Let’s start with the <a href="http://amadeus.inria.fr/gaubert/papers.html">p-adic numbers</a> $\hat{\mathbb{Z}}_p $ and its field of fractions $\hat{\mathbb{Q}}_p $. For p a prime number we can look at the finite rings $\mathbb{Z}/p^n \mathbb{Z} $ of all integer classes modulo $p^n $. If two numbers define the same element in $\mathbb{Z}/p^n\mathbb{Z} $ (meaning that their difference is a multiple of $p^n $), then they certainly define the same class in any $\mathbb{Z}/p^k \mathbb{Z} $ when $k \leq n $, so we have a sequence of ringmorphisms between finite rings</p>
-<p>$ \ldots \rightarrow^{\phi_{n+1}} \mathbb{Z}/p^n \mathbb{Z} \rightarrow^{\phi_n} \mathbb{Z}/p^{n-1}\mathbb{Z} \rightarrow^{\phi_{n-1}} \ldots \rightarrow^{\phi_3} \mathbb{Z}/p^2\mathbb{Z} \rightarrow^{\phi_2} \mathbb{Z}/p\mathbb{Z} $</p>
-<p>The ring of <strong>p-adic integers</strong> $\hat{\mathbb{Z}}_p $ can now be defined as the collection of all (infinite) sequences of elements $~(\ldots,x_n,x_{n-1},\ldots,x_2,x_1) $ with $x_i \in \mathbb{Z}/p^i\mathbb{Z} $ <strong>such that</strong><br>
-$\phi_i(x_i) = x_{i-1} $ for all natural numbers $i $. Addition and multiplication are defined componentswise and as all the maps $\phi_i $ are ringmorphisms, this produces no compatibility problems.</p>
-<p>One can put a topology on $\hat{\mathbb{Z}}_p $ making it into a compact ring. Here’s the trick : all components $\mathbb{Z}/p^n \mathbb{Z} $ are finite so they are compact if we equip these sets with the discrete topology (all subsets are opens). But then, <a href="http://en.wikipedia.org/wiki/Tychonoff's_theorem">Tychonov’s product theorem</a> asserts that the product-space $\prod_n \mathbb{Z}/n \mathbb{Z} $ with the product topology  is again a compact topological space. As $\hat{\mathbb{Z}}_p $ is a closed subset, it is compact too.</p>
-<p>By construction, the ring $\hat{\mathbb{Z}}_p $ is a domain and hence has a field of fraction which we will denote by $\hat{\mathbb{Q}}_p $. These rings give the p-local information of the rational numbers $\mathbb{Q} $. We will now ‘glue together’ these local data over all possible prime numbers $p $ into <strong>adeles</strong>. So, forget the above infinite product used to define the p-adics, below we will work with another infinite product, one factor for each prime number.</p>
-<p>The <strong>adeles</strong> $\mathcal{A} $ are the restricted product of the $\hat{\mathbb{Q}}_p $ over $\hat{\mathbb{Z}}_p $ for all prime numbers p. By ‘restricted’ we mean that elements of $\mathcal{A} $ are exactly those infinite vectors $a=(a_2,a_3,a_5,a_7,a_{11},\ldots ) = (a_p)_p \in \prod_p \hat{\mathbb{Q}}_p $ such that all but finitely of the components $a_p \in \hat{\mathbb{Z}}_p $. Addition and multiplication are defined component-wise and the restriction condition is compatible with both adition and multiplication. So, $\mathcal{A} $ is the <strong>adele ring</strong>. Note that most people call this $\mathcal{A} $ the finite Adeles as we didn’t consider infinite places, i will distinguish between the two notions by writing adeles resp. Adeles for the finite resp. the full blown version. The adele ring $\mathcal{A} $ has as a subring the infinite product $\mathcal{R} = \prod_p \hat{\mathbb{Z}}_p $. If you think of $\mathcal{A} $ as a version of $\mathbb{Q} $ then $\mathcal{R} $ corresponds to $\mathbb{Z} $ (and next time we will see that there is a lot more to this analogy).</p>
-<p>The <strong>ideles</strong> are the group of invertible elements of the ring $\mathcal{A} $, that is, $\mathcal{I} = \mathcal{A}^{\ast} $. That s, an element is an infinite vector $i = (i_2,i_3,i_5,\ldots) = (i_p)_p $ with all $i_p \in \hat{\mathbb{Q}}_p^* $ and for all but finitely many primes we have that $i_p \in \hat{\mathbb{Z}}_p^* $.</p>
-<p>As we will have to do explicit calculations with ideles and adeles we need to recall some facts about the structure of the unit groups $\hat{\mathbb{Z}}_p^* $ and $\hat{\mathbb{Q}}_p^* $. If we denote $U = \hat{\mathbb{Z}}_p^* $, then projecting it to the unit group of each of its components we get for each natural number n an exact sequence of groups</p>
-<p>$1 \rightarrow U_n \rightarrow U \rightarrow (\mathbb{Z}/p^n \mathbb{Z})^* \rightarrow 1 $. In particular, we have that $U/U_1 \simeq (\mathbb{Z}/p\mathbb{Z})^* \simeq \mathbb{Z}/(p-1)\mathbb{Z} $ as the group of units of the finite field $\mathbb{F}_p $ is cyclic of order p-1. But then, the induced exact sequence of finite abalian groups below splits</p>
-<p>$1 \rightarrow U_1/U_n \rightarrow U/U_n \rightarrow \mathbb{F}_p^* \rightarrow 1 $ and as the unit group $U = \underset{\leftarrow}{lim} U/U_n $ we deduce that $U = U_1 \times V $ where $\mathbb{F}_p^* \simeq V = { x \in U | x^{p-1}=1 } $ is the specified unique subgroup of $U $ of order p-1. All that remains is to determine the structure of $U_1 $. If $p \not= 2 $, take $\alpha = 1 + p \in U_1 – U_2 $ and let $\alpha_n \in U_1/U_n $ denote the image of $\alpha $, then one verifies that $\alpha_n $ is a cyclic generator of order $p^{n-1} $ of $U_1/U_n $.</p>
-<p>But then, if we denote the isomorphism $\theta_n~:~\mathbb{Z}/p^{n-1} \mathbb{Z} \rightarrow U_1/U_n $ between the ADDITIVE group $\mathbb{Z}/p^{n-1} \mathbb{Z} $ and the MULTIPLICATIVE group $U_1/U_n $ by the map $z \mapsto \alpha_n^z $, then we have a compatible commutative diagram</p>
-<p>[tex]\xymatrix{\mathbb{Z}/p^n \mathbb{Z} \ar[r]^{\theta_{n+1}} \ar[d] &amp; U_1/U_{n+1} \ar[d] \\<br>
-\mathbb{Z}/p^{n-1} \mathbb{Z} \ar[r]^{\theta_n} &amp; U_1/U_n}[/tex]</p>
-<p>and as $U_1 = \underset{\leftarrow}{lim}~U_1/U_n $ this gives an isomorphism between the multiplicative group $U_1 $ and the additive group of $\hat{\mathbb{Z}}_p $. In case $p=2 $ we have to start with an element $\alpha \in U_2 – U_3 $ and repeat the above trick. Summarizing we have the following structural information about the unit group of p-adic integers</p>
-<p>$\hat{\mathbb{Z}}_p^* \simeq \begin{cases} \hat{\mathbb{Z}}_{p,+} \times \mathbb{Z}/(p-1)\mathbb{Z}~(p \not= 2) \\ \hat{\mathbb{Z}}_{2,+} \times \mathbb{Z}/2 \mathbb{Z}~(p=2) \end{cases}$</p>
-<p>Because every unit in $\hat{\mathbb{Q}}_p^* $ can be written as $p^n u $ with $u \in \hat{\mathbb{Z}}_p^* $ we deduce from this also the structure of the unit group of the p-adic field</p>
-<p>$\hat{\mathbb{Q}}_p^* \simeq \begin{cases} \mathbb{Z} \times \hat{\mathbb{Z}}_{p,+} \times \mathbb{Z}/(p-1)\mathbb{Z}~(p \not= 2) \\ \mathbb{Z} \times \hat{\mathbb{Z}}_{2,+} \times \mathbb{Z}/2 \mathbb{Z}~(p=2) \end{cases} $</p>
-<p>Right, now let us start to make the connection with the apparently abstract ringtheoretical post from last time where we introduced <strong>semigroup crystalline graded</strong> rings without explaining why we wanted that level of generality.</p>
-<p>Consider the semigroup $\mathcal{I} \cap \mathcal{R} $, that is all ideles $i = (i_p)_p $ with all $i_p = p^{n_p} u_p $ with $u_p \in \hat{\mathbb{Z}}_p^* $ and $n_p \in \mathbb{N} $ with $n_p=0 $ for all but finitely many primes p. Then, we have an exact sequence of semigroups</p>
-<p>$1 \rightarrow \mathcal{G} \rightarrow \mathcal{I} \cap \mathcal{R} \rightarrow^{\pi} \mathbb{N}^+_{\times} \rightarrow 1 $ where the map is defined (with above notation) $\pi(i) = \prod_p p^{n_p} $ and exactness follows from the above structural results when we take $\mathcal{G} = \prod_p \hat{\mathbb{Z}}_p^* $.</p>
-<p>This gives a glimpse of where we are heading. Last time we identified the Bost-Connes Hecke algebra $\mathcal{H} $ as a bi-crystalline group graded algebra determined by a $\mathbb{N}^+_{\times} $-semigroup crystalline graded algebra over the group algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $. Next, we will entend this construction starting from a $\mathcal{I} \cap \mathcal{R} $-semigroup crystalline graded algebra over the same group algebra. The upshot is that we will have a natural action by automorphisms of the group $\mathcal{G} $ on the Bost-Connes algebra. And… the group $\mathcal{G} = \prod_p \hat{\mathbb{Z}}_p^* $ is the Galois group of the cyclotomic field extension $\mathbb{Q}^{cyc} $!</p>
-<p>But, in order to begin to understand this, we will need to brush up our rusty knowledge of algebraic number theory…</p>
+			<p>The<br>
+natural habitat of this lesson is a bit further down the course, but it<br>
+was called into existence by a comment/question by<br>
+Kea</p>
+<blockquote><p> I don’t yet quite see where the nc<br>
+manifolds are, but I guess that’s coming. </p></blockquote>
+<p>As<br>
+I’m enjoying telling about all sorts of sources of finite dimensional<br>
+representations of $SL_2(\mathbb{Z}) $ (and will carry on doing so for<br>
+some time), more people may begin to wonder where I’m heading. For this<br>
+reason I’ll do a couple of very elementary posts on simple examples of<br>
+noncommutative manifolds.</p>
+<p>I realize it is ‘bon ton’ these days<br>
+to say that noncommutative manifolds are virtual objects associated to<br>
+noncommutative algebras and that the calculation of certain invariants<br>
+of these algebras gives insight into the topology and/or geometry of<br>
+these non-existent spaces. My own attitude to noncommutative geometry is<br>
+different : to me, noncommutative manifolds are genuine sets of points<br>
+equipped with a topology and other structures which I can use as a<br>
+mnemotechnic device to solve the problem of interest to me which is the<br>
+classification of all finite dimensional representations of a smooth<br>
+noncommutative algebra.</p>
+<p>Hence, when I speak of the<br>
+‘noncommutative manifold of $SL_2(\mathbb{Z}) $’ Im after an object<br>
+containing enough information to allow me (at least in principle) to<br>
+classify the isomorphism classes of all finite dimensional<br>
+$SL_2(\mathbb{Z}) $-representations. The whole point of this course is<br>
+to show that such an object exists and that we can make explicit<br>
+calculations with it.  But I’m running far ahead. Let us start with<br>
+an elementary question :</p>
+<p><strong>Riemann surfaces are examples of<br>
+noncommutative manifolds, so what is the noncommutative picture of<br>
+them?</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/noncRiemann.jpg" style="float:left;margin-right:10px;"><br>
+I’ve browsed the Google-pictures a bit and a picture<br>
+coming close to my mental image of the noncommutative manifold of a<br>
+Riemann surface locally looks like  the picture on the left. Here, the checkerboard-surface is part of the Riemann surface<br>
+and the extra structure consists in putting in each point of the Riemann<br>
+surface a sphere, reflecting the local structure of the Riemann surface<br>
+near the point. In fact, my picture is slightly different : I want to<br>
+draw a loop in each point of the Riemann surface, but Ill explain why<br>
+the two pictures are equivalent and why they present a solution to the<br>
+problem of classifying all finite dimensional representations of the<br>
+Riemann surface.  After all why do we draw and study Riemann<br>
+surfaces? Because we are interested in the solutions to equations. For<br>
+example, the points of the _Kleinian quartic Riemann<br>
+surface_  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/kleincolour.jpg" width='\"200\"' style="float:right;margin-left:10px;">  give us all solutions <a href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/5/abc">tex</a> \in<br>
+\mathbb{C}^3 $ to the equation $X^3Y+Y^3Z+Z^3X=0 $. If (a,b,c) is such<br>
+a solution, then so are all scalar multiples $(\lambda a,\lambda<br>
+b,\lambda c) $ so we may as well assume that the Z$coordinate is equal<br>
+to 1 and are then interested in finding the solutions <a href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/5/ab">tex</a> \in<br>
+\mathbb{C}^2 $ to the equation $X^3Y+Y^3+X=0 $ which gives us an affine<br>
+patch of the Kleinian quartic (in fact, these solutions give us all<br>
+points except for two, corresponding to the _points at infinity_ needed<br>
+to make the picture compact so that we can hold it in our hand and look<br>
+at it from all sides. These points at infinity correspond to the trivial<br>
+solutions (1,0,0) and (0,1,0)).</p>
+<p>What is the connection<br>
+between points on this Riemann surface and representations? Well, if<br>
+(a,b) is a solution to the equation $X^3Y+Y^3+X=0 $, then we have a<br>
+_one-dimensional representation_ of the affine _coordinate ring_<br>
+$\mathbb{C}[X,Y]/(X^3Y+Y^3+X) $, that is, an algebra<br>
+morphism</p>
+<p>$\mathbb{C}[X,Y]/(X^3Y+Y^3+X) \rightarrow \mathbb{C} $</p>
+<p>defined by sending X to a and Y to b.<br>
+Conversely, any such one-dimensonal representation gives us a solution<br>
+(look at the images of X and Y and these will be the coordinates of<br>
+a solution).  Thus, commutative algebraic geometry of smooth<br>
+curves (that is Riemann surfaces if you look at the ‘real’ picture)<br>
+can be seen as the study of one-dimensional representations of their<br>
+smooth coordinate algebras. In other words, the classical Riemann<br>
+surface gives us already the classifcation of all one-dimensional<br>
+representations, so now we are after the ‘other ones’.</p>
+<p>In<br>
+noncommtative algebra it is not natural to restrict attention to algebra<br>
+maps to $\mathbb{C} $, at least we would also like to include algebra<br>
+maps to $n \times n $ matrices $M_n(\mathbb{C}) $. An n-dimensional<br>
+representation of the coordinate algebra of the Klein quartic is an<br>
+algebra map</p>
+<p>$\mathbb{C}[X,Y]/(X^3Y+Y^3+X) \rightarrow M_n(\mathbb{C}) $</p>
+<p>That is, we want to find all pairs of $n \times n $ matrices A and B satisfying the following<br>
+matrix-identities</p>
+<p>$A.B=B.A $ and $A^3.B+B^3+A=0_n $</p>
+<p>The<br>
+first equation tells us that the two matrices must commute (because we<br>
+took commuting variables X and Y) and the second equation really is<br>
+a set of $n^2 $-equations in the matrix-entries of A and<br>
+B.</p>
+<p>There is a sneaky way to get lots of such matrix-couples<br>
+from a given solution (A,B), namely by _simultaneous conjugation_.<br>
+That is, if $C \in GL_n(\mathbb{C}) $ is any invertible $n \times n $<br>
+matrix, then also the matrix-couple  $~(C^{-1}.A.C,C^{-1}.B.C) $<br>
+satisfies all the required equations (write the equations out and notice<br>
+that middle terms of the form $C.C^{-1} $ cancel out and check that one<br>
+then obtains the matrix-identities </p>
+<p>$C^{-1} A B C = C^{-1} BA C $ and $C^{-1}(A^3B+B^3+A)C = 0_n $</p>
+<p>which are satisfied because<br>
+(A,B) was supposed to be a solution). We then say that these two<br>
+n-dimensional representations are _isomorphic_ and naturally we are<br>
+only interested in classifying the isomorphism classes of all<br>
+representations.</p>
+<p>Using classical commutative algebra theory of<br>
+Dedekind domains (such as the coordinate ring $\mathbb{C}[X,Y]/(X^3Y+Y^3+X) $)<br>
+allows us to give a complete solution to this problem. It says that any<br>
+n-dimensional representation is determined up to isomorphism by the<br>
+following geometric/combinatorial data</p>
+<ul>
+<li>a finite set of points $P_1,P_2,\dots,P_k $ on the Riemann surface with $k \leq n $.   </li>
+<li>a set of positive integers $a_1,a_2,\dots,a_k $ associated to these pointssatisfying $a_1+a_2+\dots_a_k=n $.   </li>
+<li>for each $a_i $ a <a href="http://en.wikipedia.org/wiki/Partition_number_theory">partition</a> of $a_i $ (that is, a decreasing sequence of numbers with total sum<br>
+$a_i $).    </li>
+</ul>
+<p>To encode this classification I’ll use the mental<br>
+picture of associating to every point of the Klein quartic a small<br>
+loop.  $\xymatrix{\vtx{}<br>
+\ar@(ul,ur)} $   Don\’t get over-exited about this<br>
+noncommutative manifold picture of the Klein quartic, I do not mean to<br>
+represent something like closed strings emanating from all points of the<br>
+Riemann surface or any other fanshi-wanshi interpretation. Just as<br>
+Feynman-diagrams allow the initiated to calculate probabilities of<br>
+certain interactions, the <strong>noncommutative manifold</strong> allows the<br>
+initiated to classify finite dimensional representations.</p>
+<p>Our<br>
+mental picture of the noncommutative manifold of the Klein quartic, that<br>
+is : the points of the Klein quartic together with a loop in each point,<br>
+will tell the initiated quite a few things, such as :  The fact<br>
+that there are no arrows between distict points, tells us that the<br>
+classification problem splits into local problems in a finite number of<br>
+points. Technically, this encodes the fact that there are no nontrivial<br>
+extensions between different simples in the commutative case. This will<br>
+drastically change if we enter the noncommutative world…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/noncRiemann2.jpg" style="float:left;margin-right:10px;"> The fact that there is one loop in each point, tells us that<br>
+the local classification problem in that point is the same as that of<br>
+classifying nilpotent matrices upto conjugation (which, by the Jordan<br>
+normal form result, are classified by partitions)     Moreover,<br>
+the fact that there is one loop in each point tells us that the local<br>
+structure of simple representations near that point (that is, the points<br>
+on the Kleinian quartic lying nearby) are classified as the simple<br>
+representations of the polynmial algebra $\mathbb{C}[x] $ (which are the<br>
+points on the complex plane, giving the picture<br>
+of the Riemann sphere in each point reflecting the local<br>
+neighborhood of the point on the Klein quartic)</p>
+<p>In general, the<br>
+noncommutative manifold associated to a noncommutative smooth algebra<br>
+will be of a similar geometric/combinatorial nature. Typically, it will<br>
+consist of a geometric collection of points and arrows and loops between<br>
+these points. This data will then allow us to reduce the classification<br>
+problem to that of _quiver-representations_ and will allow us to give<br>
+local descriptions of our noncommutative manifolds.  Next time,<br>
+I’ll give the details in the first noncommutative example : the<br>
+skew-group algebra of a finite group of automorphisms on a Riemann<br>
+surface (such as the simple group $PSL_2(\mathbb{F}_7) $ acting on the<br>
+Klein quartic). Already in this case, some new phenomena will<br>
+appear…</p>
+<p><strong> ADDED : </strong> While writing this post<br>
+NetNewsWire informed me that over at Noncommutative Geometry they have a<br>
+post on a similar topic : <a href="http://noncommutativegeometry.blogspot.com/2007/03/what-is-noncommutative-space.html">What is a noncommutative space</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/adeles-and-ideles/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-noncommutative-manifold-of-a-riemann-surface/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-56 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-geometry tag-m-geometry tag-modular tag-noncommutative tag-permutation-representation tag-procesi tag-profinite tag-representations tag-simples tag-topology entry">
+	</div><div class="post-80 post type-post status-publish format-standard hentry category-stories tag-teaching tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-noncommutative-geometry-2/">Anabelian &amp; Noncommutative Geometry 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathematics-unhappiness/">mathematics &amp; unhappiness</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 19, 2007 by lieven	</p>
+		Published October 23, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=53">Last time</a> (possibly with help from the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=54">survival guide</a>) we have seen that the universal map from the modular group $\Gamma = PSL_2(\mathbb{Z}) $ to its profinite completion $\hat{\Gamma} = \underset{\leftarrow}{lim}~PSL_2(\mathbb{Z})/N $ (limit over all finite index normal subgroups $N $) gives an embedding of the sets of (continuous) simple finite dimensional representations</p>
-<p>$\mathbf{simp}_c~\hat{\Gamma} \subset \mathbf{simp}~\Gamma $</p>
-<p>and based on the example $\mu_{\infty} = \mathbf{simp}_c~\hat{\mathbb{Z}} \subset \mathbf{simp}~\mathbb{Z} = \mathbb{C}^{\ast} $ we would like the above embedding to be dense in some kind of noncommutative analogon of the <a href="http://en.wikipedia.org/wiki/Zariski_topology">Zariski topology</a> on $\mathbf{simp}~\Gamma $.</p>
-<p>We use the Zariski topology on $\mathbf{simp}~\mathbb{C} \Gamma $ as in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=38">these</a> <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=39">two</a> <strong>M-geometry</strong> posts (( already, I regret terminology, I should have just called it noncommutative geometry )). So, what’s this idea in this special case? Let $\mathfrak{g} $ be the vectorspace with basis the conjugacy classes of elements of $\Gamma $ (that is, the space of class functions). As explained <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=39">here</a> it is a consequence of the Artin-Procesi theorem that the linear functions $\mathfrak{g}^{\ast} $ separate finite dimensional (semi)simple representations of $\Gamma $. That is we have an embedding</p>
-<p>$\mathbf{simp}~\Gamma \subset \mathfrak{g}^{\ast} $</p>
-<p>and we can define <strong>closed</strong> subsets of $\mathbf{simp}~\Gamma $ as subsets of simple representations on which a set of class-functions vanish. With this definition of Zariski topology it is immediately clear that the image of $\mathbf{simp}_c~\hat{\Gamma} $ is dense. For, suppose it would be contained in a proper closed subset then there would be a class-function vanishing on all simples of $\hat{\Gamma} $ so, in particular, there should be a bound on the number of simples of finite quotients $\Gamma/N $ which clearly is not the case (just look at the quotients $PSL_2(\mathbb{F}_p) $).</p>
-<p>But then, the same holds if we replace ‘simples of $\hat{\Gamma} $’ by ‘simple components of permutation representations of $\Gamma $’. This is the importance of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbols</a> to the representation problem of the modular group. They give us a manageable subset of simples which is nevertheless dense in the whole space. To utilize this a natural idea might be to ask what such a permutation representation <strong>can see</strong> of the modular group, or in geometric terms, what the <strong>tangent space</strong> is to $\mathbf{simp}~\Gamma $ in a permutation representation (( more precisely, in the ‘cluster’ of points making up the simple components of the representation representation )). We will call this the <strong>modular content</strong> of the permutation representation and to understand it we will have to compute the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=37">tangent quiver</a> $\vec{t}~\mathbb{C} \Gamma $.</p>
+			<p>Sociologists are a constant source of enlightenment as CNN keeps <a href="%5C%22http://edition.cnn.com/2006/EDUCATION/10/18/unhappy.achievers.ap/" index.html>reminding</a></p>
+<blockquote><p> Kids who are turned<br>
+off by math often say they don’t enjoy it, they aren’t good<br>
+at it and they see little point in it. Who knew that could be a formula<br>
+for success? <br> The nations with the best scores have the<br>
+least happy, least confident math students, says a study by the<br>
+Brookings Institution’s Brown Center on Education Policy. <br> Countries reporting higher levels of enjoyment and confidence<br>
+among math students don’t do as well in the subject, the study<br>
+suggests. <br> The eighth-grade results reflected a common<br>
+pattern: The 10 nations whose students enjoyed math the most all scored<br>
+below average. The bottom 10 nations on the enjoyment scale all<br>
+excelled. </p></blockquote>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/tims.jpg"></p>
+<p>As this study is based on the <a href="%5C%22http://timss.bc.edu/timss2003.html%5C%22">2003 Trends in International<br>
+Mathematics and Science Studies</a> and as “we” scored best<br>
+of all western countries<br>
+ this<br>
+probably explains all the unhappy faces in my first-year class on group<br>
+theory. However, they seemed quite happy the first few weeks.<br>
+Fortunately, this is proof, at least according to the <a href="%5C%22http://motls.blogspot.com/2006/10/cnn-happiness-confidence-bad-" for.html>mountain of wisdom</a>, that I’m on the right track</p>
+<blockquote><p> If too many students are too happy in the math<br>
+classes, be sure that it is simply because not much is expected from<br>
+them. It can’t be otherwise. If teaching of mathematics is<br>
+efficient, it is almost guaranteed that a large group or a majority must<br>
+dislike the math classes. Mathematics is hard and if it is not hard, it<br>
+is not mathematics. </p></blockquote>
+<p>Right on! But then, why is<br>
+it that people willing to study maths enter university in a happy mood?<br>
+Oh, I get it, yes, it must be because in secondary school not much was<br>
+expected of them! Ouf! my entire world is consistent once again.<br>
+But then, hey wait, the next big thing that’s inevitably going to<br>
+happen is that in 2007 “we” will be tumbling down this world<br>
+ranking!    And, believe it or not, that is precisely what<br>
+all my colleagues are eagerly awaiting to happen. Most of us are willing<br>
+to bet our annual income on it. Belgium was among the first countries to<br>
+embrace in the sixties-early seventies what was then called<br>
+“modern mathematics’ (you know: Venn-diagrams, sets,<br>
+topology, categories (mind you, just categories not the <a href="%5C%22http://golem.ph.utexas.edu/category/%5C%22">n-stuff</a> ) etc.) Whole<br>
+generations of promising Belgian math students were able in the late<br>
+70ties, 80ties and early 90ties to do what they did mainly because of<br>
+this (in spite of graduating from ‘just’ a Belgian<br>
+university, only some of which make it barely in the <a href="%5C%22http://www.thes.co.uk/worldrankings/%5C%22">times top 100</a> ). But<br>
+then, in the ’90ties politicians decided that mathematics had to<br>
+be sexed-up, only the kind of mathematics that one might recognize in<br>
+everyday life was allowed to be taught.     For once, I have to<br>
+agree with <a href="%5C%22http://timss.bc.edu/timss2003.html%5C%22">motl</a>.</p>
+<blockquote><p> Also, the attempts to connect mathematics with<br>
+the daily life are nothing else than a form of lowering of the<br>
+standards. They are a method to make mathematics more attractive for<br>
+those who like to talk even if they don’t know what they’re<br>
+talking about. They are a method to include mathematics between the<br>
+social and subjective sciences. They give a wiggle room to transform<br>
+happiness, confidence, common sense, and a charming personality into<br>
+good grades. </p></blockquote>
+<p>Indeed, the major problem we are<br>
+facing today in first year classes is that most students have no formal<br>
+training at all! An example : last week I did a test after three weeks<br>
+of working with groups. One of the more silly questions was to ask them<br>
+for precise definitions of very basic concepts (groups, subgroups,<br>
+cyclic groups, cosets, order of an element) : just 5 out of 44 were able<br>
+to do this! Most of them haven’t heard of sets at all. It seems<br>
+that some time ago it was decided that sets no longer had a place in<br>
+secondary school, so just some of them had at least a few lessons on<br>
+sets in primary school (you know the kind (probably you won’t but<br>
+anyway) : put all the green large triangles in the correct place in the<br>
+Venn diagram and that sort of things). Now, it seems that politicians<br>
+have decided that there is no longer a place for sets in primary schools<br>
+either! (And if we complain about this drastic lowering of<br>
+math-standards in schools, we are thrown back at us this excellent 2003<br>
+international result, so the only hope left for us is that we will fall<br>
+down dramatically in the 2007 test.)    Mind you, they still give<br>
+you an excellent math-education in Belgian primary and secondary schools<br>
+provided you want to end up as an applied mathematician or (even worse)<br>
+a statistician. But I think that we, pure mathematicians, should<br>
+seriously consider recruiting students straight from Kindergarten!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-noncommutative-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathematics-unhappiness/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-54 post type-post status-publish format-standard hentry category-featured tag-galois tag-grothendieck tag-groups tag-modular tag-profinite tag-representations tag-topology entry">
+	</div><div class="post-225 post type-post status-publish format-standard hentry category-stories tag-arty tag-geometry tag-grothendieck tag-teaching tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/profinite-groups-survival-guide/">profinite groups survival guide</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/krull-paris/">Krull &amp; Paris</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 14, 2007 by lieven	</p>
+		Published September 5, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galois2.jpg" style="float:left;margin-right:10px;"> Even if you don’t know the formal definition of a profinte group, you know at least one example which explains the concept : the <a href="http://en.wikipedia.org/wiki/%C3%89variste_Galois">Galois</a> group of the algebraic numbers $Gal = Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ aka the absolute Galois group. By definition it is the group of all $\mathbb{Q} $-isomorphisms of the algebraic closure $\overline{\mathbb{Q}} $. Clearly, it is an object of fundamental importance for mathematics but in spite of this very little is known about it. For example, it obviously is an infinite group but, apart from the complex conjugation, try to give one (1!) other nontrivial element… On the other hand we know lots of finite <strong>quotients</strong> of $Gal $. For, take any finite Galois extension $\mathbb{Q} \subset K $, then its Galois group $G_K = Gal(K/\mathbb{Q}) $ is a finite group and there is a natural onto morphism $\pi_K~:~Gal \rightarrow G_K $ obtained by dividing out all $K $-automorphisms of $\overline{\mathbb{Q}} $. Moreover, all these projections fit together nicely. If we take a larger Galois extension $K \subset L $ then classical Galois theory tells us that there is a projection $\pi_{LK}~:~G_L \rightarrow G_K $ by dividing out the normal subgroup of all $K $-automorphisms of $L $ and these finite maps are compatible with those from the absolute Galois group, that is, for all such finite Galois extensions, the diagram below is commutative</p>
-<p>[tex]\xymatrix{Gal \ar[rr]^{\pi_L} \ar[rd]_{\pi_K} &amp; &amp; G_L \ar[ld]^{\pi_{LK}} \\<br>
-&amp; G_K &amp;}[/tex]</p>
-<p>By going to larger and larger finite Galois extensions $L $ we get closer and closer to the algebraic closure $\overline{Q} $ and hence a better and better finite approximation $G_L $ of the absolute Galois group $Gal $. Still with me? Congratulations, you just rediscovered the notion of a profinite group! Indeed, the Galois group is the projective limit</p>
-<p>$Gal = \underset{\leftarrow}{lim}~G_L $</p>
-<p>over all finite Galois extensions $L/\mathbb{Q} $. If the term ‘projective limit’ scares you off, it just means that all the projections $\pi_{KL} $ coming from finite Galois theory are compatible with those coming from the big Galois group as before. That’s it : profinite groups are just <strong>pro</strong>jective limits of <strong>finite</strong> groups.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/krull.jpg" style="float:right;margin-left:10px;"> These groups come equipped with a natural topology : the <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Krull.html">Krull</a> topology. Again, this notion is best clarified by considering the absolute Galois group. Now that we have $Gal $ we would like to extend the classical Galois correspondence between subgroups and subfields $\mathbb{Q} \subset K \subset \overline{\mathbb{Q}} $ and between normal subgroups and Galois subfields. For each finite Galois extension $K/\mathbb{Q} $ we have a normal subgroup of finite index, the kernel  $U_K=Ker(\pi_K) $ of the projection map above. Let us take the set of all $U_K $ as a fundamental system of neighborhoods of the identity element in $Gal $.  This defines a topology on $Gal $ and this is the Krull topology. As every open subgroup has finite index it is clear that this turns $Gal $ into a compact topological group. Its purpose is that we can now extend the finite Galois correspondence to <strong>Krull’s Galois theorem</strong> :</p>
-<blockquote><p>There is a bijective lattice inverting Galois correspondence between the set of all <strong>closed</strong> subgroups of $Gal $ and the set of all subfields $\mathbb{Q} \subset F \subset \overline{\mathbb{Q}} $. Finite field extensions correspond in this bijection to <strong>open</strong> subgroups and the usual normal subgroup and factor group correspondences hold!</p></blockquote>
-<p>So far we had a mysterious group such as $Gal $ and reconstructed it from all its finite quotients as a projective limit. Now we can reverse the situation : suppose we have a wellknown group such as the modular group $\Gamma = PSL_2(\mathbb{Z}) $, then we can look at the set of all its normal subgroups $U $ of finite index. For each of those we have a quotient map to a finite group $\pi_U~:~\Gamma \rightarrow G_U $ and clearly if $U \subset V $ we have a quotient map of finite groups $\pi_{UV}~:~G_U \rightarrow G_V $ compatible with the quotient maps from $\Gamma $</p>
-<p>[tex]\xymatrix{\Gamma \ar[rr]^{\pi_U} \ar[rd]_{\pi_V} &amp; &amp; G_U \ar[ld]^{\pi_{UV}} \\<br>
-&amp; G_V &amp;}[/tex]</p>
-<p>For the family of finite groups $G_U $ and groupmorphisms $\pi_{UV} $ we can ask for the ‘best’ group mapping to each of the $G_U $ compatible with the groupmaps $G_{UV} $. By ‘best’ we mean that any other group with this property will have a morphism to the best-one such that all quotient maps are compatible. This ‘best-one’ is called the projective limit</p>
-<p>$\hat{\Gamma} = \underset{\leftarrow}{lim}~G_U $</p>
-<p>and as a profinite group it has again a Krull topology making it into a compact group. Because the modular group $\Gamma $ had quotient maps to all the $G_U $ we know that there must be a groupmorphism to the best-one<br>
-$\phi~:~\Gamma \rightarrow \hat{\Gamma} $ and therefore we call $\hat{\Gamma} $ the <strong>profinite compactification</strong> (or profinite completion) of the modular group.</p>
-<p>A final remark about finite dimensional representations. Every <strong>continuous</strong> complex representation of a profinite group like the absolute Galois group $Gal \rightarrow GL_n(\mathbb{C}) $ has finite image and this is why they are of little use for people studying the Galois group as it conjecturally reduces the study of these representations to ‘just’ all representations of all finite groups. Instead they consider representations to other topological fields such as p-adic numbers $Gal \rightarrow GL_n(\mathbb{Q}_p) $ and call these <strong>Galois representations</strong>.</p>
-<p>For people interested in Grothendieck’s dessins d’enfants, however, continuous complex representations of the profinite compactification $\hat{\Gamma} $ is exactly their object of study and via the universal map $\phi~:~\Gamma \rightarrow \hat{\Gamma} $ above we have an embedding</p>
-<p>$\mathbf{rep}_c~\hat{\Gamma} \rightarrow \mathbf{rep}~\Gamma $</p>
-<p>of them in all finite dimensional representations of the modular group (<br>
-and we have a similar map restricted to simple representations). I hope this clarifies a bit obscure terms in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=53">previous post</a>. If not, drop a comment.</p>
+			<p>The<br>
+Category-Cafe ran an interesting post <a href="http://golem.ph.utexas.edu/category/2006/09/the_history_of_ncategories.html">The history of n-categories</a><br>
+claiming that “mathematicians’ histories are largely<br>
+‘Royal-road-to-me’ accounts”   </p>
+<blockquote><p> To my mind a key<br>
+difference is the historians’ emphasis in their histories that things<br>
+could have turned out very differently, while the mathematicians tend to<br>
+tell a story where we learn how the present has emerged out of the past,<br>
+giving the impression that things were always going to turn out not very<br>
+dissimilarly to the way they have, even if in retrospect the course was<br>
+quite tortuous. </p></blockquote>
+<p>   Over the last weeks I’ve been writing up<br>
+the notes of a course on ‘Elementary Algebraic Geometry’ that I’ll<br>
+be teaching this year in Bach3. These notes are split into three<br>
+historical periods more or less corresponding to major conceptual leaps<br>
+in the subject : (1890-1920) ideals in polynomial rings (1920-1950)<br>
+intrinsic definitions using the coordinate ring (1950-1970) scheme<br>
+theory. Whereas it is clear to take Hilbert&amp;Noether as the leading<br>
+figures of the first period and Serre&amp;Grothendieck as those of the<br>
+last, the situation for the middle period is less clear to me.     At<br>
+first I went for the widely accepted story, as for example phrased by <a href="http://www.maths.warwick.ac.uk/~miles/">Miles Reid</a> in the<br>
+Final Comments to his <a href="http://www.amazon.com/exec/obidos/tg/detail/-/0521356628?v=glance">Undergraduate Algebraic Geometry</a> course.   </p>
+<blockquote><p> …<br>
+rigorous foundations for algebraic geometry were laid in the 1920s and<br>
+1930s by van der Waerden, Zariski and Weil (van der Waerden’s<br>
+contribution is often suppressed, apparently because a number of<br>
+mathematicians of the immediate post-war period, including some of the<br>
+leading algebraic geometers, considered him a Nazi collaborator).
+</p></blockquote>
+<p>   But then I read <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/mclarty1.pdf#search=%22rising%20sea%20grothendieck%22">The Rising Sea: Grothendieck<br>
+on simplicity and generality I</a> by Colin McLarty and stumbled upon<br>
+the following paragraph   </p>
+<blockquote><p> From Emmy Noether’s viewpoint,<br>
+then, it was natural to look at prime ideals  instead of classical and<br>
+generic points‚Äîor, as we would more likely say today, to  identify<br>
+points with prime ideals. Her associate Wolfgang Krull did this. He gave<br>
+ a lecture in Paris before the Second World War on algebraic geometry<br>
+taking all  prime ideals as points, and using a Zariski topology (for<br>
+which see any current  textbook on algebraic geometry). He did this over<br>
+any ring, not only polynomial  rings like C[x, y]. The generality was<br>
+obvious from the Noether viewpoint, since  all the properties needed for<br>
+the definition are common to all rings. The expert  audience laughed at<br>
+him and he abandoned the idea.  </p></blockquote>
+<p>   The story seems to be<br>
+due to Jurgen Neukirch’s ‘Erinnerungen an Wolfgang Krull’<br>
+published in ‘Wolfgang Krull : Gesammelte Abhandlungen’ (P.<br>
+Ribenboim, editor) but as our library does not have this book I would<br>
+welcome any additional information such as : when did Krull give this<br>
+talk in Paris? what was its precise content? did he introduce the prime<br>
+spectrum in it? and related to this : when and where did Zariski<br>
+introduce ‘his’ topology? Answers anyone?</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/profinite-groups-survival-guide/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/krull-paris/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-287 post type-post status-publish format-standard hentry category-featured tag-noncommutative tag-rationality tag-representations tag-simples tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-4/">noncommutative topology (4)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 9, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>For a<br>
+qurve (aka formally smooth algebra) A a *block* is a (possibly infinite<br>
+dimensional over the basefield) left A-module X such that its<br>
+endomorphism algebra $D = End_A(X)$ is a division algebra and X<br>
+(considered as a right D-module) is finite dimensional over D. If a<br>
+block X is finite dimensional over the basefield, we call it a *brick*<br>
+(aka a *Schur representation*). We want to endow the set of all blocks<br>
+with a topology and look at the induced topology on the subset of<br>
+bricks.  It is an old result due to <a href="http://www.mathematik.uni-bielefeld.de/~ringel/">Claus Ringel</a><br>
+that there is a natural one-to-one correspondence between blocks of A<br>
+and algebra epimorphisms (in the categorical sense meaning that identify<br>
+equality of morphisms to another algebra) $A \rightarrow M_n(D) =<br>
+End_D(X_D)$. This result is important as it allows us to define a<br>
+partial order on teh set of all A-blocks via the notion of<br>
+*specialization*.  If X and Y are two A-blocks with corresponding<br>
+epimorphisms $A \rightarrow M_n(D),~A \rightarrow M_m(E)$ we say that Y<br>
+is a specialization of X and we denote $X \leq Y$ provided there is an<br>
+epimorphism $A \rightarrow B$ making the diagram below commute</p>
+<p>$\xymatrix{&amp; M_n(D) \\\ A \ar[ru] \ar[r] \ar[rd] &amp; B \ar[u]^i<br>
+\ar[d]^p \\\ &amp; M_m(E)} $</p>
+<p>where i is an inclusion and p is a<br>
+onto. This partial ordering was studied by <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Cohn.html">Paul Cohn</a>, <a href="http://math.berkeley.edu/~gbergman/">George Bergman</a> and<br>
+<a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a> who use<br>
+the partial order to define the _closed subsets_ of blocks to be<br>
+those closed under specialization.</p>
+<p>   There are two important<br>
+constructions of A-blocks for a qurve A. One is Aidan’s construction of<br>
+a universal localization wrt. a *Sylvester rank function* (and which<br>
+should be of use in noncommutative rationality problems), the other<br>
+comes from invariant theory and is related to Markus Reineke’s monoid in<br>
+the special case when A is the path algebra of a quiver. Let X be a<br>
+GL(n)-closed irreducible subvariety of an irreducible component of<br>
+n-dimensional A-representations such that X contains a brick (and hence<br>
+a Zariski open subset of bricks), then taking PGL(n)-equivariant maps<br>
+from X to $M_n(\mathbb{C})$ determines a block (by inverting all central<br>
+elements).  Now, take a *sensible* topology on the set of all A-bricks.<br>
+I would go for defining as the open wrt. a block X, the set of all<br>
+A-bricks which become simples after extending by the epimorphism<br>
+determined by a block Y such that $Y \leq X$. (note that this seems to<br>
+be different from the topology coming from the partial ordering…).<br>
+Still, wrt. this topology one can then again define a *noncommutative<br>
+topology* on the Abelian category  $\mathbf{rep}~A$ of all finite<br>
+dimensional A-representations<br>
+but this time using filtrations with successive quotients being bricks<br>
+rather than simples.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-4/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-347 post type-post status-publish format-standard hentry category-featured tag-moduli tag-noncommutative tag-quivers tag-rationality tag-representations tag-simples tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-3/">noncommutative topology (3)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 3, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>For<br>
+finite dimensional hereditary algebras, one can describe its<br>
+noncommutative topology (as developed in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=346">part 2</a>)<br>
+explicitly, using results of <a href="http://www.math.uni-muenster.de/reine/u/reinekem/">Markus<br>
+Reineke</a> in <a href="http://arxiv.org/abs/math.RA/0105121">The monoid<br>
+of families of quiver representations</a>. Consider a concrete example,<br>
+say</p>
+<p>   $A = \begin{bmatrix} \mathbb{C} &amp; V \\ 0 &amp; \mathbb{C}<br>
+\end{bmatrix}$  where $V$ is an n-dimensional complex vectorspace, or<br>
+equivalently, A is the path algebra of the two point, n arrow quiver<br>
+$\xymatrix{\vtx{} \ar@/^/[r] \ar[r] \ar@/_/[r] &amp; \vtx{}} $<br>
+Then, A has just 2 simple representations S and T (the vertex reps) of<br>
+dimension vectors s=(1,0) and t=(0,1). If w is a word in S and T we can<br>
+consider the set $\mathbf{r}_w$ of all A-representations having a<br>
+Jordan-Holder series with factors the terms in w (read from left to<br>
+right) so $\mathbf{r}_w \subset \mathbf{rep}_{(a,b)}~A$ when there are a<br>
+S-terms and b T-terms in w. Clearly all these subsets can be given the<br>
+structure of a monoid induced by concatenation of words, that is<br>
+$\mathbf{r}_w \star \mathbf{r}_{w’} = \mathbf{r}_{ww’}$  which is<br>
+Reineke’s *composition monoid*. In this case it is generated by<br>
+$\mathbf{r}_s$ and $\mathbf{r}_t$ and in the composition monoid the<br>
+following relations hold among these two generators<br>
+$\mathbf{r}_t^{\star n+1} \star \mathbf{r}_s = \mathbf{r}_t^{\star n}<br>
+\star \mathbf{r}_s \star \mathbf{r}_t \quad \text{and} \quad<br>
+\mathbf{r}_t \star \mathbf{r}_s^{\star n+1} = \mathbf{r}_s \star<br>
+\mathbf{r}_t \star \mathbf{r}_s^{\star n}$  With these notations we can<br>
+now see that the left basic open set in the noncommutative topology<br>
+(associated to a noncommutative word w in S and T) is of the form<br>
+$\mathcal{O}^l_w = \bigcup_{w’} \mathbf{r}_{w’}$  where the union is<br>
+taken over all words w’ in S and T such that in the composition monoid<br>
+the relation holds $\mathbf{r}_{w’} = \mathbf{r}_w \star \mathbf{r}_{u}$<br>
+for another word u. Hence, each op these basic opens hits a large number<br>
+of $~\mathbf{rep}_{\alpha}$, in fact far too many for our purposes….<br>
+So, what do we want? We want to define a noncommutative notion of<br>
+birationality and clearly we want that if two algebras A and B are<br>
+birational that this is the same as saying that some open subsets of<br>
+their resp. $\mathbf{rep}$’s are homeomorphic. But, what do we<br>
+understand by *noncommutative birationality*?  Clearly, if A and B are<br>
+prime Noethrian, this is clear. Both have a ring of fractions and we<br>
+demand them to be isomorphic (as in the commutative case). For this<br>
+special subclass the above noncommutative topology based on the Zariski<br>
+topology on the simples may be fine.  </p>
+<p>However, most qurves don’t have<br>
+a canonical ‘ring of fractions’. Usually they will have infinitely<br>
+many simple Artinian algebras which should be thought of as being<br>
+_a_ ring of fractions. For example, in the finite dimensional<br>
+example A above, if follows from <a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a>‘s work <a href="http://www.amazon.com/gp/product/0521278538/102-5714622-6578538?v=glance&amp;n=283155">Representations of rings over skew fields</a> that<br>
+there is one such for every (a,b) with gcd(a,b)=1 and (a,b) satisfying<br>
+$a^2+b^2-n a b &lt; 1$ (an indivisible Shur root for A).</p>
+<p>And<br>
+what is the _noncommutative birationality result_ we are aiming<br>
+for in each of these cases? Well, the inspiration for this comes from<br>
+another result by Aidan (although it is not stated as such in the<br>
+paper…) <a href="http://www.arxiv.org/abs/math.AG/9911014">Birational<br>
+classification of moduli spaces of representations of quivers</a>. In<br>
+this paper Aidan proves that if you take one of these indivisible Schur<br>
+roots (a,b) above, and if you look at $\alpha_n = n(a,b)$ that then the<br>
+moduli space of semi-stable quiver representations for this multiplied<br>
+dimension vector is birational to the quotient variety of<br>
+$1-(a^2+b^2-nab)$-tuples of $ n \times n $-matrices under simultaneous<br>
+conjugation.</p>
+<p>   So, *morally speaking* this should be stated as the<br>
+fact that A is (along the ray determined by (a,b)) noncommutative<br>
+birational to the free algebra in $1-(a^2+b^2-nab)$ variables. And we<br>
+want a noncommutative topology on $\mathbf{rep}~A$ to encode all these<br>
+facts… As mentioned before, this can be done by replacing simples with<br>
+bricks (or if you want Schur representations) but that will have to wait<br>
+until next week. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-3/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -256,8 +634,7 @@ and we have a similar map restricted to simple representations). I hope this cla
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/4/">4</a>
 <span aria-current="page" class="page-numbers current">5</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/6/">6</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/11/">11</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/7/">7</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topology/page/6/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -273,7 +650,7 @@ and we have a similar map restricted to simple representations). I hope this cla
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">54</span>
+        <span class="ssp-id" style="display:none">347</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

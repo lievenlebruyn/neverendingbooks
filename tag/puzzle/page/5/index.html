@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,142 +147,188 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>puzzle</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-376 post type-post status-publish format-standard hentry category-featured tag-connes tag-puzzle entry">
+	<div class="post-14 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-conway tag-noncommutative tag-puzzle tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/chinese-remainders-and-adele-classes/">Chinese remainders and adele classes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/">The 15-puzzle groupoid (1)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 31, 2008 by lieven	</p>
+		Published June 17, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Ore.html">Oystein Ore</a> mentions the following puzzle from Brahma-Sphuta-Siddhanta (Brahma’s Correct System) by <a href="http://en.wikipedia.org/wiki/Brahmagupta">Brahmagupta</a> :</p>
-<blockquote><p>An old woman goes to market and a horse steps on her basket and crashes the eggs. The rider offers to pay for the damages and asks her how many eggs she had brought. She does not remember the exact number, but when she had taken them out two at a time, there was one egg left. The same happened when she picked them out three, four, five, and six at a time, but when she took them seven at a time they came out even. What is the smallest number of eggs she could have had?</p></blockquote>
-<p>Here’s a similar problem from “Advanced Number Theory” by Harvey Cohn (( always, i wonder how one might ‘discreetly request’ these remainders… )) :</p>
-<blockquote><p>Exercise 5 : In a game for guessing a person’s age x, one discreetly requests three remainders : r1 when x is divided by 3, r2 when x is divided by 4, and r3 when x is divided by 5. Then x=40 r1 + 45 r2 + 36 r3 modulo 60.</p></blockquote>
-<p>Clearly, these problems are all examples of the <a href="http://en.wikipedia.org/wiki/Chinese_remainder_theorem">Chinese Remainder Theorem</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sunzige.gif"> Chinese because one of the first such problems was posed by Sunzi  [Sun Tsu] (4th century AD)<br>
-in the book Sunzi Suanjing. (( according to <a href="http://www.chinapage.com/math/crt.html">ChinaPage</a> the answer is contained in the song on the left hand side. ))</p>
-<blockquote><p>There are certain things whose number is unknown.<br>
-      Repeatedly divided by 3, the remainder is 2;<br>
-      by 5 the remainder is 3; <br>
-      and by 7 the remainder is 2.<br>
-      What will be the number?  
-</p></blockquote>
-<p>The Chinese Remainder Theorem asserts that when $N=n_1n_2 \ldots n_k $ with the $n_i $ pairwise coprime, then there is an isomorphism of abelian groups $\mathbb{Z}/N \mathbb{Z} \simeq \mathbb{Z}/n_1 \mathbb{Z} \times \mathbb{Z}/n_2 \mathbb{Z} \times \ldots \times \mathbb{Z}/n_k \mathbb{Z} $. Equivalently, given coprime numbers $n_i $ one cal always solve the system of congruence identities</p>
-<p>$\begin{cases} x \equiv a_1~(\text{mod}~n_1) \\ x \equiv a_2~(\text{mod}~n_2) \\ \vdots \\ x \equiv a_k~(\text{mod}~n_k) \end{cases} $</p>
-<p>and all integer solutions are congruent to each other modulo $N=n_1 n_2 \ldots n_k $.</p>
-<p>We will need this classical result to prove that<br>
-$\mathbb{Q}/\mathbb{Z} \simeq \mathcal{A}/\mathcal{R} $<br>
-where (as <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/adeles-and-ideles.html">last time</a>) $\mathcal{A} $ is the additive group of all <strong>adeles</strong> and where $\mathcal{R} $ is the subgroup $\prod_p \mathbb{Z}_p $ (i’ll drop all ‘hats’ from now on, so the p-adic numbers are $\mathbb{Q}_p = \hat{\mathbb{Q}}_p $ and the p-adic integers are denoted $\mathbb{Z}_p = \hat{\mathbb{Z}}_p $).</p>
-<p>As we will have to do calculations with p-adic numbers, it is best to have them in a canonical form using <strong>digits</strong>. A system of digits $\mathbf{D} $ of $\mathbb{Q}_p $ consists of zero and a system of representatives of units of $\mathbb{Z}_p^* $ modulo $p \mathbb{Z}_p $. The most obvious choice of digits is $\mathbf{D} = { 0,1,2,\ldots,p-1 } $ which we will use today. (( later we will use another system of digits, the Teichmuller digits using $p-1 $-th root of unities in $\mathbb{Q}_p $. )) Fixing a set of digits $\mathbf{D} $, any p-adic number $a_p \in \mathbb{Q}_p $ can be expressed uniquely in the form</p>
-<p>$a_p = \sum_{n=deg(a_p)}^{\infty} a_p(n) p^n $ with all ‘coefficients’ $a_p(n) \in \mathbf{D} $ and $deg(a_p) $ being the lowest p-power occurring in the description of $a_p $.</p>
-<p>Recall that an adele is an element $a = (a_2,a_3,a_5,\ldots ) \in \prod_p \mathbb{Q}_p $ such that for almost all prime numbers p $a_p \in \mathbb{Z}_p $ (that is $deg(a_p) \geq 0 $). Denote the finite set of primes p such that $deg(a_p) &lt; 0 $ with $\mathbf{P} = { p_1,\ldots,p_k } $ and let $d_i = -deg(a_{p_i}) $. Then, with $N=p_1^{d_1}p_2^{d_2} \ldots p_k^{d_k} $ we have that $N a_{p_i} \in \mathbb{Z}_{p_i} $. Observe that for all other prime numbers $q \notin \mathbf{P} $ we have $~(N,q)=1 $ and therefore $N $ is invertible in $\mathbb{Z}_q $.</p>
-<p>Also $N = p_i^{d_i} K_i $ with $K_i \in \mathbb{Z}_{p_i}^* $. With respect to the system of digits $\mathbf{D} = { 0,1,\ldots,p-1 } $ we have</p>
-<p>$N a_{p_i} = \underbrace{K_i \sum_{j=0}^{d_i-1} a_{p_i}(-d_i+j) p_i^j}_{= \alpha_i} + K_i \sum_{j \geq d_i} a_{p_i}(-d_i+j)p_i^j \in \mathbb{Z}_{p_i} $</p>
-<p>Note that $\alpha_i \in \mathbb{Z} $ and the Chinese Remainder Theorem asserts the existence of an integral solution $M \in \mathbb{Z} $ to the system of congruences</p>
-<p>$\begin{cases} M \equiv \alpha_1~\text{modulo}~p_1^{d_1} \\<br>
-M \equiv \alpha_2~\text{modulo}~p_2^{d_2} \\<br>
-\vdots \\ M \equiv \alpha_k~\text{modulo}~p_k^{d_k} \end{cases} $</p>
-<p>But then, for all $1 \leq i \leq k $ we have $N a_{p_i} – M = p_i^{d_i} \sum_{j=0}^{\infty} b_i(j) p^j $ (with the $b_i(j) \in \mathbf{D} $) and therefore</p>
-<p>$a_{p_i} – \frac{M}{N} = \frac{1}{K_i} \sum_{j=0}^{\infty} b_i(j) p^j \in \mathbb{Z}_{p_i} $</p>
-<p>But for all other primes $q \notin \mathbf{P} $ we have that $\alpha_q \in \mathbb{Z}_q $ and that $N \in \mathbb{Z}_q^* $ whence for those primes we also have that $\alpha_q – \frac{M}{N} \in \mathbb{Z}_q $.</p>
-<p>Finally, observe that the diagonal embedding of $\mathbb{Q} $ in $\prod_p \mathbb{Q}_p $ lies entirely in the adele ring $\mathcal{A} $ as a rational number has only finitely many primes appearing in its denominator. Hence, identifying $\mathbb{Q} \subset \mathcal{A} $ via the diagonal embedding we can rephrase the above as</p>
-<p>$a – \frac{M}{N} \in \mathcal{R} = \prod_p \mathbb{Z}_p $</p>
-<p>That is, any adele class $\mathcal{A}/\mathcal{R} $ has as a representant a rational number. But then, $\mathcal{A}/\mathcal{R} \simeq \mathbb{Q}/\mathbb{Z} $ which will allow us to give an adelic version of the Bost-Connes algebra!</p>
-<p>Btw. there were 301 eggs.</p>
+			<p>Before we go deeper into <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=13">Conway’s M(13) puzzle</a>, let us consider a more commonly known sliding puzzle: the <a href="http://en.wikipedia.org/wiki/Fifteen_puzzle">15-puzzle</a>. A heated discussion went on a couple of years ago at sci-physics-research, starting with <a href="http://www.lns.cornell.edu/spr/2003-09/msg0053729.html">this message</a>. <a href="http://motls.blogspot.com/">Lubos Motl</a> argued that group-theory is sufficient to analyze the problem and that there is no reason to resort to groupoids (‘The human(oids) who like groupoids…’ and other goodies, in pre-blog but vintage Motl-speak) whereas ‘Jason’ defended his viewpoint that a groupoid is the natural symmetry for this puzzle.</p>
+<p>I’m mostly with Lubos on this. All relevant calculations are done in the symmetric group $S_{16} $ and (easy) grouptheoretic results such as the distinction between even and odd permutations or the generation of the alternating groups really crack the puzzle. At the same time, if one wants to present this example in class, one has to be pretty careful to avoid confusion between permutations encoding positions and those corresponding to slide-moves. In making such a careful analysis, one is bound to come up with a structure which isn’t a group, but is precisely what some people prefer to call a groupoid (if not a 2-group…).</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/">Continue reading<span class="screen-reader-text">The 15-puzzle groupoid (1)</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/chinese-remainders-and-adele-classes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-249 post type-post status-publish format-standard hentry category-stories tag-calabi-yau tag-google tag-itouch tag-mathieu tag-moonshine tag-necklace tag-puzzle entry">
+	</div><div class="post-13 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-apple tag-arxiv tag-blackjack tag-conway tag-elkies tag-games tag-mathieu tag-puzzle tag-sudoku entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/sobering-up/">sobering-up</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/">Conway’s puzzle M(13)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 5, 2008 by lieven	</p>
+		Published June 16, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sobering.jpg" width="500"></p>
-<p><a href="http://kea-monad.blogspot.com/2008/01/search-term.html">Kea’s post</a> reminded me to have a look at my <strong>search terms</strong> (the things people type into search engines to get redirected here). Quite a sobering experience…</p>
-<p>Via <a href="http://www.google.com/analytics/">Google Analytics</a> I learn that 49,51% of traffic comes from Search Engines (compared to 26,17% from Referring Sites and 24,32% from direct hits) so I should take Search Terms more seriously! Above you can find the top-25.</p>
-<p>On 1. there is <strong>neverendingbooks</strong>. Well, some people seem to remember the blog-name, but require google to remember the URL (neverendingbooks.org)…, okay, fair enough. But from then on… <strong>all search terms are iTouch related</strong>! The first ‘other’ term is <strong>puzzle m</strong> at 24. and believe me things do not improve afterwards. Here the only non-Touch related search terms in the top 100 :</p>
-<ul>
-<li><strong>neverendingbooks.org</strong>  (40)  </li>
-<li><strong>“puzzle m”</strong>  (42)  </li>
-<li><strong>moonshine mathematics</strong>  (79)  </li>
-<li><strong>necklace algebra</strong>  (80)  </li>
-<li><strong>“calabi-yau algebra</strong>  (90)  </li>
-<li><strong>“dessin d enfant”</strong>  (91)  </li>
-<li><strong>“lieven le bruyn”</strong>  (95)  </li>
-<li><strong>Mathieu group + M(13)</strong>  (97)  </li>
-<li><strong>13 points 5 lines puzzle</strong>  (98)  </li>
-<li><strong>15 itouch sliding puzzle</strong>  (99)  </li>
-</ul>
-<p>the last one is really touching (sic). Is there anybody out there still interested in the mathematics, or should I turn this blog into a <strong>yaib</strong> (yet another iTouch blog) ???</p>
+			<p>Recently, I’ve been playing with the idea of writing a book for the general public. Its title is still unclear to me (though an idea might be “The disposable science”, better suggestions are of course wellcome) but I’ve fixed the subtitle as “Mathematics’ puzzling fall from grace”. The book’s concept is simple : I would consider the mathematical puzzles creating an hype over the last three centuries : the <a href="http://bd.thrijswijk.nl/15puzzle/15puzzen.htm">14-15 puzzle</a> for the 19th century, <a href="http://en.wikipedia.org/wiki/Rubik's_Cube">Rubik’s cube</a> for the 20th century and, of course, <a href="http://en.wikipedia.org/wiki/Sudoku">Sudoku</a> for the present century.</p>
+<p>For each puzzle, I would describe its origin, the mathematics involved and how it can be used to solve the puzzle and, finally, what the differing quality of these puzzles tells us about mathematics’ changing standing in society over the period. Needless to say, the subtitle already gives away my point of view. The final part of the book would then be more optimistic. What kind of puzzles should we promote for mathematical thinking to have a fighting chance to survive in the near future?</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/">Continue reading<span class="screen-reader-text">Conway’s puzzle M(13)</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/sobering-up/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-240 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-cryptography tag-puzzle tag-rationality entry">
+	</div><div class="post-12055 post type-post status-publish format-standard hentry category-featured tag-dvonn tag-elkies tag-games tag-latex tag-latexrender tag-puzzle tag-sudoku entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/tori-crypto-diffie-hellman/">tori &amp; crypto : Diffie-Hellman or GCHQ?</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/">NeverEndingBooks-games</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 3, 2008 by lieven	</p>
+		Published June 13, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="http://www.cs.biu.ac.il/~kunyav/">Boris Kunyavskii</a> arXived the paper <a href="http://arxiv.org/abs/0712.4061">Algebraic tori – thirty years after</a> dedicated to the 80th anniversary of V. E. Voskresenskii.  The goal is to give an overview of results of V. E. Voskresenskii on arithmetic and birational properties of algebraic tori which culminated in his monograph “Algebraic Tori” published in Russian 30 years ago. As Ive worked on this stuff a long time ago I glanced through the paper and it contains a nice summary of the work of V.E. Voskresenskii, and later of Jean-Louis Colliot-Thelene, Jean-Jacques Sansuc and David Saltman. To my surprise I also made a guest-appearance and even seem to have a conjecture (??!!). Fortunately the ‘conjecture’ turned out to be correct as was <a href="http://arxiv.org/abs/math/9907168">proved</a> by Nicole Lemire and Martin Lorenz. But a much bigger surprise (at least to me) is contained in the final section of the paper where applications of (stable) rationality of certain tori are given to primality testing and public key cryptography!</p>
-<blockquote><p>In [GPS]<br>
-the authors propose to use a similar idea of compression for using tori<br>
-in an even more recent cryptographic protocol (so-called pairing-based<br>
-cryptography). It is interesting to note that the efficiency (compression factor) of the above mentioned cryptosystems heavily depends on<br>
-rationality of tori under consideration (more precisely, on an explicit<br>
-rational parameterization of the underlying variety). As the tori used<br>
-by Rubin and Silverberg are known to be stably rational, the seemingly abstract question on rationality of a given stably rational torus<br>
-is moving to the area of applied mathematics. The fi&#129;rst challenging<br>
-problem here is to obtain an explicit rational parameterization of the<br>
-8-dimensional torus $T_{30} $ , deïfined over a fi&#129;nite fi&#129;eld k and splitting over<br>
-its cyclic extension L of degree 30. </p>
-<p>This is a particular case of a problem posed by Voskresenskii [Vo77,<br>
-Problem 5.12] 30 years ago. Let us hope that we will not have to wait<br>
-another 30 years for answering this question on a degree 30 extension.</p></blockquote>
-<p>That’s all it takes to get me seriously side-tracked… so the last couple of hours I’ve been reading up on this connection between tori and cryptography. I will spend a couple of posts on these beautiful results. The latest seems to be that, while rationality of $T_{30} $ is still unknown, one can use an explicit stable-rationality description of it to get a better bound than the XTR-system (the system corresponding to the torus $T_{6} $) which in turn is better than the LUC-system (corresponding to $T_2 $), which is turn is twice as efficient as the <a href="http://en.wikipedia.org/wiki/Diffie-Hellman">Diffie-Hellman key exchange system</a>… So let us start gently with the latter one…</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/diffiehellman.jpg" style="float:left;margin-right:10px;"> Whitfield Diffie (r.) and Martin Hellman (m.) published in 1976 their public key-exchange system. Take a large prime power $q=p^N $, make it public and consider the finite field $\mathbb{F}_q $ which is known to have a cyclic group of units $\mathbb{F}^*_q $ of order $q-1 $. Now, take $g $ to be an element in it of large order (preferable a generator but that isnt necessary) and also make this element public.</p>
-<p>Now choose a random integer $a $ (your <strong>hidden secret</strong>) and compute the element $g^a \in \mathbb{F}_q $ and publicize this element. Suppose someone else published his/her element $g^b $ constructed from his/her secret integer $b $ then both you and this other person can compute from the published data and their secret numbers the element (the <strong>shared key</strong>)</p>
-<p>$g^{ab}=(g^b)^a = (g^a)^b $</p>
-<p>(because you know $a $ and the published $g^b $ and your correspondent knows $b $ and the published $g^a $) but <strong>nobody else can compute it</strong> from the public-available data only because discrete logarithms cannot be feasibly computed in the group $\mathbb{F}_q^* $. Hellman suggests to call this system the Diffie-Hellman-Merkl key-exchange (via <a href="http://www.livinginternet.com/i/is_crypt_pkc_inv.htm">this link</a>)</p>
-<blockquote><p>The first researchers to discover and publish the concepts of PKC were Whitfield Diffie and Martin Hellman from Stanford University, and Ralph Merkle from the University of California at Berkeley. As so often happens in the scientific world, the two groups were working independently on the same problem — Diffie and Hellman on public key cryptography and Merkle on public key distribution — when they became aware of each other’s work and realized there was synergy in their approaches. In Hellman’s words: “We each had a key part of the puzzle and while it’s true one of us first said X, and another of us first said Y, and so on, it was the combination and the back and forth between us that allowed the discovery.”</p></blockquote>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/williamson.jpg" style="float:right;margin-left:10px;"> And that was the full story until 1997. In December, 1997, it was revealed that researchers at the <a href="http://www.gchq.gov.uk/">GCHQ</a> organization did some work in the early 1970’s in the field of “non-secret encryption”. The people involved are <a href="http://en.wikipedia.org/wiki/James_H._Ellis">James Ellis</a>, <a href="http://en.wikipedia.org/wiki/Clifford_Cocks">Clifford Cocks</a> and <a href="http://en.wikipedia.org/wiki/Malcolm_Williamson_%28cryptographer%29">Malcolm Williamson (r.)</a>.</p>
-<p><a href="http://www.cesg.gov.uk/site/publications/media/ellis.pdf">Here</a> is a note by Ellis on his recollection of the history of ‘Non-secret encryption” :</p>
-<blockquote><p>Cryptography is a most unusual science. Most professional scientists aim to be the first to publish their work,<br>
-because it is through dissemination that the work realises its value. In contrast, the fullest value of cryptography<br>
-is realised by minimising the information available to potential adversaries. Thus professional cryptographers<br>
-normally work in closed communities to provide sufficient professional interaction to ensure quality while<br>
-maintaining secrecy from outsiders. Revelation of these secrets is normally only sanctioned in the interests<br>
-of historical accuracy after it has been demonstrated clearly that no further benefit can be obtained from<br>
-continued secrecy. <br>
-In keeping with this tradition it is now appropriate to tell the story of the invention and development within<br>
-CESG of non-secret encryption (NSE) which was our original name for what is now called PKC. The task of writing<br>
-this paper has devolved on me because NSE was my idea and I can therefore describe these early developments from<br>
-personal experience. No techniques not already public knowledge, or specific applications of NSE will be mentioned…</p></blockquote>
-<p>The once secret notes of Williamson are also available. <a href="http://www.mirrors.wiretapped.net/security/info/reference/cesg-publications/History/secenc.pdf">NON-SECRET ENCRYPTION USING A FINITE FIELD<br>
-by M J Williamson, 21 January 1974</a> and <a href="http://www.fi.muni.cz/usr/matyas/lecture/paper3.pdf">THOUGHTS ON CHEAPER NON-SECRET ENCRYPTION<br>
-M J Williamson, 10 August 1976</a>.</p>
+			<p>Here a list of pdf-files of NeverEndingBooks-posts on games, in reverse chronological order.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/">Continue reading<span class="screen-reader-text">NeverEndingBooks-games</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/tori-crypto-diffie-hellman/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-91 post type-post status-publish format-standard hentry category-stories tag-arty tag-puzzle entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-secret-life-of-numbers/">the secret life of numbers</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 11, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Just read/glanced through another math-for-the-masses book : [The secret life of numbers](http://www.amazon.co.uk/Secret-Life-Numbers-Pieces-Mathematicians/dp/0309096588/sr=81/qid=1168541999/ref=sr_1_1/203-3776750-7074362?ie=UTF8&amp;s=books) by [George G.<br>
+Szpiro](http://www.citebase.org/search?submit=1&amp;author=Szpiro%2C+George+G.). The subtitle made me buy the book : **50 easy pieces on how<br>
+mathematicians work and think** Could be fun, I thought, certainly after<br>
+reading the Amazon-blurb :  </p>
+<blockquote><p> Most of us picture<br>
+mathematicians laboring before a chalkboard, scribbling numbers and<br>
+obscure symbols as they mutter unintelligibly. This lighthearted (but<br>
+realistic) sneak-peak into the everyday world of mathematicians turns<br>
+that stereotype on its head. Most people have little idea what<br>
+mathematicians do or how they think. It’s often difficult to see how<br>
+their seemingly arcane and esoteric work applies to our own everyday<br>
+lives. But mathematics also holds a special allure for many people. We<br>
+are drawn to its inherent beauty and fascinated by its complexity – but<br>
+often intimidated by its presumed difficulty. \”The Secret Life of<br>
+Numbers\” opens our eyes to the joys of mathematics, introducing us to<br>
+the charming, often whimsical side, of the<br>
+discipline. </p></blockquote>
+<p>  Please correct me when I’m wrong,<br>
+but I found just one out of 50 pieces which remotely fulfills this<br>
+promise : ‘Cozy Zurich’ ((on the awesome technical support a lecturer<br>
+in Zurich is rumoured to receive)). Still, there are some other pieces<br>
+worth reading,   1. ‘A puzzle by any other name’ ((On the<br>
+Collatz problem)) 2. ‘Twins, cousins and sexy primes’  ((How<br>
+reasearch into the twin primes problem led to the discovery of a<br>
+Pentium-bug)) 3. ‘Proving the proof’ ((On Kepler’s problem)) 4.<br>
+‘Has Poincare’s conjecture finally been solved’ ((Of course it has<br>
+been)) 5. ‘Late tribute to a tragic hero’ ((On Abel’s life and<br>
+prize)) 6. ‘God’s gift to science?’ ((Stephen Wolfram<br>
+bashing))  to single out a few, embedded in a soup made out of the<br>
+usual suspects (knots, chaos, RSA etc.). But, all in all, I fear the<br>
+book doesn’t fulfill its promises and once again it demonstrates how<br>
+little ‘math-substance’ one is able to put in a book for a general<br>
+audience. But let us end with a quote from the preface that I really<br>
+like :  </p>
+<blockquote><p> Whenever a socialite shows off his flair<br>
+at a coctail party by reciting a stanza from an obscure poem, he is<br>
+considered well-read and full of wit. Not much ado can be made with the<br>
+recitation of a mathematical formula, however. At most, one may expect a<br>
+few pitying glances and the title ‘party’s most nerdy guest’. To the<br>
+concurring nods of the cocktail crowd, most bystanders will admit that<br>
+they are no good at math, never have been, and never will be. <br>  Actually, this is quite astonishing. Imagine your lawyer<br>
+telling you that he is no good at spelling, your dentist proudly<br>
+proclaiming that she speaks n foreign language, and your financial<br>
+advisor admitting with glee that he always mixes up Voltaire with<br>
+Moliere. With ample reason one would consider such people as ignorant.<br>
+Not so with mathematics. Shortcomings in this intellectual discipline<br>
+are met with understanding by everyone. </p></blockquote>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-secret-life-of-numbers/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-163 post type-post status-publish format-standard hentry category-featured tag-coalgebras tag-geometry tag-kontsevich tag-noncommutative tag-puzzle tag-quivers tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry-3/">coalgebras and non-geometry 3</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 11, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Last<br>
+time  we saw that the _coalgebra of distributions_ of a<br>
+noncommutative manifold can be described as a coalgebra<br>
+Takeuchi-equivalent to the path coalgebra of a huge quiver. This<br>
+infinite quiver has as its vertices the isomorphism classes of finite<br>
+dimensional simple representations of the qurve A (the coordinate ring<br>
+of the noncommutative manifold) and there are as many directed arrows<br>
+between the vertices corresponding to the simples S and T as is the<br>
+dimension of $Ext^1_A(S,T) $.  </p>
+<p>The fact that this<br>
+coalgebra of distributions is equivalent to the path coalgebra of<br>
+_some_ quiver is in the <a href="http://www.arxiv.org/abs/math.RA/0606241">Kontsevich-Soibelman<br>
+paper</a> though it would have been nice if they had given reference for<br>
+this fact to the paper <a href="http://www.arxiv.org/abs/math.CT/0602016">Wedge Products and<br>
+Cotensor Coalgebras in Monoidal Categories</a> by Ardizzoni or to<br>
+previous work  by P. Jara, D. Llena, L. Merino and D. Stefan,<br>
+“Hereditary and formally smooth coalgebras”, Algebr.<br>
+Represent. Theory 8 (2005), 363-374. In those papers it is shown that a<br>
+ coalgebra with coseparable coradical is hereditary if and only if it<br>
+is  formally smooth if and only if it is a cotensor coalgebra of some<br>
+bicomodule.</p>
+<p>  At first this looks just like the dual version of<br>
+the classical result that a finite dimensional hereditary algebra is<br>
+Morita equivalent to the path algebra of a quiver (which is indeed what<br>
+the proof does) but again the condition that the coradical is<br>
+coseparable does not require the coradical to be finite dimensional…<br>
+In our case, the coradical is indeed coseparable being the direct sum<br>
+over all matrix coalgebras corresponding to the simple representations.<br>
+Hence, we can again recover the _points_ of our noncommutative manifold<br>
+from the direct summands of the coradical.  Fortunately, one can<br>
+compute this huge coalgebra of distributions from a small quiver, the<br>
+_one quiver to rule them all_, but as I’ve been babbling about all of<br>
+this here [numerous<br>
+times](https://lievenlebruyn.github.io/neverendingbooks/?s=one+quiver) I’ll let the<br>
+interested find out for themselves how you use it (a) to get at the<br>
+isoclasses of all simples (hint : morally they are the smooth points of<br>
+the quotient varieties of n-dimensional representations and enough tools<br>
+have been developed recently to spot some fake simples, that is smooth<br>
+proper semi-simple points) and (b) to compute the _ragball_, that is the<br>
+huge quiver with vertex set the simples and arows as described<br>
+above.  Over the years I’ve calculated several one-quivers for a<br>
+variety of qurves (such as amalgamated free products of finite groups<br>
+and smooth curves). If you are in for a puzzle, try to determine it for<br>
+the qurve  $~(\mathbb{C}[x] \ast C_2) \ast_{\mathbb{C}<br>
+C_2} \mathbb{C} PSL_2(\mathbb{Z}) \ast_{\mathbb{C} C_3}<br>
+(\mathbb{C}[x] \ast C_3) $  The answer is a mysterious<br>
+hexagon </p>
+<p> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mysteriehexagon.jpg"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coalgebras-and-non-geometry-3/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -295,8 +341,7 @@ M J Williamson, 10 August 1976</a>.</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/puzzle/page/4/">4</a>
 <span aria-current="page" class="page-numbers current">5</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/puzzle/page/6/">6</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/puzzle/page/12/">12</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/puzzle/page/7/">7</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/puzzle/page/6/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -312,7 +357,7 @@ M J Williamson, 10 August 1976</a>.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">240</span>
+        <span class="ssp-id" style="display:none">163</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

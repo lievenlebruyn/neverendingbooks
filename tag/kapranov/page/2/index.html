@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,95 +147,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Kapranov</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-429 post type-post status-publish format-standard hentry category-absolute category-groups tag-braid-group tag-kapranov tag-profinite tag-wordpress entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-and-braid-groups/">F_un and braid groups</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published June 15, 2008 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/testbraid-1.jpg" hspace="10" style="float:left;margin-right:10px;"> Recall that an n-braid consists of n strictly descending elastic strings connecting n inputs at the top (named 1,2,…,n) to n outputs at the bottom (labeled 1,2,…,n) upto isotopy (meaning that we may pull and rearrange the strings in any way possible within 3-dimensional space). We can always change the braid slightly such that we can divide the interval between in- and output in a number of subintervals such that in each of those there is at most one crossing.</p>
-<p>n-braids can be multiplied by putting them on top of each other and connecting the outputs of the first braid trivially to the inputs of the second. For example the 5-braid on the left can be written as $B=B_1.B_2 $ with $B_1 $ the braid on the top 3 subintervals and $B_2 $ the braid on the lower 5 subintervals.</p>
-<p>In this way (and using our claim that there can be at most 1 crossing in each subinterval) we can write any n-braid as a word in the generators $\sigma_i $ (with $1 \leq i &lt; n $) being the overcrossing between inputs i and i+1. Observe that the undercrossing is then the inverse $\sigma_i^{-1} $. For example, the braid on the left corresponds to the word</p>
-<p>$\sigma_1^{-1}.\sigma_2^{-1}.\sigma_1^{-1}.\sigma_2.\sigma_3^{-1}.\sigma_4^{-1}.\sigma_3^{-1}.\sigma_4 $</p>
-<p>Clearly there are relations among words in the generators. The easiest one we have already used implicitly namely that $\sigma_i.\sigma_i^{-1} $ is the trivial braid. <a href="http://en.wikipedia.org/wiki/Emil_Artin">Emil Artin</a> proved in the 1930-ies that all such relations are consequences of two sets of ‘obvious’ relations. The first being commutation relations between crossings when the strings are far enough from each other. That is we have</p>
-<p>$\sigma_i . \sigma_j = \sigma_j . \sigma_i $ whenever $|i-j| \geq 2 $</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/braidcomm1.jpg"> = <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/braidcomm2.jpg"><br>
-</center>
-<p>The second basic set of relations involves crossings using a common string</p>
-<p>$\sigma_i.\sigma_{i+1}.\sigma_i = \sigma_{i+1}.\sigma_i.\sigma_{i+1} $</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/braidYB1.jpg">=<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/braidYB2.jpg"><br>
-</center>
-<p>Starting with the 5-braid at the top, we can use these relations to reduce it to a simpler form. At each step we have outlined to region where the relations are applied</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/testbraid-2.jpg" width="150"> =<br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/testbraid-3.jpg" width="150"> =<br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/testbraid-4.jpg" width="150"> =<br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/testbraid-5.jpg" width="150"><br>
-</center>
-<p>These beautiful braid-pictures were produced using the <strong>braid-metapost</strong> program written by <a href="http://stijnsymens.wordpress.com/2008/03/18/drawing-braids-using-metapost/">Stijn Symens</a>.</p>
-<p>Tracing a string from an input to an output assigns to an n-braid a permutation on n letters. In the above example, the permutation is $~(1,2,4,5,3) $. As this permutation doesn’t change under applying basic reduction, this gives a group-morphism</p>
-<p>$\mathbb{B}_n \rightarrow S_n $</p>
-<p>from the <strong>braid group on n strings</strong> $\mathbb{B}_n $ to the symmetric group. We have seen <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-f_un-folklore.html">before</a> that the symmetric group $S_n $ has a F-un interpretation as the linear group $GL_n(\mathbb{F}_1) $ over the field with one element. Hence, we can ask whether there is also a F-un interpretation of the n-string braid group and of the above group-morphism.</p>
-<p>Kapranov and Smirnov suggest in <a href="https://lievenlebruyn.github.io/neverendingbooks/KapranovSmirnov.pdf">their paper</a> that the n-string braid group $\mathbb{B}_n \simeq GL_n(\mathbb{F}_1[t]) $ is the general linear group over the polynomial ring $\mathbb{F}_1[t] $ over the field with one element and that the evaluation morphism (setting t=0)</p>
-<p>$GL_n(\mathbb{F}_1[t]) \rightarrow GL_n(\mathbb{F}1) $ gives the groupmorphism $\mathbb{B}_n \rightarrow S_n $</p>
-<p>The rationale behind this analogy is a theorem of <a href="http://en.wikipedia.org/wiki/Vladimir_Drinfeld">Drinfeld</a>‘s saying that over a finite field $\mathbb{F}_q $, the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/profinite-groups-survival-guide.html">profinite completion</a> of $GL_n(\mathbb{F}_q[t]) $ is embedded in the fundamental group of the space of q-polynomials of degree n in much the same way as the n-string braid group $\mathbb{B}_n $ is the fundamental group of the space of complex polynomials of degree n without multiple roots.</p>
-<p>And, now that we know the basics of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/absolute-linear-algebra.html">absolute linear algebra</a>, we can give an absolute braid-group representation</p>
-<p>$\mathbb{B}_n = GL_n(\mathbb{F}_1[t]) \rightarrow GL_n(\mathbb{F}_{1^n}) $</p>
-<p>obtained by sending each generator $\sigma_i $ to the matrix over $\mathbb{F}_{1^n} $ (remember that $\mathbb{F}_{1^n} = (\mu_n)^{\bullet} $ where $\mu_n = \langle \epsilon_n \rangle $ are the n-th roots of unity)</p>
-<p>$\sigma_i \mapsto \begin{bmatrix}<br>
-1_{i-1} &amp; &amp; &amp; \\<br>
-&amp; 0 &amp; \epsilon_n &amp; \\<br>
-&amp; \epsilon_n^{-1} &amp; 0 &amp; \\<br>
-&amp; &amp; &amp; 1_{n-1-i} \end{bmatrix} $</p>
-<p>and it is easy to see that these matrices do indeed satisfy Artin’s defining relations for $\mathbb{B}_n $.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/f_un-and-braid-groups/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-427 post type-post status-publish format-standard hentry category-absolute tag-kapranov entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/absolute-linear-algebra/">Absolute linear algebra</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published June 10, 2008 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Today we will define some basic linear algebra over the absolute fields $\mathbb{F}_{1^n} $ following the <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/KapranovSmirnov.pdf">Kapranov-Smirnov document</a>. Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-f_un-folklore.html">last time</a> that $\mathbb{F}_{1^n} = \mu_n^{\bullet} $ and that a d-dimensional vectorspace over this field is a pointed set $V^{\bullet} $ where $V $ is a free $\mu_n $-set consisting of n.d elements. Note that in absolute linear algebra we are not allowed to have addition of vectors and have to define everything in terms of scalar multiplication (or if you want, the $\mu_n $-action). In the hope of keeping you awake, we will include an F-un interpretation of the power residue symbol.</p>
-<p>Direct sums of vectorspaces are defined via $V^{\bullet} \oplus W^{\bullet} = (V \bigsqcup W)^{\bullet} $, that is, correspond to the disjoint union of free $\mu_n $-sets. Consequently we have that $dim(V^{\bullet} \oplus W^{\bullet}) = dim(V^{\bullet}) + dim(W^{\bullet}) $.</p>
-<p>For tensor-product we start with $V^{\bullet} \times W^{\bullet} = (V \times W)^{\bullet} $ the vectorspace cooresponding to the Cartesian product of free $\mu_n $-sets. If the dimensions of $V^{\bullet} $ and $W^{\bullet} $ are respectively d and e, then $V \times W $ consists of n.d.n.e elements, so is of dimension n.d.e. In order to have a sensible notion of tensor-products we have to eliminate the n-factor. We do this by identifying $~(x,y) $ with $(\epsilon_n x, \epsilon^{-1} y) $ and call the corresponding vectorspace $V^{\bullet} \otimes W^{\bullet} $. If we denote the image of $~(x,y) $ by $x \otimes w $ then the identification merely says we can pull the $\mu_n $-action through the tensor-sign, as we’d like to do. With this definition we do indeed have that $dim(V^{\bullet} \otimes W^{\bullet}) = dim(V^{\bullet}) dim(W^{\bullet}) $.</p>
-<p>Recall that any linear automorphism $A $ of an $\mathbb{F}_{1^n} $ vectorspace $V^{\bullet} $ with basis ${ b_1,\ldots,b_d } $ (representants of the different $\mu_n $-orbits) is of the form $A(b_i) = \epsilon_n^{k_i} b_{\sigma(i)} $ for some powers of the primitive n-th root of unity $\epsilon_n $ and some permutation $\sigma \in S_d $. We define the determinant $det(A) = \prod_{i=1}^d \epsilon_n^{k_i} $. One verifies that the determinant is multiplicative and independent of the choice of basis.</p>
-<p>For example, scalar-multiplication by $\epsilon_n $ gives an automorphism on any $d $-dimensional $\mathbb{F}_{1^n} $-vectorspace $V^{\bullet} $ and the corresponding determinant clearly equals $det = \epsilon_n^d $. That is, the det-functor remembers <strong>the dimension modulo n</strong>. These mod-n features are a recurrent theme in absolute linear algebra. Another example, which will become relevant when we come to reciprocity laws :</p>
-<blockquote><p>Take $n=2 $. Then, a $\mathbb{F}_{1^2} $ vectorspace $V^{\bullet} $ of dimension d is a set consisting of 2d elements $V $ equipped with a free involution. Any linear automorphism $A~:~V^{\bullet} \rightarrow V^{\bullet} $ is represented by a $d \times d $ matrix having one nonzero entry in every row and column being equal to +1 or -1. Hence, the determinant $det(A) \in \{ +1,-1 \} $. </p>
-<p>On the other hand, by definition, the linear automorphism $A $ determines a permutation $\sigma_A \in S_{2d} $ on the 2d non-zero elements of $V^{\bullet} $. The connection between these two interpretations is that $det(A) = sgn(\sigma_A) $ the determinant gives the sign of the permutation!</p></blockquote>
-<p><img decoding="async" src="http://www-gap.dcs.st-and.ac.uk/~history/BigPictures/Gauss_11.jpeg" width="200" hspace="10" style="float:left;margin-right:10px;"> For a prime power $q=p^k $ with $q \equiv 1~mod(n) $, <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-f_un-folklore.html">we have seen</a> that the roots of unity $\mu_n \subset \mathbb{F}_q^* $ and hence that $\mathbb{F}_q $ is a vectorspace over $\mathbb{F}_{1^n} $. For any field-unit $a \in \mathbb{F}_q^* $ we have the <strong>power residue symbol</strong></p>
-<p>$\begin{pmatrix} a \\ \mathbb{F}_q \end{pmatrix}_n = a^{\frac{q-1}{n}} \in \mu_n $</p>
-<p>On the other hand, multiplication by $a $ is a linear automorphism on the $\mathbb{F}_{1^n} $-vectorspace $\mathbb{F}_q $ and hence we can look at its F-un determinant $det(a \times) $. The F-un interpretation of a classical lemma by <a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Gauss.html">Gauss</a> asserts that the power residue symbol equals $det(a \times) $.</p>
-<p>An $\mathbb{F}_{1^n} $-subspace $W^{\bullet} $ of a vectorspace $V^{\bullet} $ is a subset $W \subset V $ consisting of full $\mu_n $-orbits. Normally, in defining a <strong>quotient space</strong> we would say that two V-vectors are equivalent when their difference belongs to W and take equivalence classes. However, in absolute linear algebra we are not allowed to take linear combinations of vectors…</p>
-<p>The only way out is to define $~(V/W)^{\bullet} $ to correspond to the free $\mu_n $-set $~(V/W) $ obtained by identifying all elements of W with the zero-element in $V^{\bullet} $. But… this will screw-up things if we want to interpret $\mathbb{F}_q $-vectorspaces as $\mathbb{F}_{1^n} $-spaces whenever $q \equiv 1~mod(n) $.</p>
-<p>For this reason, Kapranov and Smirnov invent the notion of an <strong>equivalence</strong> $f~:~X^{\bullet} \rightarrow Y^{\bullet} $ between $\mathbb{F}_{1^n} $-spaces to be a linear map (note that this means a set-theoretic map $X \rightarrow Y^{\bullet} $ such that the invers image of 0 consists of full $\mu_n $-orbits and is a $\mu_n $-map elsewhere) satisfying the properties that $f^{-1}(0) = 0 $ and for every element $y \in Y $ we have that the number of pre-images $f^{-1}(y) $ is congruent to 1 modulo n. Observe that under an equivalence $f~:~X^{\bullet} \rightarrow Y^{\bullet} $ we have that $dim(X^{\bullet}) \equiv dim(Y^{\bullet})~mod(n) $.</p>
-<p>This then allows us to define an <strong>exact sequence</strong> of $\mathbb{F}_{1^n} $-vectorspaces to be</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; V_1^{\bullet} \ar[r]^{\alpha} &amp; V^{\bullet} \ar[r]^{\beta} &amp; V_2^{\bullet} \ar[r] &amp; 0}[/tex]</p>
-<p>with $\alpha $ a set-theoretic inclusion, the composition $\beta \circ \alpha $ to be the zero-map and with the additional assumption that the map induced by $\beta $</p>
-<p>$~(V/V_1)^{\bullet} \rightarrow V_2^{\bullet} $</p>
-<p>is an equivalence. For an exact sequence of spaces as above we have the congruence relation on their dimensions $dim(V_1)+dim(V_2) \equiv dim(V)~mod(n) $.</p>
-<p>More importantly, if as before $q \equiv 1~mod(n) $ and we use the embedding $\mu_n \subset \mathbb{F}_q^* $ to turn usual $\mathbb{F}_q $-vectorspaces into absolute $\mathbb{F}_{1^n} $-spaces, then an ordinary exact sequence of $\mathbb{F}_q $-vectorspaces remains exact in the above definition.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/absolute-linear-algebra/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-426 post type-post status-publish format-standard hentry category-absolute tag-geometry tag-grothendieck tag-kapranov tag-manin tag-noncommutative entry">
+	<div class="post-426 post type-post status-publish format-standard hentry category-absolute tag-geometry tag-grothendieck tag-kapranov tag-manin tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
@@ -274,6 +186,72 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-f_un-folklore/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-260 post type-post status-publish format-standard hentry category-stories tag-geometry tag-kapranov tag-noncommutative entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-fourier-transform/">noncommutative Fourier transform</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 23, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>At the<br>
+noncommutative algebra program in MSRI 1999/2000, <a href="http://www.math.toronto.edu/kapranov/">Mikhail Kapranov</a> gave<br>
+an intriguing talk <a href="http://www.msri.org/publications/ln/msri/2000/interact/kapranov/1/">Noncommutative neighborhoods and noncommutative Fourier transform</a><br>
+and over the years I’ve watched the <a href="http://www.msri.org/cgi-bin/real.cgi?realhost=real.msri.org&amp;realfile=/msri/2000/interact/kapranov/1">video of this talk</a> a number<br>
+of times.    The first part of the talk is about his work on <a href="http://www.arxiv.org/abs/math.AG/9802041">Noncommutative geometry<br>
+based on commutator expansions</a> and as I’ve once <a href="http://www.arxiv.org/abs/math.RA/0101231">worked through it</a><br>
+this part didn’t present problems.    On the other hand, I’ve never<br>
+understood much from the second part of the talk which claims to relate<br>
+these noncommutative formal neighborhoods to _noncommutative Fourier<br>
+transforms_. The string coffee table has a post <a href="http://golem.ph.utexas.edu/string/archives/000853.html">Kapranov<br>
+and Getzler on Higher Stuff</a> linking to two recent talks by Kapranov<br>
+on noncommutative Fourier transforms at the <a href="http://streetfest.maths.mq.edu.au/">Streetfest</a>. Marni<br>
+Sheppeard made <a href="http://www.math.uni-hamburg.de/home/schreiber/Kapranov_Streetfest.pdf">handwritten notes</a> available. I definitely should find the time<br>
+to get through them and have another go at the Kapranov-video…  </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-fourier-transform/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-71 post type-post status-publish format-standard hentry category-featured tag-cuntz tag-differential tag-geometry tag-ginzburg tag-kapranov tag-kontsevich tag-latex tag-moduli tag-necklace tag-non-commutative tag-noncommutative tag-quillen entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nog-course-outline/">nog course outline</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 2, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Now that the preparation for my undergraduate courses in the first semester is more or less finished, I can begin to think about the courses I’ll give this year in the master class<br>
+non-commutative geometry. For a change I’d like to introduce the main ideas and concepts by a very concrete example : Ginzburg’s coadjoint-orbit result for the Calogero-Moser space and its<br>
+relation to the classification of one-sided ideals in the first Weyl algebra. Not only will this example give me the opportunity to say things about formally smooth algebras, non-commutative<br>
+differential forms and even non-commutative symplectic geometry, but it also involves what some people prefer to call _non-commutative algebraic geometry_ (that is the study of graded Noetherian<br>
+rings having excellent homological properties) via the projective space associated to the homogenized Weyl algebra. Besides, I have some affinity with this example. </p>
+<p>A long time ago I introduced<br>
+the moduli spaces for one-sided ideals in the Weyl algebra in <a href="http://www.math.ua.ac.be/~lebruyn/preprints/9249.pdf">Moduli spaces for right ideals of the Weyl algebra</a> and when I was printing a _very_ preliminary version of Ginzburg’s paper<br>
+<a href="http://www.arxiv.org/abs/math.QA/0005165">Non-commutative Symplectic Geometry, Quiver varieties, and Operads</a> (probably because he send a preview to Yuri Berest and I was in contact with him at the time about the moduli spaces) the<br>
+idea hit me at the printer that the right way to look at the propblem was to consider the quiver </p>
+<p>$\xymatrix{\vtx{} \ar@/^/[rr]^a &amp; &amp;  \vtx{} \ar@(u,ur)^x \ar@(d,dr)_y \ar@/^/[ll]^b} $</p>
+<p>which eventually led to my paper together with Raf Bocklandt <a href="http://www.arxiv.org/abs/math.AG/0010030">Necklace Lie algebras and noncommutative symplectic geometry</a>.</p>
+<p>Apart from this papers I would like to explain the following<br>
+papers by illustrating them on the above example : Michail Kapranov <a href="http://www.arxiv.org/abs/math.AG/9802041">Noncommutative geometry based on commutator expansions</a> Maxim Kontsevich and Alex Rosenberg <a href="http://www.arxiv.org/abs/math.AG/9812158">Noncommutative smooth<br>
+spaces</a> Yuri Berest and George Wilson <a href="http://www.arxiv.org/abs/math.QA/0102190">Automorphisms and Ideals of the Weyl Algebra</a> Yuri Berest and George Wilson <a href="http://www.arxiv.org/abs/math.AG/0104248">Ideal Classes of the Weyl Algebra and Noncommutative Projective<br>
+Geometry</a> Travis Schedler <a href="http://www.arxiv.org/abs/math.QA/0406200">A Hopf algebra quantizing a necklace Lie algebra canonically associated to a quiver</a> and of course the seminal paper by Joachim Cuntz and Daniel Quillen on<br>
+quasi-free algebras and their non-commutative differential forms which, unfortunately, in not available online.</p>
+<p>I plan to write a series of posts here on all this material but I will be very<br>
+happy to get side-tracked by any comments you might have. So please, if you are interested in any of this and want to have more information or explanation do not hesitate to post a comment (only<br>
+your name and email is required to do so, you do not have to register and you can even put some latex-code in your post but such a posting will first have to viewed by me to avoid cluttering of<br>
+nonsense GIFs in my directories).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nog-course-outline/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -281,9 +259,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><a class="prev page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kapranov/">Previous</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kapranov/">1</a>
-<span aria-current="page" class="page-numbers current">2</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kapranov/page/3/">3</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/kapranov/page/3/">Next</a></div>
+<span aria-current="page" class="page-numbers current">2</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -298,7 +274,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">426</span>
+        <span class="ssp-id" style="display:none">71</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
