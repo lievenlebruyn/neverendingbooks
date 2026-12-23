@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,125 +147,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Manin</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8536 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-belyi tag-dessins tag-ellenberg tag-grothendieck tag-manin tag-marcolli tag-monodromy tag-wood entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/">Dessinflateurs</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published August 10, 2019 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>I’m trying to get into the latest Manin-Marcolli paper <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a> on how to create from <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessins d’enfant</a> a quantum system, generalising the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a> to the non-Abelian part of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
-<p>In doing so they want to extend the action of the multiplicative monoid $\mathbb{N}_{\times}$ by power maps on the roots of unity to the action of a larger monoid on all dessins d’enfants.</p>
-<p>Here they use an idea, originally due to Jordan Ellenberg, worked out by <a href="https://math.berkeley.edu/~mmwood/">Melanie Wood</a> in her paper <a href="https://arxiv.org/abs/math/0304489">Belyi-extending maps and the Galois action on dessins d’enfants</a>.</p>
-<p></p><center><br>
-<img decoding="async" src="https://math.berkeley.edu/~mmwood/Pictures/Melanie_Wood.jpg"><br>
-</center>
-<p>To grasp this, it’s best to remember what dessins have to do with Belyi maps, which are maps defined over $\overline{\mathbb{Q}}$<br>
-\[<br>
-\pi : \Sigma \rightarrow \mathbb{P}^1 \]<br>
-from a Riemann surface $\Sigma$ to the complex projective line (aka the 2-sphere), ramified only in $0,1$ and $\infty$. The dessin determining $\pi$ is the 2-coloured graph on the surface $\Sigma$ with as black vertices the pre-images of $0$, white vertices the pre-images of $1$ and these vertices are joined by the lifts of the closed interval $[0,1]$, so the number of edges is equal to the degree $d$ of the map.</p>
-<p>Wood considers a very special subclass of these maps, which she calls Belyi-extender maps, of the form<br>
-\[<br>
-\gamma : \mathbb{P}^1 \rightarrow \mathbb{P}^1 \]<br>
-defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,1,\infty \}$ into $\{ 0,1,\infty \}$.</p>
-<p>The upshot being that post-compositions of Belyi’s with Belyi-extenders $\gamma \circ \pi$ are again Belyi maps, and if two Belyi’s $\pi$ and $\pi’$ lie in the same Galois orbit, then so must all $\gamma \circ \pi$ and $\gamma \circ \pi’$.</p>
-<p>The crucial Ellenberg-Wood idea is then to construct “new Galois invariants” of dessins by checking existing and easily computable Galois invariants on the dessins of the Belyi’s $\gamma \circ \pi$.</p>
-<p>For this we need to know how to draw the dessin of $\gamma \circ \pi$ on $\Sigma$ if we know the dessins of $\pi$ and of the Belyi-extender $\gamma$. Here’s the procedure</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DessinInf.jpg" width="70%"><br>
-</center>
-<p>Here, the middle dessin is that of the Belyi-extender $\gamma$ (which in this case is the power map $t \rightarrow t^4$) and the upper graph is the unmarked dessin of $\pi$.</p>
-<p>One has to replace each of the black-white edges in the dessin of $\pi$ by the dessin of the expander $\gamma$, but one must be very careful in respecting the orientations on the two dessins. In the upper picture just one edge is replaced and one has to do this for all edges in a compatible manner.</p>
-<p>Thus, a Belyi-expander $\gamma$ inflates the dessin $\pi$ with factor the degree of $\gamma$. For this reason i prefer to call them <strong>dessinflateurs</strong>, a contraction of dessin+inflator.</p>
-<p>In her paper, Melanie Wood says she can separate dessins for which all known Galois invariants were the same, such as these two dessins,</p>
-<p></p><center><br>
-<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/testdessins.jpg"><br>
-</center>
-<p>by inflating them with a suitable Belyi-extender and computing the monodromy group of the inflated dessin.</p>
-<p>This monodromy group is the permutation group generated by two elements, the first one gives the permutation on the edges given by walking counter-clockwise around all black vertices, the second by walking around all white vertices.</p>
-<p>For example, by labelling the edges of $\Delta$, its monodromy is generated by the permutations $(2,3,5,4)(1,6)(8,10,9)$ and $(1,3,2)(4,7,5,8)(9,10)$ and GAP tells us that the order of this group is $1814400$. For $\Omega$ the generating permutations are $(1,2)(3,6,4,7)(8,9,10)$ and $(1,2,4,3)(5,6)(7,9,8)$, giving an isomorphic group.</p>
-<p>Let’s inflate these dessins using the Belyi-extender $\gamma(t) = -\frac{27}{4}(t^3-t^2)$ with corresponding dessin</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging1.jpg" width="50%"><br>
-</center>
-<p>It took me a couple of attempts before I got the inflated dessins correct (as i knew from Wood that this simple extender would not separate the dessins). Inflated $\Omega$ on top:</p>
-<p></p><center><br>
-<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Dessinflateurs.jpg"><br>
-</center>
-<p>Both dessins give a monodromy group of order $35838544379904000000$.</p>
-<p>Now we’re ready to do serious work.</p>
-<p>Melanie Wood uses in her paper the extender $\zeta(t)=\frac{27 t^2(t-1)^2}{4(t^2-t+1)^3}$ with associated dessin</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging2.jpg" width="50%"><br>
-</center>
-<p>and says she can now separate the inflated dessins by the order of their monodromy groups. She gets for the inflated $\Delta$ the order $19752284160000$ and for inflated $\Omega$ the order $214066877211724763979841536000000000000$.</p>
-<p>It’s very easy to make mistakes in these computations, so probably I did something horribly wrong but I get for both $\Delta$ and $\Omega$ that the order of the monodromy group of the inflated dessin is $214066877211724763979841536000000000000$.</p>
-<p>I’d be very happy when someone would be able to spot the error!</p>
-<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BerekeningDelta.jpg"></p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/#comments">One Comment</a></span>		</div>
-	</article>
-	</div><div class="post-6222 post type-post status-publish format-standard hentry category-absolute category-geometry tag-connes tag-f1 tag-manin entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/two-lecture-series-on-absolute-geometry/">Two lecture series on absolute geometry</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published January 18, 2015 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Absolute geometry is the attempt to develop algebraic geometry over the elusive field with one element $\mathbb{F}_1$. The idea being that the set of all prime numbers is just too large for $\mathbf{Spec}(\mathbb{Z})$ to be a terminal object (as it is in the category of schemes).</p>
-<p>So, one wants to view $\mathbf{Spec}(\mathbb{Z})$ as a geometric object over something ‘deeper’, the “absolute point” $\mathbf{Spec}(\mathbb{F}_1)$.</p>
-<p>Starting with the paper by Bertrand Toen and Michel Vaquie, <a href="http://arxiv.org/abs/math/0509684" title="Toen-Vaquie, Under Spec(Z)" target="_blank" rel="noopener">Under $\mathbf{Spec}(\mathbb{Z})$</a>, topos theory entered this topic.</p>
-<p>First there was the <a href="http://arxiv.org/abs/0906.3146" target="_blank" rel="noopener">proposal by Jim Borger</a> to view $\lambda$-rings as $\mathbb{F}_1$-algebras. More recently, Alain Connes and Katia Consani introduced <a href="http://arxiv.org/abs/1405.4527" title="Connes-Consani, the arithmetic site" target="_blank" rel="noopener">the arithmetic site</a>.</p>
-<p>Now, there are lectures series on these two approaches, one by Yuri I. Manin, the other by Alain Connes.</p>
-<p>
-.
-</p>
-<p><strong>Yuri I. Manin in Ghent</strong></p>
-<p>On Tuesday, February 3rd, Yuri I. Manin will give the inaugural lectures of the new <a href="https://thefunseminarsghent.wordpress.com/">$\mathbb{F}_1$-seminars at Ghent University</a>, organised by <a href="http://cage.ugent.be/~kthas/" title="Koen Thas" target="_blank" rel="noopener">Koen Thas</a>.</p>
-<p>Coffee will be served from 13.00 till 14.00 at the Department of Mathematics, Ghent University, Krijgslaan 281, Building S22 and from 14.00 till 16.30 there will be lectures in the Emmy Noether lecture room, Building S25:</p>
-<p>14:00 – 14:25: Introduction (by K. Thas)<br>
-14:30 – 15:20: Lecture 1 (by Yu. I. Manin)<br>
-15:30 – 16:20: Lecture 2 (by Yu. I. Manin)</p>
-<p>Recent work of Manin related to $\mathbb{F}_1$ includes:</p>
-<p>– <a href="http://arxiv.org/abs/1407.4969" title="Manin, local zeta factors" target="_blank" rel="noopener">Local zeta factors and geometries under $\mathbf{Spec}(\mathbb{Z})$</a></p>
-<p>– <a href="http://arxiv.org/abs/1312.5160" title="Manin, Numbers as functions" target="_blank" rel="noopener">Numbers as functions</a></p>
-<p><strong>Alain Connes on the Arithmetic Site</strong></p>
-<p>Until the beginning of march, Alain Connes will lecture every thursday afternoon from 14.00 till 17.30, in Salle 5 – Marcelin Berthelot at he <a href="http://www.college-de-france.fr/site/college/" title="College de France" target="_blank" rel="noopener">College de France</a> on <a href="http://www.college-de-france.fr/site/alain-connes/course-2014-2015.htm" title="Connes lectures on the arithmetic site" target="_blank" rel="noopener">The Arithmetic Site</a> (hat tip <a href="http://www-lmpa.univ-littoral.fr/~stubbe/" title="Isar Stubbe" target="_blank" rel="noopener">Isar Stubbe</a>).</p>
-<p>Here’s a two minute excerpt, from a longer interview with Connes, on the arithmetic site, together with an attempt to provide subtitles:</p>
-<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
-<p>——————————————————</p>
-<p>(50.36)</p>
-<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
-<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
-<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
-<p>This is really remarkable, because what does it mean?</p>
-<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
-<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
-<p><strong>But in fact, reality is completely different!</strong></p>
-<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
-<p>It relies only on the natural numbers, viewed multiplicatively.</p>
-<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
-<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
-<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
-<p>(52.27)</p>
-<p>——————————————————-</p>
-<p>I will try to report here on Manin’s lectures in Ghent. If someone is able to attend Connes’ lectures in Paris, I’d love to receive updates!</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/two-lecture-series-on-absolute-geometry/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-5760 post type-post status-publish format-standard hentry category-absolute category-math category-noncommutative tag-manin entry">
+	<div class="post-5760 post type-post status-publish format-standard hentry category-absolute category-math category-noncommutative tag-manin entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
@@ -294,6 +176,146 @@ defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/manins-three-space-2000/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-5112 post type-post status-publish format-standard hentry category-stories tag-connes tag-geometry tag-grothendieck tag-manin tag-marcolli tag-noncommutative tag-nonsense tag-paintings tag-riemann entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point-3/">Art and the absolute point (3)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 19, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Previously, we have recalled comparisons between approaches to define a geometry over the absolute point and art-historical movements, <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/art-and-the-absolute-point.html">first</a> those due to Yuri I. Manin, <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/art-and-the-absolute-point-2.html">subsequently</a> some extra ones due to Javier Lopez Pena and Oliver Lorscheid.</p>
+<p>In these comparisons, the art trend appears to have been  chosen more to illustrate a key feature of the approach or an appreciation of its importance, rather than giving a visual illustration of the varieties over $\mathbb{F}_1$ the approach proposes.</p>
+<p>Some time ago, we’ve had a couple of posts trying to depict noncommutative varieties, <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/views-of-noncommutative-spaces.html">first</a> the illustrations used by Shahn Majid and Matilde Marcolli, and <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/pollock-your-own-noncommutative-space.html">next</a> my own mental picture of it.</p>
+<p>In this post, we’ll try to do something similar for affine varieties over the absolute point. To simplify things drastically, I’ll divide the islands in the Lopez Pena-Lorscheid <a href="http://arxiv.org/abs/0909.0069">map of $\mathbb{F}_1$ land</a> in two subsets : the <strong>former approaches</strong> (all but the $\Lambda$-schemes) and the <strong>current approach</strong> (the $\Lambda$-scheme <a href="http://arxiv.org/abs/0906.3146">approach</a> due to James Borger).</p>
+<p><strong>The former approaches : Francis Bacon “The Pope” (1953)</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BaconPope.jpg"></p>
+<p>The general consensus here was that in going from $\mathbb{Z}$ to $\mathbb{F}_1$ one looses the additive structure and retains only the multiplicative one. Hence, ‘commutative algebras’ over $\mathbb{F}_1$ are (commutative) monoids, and mimicking Grothendieck’s <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/grothendiecks-functor-of-points.html">functor of points</a> approach to algebraic geometry, a scheme over $\mathbb{F}_1$ would then correspond to a functor</p>
+<p>$h_Z~:~\mathbf{monoids} \longrightarrow \mathbf{sets}$</p>
+<p>Such functors are described largely by combinatorial data (see for example the recent <a href="http://arxiv.org/abs/1103.1745">blueprint-paper</a> by Oliver Lorscheid), and, if the story would stop here, any <a href="http://www.google.com/search?q=Rothko&amp;hl=en&amp;client=safari&amp;rls=en&amp;prmd=ivns&amp;source=lnms&amp;tbm=isch&amp;ei=yNDUTcTcDIyVOuK7xIIM&amp;sa=X&amp;oi=mode_link&amp;ct=mode&amp;cd=2&amp;ved=0CBsQ_AUoAQ&amp;biw=1362&amp;bih=734">Rothko painting</a> could be used as illustration.</p>
+<p>Most of the former approaches add something though (buzzwords include ‘Arakelov’, ‘completion at $\infty$’, ‘real place’ etc.) in order to connect the virtual geometric object over $\mathbb{F}_1$ with existing real, complex or integral schemes. For example, one can make the virtual object visible via an evaluation map $h_Z \rightarrow h_X$ which is a natural transformation, where $X$ is a complex variety with its usual functor of points $h_X$ and to connect both we associate to a monoid $M$ its complex monoid-algebra $\mathbb{C} M$. An integral scheme $Y$ can then be said to be ‘defined over $\mathbb{F}_1$’, if $h_Z$ becomes a subfunctor of its usual functor of points $h_Y$ (again, assigning to a monoid its integral monoid algebra $\mathbb{Z} M$) and $Y$ is the ‘best’ integral scheme approximation of the complex evaluation map.</p>
+<p>To illustrate this, consider the painting <a href="http://en.wikipedia.org/wiki/Study_after_Vel%C3%A1zquez's_Portrait_of_Pope_Innocent_X">Study after Velázquez’s Portrait of Pope Innocent X</a> by <a href="http://en.wikipedia.org/wiki/Francis_Bacon_(painter)">Francis Bacon</a> (right-hand painting above) which is  a distorded version of the left-hand painting <a href="http://en.wikipedia.org/wiki/Portrait_of_Innocent_X">Portrait of Innocent X</a> by <a href="http://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez">Diego Velázquez</a>.</p>
+<p>Here, Velázquez’ painting plays the role of the complex variety which makes the combinatorial gadget $h_Z$ visible, and, Bacon’s painting depicts the integral scheme, build up from this combinatorial data, which approximates the evaluation map best.</p>
+<p>All of the former approaches more or less give the same very small list of integral schemes defined over $\mathbb{F}_1$, none of them motivically interesting.</p>
+<p><strong>The current approach : Jackson Pollock “No. 8” (1949)</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Pollock8.jpg"></p>
+<p>An entirely different approach was proposed by James Borger in <a href="http://arxiv.org/abs/0906.3146">$\Lambda$-rings and the field with one element</a>. He proposes another definition for commutative $\mathbb{F}_1$-algebras, namely $\lambda$-rings (in the sense of Grothendieck’s Riemann-Roch) and he argues that the $\lambda$-ring structure (which amounts in the sensible cases to a family of endomorphisms of the integral ring lifting the Frobenius morphisms) can be viewed as descent data from $\mathbb{Z}$ to $\mathbb{F}_1$.</p>
+<p>The list of integral schemes of finite type with a $\lambda$-structure coincides roughly with the list of integral schemes defined over $\mathbb{F}_1$ in the other approaches, but Borger’s theory really shines in that it proposes long sought for mystery-objects such as $\mathbf{spec}(\mathbb{Z}) \times_{\mathbf{spec}(\mathbb{F}_1)} \mathbf{spec}(\mathbb{Z})$. If one accepts Borger’s premise, then this object should be the geometric object corresponding to the Witt-ring $W(\mathbb{Z})$. Recall that the role of Witt-rings in $\mathbb{F}_1$-geometry was anticipated by Manin in <a href="http://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1$</a>.</p>
+<p>But, Witt-rings and their associated Witt-spaces are huge objects, so one needs to extend arithmetic geometry drastically to include such ‘integral schemes of infinite type’. Borger has made a couple of steps in this direction in <a href="http://arxiv.org/abs/1006.0092">The basic geometry of Witt vectors, II: Spaces</a>.</p>
+<p>To depict these new infinite dimensional geometric objects I’ve chosen for <a href="http://en.wikipedia.org/wiki/Jackson_Pollock">Jackson Pollock</a>‘s painting No. 8. It is no coincidence that Pollock-paintings also appeared in the depiction of noncommutative spaces. In fact, Matilde Marcolli has made the connection between $\lambda$-rings and noncommutative geometry in <a href="http://arxiv.org/abs/0901.3167">Cyclotomy and endomotives</a> by showing that the Bost-Connes endomotives are universal for $\lambda$-rings.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point-3/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-4906 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-geometry tag-grothendieck tag-groups tag-kapranov tag-knots tag-manin tag-mathoverflow tag-mazur tag-mumford tag-nonsense tag-primes tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy/">Who dreamed up the primes=knots analogy?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 16, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>One of the more surprising analogies around is that prime numbers can be viewed as knots in the 3-sphere $S^3$. The motivation behind it is that the (etale) fundamental group of $\pmb{spec}(\mathbb{Z}/(p))$ is equal to (the completion) of the fundamental group of a circle $S^1$ and that the embedding</p>
+<p>$\pmb{spec}(\mathbb{Z}/(p)) \subset \pmb{spec}(\mathbb{Z})$</p>
+<p>embeds this circle as a knot in a 3-dimensional simply connected manifold which, after Perelman, has to be $S^3$. For more see the <a href="https://lievenlebruyn.github.io/neverendingbooks/what-is-the-knot-associated-to-a-prime">what is the knot associated to a prime?-post</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/primescircles.jpg"></p>
+<p>In recent months new evidence has come to light allowing us to settle the genesis of this marvelous idea.</p>
+<p><strong>1. The former consensus</strong></p>
+<p>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BarryMazur85.jpg" align="left" hspace="10"> Until now, the generally accepted view (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/mazurs-dictionary.html">the ‘Mazur-dictionary-post’</a> or <a href="http://arxiv.org/abs/0904.3399">Morishita’s expository paper</a>) was that the analogy between knots and primes was first pointed out by <a href="http://en.wikipedia.org/wiki/Barry_Mazur">Barry Mazur</a> in the middle of the 1960’s when preparing for his lectures at the Summer Conference on Algebraic Geometry, at Bowdoin, in 1966. The lecture notes where later published in 1973 in the Annales of the ENS as ‘Notes on etale cohomology of number fields’.</p>
+<p>For further use in this series of posts, please note the acknowledgement at the bottom of the first page, reproduced below : “It gives me pleasure to thank J.-P. Serre for his vigorous editing and his suggestions and corrections, which led to this revised version.”</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Mazur1973.jpg"></p>
+<p>Independently, <a href="http://en.wikipedia.org/wiki/Yuri_I._Manin">Yuri I. Manin</a> spotted the same analogy at around the same time. However, this point of view was quickly forgotten in favor of the more classical one of viewing number fields as analogous to algebraic function fields of one variable. Subsequently, in the mid 1990’s <a href="http://www.math.toronto.edu/kapranov/">Mikhail Kapranov</a> and <a href="http://books.google.com/books?id=nLaWI8Rc9RYC&amp;dq=Alexander+Reznikov&amp;printsec=frontcover&amp;source=bl&amp;ots=GoAknn2TfZ&amp;sig=eHgN5X04za1PgSfIq2_zhM-D-LQ&amp;hl=en&amp;sa=X&amp;oi=book_result&amp;resnum=3&amp;ct=result">Alexander Reznikov</a> took up the analogy between number fields and 3-manifolds again, and called the resulting study <a href="http://en.wikipedia.org/wiki/Arithmetic_topology">arithmetic topology</a>.</p>
+<p><strong>2. The new evidence</strong></p>
+<p>On december 13th 2010, <a href="http://mathoverflow.net/users/10909/david-feldman">David Feldman</a> posted a MathOverflow-question <a href="http://mathoverflow.net/questions/49303/mazurs-unpublished-manuscript-on-primes-and-knots">Mazur’s unpublished manuscript on primes and knots?</a>. He wrote : “The story of the analogy between knots and primes, which now has a literature, started with an unpublished note by Barry Mazur. I’m not absolutely sure this is the one I mean, but in his paper, Analogies between group actions on 3-manifolds and number fields, Adam Sikora cites <strong>B. Mazur, Remarks on the Alexander polynomial, unpublished notes.</strong>“</p>
+<p>Two months later, on february 15th David Feldman suddenly found the missing preprint in his mail-box and made it <a href="http://ifile.it/rodc5is/mazur.pdf">available</a>. The preprint is now also available from Barry Mazur’s <a href="http://www.math.harvard.edu/~mazur/">website</a>. Mazur adds the following comment :</p>
+<p>“In 1963 or 1964 I wrote an article <a href="http://www.math.harvard.edu/~mazur/papers/alexander_polynomial.pdf">Remarks on the Alexander Polynomial [PDF]</a> about the analogy between knots in the three-dimensional sphere and prime numbers (and, correspondingly, the relationship between the Alexander polynomial and Iwasawa Theory). I distributed some copies of my article but never published it, and I misplaced my own copy. In subsequent years I have had many requests for my article and would often try to search through my files to find it, but never did. A few weeks ago Minh-Tri Do asked me for my article, and when I said I had none, he very kindly went on the web and magically found a scanned copy of it. I’m extremely grateful to Minh-Tri Do for his efforts (and many thanks, too, to David Feldman who provided the lead).”</p>
+<p>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DavidMumford.jpg" align="right" hspace="10"><br>
+The opening paragraph of this unpublished preprint contains a major surprise!</p>
+<p> Mazur points to <a href="http://en.wikipedia.org/wiki/David_Mumford">David Mumford</a> as the originator of the ‘primes-are-knots’ idea : “Mumford has suggested a most elegant model as a geometric interpretation of the above situation : $\pmb{spec}(\mathbb{Z}/p\mathbb{Z})$ is like a one-dimensional knot in $\pmb{spec}(\mathbb{Z})$ which is like a simply connected three-manifold.”</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/MazurPreprint.jpg"></p>
+<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthday-of-the-primesknots-analogy"> a later post</a> we will show that one can even pinpoint the time and place when and where this analogy was first dreamed-up to within a few days and a couple of miles.</p>
+<p>For the impatient among you, have a sneak preview of the cradle of birth of the primes=knots idea…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/quizz1.jpg"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-5001 post type-post status-publish format-standard hentry category-absolute category-stories tag-arty tag-arxiv tag-connes tag-geometry tag-manin tag-marcolli tag-paintings entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point-2/">Art and the absolute point (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 13, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/absolutpoint.jpg" align="left" hspace="10"> <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/art-and-the-absolute-point.html">Last time</a> we did recall Manin’s comparisons between some approaches to geometry over the absolute point $\pmb{spec}(\mathbb{F}_1)$ and trends in the history of art.</p>
+<p>In the comments to that post, <a href="http://www.ucl.ac.uk/~ucahjlo/">Javier Lopez-Pena</a> wrote that he and <a href="http://www.sci.ccny.cuny.edu/~lorscheid/">Oliver Lorscheid</a> briefly contemplated the idea of extending Manin’s artsy-dictionary to all approaches they did draw on their <a href="http://arxiv.org/abs/0909.0069">Map of $\mathbb{F}_1$-land</a>. </p>
+<p>So this time, we will include here Javier’s and Oliver’s insights on the colored pieces below in their map : CC=Connes-Consani, Generalized torified schemes=Lopez Pena-Lorscheid, Generalized schemes with 0=Durov and, this time, $\Lambda$=Manin-Marcolli.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/F1land2.jpg"></p>
+<p><strong>Durov : romanticism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/romanticism.jpg"></p>
+<p>In his 568 page long Ph.D. thesis <a href="http://arxiv.org/abs/0704.2030">New Approach to Arakelov Geometry</a> Nikolai Durov introduces a vast generalization of classical algebraic geometry in which both Arakelov geometry and a more exotic geometry over $\mathbb{F}_1$ fit naturally. Because there were great hopes and expectations it would lead to a big extension of algebraic geometry, Javier and Oliver associate this approach to <a href="http://en.wikipedia.org/wiki/Romanticism">romantism</a>. From wikipedia : “The modern sense of a romantic character may be expressed in Byronic ideals of a gifted, perhaps misunderstood loner, creatively following the dictates of his inspiration rather than the standard ways of contemporary society.”</p>
+<p><strong>Manin and Marcolli : impressionism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/impressionism.jpg"></p>
+<p>Yuri I. Manin in <a href="http://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1$</a> and Matilde Marcolli in <a href="http://arxiv.org/abs/0901.3167">Cyclotomy and endomotives</a> develop a theory of analytic geometry over $\mathbb{F}_1$ based on analytic functions ‘leaking out of roots of unity’. Javier and Oliver depict such functions as ‘thin, but visible brush strokes at roots of 1’ and therefore associate this approach to <a href="http://en.wikipedia.org/wiki/Impressionism">impressionism</a>. Frow wikipedia : ‘Characteristics of Impressionist paintings include: relatively small, thin, yet visible brush strokes; open composition; emphasis on accurate depiction of light in its changing qualities (often accentuating the effects of the passage of time); common, ordinary subject matter; the inclusion of movement as a crucial element of human perception and experience; and unusual visual angles.’</p>
+<p><strong>Connes and Consani : cubism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cubism.jpg"></p>
+<p>In <a href="http://arxiv.org/abs/0809.2926">On the notion of geometry over $\mathbb{F}_1$</a> Alain Connes and Katia Consani develop their extension of Soule’s approach. A while ago I’ve done a couple of posts on this <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">here</a>, <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">here</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-3.html">here</a>. Javier and Oliver associate this approach to <a href="http://en.wikipedia.org/wiki/Cubism">cubism</a> (a.o. Pablo Picasso and Georges Braque) because of the weird juxtapositions of the simple monoidal pieces in this approach.</p>
+<p><strong>Lopez-Pena and Lorscheid : deconstructivism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/deconstructivism.jpg"></p>
+<p>Torified varieties and schemes were introduced by Javier Lopez-Pena and Oliver Lorscheid in <a href="http://arxiv.org/abs/0903.2173">Torified varieties and their geometries over $\mathbb{F}_1$</a> to get lots of examples of varieties over the absolute point in the sense of both Soule and Connes-Consani. Because they were fragmenting schemes into their “fundamental pieces” they associate their approach to <a href="http://en.wikipedia.org/wiki/Deconstructivism">deconstructivism</a>.</p>
+<p>Another time I’ll sketch my own arty-farty take on all this.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-4952 post type-post status-publish format-standard hentry category-absolute category-stories tag-arxiv tag-borger tag-f1 tag-geometry tag-grothendieck tag-lambda-rings tag-manin tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point/">Art and the absolute point</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 12, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/absolutpoint.jpg" align="left" hspace="10"> In his paper <a href="http://arxiv.org/abs/0809.1564">Cyclotomy and analytic geometry over $\mathbb{F}_1$</a> Yuri I. Manin sketches and compares four approaches to the definition of a geometry over $\mathbb{F}_1$, the elusive field with one element.</p>
+<p>He writes : “Preparing a colloquium talk in Paris, I have succumbed to the temptation to associate them with some dominant trends in the history of art.”</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/looking-for-f_un.html">Remember</a>  that the search for the absolute point $\pmb{spec}(\mathbb{F}_1)$ originates from the observation that $\pmb{spec}(\mathbb{Z})$, the set of all prime numbers together with $0$, is too large to serve as the terminal object in Grothendieck’s theory of commutative schemes. The last couple of years have seen a booming industry of proposals, to the extent that Javier Lopez Pena and Oliver Lorscheid decided they had to draw a <a href="http://arxiv.org/abs/0909.0069">map of $\mathbb{F}_1$-land</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/F1land.jpg"></p>
+<p>Manin only discusses the colored proposals (TV=Toen-Vaquie, M=Deitmar, S=Soule and $\Lambda$=Borger) and compares them to these art-history trends.</p>
+<p><strong>Toen and Vaquie : Abstract Expressionism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/abstactexpressionism.jpg"></p>
+<p>In <a href="http://arxiv.org/abs/math/0509684">Under $\pmb{spec}(\mathbb{Z})$</a> Bertrand Toen and Michel Vaquie argue that geometry over $\mathbb{F}_1$ is a special case of algebraic geometry over a symmetric monoidal category, taking the simplest example namely sets and direct products. Probably because of its richness and abstract nature, Manin associates this approach to <a href="http://en.wikipedia.org/wiki/Abstract_expressionism">Abstract Expressionism</a> (a.o. Karel Appel, Jackson Pollock, Mark Rothko, Willem de Kooning).</p>
+<p><strong>Deitmar : Minimalism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/minimalism.jpg"></p>
+<p>Because monoids are the ‘commutative algebras’ in sets with direct products, an equivalent proposal is that of Anton Deitmar in <a href="http://arxiv.org/abs/math/0404185">Schemes over $\mathbb{F}_1$</a> in which the basic affine building blocks are spectra of monoids, topological spaces whose points are submonoids satisfying a primeness property. Because Deitmar himself calls this approach a ‘minimalistic’ one it is only natural to associate to it <a href="http://en.wikipedia.org/wiki/Minimalism">Minimalism</a> where the work is stripped down to its most fundamental features. Prominent artists associated with this movement include Donald Judd, John McLaughlin, Agnes Martin, Dan Flavin, Robert Morris, Anne Truitt, and Frank Stella.</p>
+<p><strong>Soule : Critical Realism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/realism.jpg"></p>
+<p>in <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/library/Soule2004.pdf">Les varietes sur le corps a un element</a> Christophe Soule defines varieties over $\mathbb{F}_1$ to be specific schemes $X$ over $\mathbb{Z}$ together with a form of ‘descent data’ as well as an additional $\mathbb{C}$-algebra, morally the algebra of functions on the real place. Because of this Manin associates to it <a href="http://en.wikipedia.org/wiki/Critical_realism">Critical Realism</a> in philosophy. There are also ‘realism’ movements in art such as <a href="http://en.wikipedia.org/wiki/American_realism">American Realism</a> (o.a. Edward Hopper and John Sloan).</p>
+<p><strong>Borger : Futurism</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/futurism.jpg"></p>
+<p>James Borger’s paper <a href="http://arxiv.org/abs/0906.3146">Lambda-rings and the field with one element</a> offers a totally new conception of the descent data from $\mathbb{Z}$ to $\mathbb{F}_1$, namely that of a $\lambda$-ring in the sense of Grothendieck. Because Manin expects this approach to lead to progress in the field, he connects it to <a href="http://en.wikipedia.org/wiki/Futurism">Futurism</a>, an artistic and social movement that originated in Italy in the early 20th century.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/art-and-the-absolute-point/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -304,7 +326,7 @@ defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,
 <span aria-current="page" class="page-numbers current">2</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/3/">3</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/8/">8</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/5/">5</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/3/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -320,7 +342,7 @@ defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">5760</span>
+        <span class="ssp-id" style="display:none">4952</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

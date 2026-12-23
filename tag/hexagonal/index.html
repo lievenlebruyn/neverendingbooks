@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -326,6 +326,78 @@ I still hope there exists a better reason that once should be discovered.</p></b
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-24 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-simples tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/">Hexagonal Moonshine (3)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 13, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Hexagons keep on popping up in the representation theory of the modular group and its close associates. We have seen <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">before</a> that singularities in 2-dimensional representation varieties of the three string braid group $B_3 $ are ‘clanned together’ in hexagons and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=22">last time</a> Ive mentioned (in passing) that the representation theory of the modular group is controlled by the double quiver of the extended Dynkin diagram $\tilde{A_5} $, which is an hexagon…</p>
+<p>Today we’re off to find representations of the extended modular group $\tilde{\Gamma} = PGL_2(\mathbb{Z}) $, which is obtained by adding to the modular group (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=23">this post</a> for a proof of generation)</p>
+<p>$\Gamma = \langle U=\begin{bmatrix} 0 &amp; -1 \\\ 1 &amp; 0 \end{bmatrix},V=\begin{bmatrix} 0 &amp; 1 \\\ -1 &amp; 1 \end{bmatrix} \rangle $ the matrix $R=\begin{bmatrix} 0 &amp; 1 \\\ 1 &amp; 0 \end{bmatrix} $</p>
+<p>In terms of generators and relations, one easily verfifies that</p>
+<p>$\tilde{\Gamma} = \langle~U,V,R~|~U^2=R^2=V^3=(RU)^2=(RV)^2=1~\rangle $</p>
+<p>and therefore $\tilde{\Gamma} $ is the <a href="http://unapologetic.wordpress.com/2007/03/03/amalgamated-free-products/">amalgamated free product</a> of the <a href="http://en.wikipedia.org/wiki/Dihedral_group">dihedral groups</a> $D_2 $ and $D_3 $ over their common subgroup $C_2 = \langle~R~\rangle $, that is</p>
+<p>$\tilde{\Gamma} = \langle U,R | U^2=R^2=(RU)^2=1 \rangle \ast_{\langle R | R^2=1 \rangle} \langle V,R | V^3=R^2=(RV)^2=1 \rangle = D_2 \ast_{C_2} D_3 $</p>
+<p>From this description it is easy to find all n-dimensional $\tilde{\Gamma} $-representations $V $ and relate them to quiver-representations. $D_2 = C_2 \times C_2 $ and hence has 4 1-dimensonal simples $S_1,S_2,S_3,S_4 $. Restricting $V\downarrow_{D_2} $ to the subgroup $D_2 $ it decomposes as</p>
+<p>$V \downarrow_{D_2} \simeq S_1^{\oplus a_1} \oplus S_2^{\oplus a_2} \oplus S_3^{\oplus a_3} \oplus S_4^{\oplus a_4} $ with $a_1+a_2+a_3+a_4=n $</p>
+<p>Similarly, because $D_3=S_3 $ has two one-dimensional representations $T,S $ (the trivial and the sign representation) and one simple 2-dimensional representation $W $, restricting $V $ to this subgroup gives a decomposition</p>
+<p>$V \downarrow_{D_3} \simeq T^{b_1} \oplus S^{\oplus b_2} \oplus W^{\oplus b_3} $, this time with $b_1+b_2+2b_3=n $</p>
+<p>Restricting both decompositions further down to the common subgroup $C_2 $ one obtains a $C_2 $-isomorphism $V \downarrow_{D_2} \rightarrow^{\phi} V \downarrow_{D_3} $ which implies also that the above numbers must be chosen such that $a_1+a_3=b_1+b_3 $ and $a_2+a_4=b_2+b_3 $. We can summarize all this info about $V $ in a representation of the quiver</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quivertilde.gif" style="float:left;margin-right:10px;"> Here, the vertex spaces on the left are the iso-typical factors of $V \downarrow_{D_2} $ and those on the right those of $V \downarrow_{D_3} $ and the arrows give the block-components of the $C_2 $-isomorphism $\phi $. The nice things is that one can also reverse this process to get all $\tilde{\Gamma} $-representations from $\theta $-semistable representations of this quiver (having the additional condition that the square matrix made of the arrows is invertible) and isomorphisms of group-representation correspond to those of quiver-representations!</p>
+<p>This proves that for all n the varieties of n-dimensional representations $\mathbf{rep}_n~\tilde{\Gamma} $ are smooth (but have several components corresponding to the different dimension vectors $~(a_1,a_2,a_3,a_4;b_1,b_2,b_3) $ such that $\sum a_i = n = b_1+b_2+2b_3 $.</p>
+<p>The basic principle of _M-geometry_ is that a lot of the representation theory follows from the ‘clan’ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">this post</a>) determined by the simples of smallest dimensions. In the case of the extended modular group $\tilde{\Gamma} $ it follows that there are exactly 4 one-dimensional simples and exactly 4 2-dimensional simples, corresponding to the dimension vectors</p>
+<p>$\begin{cases} a=(0,0,0,1;0,1,0) \\\ b=(0,1,0,0;0,1,0) \\\ c=(1,0,0,0;1,0,0) \\\ d=(0,0,1,0;1,0,0) \end{cases} $ resp. $\begin{cases} e=(0,1,1,0;0,0,1) \\\ f=(1,0,0,1;0,0,1) \\\ g=(0,0,1,1;0,0,1) \\\ h=(1,1,0,0;0,0,1) \end{cases} $</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/onequivertilde.gif" style="float:left;margin-right:10px;"> If one calculates the ‘clan’ of these 8 simples one obtains the double quiver of the graph on the left. Note that a and b appear twice, so one should glue the left and right hand sides together as a Moebius-strip. That is, the clan determining the representation theory of the extended modular group is a Moebius strip made of two hexagons!</p>
+<p>However, one should not focuss too much on the hexagons (that is, the extended Dynkin diagram $\tilde{A_5} $) here. The two ‘backbones’ (e–f and g–h) have their vertices corresponding to 2-dimensional simples whereas the topand bottom vertices correspond to one-dimensional simples. Hence, the correct way to look at this clan is as two copies of the double quiver of the extended Dynkin diagram $\tilde{D_5} $ glued over their leaf vertices to form a Moebius strip. Remark that the components of the sotropic root of $\tilde{D_5} $ give the dimensions of the corresponding $\tilde{\Gamma} $ simples.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/doubleD5.gif" align="center/"></p>
+<p>The remarkable ubiquity of (extended) Dynkins never ceases to amaze!</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (3)</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-22 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/">Hexagonal Moonshine (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 11, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Delving into finite dimensional representations of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ it is perhaps not too surprising to discover numerical connections with modular functions. Here, one such strange observation and a possible explanation.</p>
+<p>Using the _fact_ that the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is the free group product $C_2 \ast C_3 $ it is fairly easy to see that the variety of all n-dimensional representations $\mathbf{rep}_n~\Gamma $ is smooth (though it contains several connected components). Some of these components will contain simple representations, some will not. Anyway, we are not interested in all n-dimensional representations but in the <strong>isomorphism classes</strong> of such representations. The best algebraic approximation to this problem is by studying the quotient varieties</p>
+<p>$\mathbf{iss}_n~\Gamma = \mathbf{rep}_n~\Gamma // GL(n) $</p>
+<p>under the action of $GL(n) $ by basechange. Geometric invariant theory tells us that the points of this quotient variety correspond to isoclasses of <strong>semi-simple</strong> n-dimensional representations (whence the notation $\mathbf{iss}_n $). Again, these quotient varieties split into several connected components, some of which will have an open subset of points corresponding to <strong>simple</strong> representations.</p>
+<p>It is a natural idea to compute the <strong>codimension</strong> of subvariety of proper semi-simples in the component of maximal dimension containing simple representations. _M-geometry_ allows you to reduce such calculation to quiver-problems. Anyway, if one does this for small values of n one obtains the following sequence of codimension-numbers (starting with $n=1 $</p>
+<p>0,1,1,1,1,3,1,3,3,3,3,5,3,5,5,5,5,7,5,7,…</p>
+<p>which doesnt seem too exciting before you feed it to <a href="http://www.research.att.com/~njas/sequences/">Sloan’s integer sequences encyclopedia</a> when one discovers that it is precisely sequence <a href="http://www.research.att.com/~njas/sequences/A063195">A063195</a> which gives the dimensions of weight 2n _cuspidal newforms_<br>
+ for $\Gamma_0(6) $…</p>
+<p>The optimistic “moonshine”-interpretation of this might be that these newforms can be viewed somehow as functions on the varieties of finite dimensional $\Gamma $-representations having the property that they pick out generic simple representations as their non-zeroes.</p>
+<p>Be that as it may (one never knows in these matters), here a more down-to-earth explanation. The sequence <a href="http://www.research.att.com/~njas/sequences/A063195">A063195</a> obviously has a 6-periodicity behaviour so it suffices to understand why the codimension-sequence should have a similar feature (modulo computing the first few terms of it and observing the coincidence with the first few terms of A063195).</p>
+<p>The modular group has exactly 6 one-dimensional representations and if one calculates their clan as in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">hexagonal moonshine (1)</a> one obtains the hexagonal quiver</p>
+<p>[tex]\xymatrix{&amp; \vtx{S_1}  \ar@/^/[dl] \ar@/^/[dr] &amp; \\ \vtx{S_6}  \ar@/^/[ur] \ar@/^/[d] &amp; &amp; \vtx{S_2}  \ar@/^/[ul] \ar@/^/[d] \\  \vtx{S_5}  \ar@/^/[u] \ar@/^/[dr] &amp; &amp; \vtx{S_3}  \ar@/^/[u] \ar@/^/[dl] \\ &amp; \vtx{S_4}  \ar@/^/[ur] \ar@/^/[ul] &amp; }[/tex]</p>
+<p>M-geometry tells us that this clan contains enough information to determine the components of $\mathbf{rep}_n~\Gamma $ that contain simple representations. They correspond to dimension-vectors of this hexagonal quiver, say</p>
+<p>$~(a_1,a_2,a_3,a_4,a_5,a_6) $</p>
+<p>such that $a_i \leq a_{i-1}+a_{i+1} $. Moreover, the component is of maximal dimension if the components $a_i $ are evenly spread over the six vertices.<br>
+This then explains that the codimension sequence we are interested in must satisfy 6-periodicity.</p>
+<p><strong>Reference</strong></p>
+<p>This post corrects the erroneous statement made in <a href="http://www.arxiv.org/abs/math/0610587">math.AG/0610587</a> that the codimension sequence are the dimensions of weight 2n modular forms. The day the paper hit the arXiv I informed the author of the mistakes he made and told him how they could be corrected. Having waited 9 months I’ve given up hope that a revision/correction is imminent.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (2)</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -333,7 +405,6 @@ I still hope there exists a better reason that once should be discovered.</p></b
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hexagonal/page/2/">2</a>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hexagonal/page/3/">3</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/hexagonal/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -349,7 +420,7 @@ I still hope there exists a better reason that once should be discovered.</p></b
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">430</span>
+        <span class="ssp-id" style="display:none">22</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
