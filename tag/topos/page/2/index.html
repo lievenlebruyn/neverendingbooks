@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,168 +147,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>topos</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10968 post type-post status-publish format-standard hentry category-gbrain category-geometry tag-category-theory tag-connes tag-gauthier-lafaye tag-gbrain tag-geometry tag-hier-lafaye tag-languages tag-lawvere tag-shape tag-sibony tag-the tag-topos entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-shape-of-languages/">The shape of languages</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published March 3, 2023 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams">the topology of dreams</a> we looked at Sibony’s idea to view dream-interpretations as sections in a fibered space.</p>
-<p>The ‘points’ in the base-space and fibers consisting of chunks of text, perhaps connected by links. The topology and shape of this fibered space is still shrouded in mystery.</p>
-<p>Let’s look at a simple approach to turn a large number of texts into a topos, and define a loose metric on it.</p>
-<p>There’s this paper <a href="https://arxiv.org/abs/2106.07890">An enriched category theory of language: from syntax to semantics</a> by Tai-Danae Bradley, John Terilla and Yiannis Vlassopoulos.</p>
-<p><a href="https://www.math3ma.com/about">Tai-Danae Bradley</a> is an excellent communicator of everything category related, so probably it is more fun to read her own blogposts on this paper:</p>
-<ul>
-<li><a href="https://www.math3ma.com/blog/language-statistics-category-theory-part-1">Language, Statistics, &amp; Category Theory, Part 1</a></li>
-<li><a href="https://www.math3ma.com/blog/language-statistics-category-theory-part-2">Language, Statistics, &amp; Category Theory, Part 2</a></li>
-<li><a href="https://www.math3ma.com/blog/language-statistics-category-theory-part-3">Language, Statistics, &amp; Category Theory, Part 3</a></li>
-</ul>
-<p>or to watch her Categories for AI talk: ‘Category Theory Inspired by LLMs’:</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/_LgWD3UTKfw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></p>
-<p>Let’s start with a collection of notes. In the paper, they consider all possible texts written in some language, but it may be a set of webpages to train a language model, or a set of recollections by someone.</p>
-<p>Next, shred these notes into chunks of text, and point one of these to all the texts obtained by deleting some words at the start and/or end of it. For example, the note ‘a red rose’ will point to ‘a red’, ‘red rose’, ‘a’, ‘red’ and ‘rose’ (but not to ‘a rose’).</p>
-<p>You may call this a category, to me it is just as a poset $(\mathcal{L},\leq)$. The maximal elements are the individual words, the minimal elements are the notes, or websites, we started from.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/languageposet.png" width="60%"><br>
-</center>
-<p>A down-set $A$ of this poset $(\mathcal{L},\leq)$ is a subset of $\mathcal{L}$ closed under taking smaller elements, that is, if $a \in A$ and $b \leq a$, then $b \in A$.</p>
-<p>The intersection of two down-sets is again a down-set (or empty), and the union of down-sets is again a downset. That is, down-sets define a topology on our collection of text-snippets, or if you want, on language-fragments.</p>
-<p>For example, the open determined by the word ‘red’ is the collection of all text-fragments containing this word.</p>
-<p>The corresponding presheaf topos $\widehat{\mathcal{L}}$ is then just the category of all (set-valued) presheaves on this topological space.<br>
-As an example, the Yoneda-presheaf $\mathcal{Y}(p)$ of a text-snippet $p$ is the contra-variant functor</p>
-<p>$$(\mathcal{L},\leq) \rightarrow \mathbf{Sets}$$</p>
-<p>sending any $q \leq p$ to the unique map $\ast$ from $q$ to $p$, and if $q \not\leq p$ then we map it to $\emptyset$. If $A$ is a down-set (an open of over topological space) then the sections of $\mathcal{Y}(p)$ over $A$ are $\{ \ast \}$ if for all $a \in A$ we have $a \leq p$, and $\emptyset$ otherwise.</p>
-<p>The presheaf $\mathcal{Y}(p)$ already contains some semantic information about the snippet $p$ as it gives all contexts in which $p$ appears.</p>
-<p>Perhaps interesting is that the ‘points’ of the topos $\widehat{\mathcal{L}}$ are the notes we started from.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams">Recall</a> that Connes and Gauthier-Lafaey want to construct a topos describing someone’s unconscious, and points of that topos should be the connection with that person’s consciousness.</p>
-<p>Suppose you want to unravel your unconscious. You start by writing down a large set of notes containing all relevant facts of your life. Then you construct from these notes the above collection of snippets and its corresponding pre-sheaf topos. Clearly, you wrote your notes consciously, but probably the exact phrasing of these notes, or recurrent themes in them, or some text-combinations are ruled by your unconscious.</p>
-<p>Ok, it’s not much, but perhaps it’s a germ of an potential approach…</p>
-<p></p><center><br>
-<img decoding="async" src="https://wpcdn.us-east-1.vip.tn-cloud.net/www.spiritofchange.org/content/uploads/data-import/b9645d25/brain.jpg" width="60%"><br>
-(<a href="https://www.spiritofchange.org/automatic-brain-the-magic-of-the-unconscious-mind/">Image credit</a>)<br>
-</center>
-<p>Now we come to the interesting part of the paper, the ‘enrichment’ of this poset.</p>
-<p>Surely, some of these text-snippets will occur more frequently than others. For example, in your starting notes the snippet ‘red rose’ may appear ten time more than the snippet ‘red dwarf’, but this is not visible in the poset-structure. So how can we bring in this extra information?</p>
-<p>If we have two text-snippets $p$ and $q$ and $q \leq p$, that is, $p$ is a connected sub-string of $q$. We can compute the conditional probability $\pi(q|p)$ which tells us how likely it is that if we spot an occurrence of $p$ in our starting notes, it is part of the larger sentence $q$. These numbers can be easily computed and from the rules of probability we get that for snippets $r \leq q \leq p$ we have that</p>
-<p>$$\pi(r|p) = \pi(r|q) \times \pi(q|r)$$</p>
-<p>so these numbers (all between $0$ and $1$) behave multiplicative along paths in the poset.</p>
-<p>Nice in theory, but it requires an awful lot of computation. From the paper:</p>
-<blockquote><p>
-The reader might think of these probabilities $\pi(q|p)$ as being most well defined when $q$ is a short extension of $p$. While one may be skeptical about assigning a probability distribution on the set of all possible texts, it’s reasonable to say there is a nonzero probability that cat food will follow I am going to the store to buy a can of and, practically speaking, that probability can be estimated.</p>
-<p>Indeed, existing <a href="https://en.wikipedia.org/wiki/Wikipedia:Large_language_models#:~:text=Large%20language%20models%20(LLMs)%20are,new%20or%20modify%20existing%20text.">LLMs</a> successfully learn these conditional probabilities $\pi(q|p)$ using standard machine learning tools trained on large corpora of texts, which may be viewed as providing a wealth of samples drawn from these conditional probability distributions.
-</p></blockquote>
-<p>It may be easier to have an estimate $\mu(q|p)$ of this conditional probability for immediate successors (that is, if $q$ is obtained from $p$ by adding one word at the beginning or end of it), and then extend this measure to all arrows in the poset by taking the maximum of products along paths. In this way we have for all $r \leq q \leq p$ that</p>
-<p>$$\mu(r|p) \geq \mu(r|q) \times \mu(q|p)$$</p>
-<p>The upshot is that this measure $\mu$ turns our poset (or category) $(\mathcal{L},\leq)$ into a category ‘enriched’ over the unit interval $[ 0,1 ]$ (suitably made into a monoidal category).</p>
-<p>I’ll spare you the details, just want to flash out the corresponding notion of ‘enriched presheaves’ which are the objects of the <em>semantic category</em> $\widehat{\mathcal{L}}^s$ in the paper, which is the enriched version of the presheaf category $\widehat{\mathcal{L}}$.</p>
-<p>An enriched presheaf is a <em>function</em> (not functor)</p>
-<p>$$F~:~\mathcal{L} \rightarrow [0,1]$$</p>
-<p>satisfying the condition that for all text-snippets $r,q \in \mathcal{L}$ we have that</p>
-<p>$$\mu(r|q) \leq [F(q),F(r)] = \begin{cases} \frac{F(r)}{F(q)}~\text{if $F(r) \leq F(q)$} \\ 1~\text{otherwise} \end{cases}$$</p>
-<p>Note that the enriched (or semantic) Yoneda presheaf $\mathcal{Y}^s(p)(q) = \mu(q|p)$ satisfies this condition, and now this data not only records the contexts in which $p$ appears, but also measures how likely it is for $p$ to appear in a certain context.</p>
-<p>Another cute application of the condition on the measure $\mu$ is that it allows us to define a ‘distance function’ (satisfying the triangle inequality) on all text-snippets in $\mathcal{L}$ by</p>
-<p>$$d(q,p) = \begin{cases} -ln(\mu(q|p))~\text{if $q \leq p$} \\<br>
- \infty~\text{otherwise} \end{cases}$$</p>
-<p>So, the higher $\mu(q|p)$ the closer $q$ lies to $p$, and now the snippet $p$ (example ‘red’) not only defines the open set in $\mathcal{L}$ of all texts containing $p$, but now we can structure the snippets in this open set with respect to this ‘distance’.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/reddistance.png" width="60%"><br>
-</center>
-<p>In this way we can turn any language, or a collection of texts in a given language, into what <a href="https://en.wikipedia.org/wiki/William_Lawvere">Lawvere</a> called a ‘generalized metric space’.</p>
-<p>It looks as if we are progressing slowly in our, probably futile, attempt to understand Alain Connes’ and Patrick Gauthier-Lafaye’s claim that ‘the unconscious is structured like a topos’.</p>
-<p>Even if we accept the fact that we can start from a collection of notes, there are a number of changes we need to make to the above approach:</p>
-<ul>
-<li>there will be contextual links between these notes</li>
-<li>we only want to retain the relevant snippets, not all of them</li>
-<li>between these ‘highlights’ there may also be contextual links</li>
-<li>texts can be related without having to be concatenations</li>
-<li>we need to implement changes when new notes are added</li>
-<li>… (much more)</li>
-</ul>
-<p>Perhaps, we should try to work on a specific ‘case’, and explore all technical tools that may help us to make progress.</p>
-<p>(tbc)</p>
-<p><strong>Previously in this series:</strong></p>
-<ul>
-<li><a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams">The topology of dreams</a></li>
-</ul>
-<p><strong>Next:</strong></p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/loading-a-second-brain">Loading a second brain</a></p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-shape-of-languages/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-10937 post type-post status-publish format-standard hentry category-books category-gbrain category-geometry category-stories tag-books tag-chatgpt tag-connes tag-dreams tag-fiber tag-freud tag-gauthier-lafaye tag-gbrain tag-geometry tag-grothendieck tag-lacan tag-sheaf tag-sibony tag-stories tag-the tag-topology tag-topos entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams/">The topology of dreams</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published February 27, 2023 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Last May, the meeting <a href="https://sites.google.com/site/dugowsonrecherche/coordinations-colloques/LG">Lacan et Grothendieck, l’impossible rencontre?</a> took place in Paris (see <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-meets-lacan">this post</a>). Video’s of that meeting are now available online.</p>
-<p>Here’s the talk by Alain Connes and Patrick Gauthier-Lafaye on their book <a href="https://www.mollat.com/livres/2624527/alain-connes-a-l-ombre-de-grothendieck-et-de-lacan-un-topos-sur-l-inconscient#"> A l’ombre de Grothendieck et de Lacan : un topos sur l’inconscient ?</a> (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-topos-of-unconsciousness">this post</a> ).</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/yiXPvueGbsI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></p>
-<p>Let’s quickly recall their main ideas:</p>
-<p>1. The unconscious is structured as a topos (<a href="https://en.wikipedia.org/wiki/Jacques_Lacan">Jacques Lacan</a> argued it was structured as a language), because we need a framework allowing logic without the law of the excluded middle for Lacan’s <a href="https://nosubject.com/Sexual_relationship">formulas of sexuation</a> to make some sense at all.</p>
-<p>2. This topos may differs from person to person, so we do not all share the same rules of logic (as observed in real life).</p>
-<p>3. Consciousness is related to the points of the topos (they are not precise on this, neither in the talk, nor the book).</p>
-<p>4. All these individual toposes are ruled by a classifying topos, and they see Lacan’s work as the very first steps towards trying to describe the unconscious by a geometrical theory (though his formulas are not first order).</p>
-<p>Surely these are intriguing ideas, if only we would know how to construct the topos of someone’s unconscious.</p>
-<p>Let’s go looking for clues.</p>
-<p>At the same meeting, there was a talk by <a href="https://fr.wikipedia.org/wiki/Daniel_Sibony">Daniel Sibony</a>: “Mathématiques et inconscient”</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/xzYiReWsGVI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></p>
-<p>Sibony started out as mathematician, then turned to psychiatry in the early 70ties. He was acquainted with both Grothendieck and Lacan, and even brought them together once, over lunch, some day in 1973. He makes a one-line appearance in Grothendieck’s <a href="https://fr.wikipedia.org/wiki/R%C3%A9coltes_et_Semailles">Récoltes et Semailles</a>, when G discribes his friends in <a href="https://fr.wikipedia.org/wiki/Survivre_et_vivre">‘Survivre et Vivre’</a>:</p>
-<blockquote><p>
-“Daniel Sibony (who stayed away from this group, while pursuing its evolution out of the corner of a semi-disdainful, smirking eye)”
-</p></blockquote>
-<p>In his talk, Sibony said he had a similar idea, 50 years before Connes and Gauthier-Lafaye (3.04 into the clip):</p>
-<blockquote><p>
-“At the same time (early 70ties) I did a seminar in Vincennes, where I was a math professor, on the topology of dreams. At the time I didn’t have categories at my disposal, but I used fibered spaces instead. I showed how we could interpret dreams with a fibered space. This is consistent with the Freudian idea, except that Freud says we should take the list of words from the story of the dream and look for associations. For me, these associations were in the fibers, and these thoughts on fibers and sheaves have always followed me. And now, after 50 years I find this pretty book by Alain Connes and Patrick Gauthier-Lafaye on toposes, and see that my thoughts on dreams as sheaves and fibered spaces are but a special case of theirs.”
-</p></blockquote>
-<p>This looks interesting. After all, Freud called dream interpretation the ‘royal road’ to the unconscious. “It is the ‘King’s highway’ along which everyone can travel to discover the truth of unconscious processes for themselves.”</p>
-<p>Sibony clarifies his idea in the interview <a href="https://www.cairn.info/revue-le-journal-des-psychologues-2015-2-page-49.htm">L’utilisation des rêves en psychothérapie</a> with Maryse Siksou.</p>
-<blockquote><p>
-“The dream brings blocks of words, of “compacted” meanings, and we question, according to the good old method, each of these blocks, each of these points and which we associate around (we “unblock” around…), we let each point unfold according to the “fiber” which is its own.</p>
-<p>I introduced this notion of the dream as fibered space in an article in the review Scilicet in 1972, and in a seminar that I gave at the University of Vincennes in 1973 under the title “Topologie et interpretation des rêves”, to which Jacques Lacan and his close retinue attended throughout the year.</p>
-<p>The idea is that the dream is a sheaf, a bundle of fibers, each of which is associated with a “word” of the dream; interpretation makes the fibers appear, and one can pick an element from each, which is of course “displaced” in relation to the word that “produced” the fiber, and these elements are articulated with other elements taken in other fibers, to finally create a message which, once again, does not necessarily say the meaning of the dream because a dream has as many meanings as recipients to whom it is told, but which produces a strong statement, a relevant statement, which can restart the work.”
-</p></blockquote>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/dream.png" width="60%"><br>
-</center>
-<p>Key images in the dream (the ‘points’ of the base-space) can stand for entirely different situations in someone’s life (the points in the ‘fiber’ over an image). The therapist’s job is to find a suitable ‘section’ in this ‘sheaf’ to further the theraphy.</p>
-<p>It’s a bit like translating a sentence from one language to another. Every word (point of the base-space) can have several possible translations with subtle differences (the points in the fiber over the word). It’s the translator’s job to find the best ‘section’ in this sheaf of possibilities.</p>
-<p>This translation-analogy is used by Daniel Sibony in his paper <a href="https://www.erudit.org/fr/revues/ttr/1998-v11-n2-ttr1489/037336ar.pdf">Traduire la passe</a>:</p>
-<blockquote><p>
-“It therefore operates just like the dream through articulated choices, from one fiber to another, in a bundle of speaking fibers; it articulates them by seeking the optimal section. In fact, the translation takes place between two fiber bundles, each in a language, but in the starting bundle the choice seems fixed by the initial text. However, more or less consciously, the translator “bursts” each word into a larger fiber, he therefore has a bundle of fibers where the given text seems after the fact a singular choice, which will produce another choice in the bundle of the other language.”
-</p></blockquote>
-<p>This paper also contains a pre-ChatGPT story (we’re in 1998), in which the language model fails because it has far too few alternatives in its fibers:</p>
-<blockquote><p>
-I felt it during a “humor festival” where I was approached by someone (who seemed to have some humor) and who was a robot. We had a brief conversation, very acceptable, beyond the conventional witticisms and knowing sighs he uttered from time to time to complain about the lack of atmosphere, repeating that after all we are not robots.</p>
-<p>I thought at first that it must be a walking walkie-talkie and that in fact I was talking to a guy who was remote control from his cabin. But the object was programmed; the unforeseen effects of meaning were all the more striking. To my question: “Who created you?” he answered with a strange word, a kind of technical god.</p>
-<p>I went on to ask him who he thought created me; his answer was immediate: “Oedipus”. (He knew, having questioned me, that I was a psychoanalyst.) The piquancy of his answer pleased me (without Oedipus, at least on a first level, no analyst). These bursts of meaning that we know in children, psychotics, to whom we attribute divinatory gifts — when they only exist, save their skin, questioning us about our being to defend theirs — , these random strokes of meaning shed light on the classic aftermaths where when a tile arrives, we hook it up to other tiles from the past, it ties up the pain by chaining the meaning.</p>
-<p>Anyway, the conversation continuing, the robot asked me to psychoanalyse him; I asked him what he was suffering from. His answer was immediate: “Oedipus”.</p>
-<p>Disappointing and enlightening: it shows that with each “word” of the interlocutor, the robot makes correspond a signifying constellation, a fiber of elements; choosing a word in each fiber, he then articulates the whole with obvious sequence constraints: a bit of readability and a certain phrasal push that leaves open the game of exchange. And now, in the fiber concerning the “psy” field, chance or constraint had fixed him on the same word, “Oedipus”, which, by repeating itself, closed the scene heavily.
-</p></blockquote>
-<p>Okay, we have a first potential approximation to Connes and Gauthier-Lafaye’s elusive topos, a sheaf of possible interpretation of base-words in a language.</p>
-<p>But, the base-space is still rather discrete, or at best linearly ordered. And also in the fibers, and among the sections, there’s not much of a topology at work.</p>
-<p>Perhaps, we should have a look at applications of topology and/or topos theory in <a href="https://en.wikipedia.org/wiki/Wikipedia:Large_language_models">large language models</a>?</p>
-<p>(tbc)</p>
-<p><strong>Next:</strong></p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-shape-of-languages">The shape of languages</a></p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-topology-of-dreams/#comments">2 Comments</a></span>		</div>
-	</article>
-	</div><div class="post-10415 post type-post status-publish format-standard hentry category-games category-geometry category-groups category-math tag-andreatta tag-crans tag-ehresmann tag-fiore tag-noll tag-popoff tag-satyendra tag-topos tag-triads entry">
+	<div class="post-10415 post type-post status-publish format-standard hentry category-games category-geometry category-groups category-math tag-andreatta tag-crans tag-ehresmann tag-fiore tag-noll tag-popoff tag-satyendra tag-topos tag-triads entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
@@ -390,6 +229,325 @@ true<br>
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/mamuth-to-elephant-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-10253 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-number-theory category-rants category-stories tag-f1 tag-gartner tag-iutt tag-joshi tag-topos entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-hype-cycle-of-an-idea/">The hype cycle of an idea</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 13, 2022 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>These three ideas (re)surfaced over the last two decades, claiming to have potential applications to major open problems:</p>
+<ul>
+<li>(2000) $\mathbb{F}_1$-geometry tries to view $\mathbf{Spec}(\mathbb{Z})$ as a curve over <a href="https://en.wikipedia.org/wiki/Field_with_one_element">the field with one element</a>, and mimic Weil’s proof of RH for curves over finite fields to prove the Riemann hypothesis.</li>
+<li>(2012) IUTT, for <a href="https://en.wikipedia.org/wiki/Inter-universal_Teichm%C3%BCller_theory">Inter Universal Teichmuller Theory</a>, the machinery behind Mochizuki’s claimed proof of the ABC-conjecture.</li>
+<li>(2014) topos theory : Connes and Consani redirected their RH-attack using arithmetic sites, while Lafforgue advocated the use of <a href="https://www.oliviacaramello.com/Unification/ToposesBridges.html">Caramello’s bridges</a> for unification, in particular the Langlands programme.</li>
+</ul>
+<p>It is difficult to voice an opinion about the (presumed) current state of such projects without being accused of being either a believer or a skeptic, resorting to group-think or being overly critical.</p>
+<p>We lack the vocabulary to talk about the different phases a mathematical idea might be in.</p>
+<p>Such a vocabulary exists in (information) technology, the five phases of the <a href="https://en.wikipedia.org/wiki/Gartner_hype_cycle">Gartner hype cycle</a> to represent the maturity, adoption, and social application of a certain technology :</p>
+<ol>
+<li>Technology Trigger</li>
+<li>Peak of Inflated Expectations</li>
+<li>Trough of Disillusionment</li>
+<li>Slope of Enlightenment</li>
+<li>Plateau of Productivity</li>
+</ol>
+<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hype-Cycle-General.png/640px-Hype-Cycle-General.png" width="100%"></p>
+<p>This model can then be used to gauge in which phase several emerging technologies are, and to estimate the time it will take them to reach the stable plateau of productivity. Here’s Gartner’s recent Hype Cycle for emerging Artificial Intelligence technologies.</p>
+<p></p><center><br>
+<img decoding="async" src="https://miro.medium.com/max/1400/1*otjihWm7qj4qOORUH7M-AQ.png" width="100%"><br>
+Picture from <a href="https://medium.com/@mishra.kamal/gartner-hype-cycle-for-ai-2021-3c11c1d80358">Gartner Hype Cycle for AI 2021</a><br>
+</center>
+<p>What might these phases be in the hype cycle of a <em>mathematical</em> idea?</p>
+<ol>
+<li>Technology Trigger: a new idea or analogy is dreamed up, marketed to be the new approach to that problem. A small group of enthusiasts embraces the idea, and tries to supply proper definitions and the very first results.</li>
+<li>Peak of Inflated Expectations: the idea spreads via talks, blogposts, mathoverflow and twitter, and now has enough visibility to justify the first conferences devoted to it. However, all this activity does not result in major breakthroughs and doubt creeps in.</li>
+<li>Trough of Disillusionment:  the project ran out of steam. It becomes clear that existing theories will not lead to a solution of the motivating problem. Attempts by key people to keep the idea alive (by lengthy papers, regular meetings or seminars) no longer attract new people to the field.</li>
+<li>Slope of Enlightenment: the optimistic scenario. One abandons the original aim, ditches the myriad of theories leading nowhere, regroups and focusses on the better ideas the project delivered.
+<p>A negative scenario is equally possible. Apart for a few die-hards the idea is abandoned, and on its way to the graveyard of forgotten ideas.</p></li>
+<li>Plateau of Productivity: the polished surviving theory has applications in other branches and becomes a solid tool in mathematics.</li>
+</ol>
+<p>It would be fun so see more knowledgable people draw such a hype cycle graph for recent trends in mathematics.</p>
+<p>Here’s my own (feeble) attempt to gauge where the three ideas mentioned at the start are in their cycles, and here’s why:</p>
+<ul>
+<li>IUTT: recent work of Kirti Joshi, for example <a href="https://arxiv.org/abs/2106.11452">this</a>, and <a href="https://arxiv.org/abs/2111.04890">this</a>, and <a href="https://arxiv.org/abs/2111.06771">that</a>, draws from IUTT while using conventional language and not making exaggerated claims.</li>
+<li>$\mathbb{F}_1$: the preliminary programme of <a href="https://funworldseminar.wordpress.com/">their seminar</a> shows little evidence the $\mathbb{F}_1$-community learned from the past 20 years.</li>
+<li>Topos: Developing more general theory is not the way ahead, but concrete examples may carry surprises, even though <a href="https://lievenlebruyn.github.io/neverendingbooks/closing-in-on-gabriels-topos">Gabriel’s topos</a> will remain elusive.</li>
+</ul>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/3hypecycles.png" width="100%"></p>
+<p>Clearly, you don’t agree, and that’s fine. We now have a common terminology, and you can point me to results or events I must have missed, forcing me to redraw my graph.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-hype-cycle-of-an-idea/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-10133 post type-post status-publish format-standard hentry category-geometry category-math tag-gavranovic tag-learners tag-neural-networks tag-poly tag-spivak tag-topos entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/learners-and-poly/">Learners and Poly</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 29, 2022 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Brendan Fong, David Spivak and Remy Tuyeras cooked up a vast generalisation of neural networks in their paper <a href="https://arxiv.org/abs/1711.10455">Backprop as Functor: A compositional perspective on supervised learning</a>.</p>
+<p>Here’s a nice introduction to neural networks for category theorists by <a href="https://www.brunogavranovic.com/">Bruno Gavranovic</a>. At 1.49m he tries to explain supervised learning with neural networks in one slide. Learners show up later in the talk.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/ji8MHKlQZ9w?start=109" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>$\mathbf{Poly}$ is the category of all polynomial functors, that is, things of the form<br>
+\[<br>
+p = \sum_{i \in p(1)} y^{p[i]}~:~\mathbf{Sets} \rightarrow \mathbf{Sets} \qquad S \mapsto \bigsqcup_{i \in p(1)} Maps(p[i],S) \]<br>
+with $p(1)$ and all $p[i]$ sets.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/poly">Last time</a> I gave Spivak’s ‘corolla’ picture to think about such functors.</p>
+<p>I prefer to view $p \in \mathbf{Poly}$ as an horribly discrete ‘sheaf’ $\mathcal{P}$ over the ‘space’ $p(1)$ with stalk $p[i]=\mathcal{P}_i$ at point $i \in p(1)$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly1.png" width="40%"><br>
+</center>
+<p>A morphism $p \rightarrow q$ in $\mathbf{Poly}$ is a map $\varphi_1 : p(1) \rightarrow q(1)$, together with for all $i \in p(1)$ a map $\varphi^{\#}_i : q[\varphi_1(i)] \rightarrow p[i]$.</p>
+<p>In the sheaf picture, this gives a map of sheaves over the space $p(1)$ from the inverse image sheaf $\varphi_1^* \mathcal{Q}$ to $\mathcal{P}$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly2.png" width="70%"><br>
+</center>
+<p>But, unless you dream of sheaves in the night, by all means stick to Spivak’s corolla picture.</p>
+<p>A <em>learner</em> $A \rightarrow B$ between two sets $A$ and $B$ is a complicated tuple of things $(P,I,U,R)$:</p>
+<ul>
+<li>$P$ is a set, a <em>parameter space</em> of some maps from $A$ to $B$.</li>
+<li>$I$ is the <em>interpretation map</em> $I : P \times A \rightarrow B$ describing the maps in $P$.</li>
+<li>$U$ is the <em>update map</em> $U : P \times A \times B \rightarrow P$, the learning procedure. The idea is that $U(p,a,b)$ is a map which sends $a$ closer to $b$ than the map $p$ did.</li>
+<li>$R$ is the <em>request map</em> $R : P \times A \times B \rightarrow A$.</li>
+</ul>
+<p>Here’s a nice application of $\mathbf{Poly}$’s set-up:</p>
+<p><strong>Morphisms $\mathbf{P y^P \rightarrow Maps(A,B) \times Maps(A \times B,A) y^{A \times B}}$ in $\mathbf{Poly}$ coincide with learners $\mathbf{A \rightarrow B}$ with parameter space $\mathbf{P}$.</strong></p>
+<p>This follows from unpacking the definition of morphism in $\mathbf{Poly}$ and the process CT-ers prefer to call <a href="https://en.wikipedia.org/wiki/Currying">Currying</a>.</p>
+<p>The space-map $\varphi_1 : P \rightarrow Maps(A,B) \times Maps(A \times B,A)$ gives us the interpretation and request-map, whereas the sheaf-map $\varphi^{\#}$ gives us the more mysterious update-map $P \times A \times B \rightarrow P$.</p>
+<p>$\mathbf{Learn(A,B)}$ is the category with objects all the learners $A \rightarrow B$ (for all paramater-sets $P$), and with morphisms defined naturally, that is, maps between the parameter-sets, compatible with the structural maps.</p>
+<p>A surprising result from David Spivak’s paper <a href="https://arxiv.org/abs/2103.01189">Learners’ Languages</a> is</p>
+<p><strong>$\mathbf{Learn(A,B)}$ is a topos. In fact, it is the topos of all set-valued representations of a (huge) directed graph $\mathbf{G_{AB}}$.</strong></p>
+<p>This will take some time.</p>
+<p>Let’s bring some dynamics in. Take any polynmial functor $p \in \mathbf{Poly}$ and fix a morphism in $\mathbf{Poly}$<br>
+\[<br>
+\varphi = (\varphi_1,\varphi[-])~:~p(1) y^{p(1)} \rightarrow p \]<br>
+with space-map $\varphi_1$ the identity map.</p>
+<p>We form a directed graph:</p>
+<ul>
+<li> the vertices are the elements of $p(1)$,</li>
+<li> vertex $i \in p(1)$ is the source vertex of exactly one arrow for every $a \in p[i]$,</li>
+<li> the target vertex of that arrow is the vertex $\phi[i](a) \in p(1)$.</li>
+</ul>
+<p>Here’s one possibility from Spivak’s paper for $p = 2y^2 + 1$, with the coefficient $2$-set $\{ \text{green dot, yellow dot} \}$, and with $1$ the singleton $\{ \text{red dot} \}$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly3.png" width="40%"><br>
+</center>
+<p>Start at one vertex and move after a minute along a directed edge to the next (possibly the same) vertex. The potential evolutions in time will then form a tree, with each node given a label in $p(1)$.</p>
+<p>If we start at the green dot, we get this tree of potential time-evolutions</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly4.png" width="80%"><br>
+</center>
+<p>There are exactly $\# p[i]$ branches leaving a node labeled $i \in p(1)$, and all subtrees emanating from equal labelled nodes are isomorphic.</p>
+<p>If we had started at the yellow dot we had obtained a labelled tree isomorphic to the subtree emanating here from any yellow dot.</p>
+<p>We can do the same things for any morphism in $\mathbf{Poly}$ of the form<br>
+\[<br>
+\varphi = (\varphi_1,\varphi[-])~:~Sy^S \rightarrow p \]<br>
+Now, we have a directed graph with vertices the elements $s \in S$, with as many edges leaving vertex $s$ as there are elements $a \in p[\varphi_1(s)]$, and with the target vertex of the edge labeled $a$ starting in $s$ the vertex $\varphi[\varphi_1(s)](A)$.</p>
+<p>Once we have this directed graph on $\# S$ vertices we can label vertex $s$ with the label $\varphi_1(s)$ from $p(1)$.</p>
+<p>In this way, the time evolutions starting at a vertex $s \in S$ will give us a $p(1)$-labelled rooted tree.</p>
+<p>But now, it is possibly that two distinct vertices can have the same $p(1)$-labeled tree of evolutions. But also, trees corresponding to equal labeled vertices can be different.</p>
+<p>Right, I guess we’re ready to define the graph $G_{AB}$ and prove that $\mathbf{Learn(A,B)}$ is a topos.</p>
+<p>In the case of learners, we have the target polynomial functor $p=C y^{A \times B}$ with $C = Maps(A,B) \times Maps(A \times B,A)$, that is<br>
+\[<br>
+p(1) = C \quad \text{and all} \quad p[i]=A \times B \]</p>
+<p>Start with the free rooted tree $T$ having exactly $\# A \times B$ branches growing from each node.</p>
+<p>Here’s the directed graph $G_{AB}$:</p>
+<ul>
+<li><em>vertices</em> $v_{\chi}$ correspond to the different $C$-labelings of $T$, one $C$-labeled rooted tree $T_{\chi}$ for every map $\chi : vtx(T) \rightarrow C$,</li>
+<li><em>arrows</em> $v_{\chi} \rightarrow v_{\omega}$ if and only if $T_{\omega}$ is the rooted $C$-labelled tree isomorphic to the subtree of $T_{\chi}$ rooted at one step from the root.</li>
+</ul>
+<p><strong>A learner $\mathbf{A \rightarrow B}$ gives a set-valued representation of $\mathbf{G_{AB}}$.</strong></p>
+<p>We saw that a learner $A \rightarrow B$ is the same thing as a morphism in $\mathbf{Poly}$<br>
+\[<br>
+\varphi = (\varphi_1,\varphi[-])~:~P y^P \rightarrow C y^{A \times B} \]<br>
+with $P$ the parameter set of maps.</p>
+<p>Here’s what we have to do:</p>
+<p>1. Draw the directed graph on vertices $p \in P$ giving the dynamics of the morphism $\varphi$. This graph describes how the learner can cycle through the parameter-set.</p>
+<p>2. Use the map $\varphi_1$ to label the vertices with elements from $C$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly6.png" width="80%"><br>
+</center>
+<p>3. For each vertex draw the rooted $C$-labeled tree of potential time-evolutions starting in that vertex.</p>
+<p>In this example the time-evolutions of the two green vertices are the same, but in general they can be different.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly7.png" width="80%"><br>
+</center>
+<p>4. Find the vertices in $G_{AB}$ determined by these $C$-labeled trees and note that they span a full subgraph of $G_{AB}$.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly8.png" width="60%"><br>
+</center>
+<p>5. The vertex-set $P_v$ consists of all elements from $p$ whose ($C$-labeled) vertex has evolution-tree $T_v$. If $v \rightarrow w$ is a directed edge in $G_{AB}$ corresponding to an element $(a,b) \in A \times B$, then the map on the vertex-sets corresponding to this edge is<br>
+\[<br>
+f_{v,(a,b)}~:~P_v \rightarrow P_w \qquad p \mapsto \varphi[\varphi_1(p)](a,b) \]</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/poly9.png" width="60%"><br>
+</center>
+<p><strong>A set-valued representation of $\mathbf{G_{AB}}$ gives a learner $\mathbf{A \rightarrow B}$.</strong></p>
+<p>1. Take a set-valued representation of $G_{AB}$, that is, the finite or infinite collection of vertices $V$ in $G_{AB}$ where the vertex-set $P_v$ is non-empty. Note that these vertices span a full subgraph of $G_{AB}$.</p>
+<p>And, for each directed arrow $v \rightarrow w$ in this subgraph, labeled by an element $(a,b) \in A \times B$ we have a map<br>
+\[<br>
+f_{v,(a,b)}~:~P_v \rightarrow P_w \]</p>
+<p>2. The parameter set of our learner will be $P = \sqcup_v P_v$, the disjoint union of the non-empty vertex-sets.</p>
+<p>3. The space-map $\varphi_1 : P \rightarrow C$ will send an element in $P_v$ to the $C$-label of the root of the tree $T_v$. This gives us already the interpretation and request maps<br>
+\[<br>
+I : P \times A \rightarrow B \quad \text{and} \quad R : P \times A \times B \rightarrow A \]</p>
+<p>4. The update map $U : P \times A \times B \rightarrow P$ follows from the sheaf-map we can define stalk-wise<br>
+\[<br>
+\varphi[\varphi_1(p)](a,b) = f_{v,(a,b)}(p) \]<br>
+if $p \in P_v$.</p>
+<p>That’s all folks!</p>
+<p>$\mathbf{Learn(A,B)}$ is equivalent to the (covariant) functors $\mathbf{G_{AB} \rightarrow Sets}$.</p>
+<p>Changing the directions of all arrows in $G_{AB}$ any covariant functor $\mathbf{G_{AB} \rightarrow Sets}$ becomes a contravariant functor $\mathbf{G_{AB}^o \rightarrow Sets}$, making $\mathbf{Learn(A,B)}$ an honest to Groth topos!</p>
+<p>Every topos comes with its own logic, so we have a ‘learners’ logic’. (to be continued)</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/learners-and-poly/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8787 post type-post status-publish format-standard hentry category-books category-groups category-math tag-clausen tag-condensed-math tag-mazzola tag-music-theory tag-scholze tag-topos entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/scholzes-condensed-sets-and-mazzolas-path-to-creativity/">Scholze’s condensed sets and Mazzola’s path to creativity</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 22, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Some months ago, <a href="https://en.wikipedia.org/wiki/Peter_Scholze">Peter Scholze </a> wrote a guest post on the <a href="https://xenaproject.wordpress.com/">Xena-blog</a>: <a href="https://xenaproject.wordpress.com/2020/12/05/liquid-tensor-experiment/">Liquid tensor experiment</a>, proposing a challenge to formalise the proof of one of his results with <a href="https://www.math.ku.dk/english/about/news/new-names/dustin-clausen-associate-professor/">Dustin Clausen</a> on <a href="http://www.math.uni-bonn.de/people/scholze/Condensed.pdf">condensed mathematics</a>.</p>
+<p>Scholze and Clausen ran a masterclass in Copenhagen on condensed mathematics, which you can binge watch on <a href="https://www.youtube.com/hashtag/condensedmathematics">YouTube</a> starting here</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/PHm4bYziyug" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>Scholze also gave two courses on the material in Bonn of which the notes are available <a href="" http:>here</a> and <a href="http://www.math.uni-bonn.de/people/scholze/Analytic.pdf">here</a>.</p>
+<blockquote><p>Condensed mathematics claims that topological spaces are the wrong definition, and that one should replace them with the slightly different notion of condensed sets.</p></blockquote>
+<p>So, let’s find out what a condensed set is.</p>
+<blockquote><p>Definition: Condensed sets are sheaves (of sets) on the pro-étale site of a point.</p></blockquote>
+<p>(there’s no danger we’ll have to rewrite our undergraduate topology courses just yet…)</p>
+<p>In his blogpost, Scholze motivates this paradigm shift by observing that the category of topological Abelian groups is not Abelian (if you put a finer topology on the same group then the identity map is not an isomorphism but doesn’t have a kernel nor cokernel) whereas the category of condensed Abelian groups is.</p>
+<p>It was another Clausen-Scholze result in the blogpost that caught my eye.</p>
+<p>But first, for something completely different.</p>
+<p>In <a href="https://www.springer.com/us/book/9783642245169">“Musical creativity”</a>, <a href="https://en.wikipedia.org/wiki/Guerino_Mazzola">Guerino Mazzola</a> and co-authors introduce a seven steps path to creativity.</p>
+<p></p><center><br>
+<img decoding="async" src="https://media.s-bol.com/yQyZwQmZnxR/792x1200.jpg" width="45%"><br>
+</center>
+<p>Here they are:</p>
+<ol>
+<li>Exhibiting the open question</li>
+<li>Identifying the semiotic context</li>
+<li>Finding the question’s critical sign</li>
+<li>Identifying the concept’s walls</li>
+<li>Opening the walls</li>
+<li>Displaying extended wall perspectives</li>
+<li>Evaluating the extended walls</li>
+</ol>
+<p>Looks like a recipe from distant flower-power pot-infused times, no?</p>
+<p>In <a href="http://repmus.ircam.fr/_media/moreno/Andreatta_Creativity_MCM2013.pdf">Towards a Categorical Theory of Creativity for Music, Discourse, and Cognition</a>, Mazzola, <a href="https://en.wikipedia.org/wiki/Andr%C3%A9e_Ehresmann">Andrée Ehresmann</a> and co-authors relate these seven steps to the <a href="https://en.wikipedia.org/wiki/Yoneda_lemma">Yoneda lemma</a>.</p>
+<ol>
+<li>Exhibiting the open question = to understand the object $A$</li>
+<li> Identifying the semiotic context = to describe the category $\mathbf{C}$ of which $A$ is an object</li>
+<li>Finding the question’s critical sign = $A$ (?!)</li>
+<li> Identifying the concept’s walls = the uncontrolled behaviour of the Yoneda functor<br>
+\[<br>
+@A~:~\mathbf{C} \rightarrow \mathbf{Sets} \qquad C \mapsto Hom_{\mathbf{C}}(C,A) \]</li>
+<li>Opening the walls = finding an objectively creative subcategory $\mathbf{A}$ of $\mathbf{C}$</li>
+<li> Displaying extended wall perspectives = calculate the colimit $C$ of a creative diagram</li>
+<li>Evaluating the extended walls = try to understand $A$ via the isomorphism $C \simeq A$.</li>
+</ol>
+<p>(Actually, I first read about these seven categorical steps in another paper which might put a smile on your face: <a href="https://www.semanticscholar.org/paper/The-Yoneda-Path-to-the-Buddhist-Monk-Blend-Schorlemmer-Confalonieri/e5058938efde91c265d04592a6066e3aeac157e2">The Yoneda path to the Buddhist monk blend</a>.)</p>
+<p>Remains to know what a ‘creative’ subcategory is.</p>
+<blockquote><p>The creative moment comes in here: could we not find a subcategory<br>
+$\mathbf{A}$ of $\mathbf{C}$ such that the functor<br>
+\[<br>
+Yon|_{\mathbf{A}}~:~\mathbf{C} \rightarrow \mathbf{PSh}(\mathbf{A}) \qquad A \mapsto  @A|_{\mathbf{A}} \]<br>
+is still fully faithful? We call such a subcategory creative, and it is a major task in category theory to find creative categories which are as small as possible.
+</p></blockquote>
+<p>All the ingredients are here, but I had to read Peter Scholze’s blogpost before the penny dropped.</p>
+<p>Let’s try to view condensed sets as the result of a creative process.</p>
+<ol>
+<li>Exhibiting the open question: you are a topologist and want to understand a particular compact Hausdorff space $X$.</li>
+<li>Identifying the semiotic context: you are familiar with working in the category $\mathbf{Tops}$ of all topological spaces with continuous maps as morphisms.</li>
+<li>Finding the question’s critical sign: you want to know what differentiates your space $X$ from all other topological spaces.</li>
+<li>Identifying the concept’s walls: you can probe your space $X$ with continuous maps from other topological spaces. That is, you can consider the contravariant functor (or presheaf on $\mathbf{Tops}$)<br>
+\[<br>
+@X~:~\mathbf{Tops} \rightarrow \mathbf{Sets} \qquad Y \mapsto Cont(Y,X) \]<br>
+and Yoneda tells you that this functor, up to equivalence, determines the space $X$ upto homeomorphism.</li>
+<li>Opening the walls: <a href-="https://en.wikipedia.org/wiki/Tychonoff%27s_theorem">Tychonoff</a> tells you that  among all compact Hausdorff spaces there’s a class of pretty weird examples: inverse limits of finite sets (or a bit pompous: the pro-etale site of a point). These limits form a subcategory $\mathbf{ProF}$ of $\mathbf{Tops}$.</li>
+<li>Displaying extended wall perspectives: for every inverse limit $F \in \mathbf{ProF}$ (for ‘pro-finite sets’) you can look at the set $\mathbf{X}(F)=Cont(F,X)$ of all continuous maps from $F$ to $X$ (that is, all probes of $X$ by $F$) and this functor<br>
+\[<br>
+\mathbf{X}=@X|_{\mathbf{ProF}}~:~\mathbf{ProF} \rightarrow \mathbf{Sets} \qquad F \mapsto \mathbf{X}(F) \]<br>
+is a sheaf on the pre-etale site of a point, that is, $\mathbf{X}$ is the condensed set associated to $X$.</li>
+<li>Evaluating the extended walls: Clausen and Scholze observe that the assignment $X \mapsto \mathbf{X}$ embeds compact Hausdorff spaces fully faithful into condensed sets, so we can recover $X$ up to homeomorphism as a colimit from the condenset set $\mathbf{X}$. Or, in Mazzola’s terminology: $\mathbf{ProF}$ is a creative subcategory of $\mathbf{(cH)Tops}$ (all compact Hausdorff spaces).</li>
+</ol>
+<p>It would be nice if someone would come up with a new notion for me to understand Mazzola’s  other opus <a href="https://www.springer.com/gp/book/9783319644332">“The topos of music”</a> (now reprinted as a four volume series).</p>
+<p></p><center><br>
+<img decoding="async" src="https://media.s-bol.com/Bl91NG1MBxX/847x1200.jpg" width="45%"><br>
+</center>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/scholzes-condensed-sets-and-mazzolas-path-to-creativity/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8129 post type-post status-publish format-standard hentry category-books category-noncommutative tag-connes tag-dixmier tag-grothendieck tag-motif tag-quantum tag-topos entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/archangel-gabriel-will-make-you-a-topos/">Archangel Gabriel will make you a topos</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 23, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>No kidding, this is the final sentence of <a href="https://www.odilejacob.fr/catalogue/sciences/mathematiques/spectre-d-atacama_9782738141361.php">Le spectre d’Atacama</a>, the second novel by Alain Connes (written with  Danye Chéreau (IRL Mrs. AC) and his former Ph.D. advisor <a href="https://en.wikipedia.org/wiki/Jacques_Dixmier">Jacques Dixmier</a>).<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/spectreConnes.jpg"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/quantiqueConnes.jpg"><br>
+</center>
+<p>The book has a promising start. Armand Lafforet (IRL AC) is summoned by his friend Rodrigo to the Chilean observatory <a href="http://www.almaobservatory.org/en/home/">Alma</a> in the <a href="https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array">Altacama desert</a>. They have observed a mysterious spectrum, and need his advice.</p>
+<p>Armand drops everything and on the flight he lectures the lady sitting next to him on proofs by induction (breaking up chocolate bars), and recalls a recent stay at the <a href="https://en.wikipedia.org/wiki/La_Trappe_Abbey">La Trappe Abbey</a>, where he had an encounter with (the ghost of) Alexander Grothendieck, who urged him to ‘Follow the motif!’.</p>
+<p>“Comment était-il arrivé là? Il possédait surement quelques clés. Pourquoi pas celles des <a href="https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Clefsummary.pdf">songes</a>?” (How did he get<br>
+ there? Surely he owned some keys, why not those of our dreams?)</p>
+<p>A few pages further there’s this on the notion of <a href="https://en.wikipedia.org/wiki/Topos">topos</a> (my attempt to translate):</p>
+<p>“The notion of space plays a central role in mathematics. Traditionally we represent it as a set of points, together with a notion of neighborhood that we call a ‘topology’. The universe of these new spaces, ‘toposes’, unveiled by Grothendieck, is marvellous, not only for the infinite wealth of examples (it contains, apart from the ordinary topological spaces, also numerous instances of a more combinatorial nature) but because of the totally original way to perceive space: instead of appearing on the main stage from the start, it hides backstage and manifests itself as a ‘deus ex machina’, introducing a variability in the theory of sets.”</p>
+<p>So far, so good.</p>
+<p>We have a mystery, tidbits of mathematics, and allusions left there to put a smile on any Grothendieck-aficionado’s face.</p>
+<p>But then, upon arrival, the story drops dead.</p>
+<p>Rodrigo has been taken to hospital, and will remain incommunicado until well in the final quarter of the book.</p>
+<p>As the remaining astronomers show little interest in Alain’s (sorry, Armand’s) first lecture, he decides to skip the second, and departs on a hike to the ocean. There, he takes a genuine sailing ship in true <a href="https://en.wikipedia.org/wiki/Jules_Verne">Jules Verne</a> style to the <a href="https://en.wikipedia.org/wiki/The_Lighthouse_at_the_End_of_the_World">lighthouse at he end of the world</a>.</p>
+<p>All this drags on for at least half a year in time, and two thirds of the book’s length. We are left in complete suspense when it comes to the mysterious Atacama spectrum.</p>
+<p>Perhaps the three authors deliberately want to break with existing conventions of story telling?</p>
+<p>I had a similar feeling when reading their first novel <a href="https://www.odilejacob.fr/catalogue/sciences/mathematiques/theatre-quantique_9782738129833.php">Le Theatre Quantique</a>. Here they spend some effort to flesh out their heroine, Charlotte, in the first part of the book. But then, all of a sudden, their main character is replaced by a detective, and next by a computer.</p>
+<p>Anyway, when Armand finally reappears at the IHES the story picks up pace.</p>
+<p>The trio (Armand, his would-be-lover Charlotte, and Ali Ravi, Cern’s computer guru) convince <a href="https://en.wikipedia.org/wiki/CERN">CERN</a> to sell its main computer to an American billionaire with the (fake) promise of developing a quantum computer. Incidentally, they somehow manage to do this using Charlotte’s history with that computer (for this, you have to read ‘Le Theatre Quantique’).</p>
+<p>By their quantum-computing power (Shor and quantum-encryption pass the revue) they are able to decipher the Atacame spectrum (something to do with primes and zeroes of the zeta function), send coded messages using quantum entanglement, end up in the Oval Office and convince the president to send a message to the ‘Riemann sphere’ (another fun pun), and so on, and on.</p>
+<p>The book ends with a twist of the classic tale of the mathematician willing to sell his soul to the devil for a (dis)proof of the Riemann hypothesis:</p>
+<p>After spending some time in purgatory, the mathematician gets a meeting with God and asks her <strong>the</strong> question “Is the Riemann hypothesis true?”.</p>
+<p>“Of course”, God says.</p>
+<p>“But how can you know that all non-trivial zeroes of the zeta function have real part 1/2?”, Armand asks.</p>
+<p>And God replies:</p>
+<p>“Simple enough, I can see them all at once. But then, don’t forget I’m God. I can see the disappointment in your face, yes I can read in your heart that you are frustrated, that you desire an explanation…</p>
+<p>Well, we’re going to fix this. I will call archangel Gabriel, the angel of geometry, he will make you a topos!”</p>
+<p>If you feel like running to the nearest Kindle store to buy “Le spectre d’Atacama”, make sure to opt for a package deal. It is impossible to make heads or tails of the story without reading “Le theatre quantique” first.</p>
+<p>But then, there are worse ways to spend an idle week than by binge reading Connes…</p>
+<p><strong>Edit</strong> (February 28th). A short video of Alain Connes explaining ‘Le spectre d’Atacama’ (in French)</p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qPA5DywLFeI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+</center>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/archangel-gabriel-will-make-you-a-topos/#comments">2 Comments</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -397,10 +555,7 @@ true<br>
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><a class="prev page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topos/">Previous</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topos/">1</a>
-<span aria-current="page" class="page-numbers current">2</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topos/page/3/">3</a>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topos/page/4/">4</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/topos/page/3/">Next</a></div>
+<span aria-current="page" class="page-numbers current">2</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -415,7 +570,7 @@ true<br>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">10415</span>
+        <span class="ssp-id" style="display:none">8129</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
