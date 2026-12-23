@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,262 +147,245 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>simples</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-15 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-riemann tag-simples entry">
+	<div class="post-128 post type-post status-publish format-standard hentry category-featured tag-brauer tag-galois tag-non-commutative tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-1/">Hexagonal Moonshine (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/galois-and-the-brauer-group/">Galois and the Brauer group</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 18, 2007 by lieven	</p>
+		Published February 9, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Over at the <a href="http://kea-monad.blogspot.com/index.html">Arcadian Functor</a>, Kea is continuing her series of blog posts on M-theory (the M is supposed to mean either Monad or Motif). A recurrent motif in them is the <a href="http://en.wikipedia.org/wiki/Hexagon">hexagon</a> and now I notice hexagons popping up everywhere. I will explain some of these observations here in detail, hoping that someone, more in tune with recent technology, may have a use for them.</p>
-<p>The three string <a href="http://en.wikipedia.org/wiki/Braid_group">braid group</a> $B_3 $ is expected to play a crucial role in understanding <a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a> so we should know more about it, for example about its finite dimensional representations. Now, _M geometry_ is pretty good at classifying finite dimensional representations provided the algebra is “smooth” which imples that for every natural number n the variety $\mathbf{rep}_n~A $ of n-dimensional representations of A is a manifold. Unfortunately, the group algebra $A=\mathbb{C} B_3 $ of the three string braid group is singular as we will see in a moment and the hunt for singularities in low dimensional representation varieties will reveal hexagons.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-1/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (1)</span></a></div>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galoisnotes.jpg" style="float:left;margin-right:10px;">  Last time we have seen that in order to classify all<br>
+non-commutative $l$-points one needs to control the finite<br>
+dimensional simple algebras having as their center a finite<br>
+dimensional field-extension of $l$. We have seen that the equivalence<br>
+classes of simple algebras with the same center $L$ form an Abelian<br>
+group, the<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=126" target="_blank" rel="noopener">Brauer group</a>. The calculation of Brauer groups<br>
+is best done using<br>
+<a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Galois.html" target="_blank" rel="noopener">Galois</a>-cohomology. As an aside :<br>
+Evariste Galois was one of the more tragic figures in the history of<br>
+mathematics, he died at the age of 20 as a result of a duel. There is<br>
+a whole site <a href="http://www.galois-group.net/" target="_blank" rel="noopener">the Evariste Galois archive</a> dedicated to his<br>
+work.</p>
+<p> But let us return to a simple algebra $T$ over the<br>
+field $L$ which we have seen to be of the form $M(k,S)$, full<br>
+matrices over a division algebra $S$. We know that the dimension of<br>
+$S$ over $L$ is a square, say $n^2$, and it can be shown that all<br>
+<i>maximal</i> commutative subfields of $S$ have dimension n over $L$.<br>
+In this way one can view a simple algebra as a bag containing all<br>
+sorts of degree n extensions of its center. All these maximal<br>
+subfields are also <i>splitting fields</i> for $S$, meaning that<br>
+if you tensor $S$ with one of them, say $M$, one obtains full nxn<br>
+matrices $M(n,M)$. Among this collection there is at least one<br>
+<i>separable</i> field but for a long time it was an open question<br>
+whether the collection of all maximal commutative subfields also<br>
+contains a <i>Galois</i>-extension of $L$. If this is the case, then<br>
+one could describe the division algebra $S$ as a <i>crossed<br>
+product</i>. It was known for some time that there is always a simple<br>
+algebra $S’$ equivalent to $S$ which is a crossed product (usually<br>
+corresponding to a different number n’), that is, all elements of<br>
+the Brauer group can be represented by crossed products. It came as a<br>
+surprise when S.A. Amitsur in 1972 came up with examples of<br>
+non-crossed product division algebras, that is, division algebras $D$<br>
+such that none of its maximal commutative subfields is a Galois<br>
+extension of the center. His examples were <i>generic<br>
+division algebras</i> $D(n)$. To define $D(n)$ take two <i>generic<br>
+nxn matrices</i>, that is, nxn matrices A and B such that all its<br>
+entries are algebraically independent over $L$ and consider the<br>
+$L$-subalgebra generated by A and B in the full nxn matrixring over the<br>
+field $F$ generated by all entries of A and B. Somewhat surprisingly,<br>
+one can show that this subalgebra is a domain and inverting all its<br>
+central elements (which, again, is somewhat of a surprise that<br>
+there are lots of them apart from elements of $L$, the so called<br>
+central polynomials) one obtains the division algebra $D(n)$ with<br>
+center $F(n)$ which has trancendence degree n^2 1 over $L$. By the<br>
+way, it is still unknown (apart from some low n cases) whether $F(n)$<br>
+is purely trancendental over $L$. Now, utilising the <i>generic</i><br>
+nature of $D(n)$, Amitsur was able to prove that when $L=Q$, the<br>
+field of rational numbers, $D(n)$ cannot be a crossed product unless<br>
+$n=2^s p_1…p_k$ with the p_i prime numbers and s at most 2. So, for<br>
+example $D(8)$ is not a crossed product.</p>
+<p> One can then<br>
+ask whether any division algebra $S$, of dimension n^2 over $L$, is a<br>
+crossed whenever n is squarefree. Even teh simplest case, when n is a<br>
+prime number is not known unless p=2 or 3. This shows how little we do<br>
+know about finite dimensional division algebras : nobody knows<br>
+whether a division algebra of dimension 25 contains a maximal<br>
+<i>cyclic</i> subfield (the main problem in deciding this type of<br>
+problems is that we know so few methods to construct division<br>
+algebras; either they are constructed quite explicitly as a crossed<br>
+product or otherwise they are constructed by some generic construction<br>
+but then it is very hard to make explicit calculations with<br>
+them).</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/galois-and-the-brauer-group/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-297 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-groups tag-kontsevich tag-mathieu tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-quivers tag-representations tag-riemann tag-simples entry">
+	</div><div class="post-126 post type-post status-publish format-standard hentry category-featured tag-brauer tag-galois tag-geometry tag-modular tag-non-commutative tag-rationality tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/">recap and outlook</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/brauers-forgotten-group/">Brauer’s forgotten group</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published May 7, 2007 by lieven	</p>
+		Published February 4, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>After a lengthy spring-break, let us continue with our course on noncommutative geometry and $SL_2(\mathbb{Z}) $-representations. Last time, we have explained Grothendiecks mantra that <strong>all algebraic curves defined over number fields are contained in the profinite compactification<br>
-$\widehat{SL_2(\mathbb{Z})} = \underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $ of the modular group $SL_2(\mathbb{Z}) $ and in the knowledge of a certain subgroup G of its group of outer automorphisms</strong>. In particular we have seen that many curves defined over the algebraic numbers $\overline{\mathbb{Q}} $ correspond to permutation representations of $SL_2(\mathbb{Z}) $. The profinite compactification $\widehat{SL_2}=\widehat{SL_2(\mathbb{Z})} $ is a continuous group, so it makes sense to consider its <strong>continuous</strong> n-dimensional representations $\mathbf{rep}_n^c~\widehat{SL_2} $ Such representations are known to have a finite image in $GL_n(\mathbb{C}) $ and therefore we get an embedding $\mathbf{rep}_n^c~\widehat{SL_2} \hookrightarrow \mathbf{rep}_n^{ss}~SL_n(\mathbb{C}) $ into all n-dimensional (semi-simple) representations of $SL_2(\mathbb{Z}) $. We consider such semi-simple points as <strong>classical objects</strong> as they are determined by – curves defined over $\overline{Q} $ – representations of (sporadic) finite groups – modlart data of fusion rings in RCTF – etc… To get a feel for the distinction between these continuous representations of the cofinite completion and all representations, consider the case of $\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n \mathbb{Z} $. Its one-dimensional continuous representations are determined by roots of unity, whereas all one-dimensional (necessarily simple) representations of $\mathbb{Z}=C_{\infty} $ are determined by all elements of $\mathbb{C} $. Hence, the image of $\mathbf{rep}_1^c~\hat{\mathbb{Z}} \hookrightarrow \mathbf{rep}_1~C_{\infty} $ is contained in the unit circle</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/unitcircle.jpg" alt=""></p>
-<p>and though these points are very special there are enough of them (technically, they form a Zariski dense subset of all representations). Our aim will be twofold : (1) when viewing a classical object as a representation of $SL_2(\mathbb{Z}) $ we can define its <strong>modular content</strong> (which will be the noncommutative tangent space in this classical point to the noncommutative manifold of $SL_2(\mathbb{Z}) $). In this way we will associate noncommutative gadgets to our classical object (such as orders in central simple algebras, infinite dimensional Lie algebras, noncommutative potentials etc. etc.) which give us new tools to study these objects. (2) conversely, as we control the tangentspaces in these special points, they will allow us to determine other $SL_2(\mathbb{Z}) $-representations and as we vary over all classical objects, we hope to get ALL finite dimensional modular representations. I agree this may all sound rather vague, so let me give one example we will work out in full detail later on. <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=297">Remember</a> that one can reconstruct the sporadic simple Mathieu group $M_{24} $ from the dessin d’enfant</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuZvonkin.jpg" alt=""></p>
-<dl>
-<dt>This</dt>
-<dt>dessin determines a 24-dimensional permutation representation (of</dt>
-<dt>$M_{24} $ as well of $SL_2(\mathbb{Z}) $) which</dt>
-<dt>decomposes as the direct sum of the trivial representation and a simple</dt>
-<dt>23-dimensional representation. We will see that the noncommutative</dt>
-<dt>tangent space in a semi-simple representation of</dt>
-<dt>$SL_2(\mathbb{Z}) $ is determined by a <strong>quiver</strong> (that is, an</dt>
-<dt>oriented graph) on as many vertices as there are non-isomorphic simple</dt>
-<dt>components. In this special case we get the quiver on two points</dt>
-<dt>$\xymatrix{\vtx{} \ar@/^2ex/[rr] &amp; &amp; \vtx{} \ar@/^2ex/[ll]</dt>
-<dt>\ar@{=&gt;}@(ur,dr)^{96} } $ with just one arrow in each direction</dt>
-<dt>between the vertices and 96 loops in the second vertex. To the</dt>
-<dt>experienced tangent space-reader this picture (and in particular that</dt>
-<dt>there is a unique cycle between the two vertices) tells the remarkable</dt>
-<dt>fact that there is **a distinguished one-parameter family of</dt>
-<dt>24-dimensional simple modular representations degenerating to the</dt>
-<dt>permutation representation of the largest Mathieu-group**. Phrased</dt>
-<dt>differently, there is a specific noncommutative modular Riemann surface</dt>
-<dt>associated to $M_{24} $, which is a new object (at least as far</dt>
-<dt>as I’m aware) associated to this most remarkable of sporadic groups.</dt>
-<dt>Conversely, from the matrix-representation of the 24-dimensional</dt>
-<dt>permutation representation of $M_{24} $ we obtain representants</dt>
-<dt>of all of this one-parameter family of simple</dt>
-<dt>$SL_2(\mathbb{Z}) $-representations to which we can then perform</dt>
-<dt>noncommutative flow-tricks to get a Zariski dense set of all</dt>
-<dt>24-dimensional simples lying in the same component. (Btw. there are</dt>
-<dt>also such noncommutative Riemann surfaces associated to the other</dt>
-<dt>sporadic Mathieu groups, though not to the other sporadics…) So this</dt>
-<dt>is what we will be doing in the upcoming posts (10) : explain what a</dt>
-<dt>noncommutative tangent space is and what it has to do with quivers (11)</dt>
-<dd>what is the noncommutative manifold of $SL_2(\mathbb{Z}) $? and what is its connection with the Kontsevich-Soibelman coalgebra? (12)</dd>
-<dd>is there a noncommutative compactification of $SL_2(\mathbb{Z}) $? (and other arithmetical groups) (13) : how does one calculate the noncommutative curves associated to the Mathieu groups? (14) : whatever comes next… (if anything).</dd>
-</dl>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brauer.jpg" style="float:left;margin-right:10px;">  <i>Non-commutative geometry</i> seems pretty trivial compared<br>
+to commutative geometry : there are just two types of manifolds,<br>
+points and curves. However, nobody knows how to start classifying<br>
+these non-commutative curves. I do have a <i>conjecture</i> that any<br>
+non-commutative curve can (up to non-commutative birationality) be<br>
+constructed from hereditary orders over commutative curves<br>
+by <i>universal methods</i> but I’ll try to explain that another<br>
+time.</p>
+<p> On the other hand, <i>non-commutative points</i><br>
+have been classified (at least in principle) for at least 50<br>
+years over an arbitrary basefield $l$. <i>non-commutative</i><br>
+$l$-<i>points</i> $P$ is an $l$-algebra such that its <i>double</i><br>
+$d(P) = P \\otimes P^o$ ( where $P^o$ is the <i>opposite</i> algebra,<br>
+that is with the reverse multiplication) has an element$c=\\sum_i<br>
+a_i \\otimes b_i with \\sum_i a_ib_i = 1 (in $P$)$ and such that for<br>
+all p in $P$ we have that $(1 \\otimes a).c = (a \\otimes 1).c$ For<br>
+people of my generation, c is called a <i>separability idempotent</i><br>
+and $P$ itself is called a <i>separable</i> $l$-<i>algebra</i>.<br>
+Examples of $l$-points include direct sums of full matrixrings<br>
+(of varying sizes) over $l$ or <i>group-algebras</i> $lG$ for $G$ a<br>
+finite group of n elements where n is invertible in $l$. Hence, in<br>
+particular, the group-algebra $lG$ of a p-group $G$ over a field $l$<br>
+of characteristic p is a non-commutative <i>singular</i> point and<br>
+<i>modular representation theory</i> (a theory build almost single<br>
+handed by<br>
+<a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/%0ABrauer.html" target="_blank" rel="noopener">Richard Brauer</a>) can be viewed as<br>
+the methods needed to resolve this singularity. Brauer’s name is<br>
+still mentioned a lot in modular representation theory, but another<br>
+of his inventions, the <i>Brauer group</i>, seems to be hardly known<br>
+among youngsters.</p>
+<p> Still, it is a crucial tool<br>
+in classifying all non-commutative $l$-points. The algebraic<br>
+structure of an $l$-point $P$ is as follows : $$P = S_1 +  S_2  + …<br>
+ + S_k$$ where each S_i is a <i>simple algebra</i> (that is, it<br>
+contains no proper twosided ideals), finite dimensional over<br>
+its center $l_i$ which is in its turn a finite dimensional<br>
+<i>separable</i> field extension of $l$. So we need to know all<br>
+simple algebras $S$, finite dimensional over their center $L$ which<br>
+is any finite dimensional separable field extension of $l$. The<br>
+algebraic structure of such an $S$ is of the form$$S  = M(a,D)$$ that<br>
+is, full axa matrices with entries in $D$ where $D$ is a<br>
+<i>skew-field</i> (or some say, a <i>division algebra</i>) with<br>
+center $L$. The $L$-dimension of such a $D$ is always a square,<br>
+say b^2, so that the $L$-dimension of $S$ itself is also a square<br>
+a^2b^2. There are usually plenty such division algebras, the simplest<br>
+examples being <i>quaternion algebras</i>. Let p and q be two<br>
+non-zero elements of $L$ such that the <i>conic</i> $C : X^2-pY^2-bZ^2 =<br>
+0$ has no $L$-points in the projective $L$-plane, then the<br>
+algebra$D=(p,q)_2 = L.1 +  L.i  + L.j +  L.ij where i^2=p, j^2=q and<br>
+ji=-ij$ is a four-dimensional skew-field over $L$. Brauer’s idea to<br>
+classify all simple $L$-algebras was to associate a group to them,<br>
+the <i>Brauer group</i>, $Br(L)$. Its elements are <i>equivalence<br>
+classes</i> of simple algebras where two simple algebras $S$ and<br>
+$S’$ are equivalent if and only if$M(m,S) = M(n,S’)$ for some sizes<br>
+m and n. Multiplication on these classes in induced by<br>
+the tensor-product (over $L$) as $S_1 \\otimes S_2$ is again a simple<br>
+$L$-algebra if $S_1$ and $S_2$ are. The Brauer group $Br(L)$ is an<br>
+Abelian <i>torsion</i> group and if we know its structure we know all<br>
+$L$-simple algebras so if we know $Br(L)$ for all finite dimensional<br>
+separable extensions $L$ of $l$ we have a full classification of<br>
+all non-commutative $l$-points. </p>
+<p> Here are some examples<br>
+of Brauer groups : if $L$ is algebraically closed (or separable<br>
+closed), then $Br(L)=0$ so in particular, if $l$ is algebraically<br>
+closed, then the only non-commutative points are sums of matrix rings.<br>
+If $R$ is the field of real numbers, then $Br(R) = Z/2Z$ generated by<br>
+the Hamilton quaternion algebra (-1,-1)_2. If $L$ is a complete<br>
+valued number field, then $Br(L)=Q/Z$ which allows to describe also<br>
+the Brauer group of a number field in terms of its places. Brauer groups<br>
+of function fields of (commutative) varieties over an algebraically<br>
+closed basefield is usually huge but there is one noteworthy<br>
+exception $Tsen’s theorem$ which states that $Br(L)=0$ if $L$ is the<br>
+function field of a curve C over an algebraically closed field. In 1982<br>
+Merkurjev and Suslin proved a marvelous result about generators of<br>
+$Br(L)$ whenever $L$ is large enough to contain all primitive roots<br>
+of unity. They showed, in present day lingo, that $Br(L)$<br>
+is generated by non-commutative points of the <i>quantum-planes</i><br>
+over $L$ at roots of unity. That is, it is generated by <i>cyclic<br>
+algebras</i> of the form$(p,q)_n = L<br>
+\\/(X^n=p,Y^n=q,YX=zXY)$where z is an n-th primitive root of<br>
+unity. Next time we will recall some basic results on the relation<br>
+between the Brauer group and <i>Galois cohomology</i>. </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/recap-and-outlook/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/brauers-forgotten-group/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-75 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-arxiv tag-brauer tag-galois tag-geometry tag-grothendieck tag-mathieu tag-modular tag-monster tag-moonshine tag-permutation-representation tag-profinite tag-representations tag-simples entry">
+	</div><div class="post-111 post type-post status-publish format-standard hentry category-stories tag-apple tag-mac tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-geometry/">anabelian geometry</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-cpu-2-generation/">the cpu 2 generation</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 22, 2007 by lieven	</p>
+		Published January 15, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=64">Last time</a> we saw<br>
-that a curve defined over $\overline{\mathbb{Q}} $ gives rise<br>
-to a permutation representation of $PSL_2(\mathbb{Z}) $ or one<br>
-of its subgroups $\Gamma_0(2) $ (of index 2) or<br>
-$\Gamma(2) $ (of index 6).  As the corresponding<br>
-monodromy group is finite, this representation factors through a normal<br>
-subgroup of finite index, so it makes sense to look at the <strong>profinite<br>
-completion</strong> of $SL_2(\mathbb{Z}) $, which is the inverse limit<br>
-of finite<br>
-groups  $\underset{\leftarrow}{lim}~SL_2(\mathbb{Z})/N $<br>
-where N ranges over all normalsubgroups of finite index. These<br>
-profinte completions are horrible beasts even for easy groups such as<br>
-$\mathbb{Z} $. Its profinite completion<br>
-is</p>
-<p>$\underset{\leftarrow}{lim}~\mathbb{Z}/n\mathbb{Z} =<br>
-\prod_p \hat{\mathbb{Z}}_p $</p>
-<p>where the right hand side<br>
-product of p-adic integers ranges over all prime numbers!  The<br>
-_absolute Galois group_<br>
-$G=Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ acts on all curves<br>
-defined over $\overline{\mathbb{Q}} $ and hence (via the Belyi<br>
-maps ans the corresponding monodromy permutation representation) there<br>
-is an action of $G $ on the profinite completions of the<br>
-carthographic groups.</p>
-<p>This is what Grothendieck calls <strong>anabelian<br>
-algebraic geometry</strong></p>
-<blockquote><p> Returning to the general<br>
-case, since finite maps can be interpreted as  coverings over<br>
-$\overline{\mathbb{Q}} $ of an algebraic curve defined over<br>
-the prime field $~\mathbb{Q} $ itself,  it follows that the<br>
-Galois group $G $ of $\overline{\mathbb{Q}} $ over<br>
-$~\mathbb{Q} $ acts on the category of these  maps in a<br>
-natural way. <br> For instance, the operation of an automorphism<br>
- $~\gamma \in G $ on a spherical map given by the rational<br>
-function above is obtained  by applying $~\gamma $ to the<br>
-coefficients of the polynomials P , Q. Here, then, is  that<br>
-mysterious group $G $ intervening as a transforming agent on<br>
-topologico-  combinatorial forms of the most elementary possible<br>
-nature, leading us to  ask questions like: are such and such oriented<br>
-maps ‚conjugate or: exactly  which are the conjugates of a given<br>
-oriented map? (Visibly, there is only a  finite number of these). <br> I considered some concrete cases (for coverings of low degree) by<br>
-various methods, J. Malgoire considered some others ‚ I doubt that<br>
-there is  a uniform method for solving the problem by computer. My<br>
-reflection  quickly took a more conceptual path, attempting to<br>
-apprehend the nature of this action of G. <br> One sees immediately<br>
-that roughly speaking, this  action is expressed by a certain<br>
-outer action of G on the profinite com-  pactification of the<br>
-oriented cartographic group $C_+^2 = \Gamma_0(2) $ , and this<br>
-action in its  turn is deduced by passage to the quotient of the<br>
-canonical outer action of  G on the profinite fundamental group<br>
-$\hat{\pi}_{0,3} $ of <br> $(U_{0,3})_{\overline{\mathbb{Q}}} $  where<br>
-$U_{0,3} $ denotes  the typical curve of genus 0 over the<br>
-prime field Q, with three points re-  moved. <br> This is how my<br>
-attention was drawn to what I have since termed  <strong>anabelian<br>
-algebraic geometry</strong>, whose starting point was exactly a study<br>
- (limited for the moment to characteristic zero) of the action of<br>
-absolute  Galois groups (particularly the groups Gal(K/K),<br>
-where K is an extension of finite type of the prime field) on<br>
-(profinite) geometric fundamental  groups of algebraic varieties<br>
-(defined over K), and more particularly (break-  ing with a<br>
-well-established tradition) fundamental groups which are very far<br>
- from abelian groups (and which for this reason I call<br>
-anabelian). <br> Among  these groups, and very close to<br>
-the group $\hat{\pi}_{0,3} $ , there is the profinite<br>
-compactification of the modular group $Sl_2(\mathbb{Z}) $,<br>
-whose quotient by its centre  ±1 contains the former as congruence<br>
-subgroup mod 2, and can also be  interpreted as an oriented<br>
-cartographic group, namely the one classifying triangulated<br>
-oriented maps (i.e. those whose faces are all triangles or<br>
- monogons).  </p></blockquote>
-<p>and a bit further, on page<br>
-250</p>
-<blockquote><p> I would like to conclude this rapid outline<br>
-with a few words of commentary on the truly unimaginable richness<br>
-of a typical anabelian group such  as $SL_2(\mathbb{Z}) $<br>
- doubtless the most remarkable discrete infinite group ever<br>
-encountered, which appears in a multiplicity of avatars (of which<br>
-certain have been briefly touched on in the present report), and which<br>
-from the  point of view of Galois-Teichmuller theory can be<br>
-considered as the fundamental ‚building block‚ of the<br>
-Teichmuller tower <br> The element of the  structure of<br>
-$Sl_2(\mathbb{Z}) $ which fascinates me above all is of course<br>
-the outer  action of G on its profinite compactification. By<br>
-Bielyi’s theorem, taking the profinite compactifications of subgroups<br>
-of finite index of $Sl_2(\mathbb{Z}) $,  and the induced<br>
-outer action (up to also passing to an open subgroup of  G), we<br>
-essentially find the fundamental groups of all algebraic curves (not<br>
- necessarily compact) defined over number fields K, and the outer<br>
-action of  $Gal(\overline{K}/K) $ on them  at least it is<br>
-true that every such fundamental group  appears as a quotient of one<br>
-of the first groups. <br> Taking the anabelian  yoga<br>
-(which remains conjectural) into account, which says that an anabelian<br>
-algebraic curve over a number field K (finite extension of Q) is<br>
- known up to isomorphism when we know its mixed fundamental group (or<br>
- what comes to the same thing, the outer action of<br>
-$Gal(\overline{K}/K) $ on its profinite geometric<br>
-fundamental group), we can thus say that <br> <strong>all algebraic<br>
-curves defined over number fields are contained in the profinite<br>
-compactification  $\widehat{SL_2(\mathbb{Z})} $ and in the<br>
-knowledge of a certain subgroup G of its group of outer<br>
-automorphisms!</strong> </p></blockquote>
-<p>To study the absolute<br>
-Galois group $Gal(\overline{\mathbb{\mathbb{Q}}}/\mathbb{Q}) $ one<br>
-investigates its action on dessins denfants. Each dessin will be part of<br>
-a finite family of dessins which form one orbit under the Galois action<br>
-and one needs to find invarians to see whether two dessins might belong<br>
-to the same orbit. Such invariants are called _Galois invariants_ and<br>
-quite a few of them are known.</p>
-<p>Among these the easiest to compute<br>
-are</p>
-<ul>
-<li>the valency list of a dessin : that is the valencies of all<br>
-vertices of the same type in a dessin   </li>
-<li>the monodromy group of a dessin : the subgroup of the symmetric group $S_d $ where d is<br>
-the number of edges in the dessin  generated by the partitions $\tau_0 $<br>
-and $\tau_1 $    For example, we have <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=62">seen<br>
-before</a> that the two<br>
-Mathieu-dessins  </li>
-</ul>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/twomathieus.jpg"></p>
-<p>form a Galois orbit. As graphs (remeber we have to devide each<br>
-of the edges into two and the midpoints of these halfedges form one type<br>
-of vertex, the other type are the black vertices in the graphs) these<br>
-are isomorphic, but NOT as dessins as we have to take the embedding of<br>
-them on the curve into account. However, for both dessins the valency<br>
-lists are  (white) : (2,2,2,2,2,2) and (black) :<br>
-(3,3,3,1,1,1)  and one verifies that both monodromy groups are<br>
-isomorphic to the Mathieu simple group $M_{12} $ though they are<br>
-not conjugated as subgroups of $S_{12} $.</p>
-<p>Recently, new<br>
-Galois invariants were obtained from physics. In <a href="http://www.arxiv.org/abs/hep-th/0611082/">Children’s drawings<br>
-from Seiberg-Witten curves</a><br>
-the authors argue that there is a close connection between Grothendiecks<br>
-programme of classifying dessins into Galois orbits and the physics<br>
-problem of classifying phases of N=1 gauge theories…</p>
-<p>Apart<br>
-from curves defined over $\overline{\mathbb{Q}} $ there are<br>
-other sources of semi-simple $SL_2(\mathbb{Z}) $<br>
-representations. We will just mention two of them and may return to them<br>
-in more detail later in the course.</p>
-<p><strong>Sporadic simple groups and<br>
-their representations</strong> There are 26 exceptional finite simple groups<br>
-and as all of them are generated by two elements, there are epimorphisms<br>
-$\Gamma(2) \rightarrow S $ and hence all their representations<br>
-are also semi-simple $\Gamma(2) $-representations. In fact,<br>
-looking at the list of ‘standard generators’ of the sporadic<br>
-simples</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/gensporadics.jpg" alt=""></p>
-<p>(here the conjugacy classes of the generators follow the<br>
-notation of the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/">Atlas project</a>) we see that all but<br>
-possibly one are epimorphic images of $\Gamma_0(2) = C_2 \ast<br>
-C_{\infty} $ and that at least 12 of then are epimorphic images<br>
-of $PSL_2(\mathbb{Z}) = C_2 \ast<br>
-C_3 $.</p>
-<p><strong>Rational conformal field theories</strong>  Another<br>
-source of $SL_2(\mathbb{Z}) $ representations is given by the<br>
-modular data associated to rational conformal field theories.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/moonshinebeyond.jpg" style="float:left;margin-right:10px;"> These<br>
-representations also factor through a quotient by a finite index normal<br>
-subgroup and are therefore again semi-simple<br>
-$SL_2(\mathbb{Z}) $-representations. For a readable<br>
-introduction to all of this see chapter 6 \”Modular group<br>
-representations throughout the realm\” of the<br>
-book   <a href="http://www.amazon.co.uk/Moonshine-Beyond-Monster-Connecting-Mathematical/dp/0521835313">Moonshine beyond the monster  the bridge connecting algebra, modular forms and physics</a> by <a href="http://www.math.ualberta.ca/~tgannon/">Terry<br>
-Gannon</a>. In fact, the whole book<br>
-is a good read. It introduces a completely new type of scientific text,<br>
-that of a neverending survey paper…</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cpu2.jpg" style="float:left;margin-right:10px;">   Never<br>
+<i>ever</i> tell an ICT-aware person that you want to try to set up a<br>
+home-network before you understand <b>all</b> <a href="http://www.iana.org/assignments/port-numbers" target="_blank" rel="noopener">65536 port-numbers</a> and their corresponding<br>
+protocols. Here is what happened to me this week. <a href="http://www.math.ua.ac.be/~adri/" target="_blank" rel="noopener">Jan Adriaenssens</a> returned from an <a href="http://www.steinenfran.tk/" target="_blank" rel="noopener">extended vacation in New Zealand</a> and I told him<br>
+about my problems with trying to set up <i>WebDAV</i> securely. He<br>
+stared at me with <i>that</i> look that teenage children have if they<br>
+find out their parents dont know how to handle the simplest things on a<br>
+mobile such as saving a number, writing an SMS let alone use the<br>
+dictionary… and asked ‘now why would you want to do that??? I just<br>
+use AppleTalk to connect to my computer securely’. Now I’m not such a<br>
+fool that I didnt try this out but I didnt manage to get <a href="http://matrix.ruca.ua.ac.be/" target="_blank" rel="noopener">matrix</a><br>
+mounted on my Desktop. ‘Oh, but thats probably because of the<br>
+firewall’ Jan said ‘just send an email to Peter (the guy running the<br>
+defenses here) and ask him to open up ports <b>548</b> and<br>
+<b>427</b>…’ And sure enough five minutes later the problem was<br>
+solved and I could trow my WebDAV-plans in the dustbin (although, I<br>
+think Ive found a use for WebDAV but will keep this a bit longer to<br>
+myself until I checked it out). If you think that was the end of it,<br>
+think twice. Never <i>ever</i> point an ICT-professional to your<br>
+computer. They then start looking at its firewall-logs and find all<br>
+sorts of things such as : ‘I noticed that traffic from port <b>53</b><br>
+was dropped to the firewall, could it be that you configured the<br>
+firewall as DNS-server. If this is the case, you better remove it and it<br>
+will increase your network-speed, I think.’ And sure enough that<br>
+IP-address was set on my machine as one of two possibilities for the<br>
+DNS-server so I quickly removed it and in the process thought that maybe<br>
+I should also remove the other one so I did send Peter another email<br>
+asking whether that was ok. It turned out that the second IP address was<br>
+the genuine DNS-server so I got a sec answer back ‘You better leave<br>
+this as it is otherwise not much will work…’ Oh, shame, shame eternal<br>
+shame on me!</p>
+<p> My only defense is that I still belong<br>
+to what I would call the <i>cpu 2 generation</i> (I’m a few years too<br>
+old to belong to the more computer-aware <i>generation X</i>). When I<br>
+started out doing research in 1980 the single most important command was</p>
+<pre>cpu 2</pre>
+<p> which you had to type before you could run any program.<br>
+By typing this you asked to be given 2 minutes of central processing<br>
+time, so you had to write all your programs in such a way that either<br>
+they gave a result back within 2 minutes or to include lots of<br>
+output-commands giving you a chance to determine at which parameters you<br>
+would restart the program for your next <i>cpu 2</i>. I once computed in<br>
+this way all factorial maximal orders in quaternion algebras by spending<br>
+a couple of days in the computer room. These days any desktop computer<br>
+would finish this task in half a minute. Perhaps the younger generations<br>
+will appreciate all the hard computer-work we had to do back then if<br>
+they read a bit from the <a href="http://www.computerhistory.org/" target="_blank" rel="noopener">computer history museum</a> page!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-geometry/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-cpu-2-generation/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -413,11 +396,7 @@ that of a neverending survey paper…</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/7/">7</a>
-<span aria-current="page" class="page-numbers current">8</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/9/">9</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/13/">13</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/simples/page/9/">Next</a></div>
+<span aria-current="page" class="page-numbers current">8</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -432,7 +411,7 @@ that of a neverending survey paper…</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">75</span>
+        <span class="ssp-id" style="display:none">111</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

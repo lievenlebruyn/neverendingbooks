@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,195 +147,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Penrose</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9227 post type-post status-publish format-standard hentry category-geometry category-gov category-groups tag-de-bruijn tag-penrose tag-penrose-tiling tag-rhombic-tiling entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/de-bruijns-pentagrids/">de Bruijn’s pentagrids</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published March 11, 2021 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>In a Rhombic tiling (aka a <a href="https://lievenlebruyn.github.io/neverendingbooks/penroses-aperiodic-tilings">Penrose P3 tiling</a>) we can identify five <strong>ribbons</strong>.</p>
-<p>Opposite sides of a rhomb are parallel. We may form a ribbon by attaching rhombs along opposite sides. There are five directions taken by sides, so there are five families of ribbons that do not intersect, determined by the side directions.</p>
-<p>Every ribbon determines a skeleton curve through the midpoints of opposite sides of the rhombs. If we straighten these skeleton curves we get a de Bruijn’s pentagrid.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta1.jpg" width="100%"><br>
-</center>
-<p>A <strong>pentagrid</strong> is a grid of the plane consisting of five families of parallel lines, at angles multiples of $72^o = 360^o/5$, and with each family consisting of parallel lines with a <strong>spacing</strong> given by a number $\gamma_i$ for $0 \leq i \leq 4$, satisfying<br>
-\[<br>
-\gamma_0+\gamma_1+\gamma_2+\gamma_3+\gamma_4=0 \]</p>
-<p>The points of the plane in the $j$-th family of the pentagrid are<br>
-\[<br>
-\{ \vec{x} \in \mathbb{R}^2~|~\vec{x}.\vec{v}_j + \gamma_j \in \mathbb{Z} \} \]<br>
-where $\vec{v}_j = \zeta^j = (cos(2 \pi j/5),sin(2 \pi j/5))$.</p>
-<p>A pentagrid is <strong>regular</strong> if no point in $\mathbb{R}^2$ belongs to more than two of the five grids. For almost all choices $\gamma_0,\dots,\gamma_4$ the corresponding pentagrid is regular. The <strong>pentagrid coordinates</strong> of a point $\vec{x} \in \mathbb{R}^2$ are the five integers $(K_0(\vec{x}),\dots,K_4(\vec{x}) \in \mathbb{Z}^5$ defined by<br>
-\[<br>
-K_j(\vec{x}) = \lceil \vec{x}.\vec{v}_j + \gamma_j \rceil \]<br>
-with $\lceil r \rceil$ the smallest integer greater of equal to $r$, and clearly the function $K_j(\vec{x})$ is constant in regions between the $j$-th grid lines.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta2.jpg" width="40%"><br>
-</center>
-<p>With these pentagrid-coordinates one can associate a <strong>vertex</strong> to any point $\vec{x} \in \mathbb{R}^2$<br>
-\[<br>
-V(\vec{x}) = \sum_{j=0}^4 K_j(\vec{x}) \vec{v}_j \]<br>
-which is constant in regions between grid lines.</p>
-<p>Here’s <strong><a href="https://en.wikipedia.org/wiki/Nicolaas_Govert_de_Bruijn">de Bruijn</a>‘s result</strong>:</p>
-<p>For $\vec{x}$ running over $\mathbb{R}^2$, the vertices $V(\vec{x})$ coming from a pentagrid determine a Rhombic tiling of the plane. Even better, every Rhombic tiling comes from a pentagrid.</p>
-<p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Nicolaas_de_Bruijn.jpg/440px-Nicolaas_de_Bruijn.jpg" width="40%"><br>
-</center>
-<p>We’ll prove this for regular pentagrids (the singular case follows from a small deformation).</p>
-<p>Any intersection point $\vec{x}_0$ of the pentagrid belongs to exactly two families of parallel lines, so we have two integers $r$ and $s$ with $0 \leq r meshes) correspond to vertices, whose positions are given by $V(\vec{x})$.</p>
-<p>Observe that these four vertices give a thin rhombus if the angle between $\vec{v}_r$ and $\vec{v}_s$ is $144^o$ and determine a thick rhombus if the angle is $72^o$.</p>
-<p>Not all pentagrid coordinates $(k_0,\dots,k_4)$ occur in the tiling though. For $\vec{x} \in \mathbb{R}^2$ we have<br>
-\[<br>
-K_j(\vec{x}) = \vec{x}.\vec{v}_j + \gamma_j + \lambda_j(\vec{x}) \]<br>
-with $0 \leq \lambda_j(\vec{x}) index of a vertex<br>
-\[<br>
-ind(\vec{x}) = \sum_{j=0}^4 K_j(\vec{x}) \in \{ 1,2,3,4 \} \]<br>
-Therefore, every vertex in the tiling may be represented as<br>
-\[<br>
-k_0 \vec{v}_0 + \dots + k_4 \vec{v}_4 \]<br>
-with $(k_0,\dots,k_4) \in \mathbb{Z}^5$ satisfying $\sum_{j=0}^4 k_j \in \{ 1,2,3,4 \}$. If we move a point along the edges of a rhombus, we note that the index increases by $1$ in the directions of $\vec{v}_0,\dots,\vec{v}_4$ and decreases by $1$ in the directions $-\vec{v}_0,\dots,-\vec{v}_4$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta3.jpg" width="80%"><br>
-</center>
-<p>It follows that the index-values of the vertices of a <strong>thick rhombus</strong> are either $1$ and $3$ at the $72^o$ angles and $2$ at the $108^o$ angles, or they are $2$ and $4$ at the $72^o$ angles, and $3$ at the $108^o$ angles. For a <strong>thin rhombus</strong> the index-values must be either $1$ and $3$ at the $144^o$ angles and $2$ at the $36^o$ angles, or $2$ and $4$ at the $144^o$ angles and $3$ at the $36^o$ angles.</p>
-<p>We still have to show that this gives a legal Rhombic tiling, that is, that the gluing restrictions of Penrose’s rhombs are satisfied.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rhombsmatching.jpg" width="30%"><br>
-</center>
-<p>We do this by orienting and colouring the edges of the thin and thick rhombus towards the vertex defined by the semi-circles on the rhombus-pieces. Edges connecting a point of index $3$ to a point of index $2$ are coloured red, edges connecting a point of index $1$ to a point of index $2$, or connecting a point of index $3$ to one of index $4$ are coloured blue.</p>
-<p>We orient green edges pointing from index $2$ to index $1$, or from index $3$ to index $4$. As this orientation depends only on the index-values of the vertices, two rhombs sharing a common green edge also have the same orientation on that edge.</p>
-<p>On each individual rhomb, knowing the green edges and their orientation forced the red edges and their orientation, but we still have to show that if two rhombs share a common red edge, this edge has the same orientation on both (note in the picture above that a red edge can both flow from $2$ to $3$ as well as from $3$ to $2$).</p>
-<p>From the gluing conditions of Penrose’s rhombs we see that if  $PQ$ be a red edge, in common to two rhombs, and these rhombs have angle $\alpha$ resp. $\beta$ in $P$, then $\alpha$ and $\beta$ must be both less that $90^o$ or both bigger than $90^o$. We translate this in terms of the pentragrid.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta4.jpg" width="80%"><br>
-</center>
-<p>The two rhombs correspond to two intersection points $A$ and $B$, and we may assume that they both lie on a line $l$ of family $0$ of parallel lines (other cases are treated similarly by cyclic permutation), and that $A$ is an intersection with a family $p$-line and $B$ with a family $q$-line, with $p,q \in \{ 1,2,3,4 \}$. The interval $AB$ crosses the unique edge common to the two rhombs determined by $A$ and $B$, and we call the interval $AB$ red if $\sum_j K_j(\vec{x})$ is $2$ on one side of $AB$ and $3$ on the other side. The claim about the angles $\alpha$ and $\beta$ above now translates to: if $AB$ is red, then $p+q$ is odd (in the picture above $p=1$ and $q=2$).</p>
-<p>By a transformation we may assume that $\gamma_0=0$ and that $l$ is the $Y$-axis. For every $y \in \mathbb{R}$ we then get<br>
-\[<br>
-\begin{cases}<br>
-K_1(0,y) = \lceil y .sin(2 \pi/5) + \gamma_1 \rceil \\<br>
-K_2(0,y) = \lceil y .sin(4 \pi/5) + \gamma_2 \rceil \\<br>
-K_3(0,y) = \lceil -y .sin(4 \pi/5) + \gamma_3 \rceil \\<br>
-K_4(0,y) = \lceil -y .sin(2 \pi/5) + \gamma_4 \rceil<br>
-\end{cases}<br>
-\]<br>
-and $\gamma_1+\gamma_4$ and $\gamma_2+\gamma_3$ are not integers (otherwise the pentagrid is not regular). If $y$ runs from $-\infty$ to $+\infty$ we find that<br>
-\[<br>
-K_1(0,y)+K_4(0,y) – \lceil \gamma_1 + \gamma_4 \rceil = \begin{cases} 0 \\ 1 \end{cases} \]<br>
-with jumps from $0$ to $1$ at places where $(\lceil \gamma_1 + \gamma_4 \rceil – \gamma_1)/sin(2 \pi/5) \in \mathbb{Z}$ and from $1$ to $0$ when $\gamma_4/sin(2 \pi/5) \in \mathbb{Z}$. (A similar result holds replacing $K_1,K_4,\gamma_1,\gamma_4,sin(2 \pi/5)$ by $K_2,K_3,\gamma_2,\gamma_3,sin(4 \pi/5)$.</p>
-<p>Because the points on $l$ intersecting with $1$-family and $4$-family gridlines alternate (and similarly for $2$- and $3$-family gridlines) we know already that $p \not= q$. If we assume that $p+q$ is even, we have two possibilities, either $\{p,g \}=\{ 1,3 \}$ or $\{ 2,4 \}$. As $\gamma_0=0$ we have $\gamma_1+\gamma_2+\gamma_3+\gamma_4=0$ and therefore<br>
-\[<br>
-\lceil \gamma_1 + \gamma_4 \rceil + \lceil \gamma_2+\gamma_3 \rceil = 1 \]<br>
-It then follows that $K_1(0,y)+K_2(0,y)+K_3(0,y)+K_4(0,y) = 1$ or $3$ between the points $A$ and $B$. Therefore $K_0(y,0) + \dots + K_4(0,y)$ is either $1$ on the left side and $2$ on the right side, or is $3$ on the left side and $4$ on the right side, so $AB$ must be green, a contradiction. Therefore, $p+q$ is odd, and the orientation of the red edge in both rhombs is the same. Done!</p>
-<p>An alternative way to see this correspondence between regular pentagrids and Rhombic tilings as as follows. To every intersection of two gridlines we assign a rhombus, a thin one if they meet at an acute angle of $36^o$ and a thich one if this angle is $72^o$, with the long diagonal dissecting the obtuse angle.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta5.jpg" width="50%"><br>
-</center>
-<p>Do this for all intersections, surrounding a given mesh.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta6.jpg" width="70%"><br>
-</center>
-<p>Attach the rhombs by translating them towards the mesh, and finally draw the colours of the edges.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penta7.jpg" width="70%"><br>
-</center>
-<p>Another time, we will connect this to the <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2">cut-and-project method</a>, using the representation theory of $D_5$.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/de-bruijns-pentagrids/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-9183 post type-post status-publish format-standard hentry category-games category-geometry category-gov tag-bertman tag-conway tag-gardner tag-p2-tiles tag-p3-tiles tag-penrose tag-penrose-tiling tag-rhombic-tiling tag-ritter entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/penroses-aperiodic-tilings/">Penrose’s aperiodic tilings</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published March 9, 2021 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Around 1975 <a href="https://en.wikipedia.org/wiki/Roger_Penrose">Sir Roger Penrose</a> discovered his <a href="https://en.wikipedia.org/wiki/Penrose_tiling">aperiodic P2 tilings</a> of the plane, using only two puzzle pieces: Kites (K) and Darts (D)</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/KitesDarts.jpg" width="50%"><br>
-</center>
-<p>The inner angles of these pieces are all multiples of $36^o = \tfrac{180^o}{5}$, the short edges have length $1$, and the long edges have length $\tau = \tfrac{1+\sqrt{5}}{2}$, the golden ratio. These pieces must be joined together so that the colours match up (if we do not use this rule it is easy to get periodic tilings with these two pieces).</p>
-<p>There is plenty of excellent online material available:</p>
-<ul>
-<li>The two original <a href="https://www.maa.org/sites/default/files/pdf/pubs/focus/Gardner_PenroseTilings1-1977.pdf">Martin Gardner Scientific American</a> articles on Penrose tiles have been made available by the MAA, and were reprinted in <a href="https://www.amazon.com/Penrose-Tiles-Trapdoor-Ciphers-Spectrum/dp/0883855216">“Penrose Tiles to Trapdoor Ciphers”</a>. They contain most of Conway’s early discoveries about these tilings, but without proofs.</li>
-<li>A <a href="http://www.mrbertman.com/penroseTilings.html">JavaScript application</a> by Kevin Bertman to play around with these tilings. You can deflate and inflate tilings, find forced tiles and much more. Beneath the app-window there’s a detailed explanation of all the basics, including inflation and deflation of the P2-tiles, the seven types of local vertex configurations (naming by Conway, of course),<br>
-<center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/vertex1.jpg" width="70%"><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/vertex2.jpg" width="70%"><br>
-</center><br>
-proofs of aperiodicity (similar to the one for <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences">Conway’s musical sequences</a>), that every tile lies within an ace (similar to the LSL-subword in musical sequences) with application to local isomorphism (again similar to the $1$-dimensional case).
-</li>
-<li>Course notes of an Oxford masterclass in geometry <a href="https://people.maths.ox.ac.uk/ritter/masterclasses/ritter-lectures-on-penrose-tilings.pdf">Lectures on Penrose tilings</a> by Alexander Ritter, again with proofs of all of the above and a discussion about the Cartwheel tilings (similar to that in the post on musical sequences), giving an algorithm to decide whether or not a partial tiling can be extended to the entire plane, or not.
-</li>
-</ul>
-<p>There’s no point copying this material here. Rather, I’d like to use some time in this <a href="https://lievenlebruyn.github.io/neverendingbooks/category/gov">GoV series of posts</a> to talk about de Bruijn’s pentagrid results. For this reason, I now need to make the connection with Penrose’s ‘other’ tilings, the P3 tiles of ‘thin’ and ‘thick’ rhombi (sometimes called ‘skinny’ and ‘fat’ rhombi).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/rhombsmatching.jpg" width="30%"><br>
-</center>
-<p>Every Penrose P2-tiling can be turned into a P3-rhombic tiling, and conversely.</p>
-<p>From kites and darts to rhombi: divide every kite in two halves along its line of reflection. Then combine darts and half-kites into rhombi where a <strong>fat rhombus</strong> consists of a dart and two half-kites, joined at a long edge, and a <strong>skinny rhombus</strong> is made of two half-kites, joined at a short edge. This can always be done preserving the gluing conditions. It suffices to verify this for the deflated kite and dart (on the left below) and we see that the matching colour-conditions are those of the rhombi.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P2toP3a.jpg" width="60%"><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P2toP3b.jpg" width="50%"><br>
-</center>
-<p>From rhombi to kites and darts: divide every fat rhombus into a dart (placed at the red acute angle) and two half-kites, joined at a long edge, and divide every skinny rhombus into two half-kites along its short diagonal.</p>
-<p>All results holding for Kites and Darts tilings have therefore their versions for Rhombic tilings. For example, we have rhombic deflation and inflation rules</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3a.jpg" width="50%"><br>
-</center>
-<p>A Rhombic tiling can be seen as an intermediate step in the inflation process of a Penrose tiling $P$. Start by dividing all kites in two halves along their long diagonal and all darts in two halves along their short diagonal (the purple lines below).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3b.jpg" width="70%"><br>
-</center>
-<p>If we consider all original black lines together with the new purple ones, we get a tiling of the plane by  triangles and we call this the $A$-tiling. There are two triangles, s small triangle $S_A$ (the whiter ones, with two small edges ofd length $1$ and one edge of length $\tau$) and a large triangle $L_A$ (the greyer ones, with two edges of length $\tau$ and one edge of length $1$).</p>
-<p>Next, we remove the black lines joining an $S_A$-triangle with an $L_A$-triangle, and get another tiling with triangles, the $B$-tiling, with two pieces, a large triangle $L_B$ with two sides of length $\tau$ and one side of length $1+\tau$ (the white ones) (the union of an $L_A$ and a $S_A$), and a small triangle $S_B$ which has the same form as $L_A$ (the greyer ones). If we now join two white triangles $L_B$ along their common longer edge, and two greyer triangles $S_B$ along their common smaller edge, we obtain the Rhombic tiling $R$ corresponding to $P$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3c.jpg" width="60%"><br>
-</center>
-<p>We can repeat this process starting with the Rhombic tiling $R$. We divide all fat rhombi in two along their long diagonals, and the skinny rhombi in two along their short diagonals (the purple lines). We obtain a tiling of the plane by triangles, which is of course just the $B$-tiling above.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/P3d.jpg" width="50%"><br>
-</center>
-<p>Remove the edge joining a small $S_B$ with a large $L_B$ triangle, then we get a new tiling by triangles, the $\tau A$-tiling consisting of large triangles $L_{\tau A}$ (the white ones) with two long edges of length $1+\tau$ and one short edge of length $\tau$ (note that $L_{\tau A}$ is $\tau$ times the triangle $L_A$), and a smaller one $S_{\tau A}$ (the grey ones) having two short edges of length $\tau$ and one long edge of length $1+\tau$ (again $S_{\tau A}$ is $\tau$ times the triangle $S_A$). If we join two $L_{\tau A}$-triangles sharing a common long edge we obtain a Kite ($\tau$-times larger than the original Kite) and if we joint two $S_{\tau A}$-triangles along their common small edge we get a Dart ($\tau$ times larger than the original Dart). The Penrose tiling we obtain is the inflation $inf(P)$ of the original $P$.</p>
-<p>If we repeat the whole procedure starting from $inf(P)$ instead of $P$ we get, in turn, triangle tilings of the plane, subsequently the $\tau B$-tiling, the $\tau^2 A$-tiling, the $\tau^2 B$-tiling and so on, the triangles in a $\tau^n A$-tiling being of size $\tau^2$-times those of the $A$-tiling, and those in the $\tau^n B$-tiling $\tau^n$-times as large as those of the $B$-tiling.</p>
-<p>The upshot of this is that we can associate to a Penrose tiling $P$ of the plane a sequence of $0$’s and $1$’s. Starting from $P$ we have an infinite sequence of associated triangle tilings<br>
-\[<br>
-A,~B,~\tau A,~\tau B,~\tau^2 A, \dots,~\tau^n A,~\tau^n B,~\tau^{n+1} A, \dots \]<br>
-with larger and larger triangle tiles. Let $p$ be a point of the plane lying in the interior of an $A$-tile, then we define its index sequence<br>
-\[<br>
-i(P,p) = (x_0,x_1,x_2,\dots ) \quad x_{2n} = \begin{cases} 0~\text{if $p \in L_{\tau^n A}$} \\ 1~\text{if $p \in S_{\tau^n A}$} \end{cases}~ x_{2n+1} = \begin{cases} 0~\text{if $p \in L_{\tau^n B}$} \\ 1~\text{if $p \in S_{\tau^n B}$} \end{cases} \]<br>
-That is, $x_0=1$ if $p$ lies in a small triangle of the $A$-tiling and $x_0=1$ if it lies in a large triangle, $x_1=1$ if $p$ lies in a small triangle of the $B$-tiling and is $0$ if it lies in a large $B$-triangle, and so on.</p>
-<p>The beauty of this is that every infinite sequence $(x_0,x_1,x_2,\dots )$ whose terms are $0$ or $1$, and in which no two consecutive terms are equal to $1$, is the index sequence $i(P,p)$ of some Penrose tiling $P$ in some point $p$ of the plane.</p>
-<p>From the construction of the sequence of triangle-tilings it follows that a small triangle is part of a large triangle in the next tiling. For this reason an index sequence can never have two consecutive ones. An index sequence gives explicit instructions as to how the Penrose tiling is constructed. In each step add a large or small triangle as to fit the sequence, together with the matching triangle (the other half of a Penrose or Rhombic tile). Next, look at the patches $P_i$ of Kites and Darts (in the $\tau^i A$ tiling), for $i=0,1,\dots$, then $P_{i-k}$ is contained in the $k$-times inflated $P_i$, $i^k(P_i)$ (without rescaling), for each $i$ and all $1 \leq k \leq i$. But then, we have a concentric series of patches<br>
-\[<br>
-P_0 \subset i(P_1) \subset i^2(P_2) \subset \dots \]<br>
-filling the entire plane.</p>
-<p></p><center><br>
-<img decoding="async" src="https://img.etimg.com/thumb/msid-78600704,width-640,resizemode-4,imgsize-108254/patterns-of-penrose.jpg" width="80%"><br>
-</center>
-<p>The index sequence depends on the choice of point $p$ in the plane. If $p’$ is another point, then as the triangle tiles increase is size at each step, $p$ and $p’$ will lie in the same triangle-tile at some stage, and after that moment their index sequences will be the same.</p>
-<p>As a result, there exists an uncountable infinity of distinct Penrose tilings of the plane.</p>
-<p>From the discussions we see that a Penrose tiling is determined by the index-sequence in any point in the plane $(x_0,x_1,\dots )$ consisting of $0$’s and $1$’s having no two consecutive $1$’s, and that another such sequence $(x’_0,x’_1,\dots )$ determines the same Penrose tilings if $x_n=x’_n$ for all $n \geq N$ for some number $N$. That is, the Penrose tiling is determined by the  the equivalence class of such sequences, and it is easy to see that there are uncountably many such equivalence classes.</p>
-<p>If you want to play a bit with Penrose tiles, you can order the <a href="https://www.cherryarbordesign.com/product/penrose-p2-2/">P2 tiles</a> or the <a href="https://www.cherryarbordesign.com/product/penrose-p3-2/">P3 tiles</a> from<br>
-<a href="https://www.cherryarbordesign.com/">Cherry Arbor Design</a>.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/penroses-aperiodic-tilings/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-8955 post type-post status-publish format-standard hentry category-geometry category-gov category-groups tag-conway tag-cut-and-project tag-musical-sequence tag-penrose tag-penrose-tiling tag-tilings entry">
+	<div class="post-8955 post type-post status-publish format-standard hentry category-geometry category-gov category-groups tag-conway tag-cut-and-project tag-musical-sequence tag-penrose tag-penrose-tiling tag-tilings entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
@@ -419,6 +231,220 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-8940 post type-post status-publish format-standard hentry category-geometry category-gov category-groups category-math category-representations tag-de-bruijn tag-penrose tag-quasicrystal tag-twarock tag-zappa entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals/">GoV 2 : Viruses and quasi-crystals</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 26, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>If you look around for mathematical theories of the structure of viruses, you quickly end up with the work of <a href="https://www.york.ac.uk/maths/staff/reidun-twarock/">Raidun Twarock</a> and her group at the University of York.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/virustiling1.jpg" width="70%"><br>
+</center>
+<p>We’ve <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-1-geometry-of-viruses">seen</a> her proposal to extend the Caspar-Klug classification of viruses. Her novel idea to distribute proteins on the viral capsid along Penrose-like tilings shouldn’t be taken too literally. The inherent aperiodic nature of <a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tiles</a> doesn’t go together well with perfect tilings of the sphere.</p>
+<p>Instead, the observation that these capsid tilings resemble somewhat Penrose tilings is a side-effect of another great idea of the York group. Recently, they borrowed techniques from the theory of <a href="https://en.wikipedia.org/wiki/Quasicrystal">quasicrystals</a> to gain insight in the inner structure of viruses, in particular on the interaction of the capsid with the genome.</p>
+<p>By the <a href="https://en.wikipedia.org/wiki/Crystallographic_restriction_theorem#:~:text=The%20crystallographic%20restriction%20theorem%20in,fold%2C%20and%206%2Dfold.&amp;text=Crystals%20are%20modeled%20as%20discrete,finite%20translations%20(Coxeter%201989).">crystallographic restriction theorem</a> no $3$-dimensional lattice can have icosahedral symmetry. But, we can construct aperiodic structures (quasicrystals) which have local icosahedral structure, much like Penrose tilings have local $D_5$-symmetry</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/PenroseTiling1.jpg" width="100%"></p>
+<p>This is best explained by <a href="https://en.wikipedia.org/wiki/Nicolaas_Govert_de_Bruijn">de Bruijn</a>‘s theory of pentagrids (more on that another time). Here I’ll just mention the representation-theoretic idea.</p>
+<p>The isometry group of the standard $5$-dimensional lattice $\mathbb{Z}^5$ is the group of all signed permutation $5 \times 5$ matrices $B_5$ (Young’s <a href="https://en.wikipedia.org/wiki/Hyperoctahedral_group">hyperoctahedral group</a>). There are two distinct conjugacy classes of subgroups in $B_5$ isomorphic to $D_5$, one such subgroup generated by the permutation matrices<br>
+\[<br>
+x= \begin{bmatrix}<br>
+0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 1 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 \\<br>
+1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \end{bmatrix} \qquad \text{and} \qquad<br>
+y = \begin{bmatrix} 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 \\<br>
+0 &amp; 0 &amp; 0 &amp; 1 &amp; 0 \\<br>
+0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 \\<br>
+0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \end{bmatrix}  \]<br>
+The traces of $x,x^2$ and $y$, together with the <a href="https://people.maths.bris.ac.uk/~matyd/GroupNames/1/D5.html">character table of $D_5$</a> tell us that this $5$-dimensional $D_5$-representation splits as the direct sum of the trivial representation and of the two irreducible $2$-dimensional representations.<br>
+\[<br>
+\mathbb{R}^5 = A \simeq T \oplus W_1 \oplus W_2 \]<br>
+with $T = \mathbb{R} d$, $W_1 = \mathbb{R} u_1 + \mathbb{R} u_2$ and $W_2 = \mathbb{R} w_1 + \mathbb{R} w_2$ where<br>
+\[<br>
+\begin{cases}<br>
+(1,1,1,1,1)=d \\<br>
+(1,c_1,c_2,c_3,c_4)= u_1 \\<br>
+(0,s_1,s_2,s_3,s_4) = u_2 \\<br>
+(1,c_2,c_4,c1,c3)= w_1 \\<br>
+(0,s_2,s_4,s_1,s_3)= w_2<br>
+\end{cases}<br>
+\]<br>
+and $c_j=cos(2\pi j/5)$ and $s_j=sin(2 \pi/5)$. We have a $D_5$-projection<br>
+\[<br>
+\pi : A \rightarrow W_1 \quad (y_0,\dots,y_4) \mapsto \sum_{i=0}^4 y_i(c_i u_1+s_i u_2) \]<br>
+The projection maps the vertices of the $5$-dimensional hypercube to a planar configuration with $D_5$-symmetry.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/5cube.jpg" width="50%"><br>
+</center>
+<p>de Bruijn’s results say that if we take suitable ‘windows’ of lattice-points in $\mathbb{Z}^5$ and project them via the $D_5$-equivariant map $\pi$ onto the plane, then the images of these lattice points become the vertices of a <a href="https://en.wikipedia.org/wiki/Penrose_tiling#Rhombus_tiling_(P3)">rhombic Penrose tiling</a> (and we get all such tilings by choosing our window carefully).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Penrosetiling.jpg" width="80%"><br>
+</center>
+<p>This explains why Penrose tilings have a local $D_5$-symmetry. I’ll try to come back to de Bruijn’s papers in future posts.</p>
+<p>But, let’s go back to viruses and the work of Twarock’s group using methods from quasicrystals. Such aperiodic structures with a local icosahedral symmetry can be constructed along similar lines. This time one starts with the standard $6$-dimensional lattice $\mathbb{Z^6}$ with isometry group $B_6$ (signed $6 \times 6$ permutation matrices).</p>
+<p>This group has three conjugacy classes of subgroups isomorphic to $A_5$, but for only one of them this $6$-dimensional representation decomposes as the direct sum of the two irreducible $3$-dimensional <a href="https://people.maths.bris.ac.uk/~matyd/GroupNames/1/A5.html">representations of $A_5$</a> (the decompositions in the two other cases contain an irreducible of dimension $4$ or $5$ together with trivial factor(s)). A representant of the crystallographic relevant case is given by the signed permutation matrices<br>
+\[<br>
+x= \begin{bmatrix}<br>
+0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
+1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; -1 &amp; 0 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; -1<br>
+\end{bmatrix} \qquad \text{and} \qquad y=<br>
+\begin{bmatrix}<br>
+0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 \\<br>
+1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
+0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 \\<br>
+0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1  \\<br>
+0 &amp; 0 &amp; 0 &amp; -1 &amp; 0 &amp; 0<br>
+\end{bmatrix} \]</p>
+<p>Again, using suitable windows of $\mathbb{Z}^6$-lattice points and using the $A_5$-equivariant projection to one of the two $3$-dimensional components, one obtains quasicrystals with local $A_5$-symmetry.</p>
+<p>In this $3$-dimensional case the replacements of the thick and thin rhombi are these four parallellepipeda, known as the Amman blocks<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/AmmanTiles.jpg" width="60%"><br>
+</center>
+<p>which must be stacked together obeying the gluing condition that dots of the same colour must be adjacent.</p>
+<p>Has anyone looked at a possible connection between the four Amman blocks (which come in pairs) and the four (paired) nucleotides in DNA? Just an idle thought…</p>
+<p>These blocks grow into quasicrystals with local icosahedral symmetry.<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tiling3D2.jpg" width="80%"><br>
+</center>
+<p>The faces on the boundary of such a sphere-like quasicrystal then look a lot like a Penrose tiling.</p>
+<p>How can we connect these group and representation-theoretic ideas to the structure of viruses? Here’s another thought-provoking proposal coming from the York group.</p>
+<p>Take the $A_5$ subgroup of the hyperoctahedral group in six dimensiona $B_6$ generated by the above two matrices (giving a good $A_5$-equivariant projection $\pi$ to three dimensional space) and consider an intermediate group<br>
+\[<br>
+A_5 \subsetneq G \subseteq B_6 \]<br>
+Take a point in $\mathbb{R}^6$ and look at its orbit under the isometries of $G$, then all these points have the same distance from the origin in $\mathbb{R}^6$. Now, project this orbit under $\pi$ to get a collection of points in $\mathbb{R}^3$.</p>
+<p>As $\pi$ is only $A_5$-equivariant (and not $G$-equivariant) the image points may lie in different shells from the origin. We can try to relate these shells of points to observational data on the inner structures of viruses.</p>
+<p>Here’s a pretty convincing instance of such a correlation, taken from the thesis by Emilio Zappa <a href="http://etheses.whiterose.ac.uk/10124/1/Zappa%20PhD%20Thesis%20NEW.pdf">“New group theoretical methods for applications in virology and quasicrystals”</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hepatitis.jpg" width="80%"><br>
+</center>
+<p>This is the inner structure of the Hepatitis B virus, showing the envelope (purple), capsid protein (cream) and genome (light blue). The coloured dots are the image points in the different shells around the origin.</p>
+<p>Do viruses invade us from the sixth dimension??</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8923 post type-post status-publish format-standard hentry category-geometry category-gov category-groups category-math tag-caspar tag-covid-19 tag-icosahedron tag-klug tag-penrose tag-twarock tag-virus entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-1-geometry-of-viruses/">GoV 1 : Geometry of viruses</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 24, 2021 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>As you may have guessed from <a href="https://lievenlebruyn.github.io/neverendingbooks/the-symmetries-of-covid-19">the symmetries of Covid-19</a> post, I did spend some time lately catching up with the literature on the geometric structure and symmetries of viruses. It may be fun to run a little series on this.</p>
+<p>A virus is a parasite, so it cannot reproduce on its own and needs to invade a host cell to replicate. All information needed for this replication process is stored in a fragile DNA or RNA string, the viral genome.</p>
+<p>This genome needs to be protected by a coating made of proteins, the viral capsid. Most viruses have an additional fatty protection layer, the envelope, decorated by virus (glyco)proteins (such as the ‘spikes’ needed to infiltrate the host cell).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/virusstructure.jpg" width="60%"><br>
+</center>
+<p>Most viruses are extremely small (between 20 and 200nm), our friend the corona-virus measures between 80 and 120nm. So, its genome is also pretty small (the corona genome has around 30.000 base pairs). To maximise its information, the volume of the protective capsid must be as large as possible, and must be formed by just a few different proteins (to free as much space in the code of the genome for other operations) and clusters of them are distributed over the polyhedral capsid, as symmetric as possible.</p>
+<p>This insight led Watson and Crick, the discoverers of the structure of DNA, to the <a href="https://rockedu.rockefeller.edu/component/viral-symmetry-and-genetic-economy/">‘genetic economy’-proposal</a> that most sphere-like viruses will have an icosahedral capsid because the icosahedron is the Platonic solid with the largest volume and rotational symmetry group. They argued that the capsid is most likely constructed from a single subunit (capsomere), which is repeated many times to form the protein shell.</p>
+<p></p><center><br>
+<img decoding="async" src="https://rockedu.rockefeller.edu/wp-content/uploads/2020/04/economy.jpg" width="100%"><br>
+</center>
+<p>Little is known about capsid formation, that is the process in which the capsid proteins self-assemble into an icosahedral shape, nor about the precise interplay between the genome and the capsid proteins. If we would understand these two things better it might open new possibilities for anti-viral drugs, by either blocking the self-assembly process or by breaking the genome-capsid interaction.</p>
+<p>A first proposal for the capsid structure was put forward by Caspar and Klug. Their <a href="https://viralzone.expasy.org/8577#:~:text=The%20Caspar%2DKlug%20Theory%20(CK,center%20of%20each%20triangular%20face.">quasi-equivalence principle</a> asserts that each of the 20 triangular faces of the icosahedron is subdivided in 3 subunits, each consisting of at least one protein.</p>
+<p>Most viruses have much more than 60 proteins in their capsid, so Caspar and Klug introduced their $T$-number giving the number of proteins per subunit. One superimposes the triangulation of the icosahedron with the hexagonal plane lattice, then $T$ is the number of sub-triangles of these hexagons contained in each subunit. For $T = 7$ we have the following situation</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/trianglehexagon.jpg" width="60%"><br>
+</center>
+<p>Folding back the triangulation to form the icosahedron one then obtains a tiling consisting of hexagons (the green regions) and pentagons (the blue regions)</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/T7.jpg" width="35%"><br>
+</center>
+<p>It turned out that many viruses with icosahedral symmetry consist of subunits having a different number of proteins, such as dimers (2 proteins), trimers (3 proteins), or pentamers (5 proteins) and these self-organise around a 2, 3, or 5-fold rotational axis of the icosahedron.</p>
+<p>This led <a href="https://en.wikipedia.org/wiki/Reidun_Twarock">Reidun Twarock</a> around 2000 to propose her virus tiling theory. This is a generalisation of the Caspar-Klug theory in which one superimposese the triangulation of the icosahedron with other tilings of the plane, consisting of two or more non-congruent tiles. Here an example which looks a bit like the aperiodic <a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tilings</a> of the plane.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/virustiling1.jpg" width="70%"><br>
+</center>
+<p>Here’s a recent Quanta-Magazine article on Twarock’s work and potential consequences: <a href="https://www.quantamagazine.org/the-illuminating-geometry-of-viruses-20170719/">The illuminating geometry of viruses</a>.</p>
+<p>And here’s an LMS Popular Lecture, from 2008, by Raidun Twarock herself: “Know your enemy – viruses under the mathematical microscope”.</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/dsJCv1DOfto" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/gov-1-geometry-of-viruses/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7673 post type-post status-publish format-standard hentry category-art category-geometry category-math tag-penrose entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/penrose-tiles-in-helsinki/">Penrose tiles in Helsinki</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 13, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Penrose1.jpg"><br>
+(image credit: <a hef="https://stevethings.wordpress.com/2015/12/21/penrose-tiling/">Steve’s travels &amp; stuff</a>)</p>
+<p>A central street in Helsinki has been paved with <a href="https://en.wikipedia.org/wiki/Penrose_tiling">Penrose tiles</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Penrose2.jpg"><br>
+(image credit: <a href="http://kannykka.blogspot.be/2009/11/penrosen-laatat.html">Sattuman soittoa</a>)</p>
+<p>From a Finnish paper:</p>
+<p>“The street could also be an object to mathematical awe. The stone under one’s feet is embroidered with some <a href="https://lievenlebruyn.github.io/neverendingbooks/penrose-tilings-and-noncommutative-geometry">profound geometry</a>, namely, Penrose tiling.</p>
+<p>In 1974, a British mathematician Roger Penrose realised a plane could be fully covered with a few simple rules such that the pattern constantly changes. These kind of discontinuous patterns are interesting to mathematicians since the patterns can be used to solve other geometrical problems. Together, the tiles can randomly form patterns reminding a star or the Sun but they do not regularly recur in the tiling.</p>
+<p>Similar features are found in the <a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-geometry-a-medieval-science">old Arabic ornaments</a>. The tiling of the Central Street prom was selected by Yrjö Rossi.</p>
+<p><strong>If your kid stays put to stare at the tiling, they might have what they need in order to become a mathematician</strong>.”</p>
+<p>(via <a href="https://www.reddit.com/r/math/comments/7pntdz/penrose_tiling_in_helsinki_finland/">Reddit/m</a>)</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/penrose-tiles-in-helsinki/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-5206 post type-post status-publish format-standard hentry category-noncommutative tag-connes tag-geometry tag-latex tag-non-commutative tag-noncommutative tag-penrose tag-representations tag-smith tag-tilings entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/penrose-tilings-and-noncommutative-geometry/">Penrose tilings and noncommutative geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 18, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/penrosetiling.jpg"></p>
+<p><a href="http://en.wikipedia.org/wiki/Penrose_tiling">Penrose tilings</a> are aperiodic tilings of the plane, made from 2 sort of tiles : kites and darts. It is well known (see for example the standard textbook <a href="http://www.amazon.co.uk/Tilings-Patterns-Branko-Grunbaum/dp/0486469816/">tilings and patterns</a> section 10.5) that one can describe a Penrose tiling around a given point in the plane as an infinite sequence of 0’s and 1’s, subject to the condition that no two consecutive 1’s appear in the sequence. Conversely, any such sequence is the sequence of a Penrose tiling together with a point. Moreover, if two such sequences are eventually the same (that is, they only differ in the first so many terms) then these sequences belong to two points in the same tiling,</p>
+<p>Another remarkable feature of Penrose tilings is their local isomorphism : fix a finite region around a point in one tiling, then in any other Penrose tiling one can find a point having an isomorphic region around it. For this reason, the space of all Penrose tilings has horrible topological properties (all points lie in each others closure) and is therefore a prime test-example for the techniques of <a href="http://en.wikipedia.org/wiki/Noncommutative_geometry">noncommutative geometry</a>.</p>
+<p>In his old testament, <a href="http://www.amazon.co.uk/Noncommutative-Geometry-Alain-Connes/dp/012185860X/">Noncommutative Geometry</a>, Alain Connes associates to this space a $C^*$-algebra $Fib$ (because it is constructed from the <a href="http://en.wikipedia.org/wiki/Fibonacci_number">Fibonacci series</a> $F_0,F_1,F_2,…$) which is the direct limit of sums of two full matrix-algebras $S_n$, with connecting morphisms</p>
+<p>$S_n = M_{F_n}(\mathbb{C}) \oplus M_{F_{n-1}}(\mathbb{C}) \rightarrow S_{n+1} = M_{F_{n+1}}(\mathbb{C}) \oplus M_{F_n}(\mathbb{C}) \qquad (a,b) \mapsto ( \begin{matrix} a &amp; 0 \\ 0 &amp; b \end{matrix}, a)$</p>
+<p>As such $Fib$ is an AF-algebra (for approximately finite) and hence formally smooth. That is, $Fib$ would be the coordinate ring of a smooth variety in the noncommutative sense, if only $Fib$ were finitely generated. However, $Fib$ is far from finitely generated and has other undesirable properties (at least for a noncommutative algebraic geometer) such as being simple and hence in particular $Fib$ has no finite dimensional representations…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/PaulS.jpg" align="left" hspace="10"> A couple of weeks ago, <a href="http://www.math.washington.edu/~smith/">Paul Smith</a> discovered a surprising connection between the noncommutative space of Penrose tilings and an <strong>affine</strong> algebra in the paper <a href="http://arxiv.org/abs/1104.3811">The space of Penrose tilings and the non-commutative curve with homogeneous coordinate ring $\mathbb{C} \langle x,y \rangle/(y^2)$</a>.</p>
+<p>Giving $x$ and $y$ degree 1, the algebra $P = \mathbb{C} \langle x,y \rangle/(y^2)$ is obviously graded and noncommutative projective algebraic geometers like to associate to such algebras their ‘proj’ which is the quotient category of the category of all graded modules in which two objects become isomorphisc iff their ‘tails’ (that is forgetting the first few homogeneous components) are isomorphic.</p>
+<p>The first type of objects NAGers try to describe are the <strong>point modules</strong>, which correspond to graded modules in which every homogeneous component is 1-dimensional, that is, they are of the form</p>
+<p>$\mathbb{C} e_0 \oplus \mathbb{C} e_1 \oplus \mathbb{C} e_2 \oplus \cdots \oplus \mathbb{C} e_n \oplus \mathbb{C} e_{n+1} \oplus \cdots$</p>
+<p>with $e_i$ an element of degree $i$. The reason for this is that point-modules correspond to the points of the (usual, commutative) projective variety when the affine graded algebra is commutative.</p>
+<p>Now, assume that a Penrose tiling has been given by a sequence of 0’s and 1’s, say $(z_0,z_1,z_2,\cdots)$, then it is easy to associate to it a graded vectorspace with action given by</p>
+<p>$x.e_i = e_{i+1}$ and $y.e_i = z_i e_{i+1}$</p>
+<p>Because the sequence has no two consecutive ones, it is clear that this defines a graded module for the algebra $P$ and determines a  point module in $\pmb{proj}(P)$. By the equivalence relation on Penrose sequences and the tails-equivalence on graded modules it follows that two sequences define the same Penrose tiling if and only if they determine the same point module in $\pmb{proj}(P)$.  Phrased differently, the noncommutative space of Penrose tilings embeds in $\pmb{proj}(P)$ as a subset of the point-modules for $P$.</p>
+<p>The only such point-module invariant under the shift-functor is the one corresponding to the 0-sequence, that is, corresponds to the <a href="http://www.spsu.edu/math/tile/aperiodic/cartwheel/cartwheel1.htm">cartwheel tiling</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cartwheel.jpg"></p>
+<p>Another nice consequence is that we can now explain the local isomorphism property of Penrose tilings geometrically as a consequence of the fact that the $Ext^1$ between any two such point-modules is non-zero, that is, these noncommutative points lie ‘infinitely close’ to each other.</p>
+<p>This is the easy part of Paul’s paper.</p>
+<p>The truly, truly amazing part is that he is able to recover Connes’ AF-algebra $Fib$ from $\pmb{proj}(P)$ as the algebra of global sections! More precisely, he proves that there is an equivalence of categories between $\pmb{proj}(P)$ and the category of all $Fib$-modules $\pmb{mod}(Fib)$!</p>
+<p>In other words, the noncommutative projective scheme $\pmb{proj}(P)$ is actually isomorphic to an affine scheme and as its coordinate ring is formally smooth $\pmb{proj}(P)$ is a noncommutative smooth variety. It would be interesting to construct more such examples of interesting AF-algebras appearing as local rings of sections of proj-es of affine graded algebras.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/penrose-tilings-and-noncommutative-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -426,10 +452,7 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><a class="prev page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/penrose/">Previous</a>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/penrose/">1</a>
-<span aria-current="page" class="page-numbers current">2</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/penrose/page/3/">3</a>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/penrose/page/4/">4</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/penrose/page/3/">Next</a></div>
+<span aria-current="page" class="page-numbers current">2</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -444,7 +467,7 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8955</span>
+        <span class="ssp-id" style="display:none">5206</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
