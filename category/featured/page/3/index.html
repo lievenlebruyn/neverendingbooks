@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,145 +147,261 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-960 post type-post status-publish format-standard hentry category-featured category-games category-number-theory tag-conway tag-games tag-simples entry">
+	<div class="post-440 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-brauer tag-cuntz tag-geometry tag-hyperbolic tag-klein tag-kontsevich tag-modular tag-monster tag-noncommutative tag-permutation-representation tag-quillen tag-quivers tag-representations tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/on2-conways-nim-arithmetics/">On2 : Conway’s nim-arithmetics</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/what-does-the-monster-see/">what does the monster see?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 26, 2009 by lieven	</p>
+		Published July 16, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/Conway1P.jpg" style="float:right;margin-left:10px;"><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/on2-transfinite-number-hacking.html">Last time</a> we did recall Cantor’s addition and multiplication on ordinal numbers. Note that we can identify an ordinal number $\alpha $ with (the order type of) the set of all strictly smaller ordinals, that is, $\alpha = { \alpha’~:~\alpha’ &lt; \alpha } $. Given two ordinals $\alpha $ and $\beta $ we will denote their Cantor-sums and products as $[ \alpha + \beta] $ and $[\alpha . \beta] $.</p>
-<p>The reason for these square brackets is that <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> constructed a well behaved nim-addition and nim-multiplication on all ordinals $\mathbf{On}_2 $ by imposing the ‘simplest’ rules which make $\mathbf{On}_2 $ into a field. By this we mean that, in order to define the addition $\alpha + \beta $ we must have constructed before all sums $\alpha’ + \beta $ and $\alpha + \beta’ $ with $\alpha’ &lt; \alpha $ and $\beta’ &lt; \beta $. If + is going to be a well-defined addition on $\mathbf{On}_2 $ clearly $\alpha + \beta $ cannot be equal to one of these previously constructed sums and the ‘simplicity rule’ asserts that we should take $\alpha+\beta $ the least ordinal different from all these sums $\alpha’+\beta $ and $\alpha+\beta’ $. In symbols, we define</p>
-<p>$\alpha+ \beta = \mathbf{mex} { \alpha’+\beta,\alpha+ \beta’~|~\alpha’ &lt; \alpha, \beta’ &lt; \beta } $</p>
-<p>where $\mathbf{mex} $ stands for ‘minimal excluded value’. If you’d ever played the <a href="http://en.wikipedia.org/wiki/Nim">game of Nim</a> you will recognize this as the Nim-addition, at least when $\alpha $ and $\beta $ are finite ordinals (that is, natural numbers) (to nim-add two numbers n and m write them out in binary digits and add without carrying). Alternatively, the nim-sum n+m can be found applying the following two rules :</p>
-<ul>
-<li>the nim-sum of a number of distinct 2-powers is their ordinary sum (e.g. $8+4+1=13 $, and,  </li>
-<li>the nim-sum of two equal numbers is 0.  </li>
-</ul>
-<p>So, all we have to do is to write numbers n and m as sums of two powers, scratch equal terms and add normally. For example, $13+7=(8+4+1)+(4+2+1)=8+2=10 $ (of course this is just digital sum without carry in disguise).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nimaddition.jpg" style="float:left;margin-right:10px;"> Here’s the beginning of the nim-addition table on ordinals. For example, to define $13+7 $ we have to look at all values in the first 7 entries of the row of 13 (that is, ${ 13,12,15,14,9,8,11 } $) and the first 13 entries in the column of 7 (that is, ${ 7,6,5,4,3,2,1,0,15,14,13,12,11 } $) and find the first number not included in these two sets (which is indeed $10 $).</p>
-<p>In fact, the above two rules allow us to compute the nim-sum of any two ordinals. Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/on2-transfinite-number-hacking.html">last time</a> that every ordinal can be written uniquely as as a finite sum of (ordinal) 2-powers :<br>
-$\alpha = [2^{\alpha_0} + 2^{\alpha_1} + \ldots + 2^{\alpha_k}] $, so to determine the nim-sum $\alpha+\beta $ we write both ordinals as sums of ordinal 2-powers, delete powers appearing twice and take the Cantor ordinal sum of the remaining sum.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nimmultiplication.jpg" style="float:left;margin-right:10px;">Nim-multiplication of ordinals is a bit more complicated. Here’s the definition as a minimal excluded value</p>
-<p>$\alpha.\beta = \mathbf{mex} { \alpha’.\beta + \alpha.\beta’ – \alpha’.\beta’ } $</p>
-<p>for all $\alpha’ &lt; \alpha, \beta’ &lt; \beta $. The rationale behind this being that both $\alpha-\alpha’ $ and $\beta – \beta’ $ are non-zero elements, so if $\mathbf{On}_2 $ is going to be a field under nim-multiplication, their product should be non-zero (and hence strictly greater than 0), that is, $~(\alpha-\alpha’).(\beta-\beta’) &gt; 0 $. Rewriting this we get $\alpha.\beta &gt; \alpha’.\beta+\alpha.\beta’-\alpha’.\beta’ $ and again the ‘simplicity rule’ asserts that $\alpha.\beta $ should be the least ordinal satisfying all these inequalities, leading to the $\mathbf{mex} $-definition above. The table gives the beginning of the nim-multiplication table for ordinals. For finite ordinals n and m there is a simple 2 line procedure to compute their nim-product, similar to the addition-rules mentioned before :</p>
-<ul>
-<li>the nim-product of a number of distinct Fermat 2-powers (that is, numbers of the form $2^{2^n} $) is their ordinary product (for example, $16.4.2=128 $), and,  </li>
-<li>the square of a Fermat 2-power is its sesquimultiple (that is, the number obtained by multiplying with $1\frac{1}{2} $ in the ordinary sense). That is, $2^2=3,4^2=6,16^2=24,… $  </li>
-</ul>
-<p>Using these rules, associativity and distributivity and our addition rules it is now easy to work out the nim-multiplication $n.m $ : write out n and m as sums of (multiplications by 2-powers) of Fermat 2-powers and apply the rules. Here’s an example</p>
-<p>$5.9=(4+1).(4.2+1)=4^2.2+4.2+4+1=6.2+8+4+1=(4+2).2+13=4.2+2^2+13=8+3+13=6 $</p>
-<p>Clearly, we’d love to have a similar procedure to calculate the nim-product $\alpha.\beta $ of arbitrary ordinals, or at least those smaller than $\omega^{\omega^{\omega}} $ (recall that Conway proved that this ordinal is isomorphic to the algebraic closure $\overline{\mathbb{F}}_2 $ of the field of two elements). From now on we restrict to such ‘small’ ordinals and we introduce the following special elements :</p>
-<p>$\kappa_{2^n} = [2^{2^{n-1}}] $ (these are the Fermat 2-powers) and for all primes $p &gt; 2 $ we define<br>
-$\kappa_{p^n} = [\omega^{\omega^{k-1}.p^{n-1}}] $ where $k $ is the number of primes strictly smaller than $p $ (that is, for p=3 we have k=1, for p=5, k=2 etc.).</p>
-<p>Again by associativity and distributivity we will be able to multiply two ordinals $&lt; \omega^{\omega^{\omega}} $ if we know how to multiply a product</p>
-<p>$[\omega^{\alpha}.2^{n_0}].[\omega^{\beta}.2^{m_0}] $ with $\alpha,\beta &lt; [\omega^{\omega}] $ and $n_0,m_0 \in \mathbb{N} $.</p>
-<p>Now, $\alpha $ can be written uniquely as $[\omega^t.n_t+\omega^{t-1}.n_{t-1}+\ldots+\omega.n_2 + n_1] $ with t and all $n_i $ natural numbers. Write each $n_k $ in base $p $ where $p $ is the $k+1 $-th prime number, that is, we have for $n_0,n_1,\ldots,n_t $ an expression</p>
-<p>$n_k=[\sum_j p^j.m(j,k)] $ with $0 \leq m(j,k) &lt; p $</p>
-<p>The point of all this is that any of the special elements we want to multiply can be written as a unique expression as a decreasing product</p>
-<p>$[\omega^{\alpha}.2^{n_0}] = [ \prod_q \kappa_q^m(q) ] $</p>
-<p>where $q $ runs over all prime powers. The crucial fact now is that for this decreasing product we have a rule similar to addition of 2-powers, that is Conway-products coincide with the Cantor-products</p>
-<p>$[ \prod_q \kappa_q^m(q) ] = \prod_q \kappa_q^m(q) $</p>
-<p>But then, using associativity and commutativity of the Conway-product we can ‘nearly’ describe all products $[\omega^{\alpha}.2^{n_0}].[\omega^{\beta}.2^{m_0}] $. The remaining problem being that it may happen that for some q we will end up with an exponent $m(q)+m(q’)&gt;p $. But this can be solved if we know how to take p-powers. The rules for this are as follows</p>
-<p>$~(\kappa_{2^n})^2 = \kappa_{2^n} + \prod_{1 \leq i &lt; n} \kappa_{2^i} $, for 2-powers, and,</p>
-<p>$~(\kappa_{p^n})^p = \kappa_{p^{n-1}} $ for a prime $p &gt; 2 $ and for $n \geq 2 $, and finally</p>
-<p>$~(\kappa_p)^p = \alpha_p $ for a prime $p &gt; 2 $, where $\alpha_p $ is the smallest ordinal $&lt; \kappa_p $ which cannot be written as a p-power $\beta^p $ with $\beta &lt; \kappa_p $. Summarizing : if we will be able to find these mysterious elements $\alpha_p $ for all prime numbers p, we are able to multiply in $[\omega^{\omega^{\omega}}]=\overline{\mathbb{F}}_2 $.</p>
-<p>Let us determine the first one. We have that $\kappa_3 = \omega $ so we are looking for the smallest natural number $n &lt; \omega $ which cannot be written in num-multiplication as $n=m^3 $ for $m &lt; \omega $ (that is, also $m $ a natural number). Clearly $1=1^3 $ but what about 2? Can 2 be a third root of a natural number wrt. nim-multiplication? From the tabel above we see that 2 has order 3 whence its cube root must be an element of order 9. Now, the only finite ordinals that are subfields of $\mathbf{On}_2 $ are precisely the Fermat 2-powers, so if there is a finite cube root of 2, it must be contained in one of the finite fields $[2^{2^n}] $ (of which the mutiplicative group has order $2^{2^n}-1 $ and one easily shows that 9 cannot be a divisor of any of the numbers $2^{2^n}-1 $, that is, 2 doesn’t have a finte 3-th root in nim! Phrased differently, we found our first mystery number $\alpha_3 = 2 $. That is, we have the marvelous identity in nim-arithmetic</p>
-<p>$\omega^3 = 2 $</p>
-<p>Okay, so what is $\alpha_5 $? Well, we have $\kappa_5 = [\omega^{\omega}] $ and we have to look for the smallest ordinal which cannot be written as a 5-th root. By inspection of the finite nim-table we see that 1,2 and 3 have 5-th roots in $\omega $ but 4 does not! The reason being that 4 has order 15 (check in the finite field [16]) and 25 cannot divide any number of the form $2^{2^n}-1 $. That is, $\alpha_5=4 $ giving another crazy nim-identity</p>
-<p>$~(\omega^{\omega})^5 = 4 $</p>
-<p>And, surprises continue to pop up… Conway showed that $\alpha_7 = \omega+1 $ giving the nim-identity $~(\omega^{\omega^2})^7 = \omega+1 $. The proof of this already uses some clever finite field arguments. Because 7 doesn’t divide any number $2^{2^n}-1 $, none of the finite subfields $[2^{2^n}] $ contains a 7-th root of unity, so the 7-power map is injective whence surjective, so all finite ordinal have finite 7-th roots! That is, $\alpha_7 \geq \omega $. Because $\omega $ lies in a cubic extension of the finite field [4], the field generated by $\omega $ has  64 elements and so its multiplicative group is cyclic of order 63 and as $\omega $ has order 9, it must be a 7-th power in this field. But, as the only 7th powers in that field are precisely the powers of $\omega $ and by inspection $\omega+1 $ is not a 7-th power in that field (and hence also not in any field extension obtained by adjoining square, cube and fifth roots) so $\alpha_7=\omega +1 $.</p>
-<p>Conway did stop at $\alpha_7 $ but I’ve always been intrigued by that one line in ONAG p.61 : “Hendrik Lenstra has computed $\alpha_p $ for $p \leq 43 $”. Next time we will see how Lenstra managed to do this and we will use sage to extend his list a bit further, including the first open case  :  $\alpha_{47}= \omega^{\omega^7}+1 $.</p>
-<p>For an enjoyable video on all of this, see Conway’s MSRI lecture on <a href="http://www.msri.org/communications/ln/msri/2000/gametheory/conway/1/index.html">Infinite Games</a>. The nim-arithmetic part is towards the end of the lecture but watching the whole video is a genuine treat!</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/on2-conways-nim-arithmetics/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-513 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-connes tag-geometry tag-grothendieck tag-manin tag-modular tag-noncommutative tag-nonsense tag-topology entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mumfords-treasure-map/">Mumford’s treasure map</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published December 13, 2008 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/MumfordP.jpg" style="float:right;margin-left:10px;"><br>
-<a href="http://www.dam.brown.edu/people/mumford/">David Mumford</a> did receive earlier this year the 2007 AMS Leroy P. <a href="http://www.ams.org/ams/press/steele2007-exposition.html">Steele Prize</a> for Mathematical Exposition. The jury honors Mumford for “his beautiful expository accounts of a host of aspects of algebraic geometry”. Not surprisingly, the first work they mention are his mimeographed notes of the first 3 chapters of a course in algebraic geometry, usually called “Mumford’s <font color="red">red</font> book” because the notes were wrapped in a red cover. In 1988, the notes were <a href="http://www.springer.com/math/algebra/book/978-3-540-63293-1?detailsPage=otherBooks&amp;CIPageCounter=CI_MORE_BOOKS_BY_AUTHOR0">reprinted</a> by Springer-Verlag. Unfortnately, the only red they preserved was in the title.</p>
-<p>The AMS describes the importance of the  <font color="red">red</font> book as follows. “This is one of the few books that attempt to convey in pictures some of the highly abstract notions that arise in the field of algebraic geometry. In his response upon receiving the prize, Mumford recalled that some of his drawings from The Red Book were included in a collection called Five Centuries of French Mathematics. This seemed fitting, he noted: “After all, it was the French who started impressionist painting and isn’t this just an impressionist scheme for rendering geometry?””</p>
-<p>These days it is perfectly possible to get a good grasp on difficult concepts from algebraic geometry by reading blogs, watching YouTube or plugging in equations to sophisticated math-programs. In the early seventies though, if you wanted to know what <a href="http://www.grothendieckcircle.org/">Grothendieck’s</a> scheme-revolution was all about you had no choice but to wade through the <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/pubtexts.php">EGA’s</a> and SGA’s and they were notorious for being extremely user-unfriendly regarding illustrations…</p>
-<p>So the few depictions of schemes available, drawn by people sufficiently fluent in Grothendieck’s new geometric language had no less than treasure-map-cult-status and were studied in minute detail. Mumford’s <font color="red">red</font> book was a gold mine for such treasure maps. Here’s my favorite one, scanned from the original mimeographed notes (it looks somewhat tidier in the Springer-version)</p>
+			<p>The <a href="http://en.wikipedia.org/wiki/Monster_group">Monster</a> is the largest of the 26 sporadic simple groups and has order</p>
+<p>808 017 424 794 512 875 886 459 904 961 710 757 005 754 368 000 000 000</p>
+<p>= 2^46 3^20 5^9 7^6 11^2 13^3 17 19 23 29 31 41 47 59 71.</p>
+<p>It is not so much the size of its order that makes it hard to do actual calculations in the monster, but rather the dimensions of its smallest non-trivial irreducible representations (196 883 for the smallest, 21 296 876 for the next one, and so on).</p>
+<p>In characteristic two there is an irreducible representation of one dimension less (196 882) which appears to be of great use to obtain information. For example, Robert Wilson used it to prove that <a href="http://web.mat.bham.ac.uk/R.A.Wilson/pubs/MHurwitz.ps">The Monster is a Hurwitz group</a>. This means that the Monster is generated by two elements g and h satisfying the relations</p>
+<p>$g^2 = h^3 = (gh)^7 = 1 $</p>
+<p>Geometrically, this implies that the Monster is the automorphism group of a Riemann surface of genus g satisfying the Hurwitz bound 84(g-1)=#Monster. That is,</p>
+<p>g=9619255057077534236743570297163223297687552000000001=42151199 * 293998543 * 776222682603828537142813968452830193</p>
+<p>Or, in analogy with the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-buckyball-curve.html">Klein quartic</a> which can be constructed from 24 heptagons in the tiling of the hyperbolic plane, there is a finite region of the hyperbolic plane, tiled with heptagons, from which we can construct this monster curve by gluing the boundary is a specific way so that we get a Riemann surface with exactly 9619255057077534236743570297163223297687552000000001 holes. This finite part of the hyperbolic tiling (consisting of #Monster/7 heptagons) we’ll call the <strong>empire of the monster</strong> and we’d love to describe it in more detail.</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/mumforddrawing.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/whatdoesmonstersee.jpg"><br>
 </center>
-<p>It is the first depiction of $\mathbf{spec}(\mathbb{Z}[x]) $, the affine scheme of the ring $\mathbb{Z}[x] $ of all integral polynomials. Mumford calls it the”arithmetic surface” as the picture resembles the one he made before of the affine scheme $\mathbf{spec}(\mathbb{C}[x,y]) $ corresponding to the two-dimensional complex affine space $\mathbb{A}^2_{\mathbb{C}} $. Mumford adds that the arithmetic surface is ‘the first example which has a real mixing of arithmetic and geometric properties’.</p>
-<p>Let’s have a closer look at the treasure map. It introduces some new signs which must have looked exotic at the time, but have since become standard tools to depict algebraic schemes.</p>
-<p>For starters, recall that the underlying topological space of $\mathbf{spec}(\mathbb{Z}[x]) $ is the set of all <a href="http://en.wikipedia.org/wiki/Prime_ideal">prime ideals</a> of the integral polynomial ring $\mathbb{Z}[x] $, so the map tries to list them all as well as their inclusions/intersections.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/MumfordGenericpoint.jpg" style="float:left;margin-right:10px;" hspace="10"> The doodle in the right upper corner depicts the <a href="http://en.wikipedia.org/wiki/Generic_point">‘generic point’</a> of the scheme. That is, the geometric object corresponding to the prime ideal $~(0) $ (note that $\mathbb{Z}[x] $ is an <a href="http://en.wikipedia.org/wiki/Integral_domain">integral domain</a>). Because the zero ideal is contained in any other prime ideal, the algebraic/geometric mantra (“inclusions reverse when shifting between algebra and geometry”) asserts that the gemetric object corresponding to $~(0) $ should contain all other geometric objects of the arithmetic plane, so it is just the whole plane! Clearly, it is rather senseless to depict this fact by coloring the whole plane black as then we wouldn’t be able to see the finer objects. Mumford’s solution to this is to draw a hairy ball, which in this case, is sufficiently thick to include fragments going in every possible direction. In general, one should read these doodles as saying that the geometric object represented by this doodle contains all other objects seen elsewhere in the picture if the hairy-ball-doodle includes stuff pointing in the direction of the smaller object. So, in the case of the object corresponding to $~(0) $, the doodle has pointers going everywhere, saying that the geometric object contains all other objects depicted.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/MumfordHorizontal.jpg" style="float:right;margin-left:10px;" hspace="10">Let’s move over to the doodles in the lower right-hand corner. They represent the geometric object corresponding to principal prime ideals of the form $~(p(x)) $, where $p(x) $ in an <a href="http://en.wikipedia.org/wiki/Irreducible_polynomial">irreducible polynomial</a> over the integers, that is, a polynomial which we cannot write as the product of two smaller integral polynomials. The objects corresponding to such prime ideals should be thought of as ‘horizontal’ curves in the plane.</p>
-<p>The doodles depicted correspond to the prime ideal $~(x) $, containing all polynomials divisible by $x $ so when we divide it out we get, as expected, a domain $\mathbb{Z}[x]/(x) \simeq \mathbb{Z} $, and the one corresponding to the ideal $~(x^2+1) $, containing all polynomials divisible by $x^2+1 $, which can be proved to be a prime ideals of $\mathbb{Z}[x] $ by observing that after factoring out we get $\mathbb{Z}[x]/(x^2+1) \simeq \mathbb{Z}[i] $, the domain of all <a href="http://en.wikipedia.org/wiki/Gaussian_integers">Gaussian integers</a> $\mathbb{Z}[i] $. The corresponding doodles (the ‘generic points’ of the curvy-objects) have a predominant horizontal component as they have the express the fact that they depict horizontal curves in the plane. It is no coincidence that the doodle of $~(x^2+1) $ is somewhat bulkier than the one of $~(x) $ as the later one must only depict the fact that all points lying on the straight line to its left belong to it, whereas the former one must claim inclusion of all points lying on the ‘quadric’ it determines.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/MumfordVerical.jpg" style="float:left;margin-right:10px;" hspace="10">Apart from these ‘horizontal’ curves, there are also ‘vertical’ lines corresponding to the principal prime ideals $~(p) $, containing the polynomials, all of which coefficients are divisible by the prime number $p $. These are indeed prime ideals of $\mathbb{Z}[x] $, because their quotients are<br>
-$\mathbb{Z}[x]/(p) \simeq (\mathbb{Z}/p\mathbb{Z})[x] $ are domains, being the ring of polynomials over the <a href="http://en.wikipedia.org/wiki/Finite_field">finite field</a> $\mathbb{Z}/p\mathbb{Z} = \mathbb{F}_p $. The doodles corresponding to these prime ideals have a predominant vertical component (depicting the ‘vertical’ lines) and have a uniform thickness for all prime numbers $p $ as each of them only has to claim ownership of the points lying on the vertical line under them.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/MumfordPoints.jpg" style="float:right;margin-left:10px;" hspace="10">Right! So far we managed to depict the zero prime ideal (the whole plane) and the principal prime ideals of $\mathbb{Z}[x] $ (the horizontal curves and the vertical lines). Remains to depict the <a href="http://en.wikipedia.org/wiki/Maximal_ideal">maximal ideals</a>. These are all known to be of the form<br>
-$\mathfrak{m} = (p,f(x)) $<br>
-where $p $ is a prime number and $f(x) $ is an irreducible integral polynomial, which remains irreducible when reduced modulo $p $ (that is, if we reduce all coefficients of the integral polynomial $f(x) $ modulo $p $ we obtain an irreducible polynomial in $~\mathbb{F}_p[x] $). By the algebra/geometry mantra mentioned before, the geometric object corresponding to such a maximal ideal can be seen as the ‘intersection’ of an horizontal curve (the object corresponding to the principal prime ideal $~(f(x)) $) and a vertical line (corresponding to the prime ideal $~(p) $). Because maximal ideals do not contain any other prime ideals, there is no reason to have a doodle associated to $\mathfrak{m} $ and we can just depict it by a “point” in the plane, more precisely the intersection-point of the horizontal curve with the vertical line determined by $\mathfrak{m}=(p,f(x)) $. Still, Mumford’s treasure map doesn’t treat all “points” equally. For example, the point corresponding to the maximal ideal $\mathfrak{m}_1 = (3,x+2) $ is depicted by a solid dot $\mathbf{.} $, whereas the point corresponding to the maximal ideal $\mathfrak{m}_2 = (3,x^2+1) $ is represented by a fatter point $\circ $. The distinction between the two ‘points’ becomes evident when we look at the corresponding quotients (which we know have to be fields). We have</p>
-<p>$\mathbb{Z}[x]/\mathfrak{m}_1 = \mathbb{Z}[x]/(3,x+2)=(\mathbb{Z}/3\mathbb{Z})[x]/(x+2) = \mathbb{Z}/3\mathbb{Z} = \mathbb{F}_3 $ whereas $\mathbb{Z}[x]/\mathfrak{m}_2 = \mathbb{Z}[x]/(3,x^2+1) = \mathbb{Z}/3\mathbb{Z}[x]/(x^2+1) = \mathbb{F}_3[x]/(x^2+1) = \mathbb{F}_{3^2} $</p>
-<p>because the polynomial $x^2+1 $ remains irreducible over $\mathbb{F}_3 $, the quotient $\mathbb{F}_3[x]/(x^2+1) $ is no longer the prime-field $\mathbb{F}_3 $ but a quadratic field extension of it, that is, the <a href="http://en.wikipedia.org/wiki/Maximal_ideal">finite field</a> consisting of 9 elements $\mathbb{F}_{3^2} $. That is, we represent the ‘points’ lying on the vertical line corresponding to the principal prime ideal $~(p) $ by a solid dot . when their quotient (aka <a href="http://en.wikipedia.org/wiki/Residue_field">residue field</a> is the prime field $~\mathbb{F}_p $, by a bigger point $\circ $ when its residue field is the finite field $~\mathbb{F}_{p^2} $, by an even fatter point $\bigcirc $ when its residue field is $~\mathbb{F}_{p^3} $ and so on, and on. The larger the residue field, the ‘fatter’ the corresponding point.</p>
-<p>In fact, the ‘fat-point’ signs in Mumford’s treasure map are an attempt to depict the fact that an affine scheme contains a lot more information than just the set of all prime ideals. In fact, an affine scheme determines (and is determined by) a “functor of points”. That is, to every field (or even every commutative ring) the affine scheme assigns the set of its ‘points’ defined over that field (or ring). For example, the $~\mathbb{F}_p $-points of $\mathbf{spec}(\mathbb{Z}[x]) $ are the solid . points on the vertical line $~(p) $, the $~\mathbb{F}_{p^2} $-points of $\mathbf{spec}(\mathbb{Z}[x]) $ are the solid . points and the slightly bigger $\circ $ points on that vertical line, and so on.</p>
-<p>This concludes our first attempt to decypher Mumford’s drawing, but if we delve a bit deeper, we are bound to find even more treasures… (to be <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/manins-geometric-axis">continued</a>).</p>
+<p>Look at the half-edges of all the heptagons in the empire (the picture above learns that every edge in cut in two by a blue geodesic). They are exactly #Monster such half-edges and they form a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-best-rejected-proposal-ever.html">dessin d’enfant</a> for the monster-curve.</p>
+<p>If we label these half-edges by the elements of the Monster, then multiplication by g in the monster interchanges the two half-edges making up a heptagonal edge in the empire and multiplication by h in the monster takes a half-edge to the one encountered first by going counter-clockwise in the vertex of the heptagonal tiling. Because g and h generated the Monster, the dessin of the empire is just a concrete realization of the monster.</p>
+<p>Because g is of order two and h is of order three, the two permutations they determine on the dessin, gives a group epimorphism $C_2 \ast C_3 = PSL_2(\mathbb{Z}) \rightarrow \mathbb{M} $ from the <a href="http://en.wikipedia.org/wiki/Modular_group">modular group</a> $PSL_2(\mathbb{Z}) $ onto the Monster-group.</p>
+<p>In noncommutative geometry, the group-algebra of the modular group $\mathbb{C} PSL_2 $ can be interpreted as the coordinate ring of a noncommutative manifold (because it is formally smooth in the sense of <a href="http://arxiv.org/abs/math/9812158">Kontsevich-Rosenberg</a> or Cuntz-Quillen) and the group-algebra of the Monster $\mathbb{C} \mathbb{M} $ itself corresponds in this picture to a finite collection of ‘points’ on the manifold. Using this geometric viewpoint we can now ask the question  <strong>What does the Monster see of the modular group?</strong></p>
+<p>To make sense of this question, let us first consider the commutative equivalent : what does a point P see of a commutative variety X?</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/neighborhoods.jpg"><br>
+</center>
+<p>Evaluation of polynomial functions in P gives us an algebra epimorphism $\mathbb{C}[X] \rightarrow \mathbb{C} $ from the coordinate ring of the variety $\mathbb{C}[X] $ onto $\mathbb{C} $ and the kernel of this map is the maximal ideal $\mathfrak{m}_P $ of<br>
+ $\mathbb{C}[X] $ consisting of all functions vanishing in P.</p>
+<p>Equivalently, we can view the point $P= \mathbf{spec}~\mathbb{C}[X]/\mathfrak{m}_P $ as the scheme corresponding to the quotient $\mathbb{C}[X]/\mathfrak{m}_P $. Call this the 0-th formal neighborhood of the point P.</p>
+<p>This sounds pretty useless, but let us now consider higher-order formal neighborhoods. Call the affine scheme $\mathbf{spec}~\mathbb{C}[X]/\mathfrak{m}_P^{n+1} $ the n-th forml neighborhood of P, then the first neighborhood, that is with coordinate ring $\mathbb{C}[X]/\mathfrak{m}_P^2 $ gives us tangent-information. Alternatively, it gives the best linear approximation of functions near P.<br>
+The second neighborhood $\mathbb{C}[X]/\mathfrak{m}_P^3 $ gives us the best quadratic approximation of function near P, etc. etc.</p>
+<p>These successive quotients by powers of the maximal ideal $\mathfrak{m}_P $ form a system of algebra epimorphisms</p>
+<p>$\ldots \frac{\mathbb{C}[X]}{\mathfrak{m}_P^{n+1}} \rightarrow \frac{\mathbb{C}[X]}{\mathfrak{m}_P^{n}} \rightarrow \ldots \ldots \rightarrow \frac{\mathbb{C}[X]}{\mathfrak{m}_P^{2}} \rightarrow \frac{\mathbb{C}[X]}{\mathfrak{m}_P} = \mathbb{C} $</p>
+<p>and its inverse limit $\underset{\leftarrow}{lim}~\frac{\mathbb{C}[X]}{\mathfrak{m}_P^{n}} = \hat{\mathcal{O}}_{X,P} $ is the completion of the local ring in P and contains all the infinitesimal information (to any order) of the variety X in a neighborhood of P. That is, this completion $\hat{\mathcal{O}}_{X,P} $ contains <strong>all information that P can see of the variety X</strong>.</p>
+<p>In case P is a smooth point of X, then X is a manifold in a neighborhood of P and then this completion<br>
+$\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $\mathbb{C}[[ x_1,x_2,\ldots,x_d ]] $ where the $x_i $ form a local system of coordinates for the manifold X near P.</p>
+<p>Right, after this lengthy recollection, back to our question <strong>what does the monster see of the modular group?</strong> Well, we have an algebra epimorphism</p>
+<p>$\pi~:~\mathbb{C} PSL_2(\mathbb{Z}) \rightarrow \mathbb{C} \mathbb{M} $</p>
+<p>and in analogy with the commutative case, all information the Monster can gain from the modular group is contained in the $\mathfrak{m} $-adic completion</p>
+<p>$\widehat{\mathbb{C} PSL_2(\mathbb{Z})}_{\mathfrak{m}} = \underset{\leftarrow}{lim}~\frac{\mathbb{C} PSL_2(\mathbb{Z})}{\mathfrak{m}^n} $</p>
+<p>where $\mathfrak{m} $ is the kernel of the epimorphism $\pi $ sending the two free generators of the modular group $PSL_2(\mathbb{Z}) = C_2 \ast C_3 $ to the permutations g and h determined by the dessin of the pentagonal tiling of the Monster’s empire.</p>
+<p>As it is a hopeless task to determine the Monster-empire explicitly, it seems even more hopeless to determine the kernel $\mathfrak{m} $ let alone the completed algebra… But, (surprise) we can compute $\widehat{\mathbb{C} PSL_2(\mathbb{Z})}_{\mathfrak{m}} $ as explicitly as in the commutative case we have $\hat{\mathcal{O}}_{X,P} \simeq \mathbb{C}[[ x_1,x_2,\ldots,x_d ]] $ for a point P on a manifold X.</p>
+<p>Here the details : the quotient $\mathfrak{m}/\mathfrak{m}^2 $ has a natural structure of $\mathbb{C} \mathbb{M} $-bimodule. The group-algebra of the monster is a semi-simple algebra, that is, a direct sum of full matrix-algebras of sizes corresponding to the dimensions of the irreducible monster-representations. That is,</p>
+<p>$\mathbb{C} \mathbb{M} \simeq \mathbb{C} \oplus M_{196883}(\mathbb{C}) \oplus M_{21296876}(\mathbb{C}) \oplus \ldots \ldots \oplus M_{258823477531055064045234375}(\mathbb{C}) $</p>
+<p>with exactly 194 components (the number of irreducible Monster-representations). For any $\mathbb{C} \mathbb{M} $-bimodule $M $ one can form the tensor-algebra</p>
+<p>$T_{\mathbb{C} \mathbb{M}}(M) = \mathbb{C} \mathbb{M} \oplus M \oplus (M \otimes_{\mathbb{C} \mathbb{M}} M) \oplus (M \otimes_{\mathbb{C} \mathbb{M}} M \otimes_{\mathbb{C} \mathbb{M}} M) \oplus \ldots \ldots $</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cuntz.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Quillen.jpg"><br>
+</center>
+<p>and applying the formal neighborhood theorem for formally smooth algebras (such as $\mathbb{C} PSL_2(\mathbb{Z}) $) due to <a href="http://wwwmath.uni-muenster.de/u/cuntz/cuntz.html">Joachim Cuntz</a> (left) and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Quillen.html">Daniel Quillen</a> (right) we have an isomorphism of algebras</p>
+<p>$\widehat{\mathbb{C} PSL_2(\mathbb{Z})}_{\mathfrak{m}} \simeq \widehat{T_{\mathbb{C} \mathbb{M}}(\mathfrak{m}/\mathfrak{m}^2)} $</p>
+<p>where the right-hand side is the completion of the tensor-algebra (at the unique graded maximal ideal) of the $\mathbb{C} \mathbb{M} $-bimodule $\mathfrak{m}/\mathfrak{m}^2 $, so we’d better describe this bimodule explicitly.</p>
+<p>Okay, so what’s a bimodule over a semisimple algebra of the form $S=M_{n_1}(\mathbb{C}) \oplus \ldots \oplus M_{n_k}(\mathbb{C}) $? Well,  a <strong>simple</strong> S-bimodule must be either (1) a factor $M_{n_i}(\mathbb{C}) $ with all other factors acting trivially or (2) the full space of rectangular matrices $M_{n_i \times n_j}(\mathbb{C}) $ with the factor $M_{n_i}(\mathbb{C}) $ acting on the left, $M_{n_j}(\mathbb{C}) $ acting on the right and all other factors acting trivially.</p>
+<p>That is, any S-bimodule can be represented by a quiver (that is a directed graph) on k vertices (the number of matrix components) with a loop in vertex i corresponding to each simple factor of type (1) and a directed arrow from i to j corresponding to every simple factor of type (2).</p>
+<p>That is, for the Monster, the bimodule $\mathfrak{m}/\mathfrak{m}^2 $ is represented by a quiver on 194 vertices and now we only have to determine how many loops and arrows there are at or between vertices.</p>
+<p>Using Morita equivalences and standard representation theory of quivers it isn’t exactly rocket science to determine that the number of arrows between the vertices corresponding to the irreducible Monster-representations $S_i $ and $S_j $ is equal to</p>
+<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C} PSL_2(\mathbb{Z})}(S_i,S_j)-\delta_{ij} $</p>
+<p>Now, I’ve been wasting a lot of time already here explaining what representations of the modular group have to do with quivers (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/why-nag-2.html">here</a> or some other posts in the same series) and for quiver-representations we all know how to compute Ext-dimensions in terms of the Euler-form applied to the dimension vectors.</p>
+<p>Right, so for every Monster-irreducible $S_i $ we have to determine the corresponding dimension-vector $~(a_1,a_2;b_1,b_2,b_3) $ for the quiver</p>
+<p>$\xymatrix{ &amp; &amp; &amp; &amp;<br>
+\vtx{b_1} \\ \vtx{a_1} \ar[rrrru]^(.3){B_{11}} \ar[rrrrd]^(.3){B_{21}}<br>
+\ar[rrrrddd]_(.2){B_{31}} &amp; &amp; &amp; &amp; \\ &amp; &amp; &amp; &amp; \vtx{b_2} \\ \vtx{a_2}<br>
+\ar[rrrruuu]_(.7){B_{12}} \ar[rrrru]_(.7){B_{22}}<br>
+\ar[rrrrd]_(.7){B_{23}} &amp; &amp; &amp; &amp; \\ &amp; &amp; &amp; &amp; \vtx{b_3}} $</p>
+<p>Now the dimensions $a_i $ are the dimensions of the +/-1 eigenspaces for the order 2 element g in the representation and the $b_i $ are the dimensions of the eigenspaces for the order 3 element h. So, we have to determine to which conjugacy classes g and h belong, and from Wilson’s paper mentioned above these are classes 2B and 3B in standard <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/M/">Atlas notation</a>.</p>
+<p>So, for each of the 194 irreducible Monster-representations we look up the character values at 2B and 3B (see below for the first batch of those) and these together with the dimensions determine the dimension vector $~(a_1,a_2;b_1,b_2,b_3) $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/seemonsterchars.jpg"></p>
+<p>For example take the 196883-dimensional irreducible. Its 2B-character is 275 and the 3B-character is 53. So we are looking for a dimension vector such that $a_1+a_2=196883, a_1-275=a_2 $ and $b_1+b_2+b_3=196883, b_1-53=b_2=b_3 $ giving us for that representation the dimension vector of the quiver above $~(98579,98304,65663,65610,65610) $.</p>
+<p>Okay, so for each of the 194 irreducibles $S_i $ we have determined a dimension vector $~(a_1(i),a_2(i);b_1(i),b_2(i),b_3(i)) $, then standard quiver-representation theory asserts that the number of loops in the vertex corresponding to $S_i $ is equal to</p>
+<p>$dim(S_i)^2 + 1 – a_1(i)^2-a_2(i)^2-b_1(i)^2-b_2(i)^2-b_3(i)^2 $</p>
+<p>and that the number of arrows from vertex $S_i $ to vertex $S_j $ is equal to</p>
+<p>$dim(S_i)dim(S_j) – a_1(i)a_1(j)-a_2(i)a_2(j)-b_1(i)b_1(j)-b_2(i)b_2(j)-b_3(i)b_3(j) $</p>
+<p>This data then determines completely the $\mathbb{C} \mathbb{M} $-bimodule $\mathfrak{m}/\mathfrak{m}^2 $ and hence the structure of the completion $\widehat{\mathbb{C} PSL_2}_{\mathfrak{m}} $ containing all information the Monster can gain from the modular group.</p>
+<p>But then, one doesn’t have to go for the full regular representation of the Monster. Any faithful permutation representation will do, so we might as well go for the one of minimal dimension.</p>
+<p>That one is known to correspond to the largest maximal subgroup of the Monster which is known to be a two-fold extension $2.\mathbb{B} $ of the <a href="http://en.wikipedia.org/wiki/Baby_Monster_group">Baby-Monster</a>. The corresponding permutation representation is of dimension 97239461142009186000 and decomposes into Monster-irreducibles</p>
+<p>$S_1 \oplus S_2 \oplus S_4 \oplus S_5 \oplus S_9 \oplus S_{14} \oplus S_{21} \oplus S_{34} \oplus S_{35} $</p>
+<p>(in standard Atlas-ordering) and hence repeating the arguments above we get a quiver on just 9 vertices! The actual numbers of loops and arrows (I forgot to mention this, but the quivers obtained are actually symmetric) obtained were found after laborious computations mentioned in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/monstrous-frustrations.html">this post</a> and the details I’ll make avalable <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/monsterquiver2.html">here</a>.</p>
+<p>Anyone who can spot a relation between the numbers obtained and any other part of mathematics will obtain quantities of genuine (ie. non-Inbev) Belgian beer…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mumfords-treasure-map/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/what-does-the-monster-see/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-456 post type-post status-publish format-standard hentry category-featured tag-connes tag-geometry tag-grothendieck tag-noncommutative tag-profinite entry">
+	</div><div class="post-412 post type-post status-publish format-standard hentry category-featured tag-borcherds tag-conway tag-modular tag-monster tag-moonshine tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/">Connes-Consani for undergraduates (3)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mckay-thompson-series/">the McKay-Thompson series</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 10, 2008 by lieven	</p>
+		Published March 22, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A quick recap of <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">last time</a>. We are trying to make sense of affine varieties over the elusive field with one element $\mathbb{F}_1 $, which by Grothendieck’s scheme-philosophy should determine a functor</p>
-<p>$\mathbf{nano}(N)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
-<p>from finite Abelian groups to sets, typically giving pretty small sets $N(A) $. Using the F_un mantra that $\mathbb{Z} $ should be an algebra over $\mathbb{F}_1 $ any $\mathbb{F}_1 $-variety determines an integral scheme by extension of scalars, as well as a complex variety (by extending further to $\mathbb{C} $). We have already connected the complex variety with the original functor into a <strong>gadget</strong> that is a couple $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $ where $R $ is the coordinate ring of a complex affine variety $X_R $ having the property that every element of $N(A) $ can be realized as a $\mathbb{C} A $-point of $X_R $. Ringtheoretically this simply means that to every element $x \in N(A) $ there is an algebra map $N_x~:~R \rightarrow \mathbb{C} A $.</p>
-<p>Today we will determine which gadgets determine an integral scheme, and do so uniquely, and call them the sought for affine schemes over $\mathbb{F}_1 $.</p>
-<p>Let’s begin with our example : $\mathbf{nano}(N) = \underline{\mathbb{G}}_m $ being the forgetful functor, that is $N(A)=A $ for every finite Abelian group, then the complex algebra $R= \mathbb{C}[x,x^{-1}] $ partners up to form a gadget because to every element $a \in N(A)=A $ there is a natural algebra map $N_a~:~\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A $ defined by sending $x \mapsto e_a $. Clearly, there is an obvious integral form of this complex algebra, namely $\mathbb{Z}[x,x^{-1}] $ but we have already seen that this algebra represents the mini-functor</p>
-<p>$\mathbf{min}(\mathbb{Z}[x,x^{-1}])~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto (\mathbb{Z} A)^* $</p>
-<p>and that the group of units $(\mathbb{Z} A)^* $ of the integral group ring $\mathbb{Z} A $ usually is a lot bigger than $N(A)=A $. So, perhaps there is another less obvious $\mathbb{Z} $-algebra $S $ doing a much better job at approximating $N $? That is, if we can formulate this more precisely…</p>
-<p>In general, every $\mathbb{Z} $-algebra $S $ defines a gadget $\mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $ with the obvious (that is, extension of scalars) evaluation map</p>
-<p>$\mathbf{mini}(S)(A) = Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \rightarrow Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A) = \mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})(A) $</p>
-<p>Right, so how might one express the fact that the integral affine scheme $X_T $ with integral algebra $T $ is the ‘best’ integral approximation of a gadget $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $. Well, to begin its representing functor should at least contain the information given by $N $, that is, $\mathbf{nano}(N) $ is a <strong>sub-functor</strong> of $\mathbf{mini}(T) $ (meaning that for every finite Abelian group $A $ we have a natural inclusion $N(A) \subset Hom_{\mathbb{Z}-alg}(T, \mathbb{Z} A) $). As to the “best”-part, we must express that all other candidates factor through $T $. That is, suppose we have an integral algebra $S $ and a morphism of gadgets (as defined last time)</p>
-<p>$f~:~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $</p>
-<p>then there ought to be $\mathbb{Z} $-algebra morphism $T \rightarrow S $ such that the above map $f $ factors through an induced gadget-map $\mathbf{gadget}(T) \rightarrow \mathbf{gadget}(S) $.</p>
-<p>Fine, but is this definition good enough in our trivial example? In other words, is the “obvious” integral ring $\mathbb{Z}[x,x^{-1}] $ the best integral choice for approximating the forgetful functor $N=\underline{\mathbb{G}}_m $? Well, take any finitely generated integral algebra $S $, then saying that there is a morphism of gadgets from $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) $ to $\mathbf{gadget}(S) $ means that there is a $\mathbb{C} $-algebra map $\psi~:~S \otimes_{\mathbb{Z}} \mathbb{C} \rightarrow \mathbb{C}[x,x^{-1}] $ such that for every finite Abelian group $A $ we have a commuting diagram</p>
-<p>$\xymatrix{A \ar[rr] \ar[d]_e &amp; &amp; Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \ar[d] \\<br>
-Hom_{\mathbb{C}-alg}(\mathbb{C}[x,x^{-1}],\mathbb{C} A) \ar[rr]^{- \circ \psi} &amp; &amp; Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A)} $</p>
-<p>Here, $e $ is the natural evaluation map defined before sending a group-element $a \in A $ to the algebra map defined by $x \mapsto e_a $ and the vertical map on the right-hand side is extensions by scalars. From this data we must be able to show that the image of the algebra map</p>
-<p>$\xymatrix{S \ar[r]^{i} &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}]} $</p>
-<p>is contained in the integral subalgebra $\mathbb{Z}[x,x^{-1}] $. So, take any generator $z $ of $S $ then its image $\psi(z) \in \mathbb{C}[x,x^{-1}] $ is a Laurent polynomial of degree say $d $ (that is, $\psi(z) = c_{-d} x^{-d} + \ldots c_{-1} x^{-1} + c_0 + c_1 x + \ldots + c_d x^d $ with all coefficients a priori in $\mathbb{C} $ and we need to talk them into $\mathbb{Z} $).</p>
-<p>Now comes the basic <strong>trick</strong> : take a cyclic group $A=C_N $ of order $N &gt; d $, then the above commuting diagram applied to the generator of $C_N $ (the evaluation of which is the natural projection map $\pi~:~\mathbb{C}[x.x^{-1}] \rightarrow \mathbb{C}[x,x^{-1}]/(x^N-1) = \mathbb{C} C_N $) gives us the commuting diagram</p>
-<p>$\xymatrix{S \ar[r] \ar[d] &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}] \ar[d]^{\pi} \\<br>
-\mathbb{Z} C_n = \frac{\mathbb{Z}[x,x^{-1}]}{(x^N-1)} \ar[rr]^j &amp; &amp; \frac{\mathbb{C}[x,x^{-1}]}{(x^N-1)}} $</p>
-<p>where the horizontal map $j $ is the natural inclusion map. Tracing $z \in S $ along the diagram we see that indeed all coefficients of $\psi(z) $ have to be integers! Applying the same argument to the other generators of $S $ (possibly for varying values of N) we see that , indeed, $\psi(S) \subset \mathbb{Z}[x,x^{-1}] $ and hence that $\mathbb{Z}[x,x^{-1}] $ is the best integral approximation for $\underline{\mathbb{G}}_m $.</p>
-<p>That is, we have our first example of an affine variety over the field with one element $\mathbb{F}_1 $ :  $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) \rightarrow \mathbf{gadget}(\mathbb{Z}[x,x^{-1}]) $.</p>
-<p>What makes this example work is that the infinite group $\mathbb{Z} $ (of which the complex group-algebra is the algebra $\mathbb{C}[x,x^{-1}] $) has enough finite Abelian group-quotients. In other words, $\mathbb{F}_1 $ doesn’t see $\mathbb{Z} $ but rather its profinite completion $\hat{\mathbb{Z}} = \underset{\leftarrow} \mathbb{Z}/N\mathbb{Z} $… (to be continued when we’ll consider noncommutative $\mathbb{F}_1 $-schemes)</p>
-<p>In general, an affine $\mathbb{F}_1 $-scheme is a gadget with morphism of gadgets<br>
-$~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided that the integral algebra $S $ is the best integral approximation in the sense made explicit before. This rounds up our first attempt to understand the Connes-Consani approach to define geometry over $\mathbb{F}_1 $ apart from one important omission : we have only considered functors to $\mathbf{sets} $, whereas it is crucial in the Connes-Consani paper to consider more generally functors to <strong>graded</strong> sets. In the final part of this series we’ll explain what that’s all about.</p>
+			<p><a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous moonshine</a> was born (sometime in 1978) the moment <a href="http://en.wikipedia.org/wiki/John_McKay_%28mathematics%29">John McKay</a> realized that the linear term in the j-function</p>
+<p>$j(q) = \frac{1}{q} + 744 + 196884 q + 21493760 q^2 + 864229970 q^3 + \ldots  $</p>
+<p>is surprisingly close to the dimension of the smallest non-trivial irreducible representation of the <a href="http://en.wikipedia.org/wiki/Monster_group">monster group</a>, which is 196883. Note that at that time, the Monster hasn’t been constructed yet, and, the only traces of its possible existence were kept as semi-secret information in a huge ledger (costing 80 pounds…) kept in the Atlas-office at Cambridge. Included were 8 huge pages describing the character table of the monster, the top left fragment, describing the lower dimensional irreducibles and their characters at small order elements, reproduced below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/monstertabledetail.jpg" align="center"></p>
+<p>If you look at the dimensions of the smallest irreducible representations (the first column) : 196883, 21296876, 842609326, … you will see that the first, second and third of them are extremely close to the linear, quadratic and cubic coefficient of the j-function. In fact, more is true : one can obtain these actual j-coefficients as simple linear combination of the dimensions of the irrducibles :</p>
+<p>$\begin{cases} 196884 &amp;= 1 + 196883 \\<br>
+21493760 &amp;= 1 + 196883 + 21296876 \\<br>
+864229970 &amp;= 2 \times 1 + 2 \times 196883 + 21296876 + 842609326<br>
+\end{cases} $</p>
+<p>Often, only the first relation is attributed to McKay, whereas the second and third were supposedly discovered by <a href="http://en.wikipedia.org/wiki/John_G._Thompson">John Thompson</a> after MKay showed him the first. Marcus du Sautoy tells a somewhat different sory in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/finding-moonshine.html">Finding Moonshine</a> :</p>
+<blockquote><p>McKay has also gone on to find these extra equations, but is was Thompson who first published them. McKay admits that “I was a bit peeved really, I don’t think Thompson quite knew how much I knew.”</p></blockquote>
+<p>By the work of <a href="http://en.wikipedia.org/wiki/Richard_Borcherds">Richard Borcherds</a> we now know the (partial according to some) explanation behind these numerical facts : there is a graded representation $V = \oplus_i V_i $ of the Monster-group (actually, it has a lot of extra structure such as being a <a href="http://en.wikipedia.org/wiki/Vertex_algebra">vertex algebra</a>) such that the dimension of the i-th factor $V_i $ equals the coefficient f $q^i $ in the j-function. The homogeneous components $V_i $ being finite dimensional representations of the monster, they decompose into the 194 irreducibles $X_j $. For the first three components we have the decompositions</p>
+<p>$\begin{cases} V_1 &amp;= X_1 \oplus X_2 \\<br>
+V_2 &amp;= X_1 \oplus X_2 \oplus X_3 \\<br>
+V_3 &amp;= X_1^{\oplus 2 } \oplus X_2^{\oplus 2} \oplus X_3 \oplus X_4<br>
+\end{cases} $</p>
+<p>Calculating the dimensions on both sides give the above equations. However, being isomorphisms of monster-representations we are not restricted to just computing the dimensions. We might as well compute the character of any monster-element on both sides (observe that the dimension is just the character of the identity element). Characters are the traces of the matrices describing the action of a monster-element on the representation and these numbers fill the different columns of the character-table above.</p>
+<p>Hence, the same integral combinations of the character values of any monster-element give another q-series and these are called the <a href="http://en.wikipedia.org/wiki/Thompson-McKay_series">McKay-Thompson series</a>. <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> discovered them to be classical modular functions known as <a href="http://en.wikipedia.org/wiki/Hauptmodul">Hauptmoduln</a>.</p>
+<p>In most papers and online material on this only the first few coefficients of these series are documented, which may be just too little information to make new discoveries!</p>
+<p>Fortunately, <a href="http://www.madore.org/~david/">David Madore</a> has compiled the <a href="http://mathforum.org/kb/thread.jspa?forumID=253&amp;threadID=1602206&amp;messageID=5836094#5836094">first 3200 coefficients of all the 172 monster-series</a> which are available in a <a href="ftp://quatramaran.ens.fr/pub/madore/moonshine/moonshine.dat.gz">huge 8Mb file</a>. And, if you really need to have more coefficients, you can always use and modify his <a href="ftp://quatramaran.ens.fr/pub/madore/moonshine/moonshine.py">moonshine python program</a>.</p>
+<p>In order to reduce bandwidth, here a list containing the first 100 coefficients of the j-function</p>
+<pre>
+jfunct=[196884, 21493760, 864299970, 20245856256, 333202640600, 4252023300096, 44656994071935, 401490886656000, 3176440229784420, 22567393309593600, 146211911499519294, 874313719685775360, 4872010111798142520, 25497827389410525184, 126142916465781843075, 593121772421445058560, 2662842413150775245160, 11459912788444786513920, 47438786801234168813250, 189449976248893390028800, 731811377318137519245696, 2740630712513624654929920, 9971041659937182693533820, 35307453186561427099877376, 121883284330422510433351500, 410789960190307909157638144, 1353563541518646878675077500, 4365689224858876634610401280, 13798375834642999925542288376, 42780782244213262567058227200, 130233693825770295128044873221, 389608006170995911894300098560, 1146329398900810637779611090240, 3319627709139267167263679606784, 9468166135702260431646263438600, 26614365825753796268872151875584, 73773169969725069760801792854360, 201768789947228738648580043776000, 544763881751616630123165410477688, 1452689254439362169794355429376000, 3827767751739363485065598331130120, 9970416600217443268739409968824320, 25683334706395406994774011866319670, 65452367731499268312170283695144960, 165078821568186174782496283155142200, 412189630805216773489544457234333696, 1019253515891576791938652011091437835, 2496774105950716692603315123199672320, 6060574415413720999542378222812650932, 14581598453215019997540391326153984000, 34782974253512490652111111930326416268, 82282309236048637946346570669250805760, 193075525467822574167329529658775261720, 449497224123337477155078537760754122752, 1038483010587949794068925153685932435825, 2381407585309922413499951812839633584128, 5421449889876564723000378957979772088000, 12255365475040820661535516233050165760000, 27513411092859486460692553086168714659374, 61354289505303613617069338272284858777600, 135925092428365503809701809166616289474168, 299210983800076883665074958854523331870720, 654553043491650303064385476041569995365270, 1423197635972716062310802114654243653681152, 3076095473477196763039615540128479523917200, 6610091773782871627445909215080641586954240, 14123583372861184908287080245891873213544410, 30010041497911129625894110839466234009518080, 63419842535335416307760114920603619461313664, 133312625293210235328551896736236879235481600, 278775024890624328476718493296348769305198947, 579989466306862709777897124287027028934656000, 1200647685924154079965706763561795395948173320, 2473342981183106509136265613239678864092991488, 5070711930898997080570078906280842196519646750, 10346906640850426356226316839259822574115946496, 21015945810275143250691058902482079910086459520, 42493520024686459968969327541404178941239869440, 85539981818424975894053769448098796349808643878, 171444843023856632323050507966626554304633241600, 342155525555189176731983869123583942011978493364, 679986843667214052171954098018582522609944965120, 1345823847068981684952596216882155845897900827370, 2652886321384703560252232129659440092172381585408, 5208621342520253933693153488396012720448385783600, 10186635497140956830216811207229975611480797601792, 19845946857715387241695878080425504863628738882125, 38518943830283497365369391336243138882250145792000, 74484518929289017811719989832768142076931259410120, 143507172467283453885515222342782991192353207603200, 275501042616789153749080617893836796951133929783496, 527036058053281764188089220041629201191975505756160, 1004730453440939042843898965365412981690307145827840, 1908864098321310302488604739098618405938938477379584, 3614432179304462681879676809120464684975130836205250, 6821306832689380776546629825653465084003418476904448, 12831568450930566237049157191017104861217433634289960, 24060143444937604997591586090380473418086401696839680, 44972195698011806740150818275177754986409472910549646, 83798831110707476912751950384757452703801918339072000]
+</pre>
+<p>This information will come in handy when we will organize our <strong>Monstrous Easter Egg Race</strong>, starting tomorrow at 6 am (GMT)…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mckay-thompson-series/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-411 post type-post status-publish format-standard hentry category-featured tag-brauer tag-conway tag-dedekind tag-mathieu tag-modular tag-permutation-representation tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-symbols-of-sporadic-groups/">Farey symbols of sporadic groups</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 20, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>John Conway once wrote :</p>
+<blockquote><p>There are almost as many different constructions of $M_{24} $ as there have been mathematicians interested in that most remarkable of all finite groups.</p></blockquote>
+<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-inguanodon-dissected.html">the inguanodon post</a> Ive added yet another construction of the Mathieu groups $M_{12} $ and $M_{24} $ starting from (half of) the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequences</a> and the associated cuboid tree diagram obtained by demanding that all edges are odd. In this way the Mathieu groups turned out to be part of a (conjecturally) infinite sequence of simple groups, starting <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/more-iguanodons-via-kfareysage.html">as follows</a> :</p>
+<p>$L_2(7),M_{12},A_{16},M_{24},A_{28},A_{40},A_{48},A_{60},A_{68},A_{88},A_{96},A_{120},A_{132},A_{148},A_{164},A_{196},\ldots $</p>
+<p>It is quite easy to show that none of the other sporadics will appear in this sequence via their known permutation representations. Still, several of the sporadic simple groups are generated by an element of order two and one of order three, so they are determined by a finite dimensional permutation representation of the modular group $PSL_2(\mathbb{Z}) $ and hence are hiding in a special polygonal region of the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-dedekind-tessellation.html">Dedekind’s tessellation</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif" align="center"></p>
+<p>Let us try to figure out where the sporadic with the next simplest permutation representation is hiding : the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/J2/">second Janko group</a> $J_2 $, via its <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/permrep/J2G1-p100B0">100-dimensional permutation representation</a>. The Atlas tells us that the order two and three generators act as</p>
+<pre>
+e:= (1,84)(2,20)(3,48)(4,56)(5,82)(6,67)(7,55)(8,41)(9,35)(10,40)(11,78)(12, 100)(13,49)(14,37)(15,94)(16,76)(17,19)(18,44)(21,34)(22,85)(23,92)(24, 57)(25,75)(26,28)(27,64)(29,90)(30,97)(31,38)(32,68)(33,69)(36,53)(39,61) (42,73)(43,91)(45,86)(46,81)(47,89)(50,93)(51,96)(52,72)(54,74)(58,99) (59,95)(60,63)(62,83)(65,70)(66,88)(71,87)(77,98)(79,80);
+
+v:= (1,80,22)(2,9,11)(3,53,87)(4,23,78)(5,51,18)(6,37,24)(8,27,60)(10,62,47) (12,65,31)(13,64,19)(14,61,52)(15,98,25)(16,73,32)(17,39,33)(20,97,58) (21,96,67)(26,93,99)(28,57,35)(29,71,55)(30,69,45)(34,86,82)(38,59,94) (40,43,91)(42,68,44)(46,85,89)(48,76,90)(49,92,77)(50,66,88)(54,95,56) (63,74,72)(70,81,75)(79,100,83);
+</pre>
+<p>But as the <a href="http://www.public.iastate.edu/~kurthc/research/kfarey011408.zip">kfarey.sage package</a> written by <a href="http://www.public.iastate.edu/~kurthc/index.html">Chris Kurth</a> calculates the Farey symbol using the L-R generators, we use GAP to find those</p>
+<pre>
+L = e*v^-1  and  R=e*v^-2 so
+
+L=(1,84,22,46,70,12,79)(2,58,93,88,50,26,35)(3,90,55,7,71,53,36)(4,95,38,65,75,98,92)(5,86,69,39,14,6,96)(8,41,60,72,61,17, 64)(9,57,37,52,74,56,78)(10,91,40,47,85,80,83)(11,23,49,19,33,30,20)(13,77,15,59,54,63,27)(16,48,87,29,76,32,42)(18,68, 73,44,51,21,82)(24,28,99,97,45,34,67)(25,81,89,62,100,31,94)
+
+R=(1,84,80,100,65,81,85)(2,97,69,17,13,92,78)(3,76,73,68,16,90,71)(4,54,72,14,24,35,11)(5,34,96,18,42,32,44)(6,21,86,30,58, 26,57)(7,29,48,53,36,87,55)(8,41,27,19,39,52,63)(9,28,93,66,50,99,20)(10,43,40,62,79,22,89)(12,83,47,46,75,15,38)(23,77, 25,70,31,59,56)(33,45,82,51,67,37,61)(49,64,60,74,95,94,98)
+</pre>
+<p>Defining these permutations in sage and using kfarey, this gives us the Farey-symbol of the associated permutation representation</p>
+<pre>
+L=SymmetricGroup(Integer(100))("(1,84,22,46,70,12,79)(2,58,93,88,50,26,35)(3,90,55,7,71,53,36)(4,95,38,65,75,98,92)(5,86,69,39,14,6,96)(8,41,60,72,61,17, 64)(9,57,37,52,74,56,78)(10,91,40,47,85,80,83)(11,23,49,19,33,30,20)(13,77,15,59,54,63,27)(16,48,87,29,76,32,42)(18,68, 73,44,51,21,82)(24,28,99,97,45,34,67)(25,81,89,62,100,31,94)")
+
+R=SymmetricGroup(Integer(100))("(1,84,80,100,65,81,85)(2,97,69,17,13,92,78)(3,76,73,68,16,90,71)(4,54,72,14,24,35,11)(5,34,96,18,42,32,44)(6,21,86,30,58, 26,57)(7,29,48,53,36,87,55)(8,41,27,19,39,52,63)(9,28,93,66,50,99,20)(10,43,40,62,79,22,89)(12,83,47,46,75,15,38)(23,77, 25,70,31,59,56)(33,45,82,51,67,37,61)(49,64,60,74,95,94,98)")
+
+sage: FareySymbol("Perm",[L,R])
+
+[[0, 1, 4, 3, 2, 5, 18, 13, 21, 71, 121, 413, 292, 463, 171, 50, 29, 8, 27, 46, 65, 19, 30, 11, 3, 10, 37, 64, 27, 17, 7, 4, 5], [1, 1, 3, 2, 1, 2, 7, 5, 8, 27, 46, 157, 111, 176, 65, 19, 11, 3, 10, 17, 24, 7, 11, 4, 1, 3, 11, 19, 8, 5, 2, 1, 1], [-3, 1, 4, 4, 2, 3, 6, -3, 7, 13, 14, 15, -3, -3, 15, 14, 11, 8, 8, 10, 12, 12, 10, 9, 5, 5, 9, 11, 13, 7, 6, 3, 2, 1]]
+</pre>
+<p>Here, the first string gives the numerators of the cusps, the second the denominators and the third gives the pairing information (where [tex[-2 $ denotes an even edge and $-3 $ an odd edge. Fortunately, kfarey also allows us to draw the special polygonal region determined by a Farey-symbol. So, here it is (without the pairing data) :</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/janko2.jpg" align="center"></p>
+<p>the hiding place of $J_2 $…</p>
+<p>It would be nice to have (a) other Farey-symbols associated to the second Janko group, hopefully showing a pattern that one can extend into an infinite family as in the inguanodon series and (b) to determine Farey-symbols of more sporadic groups.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-symbols-of-sporadic-groups/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-399 post type-post status-publish format-standard hentry category-featured entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/exotic-chess-positions-2/">exotic chess positions (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 5, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="http://www.demairena.blogspot.com/">Juan de Mairena</a> linked in the comments to last post to a truly great retro-chess problem ! In the position below <strong>white is to play and mate in three!</strong></p>
+<p></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/exotic2end.jpg"><br>
+</center>
+<p></p>
+<p>At first this seems wrong as there is an obvious mate in two : <strong>1. Qe2-f1, Kh1xh2  2. Rg3-h3</strong> The ingenious point being that black claims a draw after <strong>1. Qe2-f1</strong> invoking the <a href="http://en.wikipedia.org/wiki/Fifty_move_rule">50 moves rule</a> which states</p>
+<blockquote><p>The game is drawn, upon a correct claim by the player having the move, if <br>
+(a) he writes on his scoresheet, and declares to the arbiter his intention to make a move which shall result in the last 50 moves having been made by each player without the movement of any pawn and without the capture of any piece, or <br>
+(b) the last 50 consecutive moves have been made by each player without the movement of any pawn and without the capture of any piece.</p></blockquote>
+<p>I’d love to have the ‘official’ solution to this problem. Here’s what I’ve come up with, spending the better part of the afternoon… It will not be optimal but hopefully isn’t too far off. The crucial part is a maneuver unlocking the lower left-hand cluster of pieces (in particular the ordering of white and black rook). All captures were done with pawns and the final pawn move was <strong>b2-b3</strong>. Immediately before it the situation might look something like the situation on the left (essential is that the white king should not be too far from its home-square as he will be needed later to block the white rook)</p>
+<p></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ex2a.jpg"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ex2b.jpg"><br>
+</center>
+<p></p>
+<p>after b2-b3 the bisshop on c1 travels to f4 and the black rook squeezes in to block the white rook so that also the black king can come in and position himself at e2. Then the two rooks evacuate the first row, allowing the black king to go to h1 and then the white king comes in to block the white rook from checking the black king (situation on the left below).</p>
+<p></p>
+<p></p><center><br>
+<img src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ex2c.jpg"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/exotic2end.jpg" width="200"><br>
+</center>
+<p></p>
+<p>Finally, the white rook comes in and positions itself at e2, afterwards the white king evacuates the first row via b2 and travels to the right-hand upper corner entering via g7. Meanwhile, the black rook comes to g1, the white rook then travels to a3 and the black rook to a2. Then, the white king goes to b7 allowing the bishop to unlock the rook on a8 going to g7, allowing finally the king to go to d8…</p>
+<p>Perhaps there is a much simpler and more elegant solution, so if you know, please comment. Oh, btw. how is the original problem solved. Well white first cancels the 50-move rule by <strong>1. Kd8xd7</strong> to continue for example with <strong>2. Rg3-g4, 3. Qe1</strong></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/exotic-chess-positions-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-397 post type-post status-publish format-standard hentry category-featured tag-games tag-puzzle entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/exotic-chess-positions-1/">exotic chess positions (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 4, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Ever tried a chess problem like : <strong>White to move, mate in two!</strong> Of course you have, and these are pretty easy to solve : you only have to work through the finite list of white first moves and decide whether or not black has a move left preventing mate on the next white move. This is even a (non-optimal) fool-proof algorithm to find the solution to this kind of chess problems. Right?</p>
+<p>Wrong! There exist concrete positions, provable mate in two in which it is NOT possible to determine the winning first move for white! So, what’s wrong with the argument above? We did assume that, given the position, it is possible to determine all legal moves for the two players. So?</p>
+<p>Well, some moves are legal only depending on the <strong>history</strong> of the game. For example, you are only allowed to do a <a href="http://en.wikipedia.org/wiki/Castling">castling</a> if your king nor your rook made a prior move. Further, you can only make an <a href="http://en.wikipedia.org/wiki/En_passant">en-passant-capture</a> on the next move.</p>
+<p>But surely all this is just theoretical? No-one ever constructed a provable 2-mate with impossible winning move. Wrong again. The logician <a href="http://en.wikipedia.org/wiki/Raymond_Smullyan">Raymond Smullyan</a> did precisely that in his retro-chess puzzle book <a href="http://en.wikipedia.org/wiki/Special:Booksources/0394737571">Chess mysteries of Sherlock Holmes</a>. Here’s the position :</p>
+<p></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/smullyan.jpg"><br>
+</center>
+<p>Presumably every chess player goes for the mate : <strong>1. Kf5-e6  2. g7-g8D</strong> But what if black counters your first move with a castling <strong>1. … 0-0-0</strong> ? Surely he isnt allowed to do this. Why not, is there any clue in the position to prove that either the king or the rook must have moved before?</p>
+<p>Well, what was black previous move then? It cannot be the pawn move <strong>e6-e5</strong> as before that move the white King would be in check, so what was it? Just one possibility left : it must have been <strong>e7-e5</strong>.</p>
+<p>This offers then another winning strategy for white, as white can capture en-passant. <strong>1. d5xe6 e.p.</strong> and then if black castles <strong>1. … 0.0.0, 2. b6-b7</strong> or is black does any other move : <strong>2. g7-g8</strong>.</p>
+<p>Hence, whatever the games’ history, white has a mate in two! However, looking ONLY at the given position, it is impossible for him to judge whether <strong>Kf5-e6</strong> will do the trick!</p>
+<p>Anyone seen similar constructions?</p>
+<p><strong>UPDATE</strong></p>
+<p>According to the wikipedia page on <a href="http://en.wikipedia.org/wiki/Retrograde_analysis">Retrograde chess analysis</a>, the Smullyan-idea is an adaptation of a much older problem due to W. Langstaff in the Chess Amateur of 1922. Here’s the situation (the solution is the same as above)</p>
+<p></p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/langstaff.jpg"><br>
+</center>
+<p></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/exotic-chess-positions-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -298,7 +414,7 @@ $~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided 
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -314,7 +430,7 @@ $~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided 
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">456</span>
+        <span class="ssp-id" style="display:none">397</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

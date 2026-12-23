@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,142 +147,223 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>games</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8045 post type-post status-publish format-standard hentry category-games tag-heyting tag-rosenhouse tag-smullyan entry">
+	<div class="post-4097 post type-post status-publish format-standard hentry category-games tag-nim-addition tag-nim-multiplication tag-nimbers tag-transfinite-numbers entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/heyting-smullyanesque-problems/">Heyting Smullyanesque problems</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-win-transfinite-nimbers/">How to win transfinite Nimbers?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 10, 2018 by lieven	</p>
+		Published January 11, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Raymond Smullyan brought <a href="https://en.wikipedia.org/wiki/Knights_and_Knaves">Knights and Knaves puzzles</a> to a high art in his books. Here’s the setting:</p>
-<p>On Smullyan’s islands there are Knights, who always tell true statements, Knaves, who always lie, and sometimes also Normals, who sometimes tell the truth and sometimes lie.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Smullyan2.jpg"><br>
-(image credit <a href="https://www.chess.com/article/view/can-you-solve-these-5-easy-retrograde-puzzles">MikeKlein</a>)</p>
-<p>Problems of this sort can be solved by classical propositional logic, replacing every sentence $P$ told by inhabitant $A$ by the formula $k_A \leftrightarrow P$ where $k_A$ is the sentence “A is a Knight”.</p>
-<p>Some time ago I <a href="https://lievenlebruyn.github.io/neverendingbooks/knights-and-knaves-the-heyting-way">asked</a> for Smullyanesque problems in a non-classical logic, where we replace the usual truth-values $T$ (true) and $F$ (false) of propositional logic by elements of an <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a>.</p>
-<p>Jason Rosenhouse wrote a paper <a href="http://www.jstor.org/stable/10.4169/college.math.j.45.4.297">Knights, Knaves, Normals, and Neutrals</a> for The College Mathematics Journal, containing more information than in his <a href="http://scienceblogs.com/evolutionblog/2014/03/26/non-classical-knights-and-knaves/">blog post</a>, as well as some nice challenging puzzles. Here’s Rosenhouse’s setting:</p>
-<p>Apart from Knights, Knaves and Normals there’s also the tribe of Neutrals (which he describes as a sort of trans-Knights or trans-Knaves) who can only tell sentences with truth value $N$ in the Heyting algebra $\{ T,N,F \}$ with logical connectives</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/knights2.png" width="100%"></p>
-<p>A typical sentence of truth value $N$ is “A is a Knight” or “A is a Knave” whereas, in reality, $A$ is Neutral. Here are the truth values of sentences about a person (the column headings) with respect to the actual situation (the row headings)</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/knights1.png" width="100%"></p>
-<p>A good way into such problems is to focus on sentence like “A is a Neutral” as they have only classical truth values $T$ or $F$ and to remember that Neutrals can never say a sentence with classical truth value. Here’s an example (only Knights,Knaves or Neutrals present):</p>
-<p><strong>Problem 1</strong>: Suppose you meet three people, named Dave, Evan and Ford. They make the following statements:</p>
-<p>Dave: Evan is a knight.<br>
-Evan: Ford is a knave.<br>
-Ford: Dave is a neutral.</p>
-<p>Can you determine the types of all three people?</p>
-<p>Solution: Ford’s sentence has value $T$ or $F$, so Ford cannot be Neutral so must be a Knight or Knave. But then Evan’s sentence also has classical truth value, so he can’t be Neutral either, and by the same reasoning also Dave cannot be neutral. So, we know that all three people must be either Knights or Knaves and then it follows at once that Ford is a Knave (because he lied) and that Evan and Dave must be knights.</p>
-<p>These puzzles become more interesting once we use logical connectives.</p>
-<p><strong>Problem 2</strong>: What can you conclude from this dialog?</p>
-<p>Mimi: Olaf is a Knight and Olaf is not a Knight.<br>
-Nate: Olaf is a Knave or Olaf is not a Knave.<br>
-Olaf: Mimi is a Knight or Nate is a Knave or I am Neutral.</p>
-<p>Solution: Mimi’s sentence can only have truth value $F$ or $N$ so she can’t be a Knight. Nate’s sentence has value $T$ or $N$ so he cannot be a Knave.<br>
-The two first parts of Olaf’s line cannot be $T$ so must be either $N$ or $F$. So, Olav’s line has total value $T$ only if the last part ‘I am Neutral’ is $T$. So, Olaf can neither be a Knight (because then the last part is $F$) nor Neutral (because then the line would have value $T$ and Neutrals can only speak $N$-sentences). So, Olaf must be a knave. Nate must then be a Knight and Mimi a Knave (because the first part of her line is $F$ and so must be the whole sentence).</p>
-<p>The situation becomes even more complicated when we allow Normals (who sometimes lie and sometimes tell the truth but never say sentences with value $N$) to be present. Here’s Rosenhouse’s ‘Grand Finale’:</p>
-<p><strong>Problem 3</strong>: One day a visitor encountered eight people, among them exactly two Knights, two Knaves, two Normals and two Neutrals. What can you conclude from this dialog:</p>
-<p>Sara: Walt is a Neutral or Vera is a Neutral.<br>
-Todd: Xara is a Knave and Yoav is a Knave.<br>
-Ursa: If Sara is a Knight, then Todd and Yoav are Normals.<br>
-Vera: I am not a Neutral.<br>
-Walt: If Vera is not a Neutral, then neither is Todd.<br>
-Xara: Todd is a Knight if and only if Zack is a Neutral.<br>
-Zack: Xara is a Neutral if and only if Walt is not a Normal.</p>
-<p>You will solve this problem much quicker than to read through the long explanation in <a href="http://www.jstor.org/stable/10.4169/college.math.j.45.4.297">Rosenhouse’s paper</a>.</p>
-<p>These puzzles beg to be generalised to more complicated Heyting algebras.</p>
-<p>What about a book on “Knights, Knaves and Knols”? A <a href="https://en.wikipedia.org/wiki/Knol">Knol</a> (or $X$-Knol) has knowledge limited to sentences with truth value $X$, an element in the Heyting algebra.</p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/n-dimensional-and-transfinite-nimbers.html">Last time</a> we introduced the game of transfinite Nimbers and asked a winning move for the transfinite game with stones a at position $~(2,2) $, b at $~(4,\omega) $, c at $~(\omega+2,\omega+3) $ and d at position $~(\omega+4,\omega+1) $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tnimbers1.jpg"></p>
+<p>Above is the <strong>unique</strong> winning move : we remove stone d and by the rectangle-rule add three new stones, marked 1. We only need to compute in finite fields to solve this and similar problems.</p>
+<p>First note that the largest finite number occuring in a stone-coordinate is 4, so in this case we can perform all calculations in the field $\mathbb{F}_{2^{2^2}}(\omega) = \mathbb{F}_{2^{12}} $ where (as before) we identify $\mathbb{F}_{2^{2^2}} = { 0,1,2,\ldots,15 } $ and we have seen that $\omega^3=2 $ (for ease of notation all Nim-additions and Nim-multiplications are denoted this time by + and x instead of $\oplus $ and $\otimes $ as we did last time, so for example $\omega^3 = \omega \otimes \omega \otimes \omega $).</p>
+<p>If you’re not nimble with the Nim-tables, you can check all calculations in <a href="http://www.sagemath.org/">SAGE</a> where we define this finite field via</p>
+<p><verbatim><br>
+sage: R.&lt; x,y,z&gt;=GF(2)[]<br>
+sage: S.&lt; t,f,o&gt;=R.quotient((x^2+x+1,y^2+y+x,z^3+x))<br>
+</verbatim></p>
+<p>and we can now calculate in $\mathbb{F}_{2^{12}} $ using the symbols t for Two, f for Four and o for $\omega $. For example, we have seen that the nim-value of a stone is the nim-multiplication of its coordinates</p>
+<p><verbatim><br>
+sage: t*t<br>
+ t + 1<br>
+sage: f*o<br>
+ f*o<br>
+sage: (o+t)*(o+t+1)<br>
+ o^2 + o + 1<br>
+sage: (o+f)*(o+1)<br>
+ f*o + o^2 + f + o<br>
+</verbatim></p>
+<p>That is, the nim-value of stone a is 3, stone b is $4 \times \omega $, stone c is $\omega^2+\omega+1 $ and finally that of stone d is equal to $\omega^2+5 \times \omega +4 $.</p>
+<p>By adding them up, the nim-value of the original position is a finite number : 6. Being non-zero we know that the 2nd player has a winning strategy.</p>
+<p>Just as in ordinary nim, we compare the value of a stone to the sum of the values of the other stones, to determine the stone we will play. These sums are for the four stones : 5 for a, $4 \times \omega+6 $ for b, $\omega^2+\omega+7 $ for c and $\omega^2+5 \times \omega+2 $ for d. There is only one stone where this sum is smaller than the stone-value, so we know we have to make our move with stone d.</p>
+<p>By the Nimbers-rule we need to find a rectangle with top-right hand corner $~(\omega+4,\omega+1) $ and lower-left hand corner $~(u,v) $ such that the values of the three new corners adds up to $\omega^2+5 \times \omega+2 $, that is we have to solve</p>
+<p>$u \times v + u \times (\omega+1) + (\omega+4)\times v = \omega^2+5 \times \omega+2 $</p>
+<p>where u and v are ordinals smaller than $\omega+4 $ and $\omega+1 $. u and v cannot be both finite, for then we wouldn’t obtain a $\omega^2 $ term. Similarly (u,v) cannot be of the form $~(u,\omega) $ with u finite because then the left-hand sum would be $\omega^2+4 \times \omega + u $ and likewise it cannot be of the form $~(\omega+i,v) $ with i and v finite as then the coefficient of $\omega $ in the left-hand sum will be i+1 and we cannot take i equal to 4.</p>
+<p>The only remaining possibility is that (u,v) is of the form $~(\omega+i,\omega) $ with i finite, in which case the left-hand sum equals $~\omega^2+ 5 \times \omega + i $ whence i=2 and we have found our unique winning move!</p>
+<p>But, our opponent can make life difficult by forcing us to compute in larger and larger finite fields. For example, if she would move next by dropping the c stone down to the 256-th row, what would be our next move?</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/tnimbers2.jpg"></p>
+<p>(one possible winning move is to remove the stone at $~(\omega+2,\omega) $ and add stones at the three new corners of the rectangle : $~(257,2), (257,\omega) $ and $~(\omega+2,2) $)</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/heyting-smullyanesque-problems/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-win-transfinite-nimbers/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7812 post type-post status-publish format-standard hentry category-books category-games category-math tag-heyting tag-logic tag-rosenhouse tag-smullyan entry">
+	</div><div class="post-4055 post type-post status-publish format-standard hentry category-games tag-conway tag-finite-fields tag-nim tag-nimbers tag-onag tag-transfinite-numbers entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/knights-and-knaves-the-heyting-way/">Knights and Knaves, the Heyting way</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/n-dimensional-and-transfinite-nimbers/">n-dimensional and transfinite Nimbers</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 22, 2018 by lieven	</p>
+		Published January 8, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/smullyanbooks.jpg"></p>
-<p>(image credit: Joe Blitzstein <a href="https://twitter.com/stat110/status/830125547854450694">via Twitter</a>)</p>
-<p>Smullyan’s Knights and Knaves problems are classics. On an island all inhabitants are either Knights (who only tell true things) and Knaves (who always lie). You have to determine their nature from a few statements. Here’s a very simple problem:</p>
-<p>“Abercrombie met just two inhabitants, A and B. A made the following statement: “Both of us are Knaves.” What is A and what is B?”</p>
-<p>Now, this one is simple enough to solve, but for more complicated problems a generic way to solve the puzzles is to use propositional calculas, as explained in Smullyan’s <a href="http://logic-books.info/sites/default/files/logical_labirints.pdf">Logical Labyrinths”</a>, chapter 8 “Liars, truth-tellers and propositional logic’.</p>
-<p>If an inhabitants $A$ asserts a proposition $P$, and if $k_A$ is the assertion ‘$A$ is a Knight’, then the statement can be rephrased as</p>
-<p>\[<br>
-k_A \Leftrightarrow P \]</p>
-<p>for if $A$ is a Knight, $P$ must be true and if $A$ is a Knave $P$ must be false.</p>
-<p>Usually, one can express $P$ as a propositional statement involving $k_A,k_B,k_C,\dots$.<br>
-The example above can be rephrased as</p>
-<p>\[<br>
-k_A \Leftrightarrow (\neg k_A \wedge \neg k_B) \]</p>
-<p>Assigning truth values to $k_A$ and $k_B$ and setting up the truth-table for this sentence, one sees that the only possibility for this to be true is that $k_A$ equals $0$ and $k_B$ equals $1$. So, $A$ is a Knave and $B$ is a Knight.</p>
-<p>Clearly, one only requires this approach for far more difficult problems.</p>
-<p>In almost all Smullyan puzzles, the only truth values are $0$ and $1$. There’s a short excursion to Boolean algebras (sorry, Boolean islands) in chapter 9 ‘Variable Liars’ in Logical Labyrinths. But then, the type of problems are about finding equivalent notions of Boolean algebras, rather that generalised Knights&amp;Knaves puzzles.</p>
-<p><strong>Did anyone pursue the idea of Smullyanesque puzzles with truth values in a proper <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a>?</strong></p>
-<p>I only found one blog-post on this: <a href="http://scienceblogs.com/evolutionblog/2014/03/26/non-classical-knights-and-knaves/">Non-Classical Knights and Knaves</a> by Jason Rosenhouse.</p>
-<p>He considers three valued logic (the Heyting algebra corresponding to the poset 0-N-1, and logical connectives as in the example on the Wiki-page on Heyting algebras.</p>
-<p>On his island the natives cycle, repeatedly and unpredictably, between the two states. They are knights for a while, then they enter a transitional phase during which they are partly knight and partly knave, and then they emerge on the other side as knaves.</p>
-<p>“If Joe is in the transitional phase, and you say, “Joe is a knight,” or “Joe is a knave,” what truth value should we assign to your statement? Since Joe is partly knight and partly knave, neither of the classical truth values seems appropriate. So we shall assign a third truth value, “N” to such statements. Think of N as standing for “neutral” or “neither true nor false.” On the island, vague statements are assigned the truth value N.</p>
-<p>Just to be clear, it’s not just any statement that can be assigned the truth value N. It is only vague statements that receive that truth value, and for now our only examples of such statements are attributions of knight-hood and knave-hood to people in the transitional phase.</p>
-<p>For the natives, entering the transitional phase implied a disconcerting loss of identity. Uncertain of how to behave, they hedged their bets by only making statements with truth value N. People in the transitional phase were referred to as neutrals. So there are now three kinds of people: Knights, who only make true statements; Knaves, who only make false statements; and Neutrals, who only make statements with the truth value N.”</p>
-<p>He gives one example of a possible problem:</p>
-<p>“Suppose you meet three people, named Dave, Evan and Ford. They make the following statements:</p>
-<p>Dave: Evan is a knight.<br>
-Evan: Ford is a knave.<br>
-Ford: Dave is a neutral.</p>
-<p>Can you determine the types of all three people?”</p>
-<p>If you know of more of these Smullanesque problems using Heyting algebras, please leave a comment.</p>
+			<p>Today, we will expand the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/how-to-play-nimbers.html">game of Nimbers</a> to higher dimensions and do some transfinite Nimber hacking.</p>
+<p>In our identification between $\mathbb{F}_{16}^* $ and 15-th roots of unity, the number 8 corresponds to $\mu^6 $, whence $\sqrt{8}=\mu^3=14 $. So, if we add a stone at the diagonal position (14,14) to the Nimbers-position of last time</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers5.jpg"></p>
+<p>we get a position of Nim-value 0, that is, winnable for the second player. In fact, this is a universal Nimbers-truth :</p>
+<p><strong>Either the 2nd player wins a Nimbers-position, or one can add one stone to the diagonal such that it becomes a 2nd player win.</strong></p>
+<p>The proof is elementary : choose a Fermat 2-power such that all stones have coordinates smaller than $2^{2^n} $. If the Nim-value of the position isn’t zero, it corresponds to a unit $\alpha \in \mathbb{F}_{2^{2^n}}^* $. Now,the Frobenius map $x \mapsto x^2 $ is an automorphism of any finite field of characteristic two, so the square root $\sqrt{\alpha} $ also belongs to $\mathbb{F}_{2^{2^n}} $, done!</p>
+<p><strong>3-dimensional Nimbers</strong> is played in the first octant of the integral lattice $\mathbb{Z}^3 $ by placing a finite number of balls at places $~(a,b,c) \in \mathbb{N}^3 $ with $abc \geq 1 $.</p>
+<p>Moves are defined by replacing the rectangular-rule of the two-dimensional version by the cuboid-rule : take a cuboid with faces parallel to the coordinate planes whose corner of maximal distance from the origin is one of the balls in the position. Remove that ball and add new balls to the unoccupied corners and remove balls at occupied corners.</p>
+<p>Here, we allow the corner-points to have zero as some of its coordinates, but these balls are considered dead in the game. As in the two-dimensional game, this cuboid-rule encompasses several legal moves depending on the number of corners in the cuboid having zero-coordinates.</p>
+<p>Again, it follows by induction that the Nim-value of a ball placed at position $~(a,b,c) $ is equal to the Nim-multiplication $a \otimes b \otimes c $ and we can calculate the Nim-value of a 3-dimensional Nimbers-position by computing in a suitable field $\mathbb{F}_{2^{2^n}} $. (The extension to higher dimensions is now obvious)</p>
+<p>Does 3-dimensional Nimbers satisfy the ‘universal truth’, that is, can one make any position a 2nd player win by adding at most one stone to the body-diagonal?</p>
+<p>The previous argument fails. As $\mathbb{F}_4^* $ is the cyclic group of order three, the 3rd roots of unity in $\overline{\mathbb{F}_2} $ correspond to the numbers 1,2 and 3, so the map $x \mapsto x^3 $ cannot be a bijection on any of the finite fields $\mathbb{F}_{2^{2^n}} $.</p>
+<p>But then, perhaps, a third root is added by going to a larger such field $\mathbb{F}_{2^{2^N}} $? Well, not quite. Take for example 2, then $\sqrt[3]{2} \notin \mathbb{F}_{2^{2^N}} $. (2 has order 3 in $\mathbb{F}_4 $ and so its 3rd root must have order 9, but 9 does not divide any number of the form $2^{2^N}-1 $ as the Fermat-powers mod 9 can only be 4 or 7).</p>
+<p>In fact one can show that this also holds for any number not in the image of the cubing-map in some $\mathbb{F}_{2^{2^n}} $ as</p>
+<p>$\mathbb{N}={ 0,1,2,\ldots } = \cup_N \mathbb{F}_{2^{2^N}} $</p>
+<p>with Nim-addition and multiplication is the quadratic closure of $\mathbb{F}_2 $ (see for example ONAG).</p>
+<p>The situation changes if we allow ourself to play <strong>transfinite Nimbers</strong>, with the same rules as before but now we allow the stone, balls etc. to be placed at points of which the coordinates are not restricted to $\mathbb{N}_+ = \{ 1,2,3,\ldots \} $ but may vary over $[\beta]_+ $ for some ordinal $\beta $ where $[\beta]_+=\{ 1,2,\ldots,\omega,\omega+1,\ldots \} $ is the set of all ordinals smaller than $\beta $.</p>
+<p>In transfinite 3-dimensional Nimbers the ‘universal truth’ still holds, provided we play it on a cube of sizes $[\omega^{\omega}]_+ $. In particular we have that $\sqrt[3]{2}=\omega $ by the simplicity rule (see ONAG or the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/on2-conways-nim-arithmetics.html">Conway’s nim-arithmetic post</a>)</p>
+<p>In general, n-dimensional transfinite Nimbers played on an n-gid of sizes $[\omega^{\omega^{\omega}}]_+ $ satisfies the universal truth : either a position is a 2nd player win or it becomes one by adding one n-ball to a diagonal position! (this follows immediately because $[\omega^{\omega^{\omega}}] $ with Nim-addition and multiplication is isomorphic to the algebraic closure of $\mathbb{F}_2 $).</p>
+<p>2-dimensional transfinite Nimbers is still pretty playable. Below a position on a $\omega.2 $-board with stones as positions $~(2,2),(4,\omega),(\omega+2,\omega+3) $ and $~(\omega+4,\omega+1) $</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers6.jpg"></p>
+<p>Give a winning move for the first player!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/knights-and-knaves-the-heyting-way/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/n-dimensional-and-transfinite-nimbers/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7603 post type-post status-publish format-standard hentry category-games tag-col tag-conway tag-norton tag-siegel tag-snort tag-wolfe entry">
+	</div><div class="post-4003 post type-post status-publish format-standard hentry category-games tag-conway tag-games tag-lenstra tag-nim tag-nim-multiplication tag-nimbers tag-onag tag-turning-corners entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-snortgo-endgame/">a SNORTgo endgame</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-play-nimbers/">How to play Nimbers?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 21, 2018 by lieven	</p>
+		Published January 7, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://en.wikipedia.org/wiki/Col_(game)#Snort">SNORT</a>, invented by Simon NORTon is a map-coloring game, similar to COL. Only, this time, neighbours may not be coloured differently.</p>
-<p>SNORTgo, similar to <a href="https://lievenlebruyn.github.io/neverendingbooks/a-colgo-endgame">COLgo</a>, is SNORT played with go-stones on a go-board. That is, adjacent stones must have the same colour.</p>
-<p>SNORT is a ‘hot’ game, meaning that each player is eager to move as most moves will improve your position. In COL players are reluctant to move, because a move limits your next moves.</p>
-<p>For this reason, SNORT positions are much harder to evaluate, and one needs the full force of Conways’s <a href="https://en.wikipedia.org/wiki/On_Numbers_and_Games">ONAG</a>.</p>
-<p>Here’s a SNORTgo endgame. <strong>Who has a winning strategy?</strong>, and what is the first move in that strategy?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/SnortGo1.png" width="100%"></p>
-<p>The method to approach such an endgame is similar to that in <a href="https://lievenlebruyn.github.io/neverendingbooks/a-colgo-endgame">COLgo</a>. First we remove all dead spots from the board.</p>
-<p>What remains, are a 4 spots available only to Right (white) and 5 spots available only to Left (bLack). Further, there a 3 ‘live’ regions: the upper righthand corner and the two lower corners.</p>
-<p>The value of these corners must be computed inductively.</p>
-<p>Here’s the answer:</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/SnortGo3.png" width="100%"></p>
-<p>For example, Right’s best option in the left-most game (corresponding to the upper righthand corner of the endgame) is to put his stone on N12, resulting in a game in which neither player can move (the zero game).</p>
-<p>On the other hand, Left can put a stone at either N11, N12 or N13 leaving a game in which she has two more moves, whereas Right han none (the $2$ game).</p>
-<p>The other positions are computed similarly.</p>
-<p>To get the value of the endgame we have to sum up all these values.</p>
-<p>This can either be done using the addition rule given in ONAG, or by using programs in combinatorial game theory.</p>
-<p>There’s <a href="">Combinatorial Game Suite</a>, developed by Aaron Siegel. But, for some reason I can no longer use it on macOS High Sierra.</p>
-<p>Fortunately, the older program <a href="http://homepages.gac.edu/~wolfe/games/">David Wolfe’s toolkit</a> is still available, and runs on my MacBook.</p>
-<p>The sum game evaluates to $\{ \{3|2 \}|-1 \}$, which is a ‘fuzzy’ game, that is, its value is confused with $0$.</p>
-<p>This means that the first player to move has a winning strategy in the endgame.</p>
-<p>Can you spot the (unique) winning move for Right (white) and one (of two) winning move for Left (bLack)?</p>
-<p><strong>Spoiler alert</strong> : solution in the comments.</p>
+			<p>Nimbers is a 2-person game, winnable only if you understand the arithmetic of the finite fields $\mathbb{F}_{2^{2^n}} $ associated to Fermat 2-powers.</p>
+<p>It is played on a rectangular array (say a portion of a Go-board, for practical purposes) having a finite number of stones at distinct intersections. Here’s a typical position</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers1.jpg"></p>
+<p>The players alternate making a move, which is either</p>
+<ul>
+<li>removing one stone, or  </li>
+<li>moving a stone to a spot on the same row (resp. the same column) strictly to the left (resp. strictly lower), and if there’s already a stone on this spot, both stones are removed, or  </li>
+<li>adding stones to the empty corners of a rectangle having as its top-right hand corner a chosen stone and removing stones at the occupied corners  </li>
+</ul>
+<p>Here we illustrate two possible moves from the above position, in the first we add two new stones and remove 2 existing stones, in the second we add three new stones and remove only the top right-hand stone.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers2.jpg"></p>
+<p>As always, the last player able to move wins the game!</p>
+<p>Note that Nimbers is equivalent to Lenstra’s ‘turning corners’-game (as introduced in his paper <a href="https://openaccess.leidenuniv.nl/bitstream/1887/2125/1/346_027.pdf">Nim-multiplication</a> or mentioned in Winning Ways Chapter 14, page 473).</p>
+<p>If all stones are placed on the left-most column (or on the bottom row) one quickly realizes that this game reduces to classical <a href="http://en.wikipedia.org/wiki/Nim">Nim</a> with Nim-heap sizes corresponding to the stones (for example, the left-most stone corresponds to a heap of size 3).</p>
+<p>Nim-addition $n \oplus m $ is defined inductively by</p>
+<p>$n \oplus m = mex(n’ \oplus m,n \oplus m’) $</p>
+<p>where $n’ $ is any element of ${ 0,1,\ldots,n-1 } $ and $m’ $ any element of ${ 0,1,\ldots,m-1 } $ and where ‘mex’ stands for Minimal EXcluded number, that is the smallest natural number which isn’t included in the set. Alternatively, one can compute $n \oplus m $ buy writing $n $ and $m $ in binary and add these binary numbers without carrying-over. It is well known that a winning strategy for Nim tries to shorten one  Nim-heap  such that the Nim-addition of the heap-sizes equals zero.</p>
+<p>This allows us to play Nimber-endgames, that is, when all the stones have been moved to  the left-column or the bottom row.</p>
+<p>To evaluate general Nimber-positions it is best to add another row and column, the coordinate axes of the array</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers3.jpg"></p>
+<p>and so our stones lie at positions (1,3), (4,7), (6,4), (10,3) and (14,8). In this way all legal moves follow the rectangle-rule when we allow rectangles to contain corners on the added coordinate axes. For example, removing a stone is achieved by taking a rectangle with two sides on the  added axes, and, moving a stone to the left (or the bottom) is done by taking a rectangle with one side at the x-axes (resp. the y-axes)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers4.jpg"></p>
+<p>However, the added stones on the coordinate axes are considered dead and may be removed from the game. This observation allows us to compute the Grundy number of a stone at position (m,n) to be</p>
+<p>$G(m,n)=mex(G(m’,n’) \oplus G(m’,n) \oplus G(m,n’)~:~0 \leq m’ &lt; m, 0 \leq n’ &lt; n) $</p>
+<p>and so by induction these Grundy numbers are equal to the <a href="http://en.wikipedia.org/wiki/Nimber">Nim-multiplication</a> $G(m,n) = m \otimes n $ where</p>
+<p>$m \otimes n = mex(m’ \otimes n’ \oplus m’ \otimes n \oplus m \otimes n’~:~0 \leq m’ &lt; m, 0 \leq n’ &lt; n) $</p>
+<p>Thus, we can evaluate any Nimbers-position with stone-coordinates smaller than $2^{2^n} $ by calculating in a finite field using the identification (as for example in the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-odd-knights-of-the-round-table.html">odd Knights of the round table-post</a>) $\mathbb{F}_{2^{2^n}} = \{ 0,1,2,\ldots,2^{2^n}-1 \} $</p>
+<p>For example, when all stones lie in a 15×15 grid (as in the example above), all calculations can be performed using</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/16field2.jpg"></p>
+<p>Here, we’ve identified the non-zero elements of $\mathbb{F}_{16} $ with 15-th roots of unity, allowing us to multiply, and we’ve paired up couples $(n,n \oplus 1) $ allowing u to reduce nim-addition to nim-multiplication via</p>
+<p>$n \oplus m = (n \otimes \frac{1}{m}) \otimes (m \oplus 1) $</p>
+<p>In particular, the stone at position (14,8) is equivalent to a Nim-heap of size $14 \otimes 8=10 $. The nim-value of the original position is equal to 8</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers1.jpg"></p>
+<p>Suppose your opponent lets you add one extra stone along the diagonal if you allow her to start the game, where would you have to place it and be certain you will win the game?</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-snortgo-endgame/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-play-nimbers/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-2855 post type-post status-publish format-standard hentry category-games category-number-theory tag-conway tag-fun tag-galois tag-games tag-mac tag-onag tag-ordinals tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/seating-the-first-few-thousand-knights/">Seating the first few thousand Knights</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 3, 2010 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The Knight-seating problems asks for a consistent placing of n-th Knight at an odd root of unity, compatible with the two different realizations of the algebraic closure of the field with two elements.<br>
+The first identifies the multiplicative group of its non-zero elements with the group of all odd complex roots of unity, under complex multiplication. The second uses Conway’s ‘simplicity rules’ to define an addition and multiplication on the set of all ordinal numbers.</p>
+<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-odd-knights-of-the-round-table.html">odd Knights of the round table</a>-problem asks for a specific one-to-one correspondence between two realizations of ‘the’ algebraic closure $\overline{\mathbb{F}_2} $ of the field of two elements.</p>
+<p>The first identifies the multiplicative group of its non-zero elements with the group of all odd complex roots of unity, under complex multiplication. The addition on $\overline{\mathbb{F}_2} $ is then recovered by inducing an involution on the odd roots, pairing the one corresponding to x to the one corresponding to x+1.</p>
+<p>The second uses Conway’s ‘simplicity rules’ to define an addition and multiplication on the set of all ordinal numbers. Conway proves in <a href="http://en.wikipedia.org/wiki/On_Numbers_and_Games">ONAG</a> that this becomes an algebraically closed field of characteristic two and that $\overline{\mathbb{F}_2} $ is the subfield of all ordinals smaller than $\omega^{\omega^{\omega}} $. The finite ordinals (the natural numbers) form the quadratic closure of $\mathbb{F}_2 $.</p>
+<p>On the natural numbers the Conway-addition is binary addition without carrying and Conway-multiplication is defined by the properties that two different Fermat-powers $N=2^{2^i} $ multiply as they do in the natural numbers, and, Fermat-powers square to its sesquimultiple, that is $N^2=\frac{3}{2}N $. Moreover, all natural numbers smaller than $N=2^{2^{i}} $ form a finite field $\mathbb{F}_{2^{2^i}} $. Using distributivity, one can write down a multiplication table for all 2-powers.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nim2powers.jpg"><br>
+</center>
+<p>The Knight-seating problems asks for a consistent placing of n-th Knight $K_n $ at an odd root of unity, compatible with the two different realizations of $\overline{\mathbb{F}_2} $. Last time, we were able to place the first 15 Knights as below, and asked where you would seat $K_{16} $</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/Knights16.jpg"><br>
+</center>
+<p>$K_4 $ was placed at $e^{2\pi i/15} $ as 4 was the smallest number generating the ‘Fermat’-field $\mathbb{F}_{2^{2^2}} $ (with multiplicative group of order 15) subject to the compatibility relation with the generator 2 of the smaller Fermat-field $\mathbb{F}_2 $ (with group of order 15) that $4^5=2 $.</p>
+<p>To include the next Fermat-field $\mathbb{F}_{2^{2^3}} $ (with multiplicative group of order 255) consistently, we need to find the smallest number n generating the multiplicative group and satisfying the compatibility condition $n^{17}=4 $. Let’s first concentrate on finding the smallest generator : as 2 is a generator for 1st Fermat-field $\mathbb{F}_{2^{2^1}} $ and 4 a generator for the 2-nd Fermat-field $\mathbb{F}_{2^{2^2}} $ a natural conjecture might be that 16 is a generator for the 3-rd Fermat-field $\mathbb{F}_{2^{2^3}} $ and, more generally, that $2^{2^i} $ would be a generator for the next field $\mathbb{F}_{2^{2^{i+1}}} $.</p>
+<p>However, an “exercise” in the 1978-paper by Hendrik Lenstra <a href="https://openaccess.leidenuniv.nl/bitstream/1887/2125/1/346_027.pdf">Nim multiplication</a> asks : “Prove that $2^{2^i} $ is a primitive root in the field $\mathbb{F}_{2^{2^{i+1}}} $ if and only if i=0 or 1.”</p>
+<p>I’ve struggled with several of the ‘exercises’ in Lenstra’s paper to the extend I feared Alzheimer was setting in, only to find out, after taking pen and paper and spending a considerable amount of time calculating, that they are indeed merely exercises, when looked at properly… (Spoiler-warning : stop reading now if you want to go through this exercise yourself).</p>
+<p>In the picture above I’ve added in red the number $x(x+1)=x^2+1 $ to each of the involutions. Clearly, for each pair these numbers are all distinct and we see that for the indicated pairing they make up all numbers strictly less than 8.</p>
+<p>By Conway’s simplicity rules (or by checking) the pair (16,17) gives the number 8. In other words, the equation<br>
+$x^2+x+8 $ is an irreducible polynomial over $\mathbb{F}_{16} $ having as its roots in $\mathbb{F}_{256} $ the numbers 16 and 17. But then, 16 and 17 are conjugated under the Galois-involution (the Frobenius $y \mapsto y^{16} $). That is, we have $16^{16}=17 $ and $17^{16}=16 $ and hence $16^{17}=8 $. Now, use the multiplication table in $\mathbb{F}_{16} $ given in the previous post (or compute!) to see that 8 is of order 5 (and NOT a generator). As a consequence, the multiplicative order of 16 is 5×17=85 and so 16 cannot be a generator in $\mathbb{F}_{256} $.<br>
+For general i one uses the fact that $2^{2^i} $ and $2^{2^i}+1 $ are the roots of the polynomial $x^2+x+\prod_{j&lt;i} 2^{2^j} $ over $\mathbb{F}_{2^{2^i}} $ and argues as before.</p>
+<p>Right, but then what is the minimal generator satisfying $n^{17}=4 $? By computing we see that the pairings of all numbers in the range 16…31 give us all numbers in the range 8…15 and by the above argument this implies that the 17-th powers of all numbers smaller than 32 must be different from 4. But then, the smallest candidate is 32 and one verifies that indeed $32^{17}=4 $ (use the multiplication table given before).</p>
+<p>Hence, we must place Knight $K_{32} $ at root $e^{2 \pi i/255} $ and place the other Knights prior to the 256-th at the corresponding power of 32. I forgot the argument I used to find-by-hand the requested place for Knight 16, but one can verify that $32^{171}=16 $ so we seat $K_{16} $ at root $e^{342 \pi i/255} $.</p>
+<p>But what about Knight $K_{256} $? Well, by this time I was quite good at squaring and binary representations of integers, but also rather tired, and decided to leave that task to the computer.</p>
+<p>If we denote Nim-addition and multiplication by $\oplus $ and $\otimes $, then Conway’s simplicity results in ONAG establish a field-isomorphism between $~(\mathbb{N},\oplus,\otimes) $ and the field $\mathbb{F}_2(x_0,x_1,x_2,\ldots ) $ where the $x_i $ satisfy the Artin-Schreier equations</p>
+<p>$x_i^2+x_i+\prod_{j &lt; i} x_j = 0 $</p>
+<p>and the i-th Fermat-field $\mathbb{F}_{2^{2^i}} $ corresponds to $\mathbb{F}_2(x_0,x_1,\ldots,x_{i-1}) $. The correspondence between numbers and elements from these fields is given by taking $x_i \mapsto 2^{2^i} $. But then, wecan write every 2-power as a product of the $x_i $ and use the binary representation of numbers to perform all Nim-calculations with numbers in these fields.</p>
+<p>Therefore, a quick and dirty way (and by no means the most efficient) to do Nim-calculations in the next Fermat-field consisting of all numbers smaller than 65536, is to use <a href="http://www.sagemath.org/">sage</a> and set up the field $\mathbb{F}_2(x_0,x_1,x_2,x_3) $ by</p>
+<pre>
+R. =GF(2)[]
+S.=R.quotient((x^2+x+1,y^2+y+x,z^2+z+x*y,t^2+t+x*y*z))
+</pre>
+<p>To find the smallest number generating the multiplicative group and satisfying the additional compatibility condition $n^{257}=32 $ we have to find the smallest binary number $i_1i_2 \ldots i_{16} $ (larger than 255) satisfying</p>
+<pre>
+(i1*a*b*c*t+i2*b*c*t+i3*a*c*t+i4*c*t+i5*a*b*t+i6*b*t+
+i7*a*t+i8*t+i9*a*b*c+i10*b*c+i11*a*c+i12*c+i13*a*b+
+i14*b+i15*a+i16)^257=a*c
+</pre>
+<p>It takes a 2.4GHz 2Gb-RAM MacBook not that long to decide that the requested generator is 1051 (killing another optimistic conjecture that these generators might be 2-powers). So, we seat Knight<br>
+$K_{1051} $ at root $e^{2 \pi i/65535} $ and can then arrange seatings for all Knight queued up until we reach the 65536-th! In particular, the first Knight we couldn’t place before, that is Knight $K_{256} $, will be seated at root $e^{65826 \pi i/65535} $.</p>
+<p>If you’re lucky enough to own a computer with more RAM, or have the patience to make the search more efficient and get the seating arrangement for the next Fermat-field, please drop a comment.</p>
+<p>I’ll leave you with another Lenstra-exercise which shouldn’t be too difficult for you to solve now : “Prove that $x^3=2^{2^i} $ has three solutions in $\mathbb{N} $ for each $i \geq 2 $.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/seating-the-first-few-thousand-knights/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-1208 post type-post status-publish format-standard hentry category-games category-groups tag-puzzle entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/can-oids-save-group-theory-101/">can -oids save group-theory 101?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 15, 2009 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Two questions from my last group-theory 101 exam:</p>
+<p>(a) : What are the Jordan-Holder components of the Abelian group $\mathbb{Z}/20 \mathbb{Z} $?</p>
+<p>(b) : Determine the number of order 7 elements in a simple group of order 168.</p>
+<p>Give these to any group of working mathematicians, and, I guess all of them will solve (a), whereas the number of correct solutions to (b) will be (substantially) smaller.</p>
+<p>Guess what? All(!) my students solved (b) correctly, whereas almost none of them had anything sensible to say about (a). A partial explanation is that they had more drill-exercises applying the Sylow-theorems than ones concerning the Jordan-Holder theorem.</p>
+<p>A more fundamental explanation is that (b) has to do with sub-structures whereas (a) concerns quotients. Over the years I’ve tried numerous methods to convey the quotient-idea : putting things in bags, dividing a big group-table into smaller squares, additional lessons on relations, counting modulo numbers … No method appears to have an effect, lasting until the examination.</p>
+<p>At the moment I’m seriously considering to rewrite the entire course, ditching quotients and using them only in disguise via <a href="http://en.wikipedia.org/wiki/Groupoid">groupoids</a>. Before you start bombarding me with comments, I’m well aware of the problems inherent in this approach.</p>
+<p>Before you do groupoids, students have to know some basic category theory. But that’s ok with me. Since last year it has been decided that I should sacrifice the first three weeks of the course telling students the basics of sets, maps and relations. After this, the formal definition of a category will appear more natural to them than the definition of a group, not? Besides, most puzzle-problems I use to introduce groups are actually examples of groupoids…</p>
+<p>But then, what are the main theorems on finite groupoids? Well, I can see the <a href="http://ncatlab.org/nlab/show/groupoid+cardinality">groupoid cardinality</a> result, giving you in one stroke <a href="http://en.wikipedia.org/wiki/Lagrange_theorem_(group_theory)">Lagrange’s theorem</a> as well as the orbit-counting method. From this one can then prove the remaining classical group-results such as Cauchy and the Sylows, but perhaps there are more elegant approaches?</p>
+<p>Have you seen a first-year group-theory course starting off with groupoids? Do you know an elegant way to prove a classical group-result using groupoids?</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/can-oids-save-group-theory-101/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -295,8 +376,6 @@ Ford: Dave is a neutral.</p>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/games/page/4/">4</a>
 <span aria-current="page" class="page-numbers current">5</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/games/page/6/">6</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/games/page/10/">10</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/games/page/6/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -312,7 +391,7 @@ Ford: Dave is a neutral.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7603</span>
+        <span class="ssp-id" style="display:none">1208</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

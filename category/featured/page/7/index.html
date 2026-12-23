@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,124 +147,208 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-385 post type-post status-publish format-standard hentry category-featured tag-riemann entry">
+	<div class="post-250 post type-post status-publish format-standard hentry category-featured tag-arty entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/music-of-the-primes-1/">music of the primes (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-cat-called-ceilidh/">A cat called CEILIDH</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 13, 2008 by lieven	</p>
+		Published January 7, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>This semester, I’m running a 3rd year course on Marcus du Sautoy’s <a href="http://www.amazon.com/Music-Primes-Searching-Greatest-Mathematics/dp/0066210704">The music of the primes</a>. The concept being that students may suggest topics, merely sketched in the book, and then we’ll go a little deeper into them.</p>
-<p>I’ve been <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/music-of-the-primes.html">rather critical</a> about the book before, but, rereading it last week (and knowing a bit better the limitations of bringing mathematics to the masses…) I think du Sautoy did a great job. Sure, it focusses too much on people and places and too little on mathematics, but that goes with the format.</p>
-<p>I wanted to start off gently by playing the open-university <a href="http://www.amazon.co.uk/Music-Primes-David-Okuefuna/dp/0749225955">dvd-series</a> so that students would have a very rough outline of the book from the very start (as well as a mental image to some of the places mentioned, such as Bletchley Park, the IAS, Gottingen…). However, the vagueness of it all seemed to work on their nerves … in particular the trumpet scenes</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/musprimes.jpg"></p>
-<p>Afterwards, they demanded that I should explain next week what on earth the zeroes of the Riemann zeta function had to do with counting primes and what all this nonsensical ‘music of the primes’ was about.</p>
-<p>Well, here is the genuine music of the primes (taken from the <a href="http://math.ucsb.edu/~stopple/explicit.html">Riemann page</a> by Jeffrey Stopple whose excellent introductory text <a href="http://www.amazon.com/exec/obidos/tg/detail/-/0521012538/qid=1057169179/sr=1-1/ref=sr_1_1/103-7769402-2215017?v=glance&amp;s=books">A Primer of Analytic Number Theory</a> I’ll use to show them some concrete stuff (they have their first course on complex analysis also this semester, so I cannot go too deep into it).</p>
-<p></p><center><br>
-<embed src="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/7/DATA/primesmusic.wav" width="240" height="16" autoplay="false" controller="true" pluginspage="http://www.apple.com/quicktime/download/"><br>
-<br>
-</center>
-<p>Jeffrey writes “This sound is best listened to with headphones or external speakers. For maximum effect, play it LOUD.” But, what is the story behind it?</p>
-<p>The Von Mangoldt function $\Lambda(n) $ assigns $log(p) $ whenever $n=p^k $ is a prime power and zero otherwise. One can then consider the function</p>
-<p>$\Psi(x) = \frac{1}{2}(\sum_{n &lt; x} \Lambda(n) + \sum_{n \leq x} \Lambda(n)) $</p>
-<p>which makes a jump at prime power values and the jump-size depends on the prime. Here is a graph of its small values</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/vonmangoldt1.jpg" style="float:left;margin-right:10px;"> It’s not quite the function $\pi(x) $ (counting the number of primes smaller than x) but it sure contains enough information to obtain this provided we have a way of describing $\Psi(x) $.</p>
-<p>The Riemann zeta function (or rather $~(s-1)\zeta(s) $) has two product descriptions, the Hadamard product formula (running over all zeroes, both the trivial ones at $-2n $ and those in the critical strip), which is valid for all complex s and the Euler product valid for all $Re(s) &gt; 1 $. This will allow us to calculate in two different ways $\zeta'(s)/\zeta(s) $ which in turn allows us to have an explicit description of $\Psi(s) $ known as the Von Mangoldt formula</p>
-<p>$\Psi(x) = x – \frac{1}{2}log(1 – \frac{1}{x^2}) – log(2 \pi) – \sum_{\rho} \frac{x^{\rho}}{\rho} $</p>
-<p>where only the last term depends on the zeta-zeroes $\rho $ lying in the critical strip (and conjecturally all lying on the line $Re(x) = \frac{1}{2} $. The first few terms (those independent of the zeroes) give a continuous approximation of $\Psi(x) $ but how on earth can we get from that approxamation (on the left) to the step-like function itself (on the right)?</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/vonmangoldt2.jpg" width="240"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/vonmangoldt1.jpg" width="240"><br>
-</center>
-<p></p>
-<p>We can group together zeta-zeroes $\rho=\beta + i \gamma $ with their comlex conjugate zeroes $\overline{\rho} $ and then one shows that the attribution to the Von Mangoldt formula is</p>
-<p>$\frac{x^{\rho}}{\rho} + \frac{x^{\overline{\rho}}}{\overline{rho}} = \frac{2 x^{\beta}}{| \rho | }cos(\gamma log(x) – arctan(\gamma/\beta)) $</p>
-<p>Ignoring the term $x^{\beta} $ this is a peridodic function with amplitude $2/| \rho | $ (so getting smaller for larger and larger zeroes) and period $2\pi/ \gamma $. If the Riemann hypothesis holds (meaning that $\beta=1/2 $ for all zeroes) one can even split a term in this contribution of every zero as a sort of ‘universal amplitude’. What is left is then a sum of purely periodic functions which a physicist will view as a superposition of (sound) waves and that is the <strong>music</strong> played by the primes!</p>
-<p>Below, a video of the influence of adding the first 100 zeroes to a better and better approximation of $\Psi(x) $ (again taken from the Riemann page by Jeffrey Stopple). Surely watching the video will convince anyone of the importance of the Riemann zeta-zeroes to the prime-counting problem..</p>
-<p></p>
-<p></p><center><br>
-<embed src="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/7/DATA/iexplicit.mov" width="288" height="304" scale="1" playeveryframe="true" autoplay="false" controller="true" pluginspage="http://www.apple.com/quicktime/download/"><br>
-<br>
-</center>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/catceilidh.jpg" style="float:left;margin-right:10px;"> We will see later that the cyclic subgroup $T_6 \subset \mathbb{F}_{p^6}^* $ is a <strong>2-dimensional torus</strong>.</p>
+<p>Take a finite set of polynomials $f_i(x_1,\ldots,x_k) \in \mathbb{F}_p[x_1,\ldots,x_k] $ and consider for every fieldextension $\mathbb{F}_p \subset \mathbb{F}_q $ the set of all k-tuples  satisfying all these polynomials and call this set</p>
+<p>$X(\mathbb{F}_q) = { (a_1,\ldots,a_k) \in \mathbb{F}_q^k~:~f_i(a_1,\ldots,a_k) = 0~\forall i } $</p>
+<p>Then, $T_6 $ being a 2-dimensional torus roughly means that we can find a system of polynomials such that<br>
+$T_6 = X(\mathbb{F}_p) $ and over the algebraic closure $\overline{\mathbb{F}}_p $ we have $X(\overline{\mathbb{F}}_p) = \overline{\mathbb{F}}_p^* \times \overline{\mathbb{F}}_p^* $ and $T_6 $ is a subgroup of this product group.</p>
+<p>It is known that all 2-dimensional tori are <strong>rational</strong>. In particular, this means that we can write down maps defined by rational functions (fractions of polynomials) $f~:~T_6 \rightarrow \mathbb{F}_p \times \mathbb{F}_p $ and $j~:~\mathbb{F}_p \times \mathbb{F}_p \rightarrow T_6 $ which define a bijection between the points where f and j are defined (that is, possibly excluding zeroes of polynomials appearing in denumerators in the definition of the maps f or j). But then, we can use to map f to represent ‘most’ elements of $T_6 $ by just 2 pits, exactly as in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=243">XTR-system</a>.</p>
+<p>Making the rational maps f and j explicit and checking where they are ill-defined is precisely what <a href="http://www.math.uci.edu/~krubin/">Karl Rubin</a> and <a href="http://www.math.uci.edu/~asilverb/">Alice Silverberg</a> did in their <strong>CEILIDH-system</strong>. The acronym CEILIDH (which they like us to pronounce as ‘cayley’) stands for <strong>Compact Efficient Improves on LUC, Improves on Diffie-Hellman</strong>…</p>
+<p>A <a href="http://en.wikipedia.org/wiki/Ceilidh">Cailidh</a> is a Scots Gaelic word meaning ‘visit’ and stands for a ‘traditional Scottish gathering’.</p>
+<blockquote><p>Between 1997 and 2001 the Scottish ceilidh grew in popularity again amongst youths. Since then a subculture in some Scottish cities has evolved where some people attend ceilidhs on a regular basis and at the ceilidh they find out from the other dancers when and where the next ceilidh will be. <br>
+Privately organised ceilidhs are now extremely common, where bands are hired, usually for evening entertainment for a wedding, birthday party or other celebratory event. These bands vary in size, although are commonly made up of between 2 and 6 players. The appeal of the Scottish ceilidh is by no means limited to the younger generation, and dances vary in speed and complexity in order to accommodate most age groups and levels of ability.</p></blockquote>
+<p>Anyway, let us give the details of the Rubin-Silverberg approach. Take a large prime number p congruent to 2,6,7 or 11 modulo 13 and such that $\Phi_6(p)=p^2-p+1 $ is again a prime number. Then, if $\zeta $ is a 13-th root of unity we have that $\mathbb{F}_{p^{12}} = \mathbb{F}_p(\zeta) $. Consider the elements</p>
+<p>$\begin{cases} z = \zeta + \zeta^{-1} \\ y = \zeta+\zeta^{-1}+\zeta^5+\zeta^{-5} \end{cases} $</p>
+<p>Then, for every $~(u,v) \in \mathbb{F}_p \times \mathbb{F}_p $ define the map $j $ to $T_6 $ by</p>
+<p>$j(u,v) = \frac{r-s \sqrt{13}}{r+s \sqrt{13}} \in T_6 $</p>
+<p>and one can verify that this is indeed an element of $T_6 $ provided we take</p>
+<p>$\begin{cases} r = (3(u^2+v^2)+7uv+34u+18v+40)y^2+26uy-(21u(3+v)+9(u^2+v^2)+28v+42) \\<br>
+s = 3(u^2+v^2)+7uv+21u+18v+14 \end{cases} $</p>
+<p>Conversely, for $t \in T_6 $ write $t=a + b \sqrt{13} $ using the basis $\mathbb{F}_{p^6} = \mathbb{F}_{p^3}1 \oplus \mathbb{F}_{p^3} \sqrt{13} $, so $a,b \in \mathbb{F}_{p^3} $ and consequently write</p>
+<p>$\frac{1+a}{b} = w y^2 + u (y + \frac{y^2}{2}) + v $</p>
+<p>with $u,v,w \in \mathbb{F}_p $ using the basis ${ y^2.y+\frac{y^2}{2},1 } $ of $\mathbb{F}_{p^3}/\mathbb{F}_p $. Okay, then the invers of $j $ iis the map $f~:~T_6 \rightarrow \mathbb{F}_p \times \mathbb{F}_p $ given by</p>
+<p>$f(t) = (\frac{u}{w+1},\frac{v-3}{w+1}) $</p>
+<p>and it takes some effort to show that f and j are indeed each other inverses, that j is defined on all points of $\mathbb{F}_p \times \mathbb{F}_p $ and that f is defined everywhere except at the two points<br>
+${ 1,-2z^5+6z^3-4z-1 } \subset T_6 $. Therefore, as long as we avoid these two points in our Diffie-Hellman key exchange, we can perform it using just $2=\phi(6) $ pits : I will send you $f(g^a) $ allowing you to compute our shared key $f(g^{ab}) $ or $g^{ab} $ from my data and your secret number b.</p>
+<p>But, where’s the cat in all of this? Unfortunately, the cat is dead…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ceilidh.jpg" width="500"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/music-of-the-primes-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-cat-called-ceilidh/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-378 post type-post status-publish format-standard hentry category-featured tag-sudoku entry">
+	</div><div class="post-243 post type-post status-publish format-standard hentry category-featured tag-galois tag-groups entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/there-are-768-micro-sudokubes/">768 micro-sudokubes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/ecstr-aka-xtr/">ECSTR aka XTR</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 4, 2008 by lieven	</p>
+		Published January 5, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Ibrahim Belkadi, one of my first-year group theory students invented the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/mini-sudokube.html">micro-sudokube</a>, that is, a cube having a solution to a micro-sudoku on all its sides such that these solutions share one row along an edge. For example, here are all the solutions for a given central solution. There are 4 of them with ${ a,b } = { 2,3 } $ and ${ c,d } = { 1,4 } $</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube3.jpg" width="500"></p>
-<p>The problem is : how many micro-sudokubes are there? Ibrahim handed in his paper and claims that there are exactly 32 of them, up to relabeling ${ 1,2,3,4 } $, so in all there are $32 \times 24 = 768 $ micro-sudokubes.</p>
-<p>The proof-strategy is as follows. Fix one side and use relabeling to put the solution on that side to be one of 12 canonical forms (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/micro-sudoku.html">this post</a>. Next, work out as above for each of these standard forms in how many ways it can be extended. A nice idea of Ibrahim was to develop a much better notation for micro-sudokubes than the above flattenet-out cube. He uses the fact that a micro-sudokube is entirely determined by the solutions on two opposite sides (check this for yourself). Moreover, fixing one side determines one-half of all the neighboring sides. His notation for the 4 solutions above then becomes</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ibrahim.jpg"></p>
-<p>and he can then use these solutions also in other standard form (the extra notation using the names A,B,C 1-4 for the 12 canonical forms).</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ekster.jpg" style="float:left;margin-right:10px;"> The one thing that makes it hard for an outsider to get through a crypto-paper is their shared passion for using nonsensical abbreviations. ECSTR stands for “Efficient Compact Subgroup Trace Representation” and we are fortunate that <a href="http://en.wikipedia.org/wiki/Arjen_Lenstra">Arjen Lenstra</a> and <a href="http://www.cs.ru.nl/E.Verheul/">Eric Verheul</a> shortened it in their paper <a href="http://www.iacr.org/archive/crypto2000/18800001/18800001.pdf">The XTR public key system</a> to just XTR. As both of them speak Dutch, they will know why Ive chosen a magpie-picture on the left… Btw. there is a nice <a href="http://www.msri.org/publications/ln/msri/2000/crypto/lenstra/1/index.html">MSRI-talk</a> by Lenstra, starting off with a couple of jokes on what ECSTR is NOT meant to abbreviate (one of them being ‘Elliptic Curve Systems Too Risky’… (( I may even start to share their passion… )) ).</p>
+<p>The XTR-system uses safety of $\mathbb{F}_{p^6} $ in the Diffie-Hellman key exchange while transmitting only $2=\phi(6) $ pits. The first question one asks is : why the jump from $N=2 $ from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=241">last time</a> to $N=6 $? Well, remember that (conjecturally) we want to use safety of $\mathbb{F}_q $ for $q=p^N $ while using only $\phi(N) $ pits. That is, we want to have $N log(p) $ large (for safety) while at the same time $\phi(N) log(p) $ small (for efficiency). Thus, the most useful N’s to consider are those in the sequence</p>
+<p>$N=1,~2,~6=2.3,~30=2.3.5,~210=2,3,5,7,~\ldots $</p>
+<p>that is, the products of the first so many prime numbers. The number of elements of the cyclic group  $\mathbb{F}_q^* $ is equal to</p>
+<p>$p^6-1 = (p-1)(p+1)(p^2+p+1)(p^2-p+1) $</p>
+<p>and that the subgroup of order $p-1 $ can be embedded in $\mathbb{F}_p^* $, that of order $p+1 $ can be embedded in $\mathbb{F}_{p^2}^* $, that of order $p^2+p+1 $ can be embedded in $\mathbb{F}_{p^3}^* $, <strong>BUT</strong> that the subgroup of order $\Phi_6(p)=p^2-p+1 $ <strong>CANNOT</strong> be embedded in any $\mathbb{F}_{p^i}^* $ for $i = 1,2,3 $, or in other words, the $p^2-p+1 $ subgroup is as hard as $\mathbb{F}_{p^6}^* $. So, let us take a generator $g $ of the subgroup $T_6 $ of order $p^2-p+1 $ and do the Diffie-Hellman trick with it in a modified manner.</p>
+<p>Galois groups of finite fields are cyclic and generated by the <strong>Frobenius</strong> $x \mapsto x^p $. In particular, the Galois group $Gal(\mathbb{F}_{p^6}/\mathbb{F}_{p^2}) = C_3 $ is cyclic of order three and consists of the auromorphisms ${ 1=id, \sigma = (x \mapsto x^{p^2}), \sigma^2 = (x \mapsto x^{p^4}) } $, so the corresponding <strong>trace map</strong> is given by</p>
+<p>$Tr~:~\mathbb{F}_{p^6} \rightarrow \mathbb{F}_{p^2} \qquad Tr(x) = x + x^{p^2} + x^{p^4} $</p>
+<p>So, how do we perform our key-exchange using my secret number $a $ and yours $b $? Well, I’ll send you $Tr(g^a) $ and as this is an element of the quadratic extension $\mathbb{F}_{p^2} $ I’ll need just 2 pits instead of 6 and you will send me likewise $Tr(g^b) $. I claim that the common key we (and only we) can compute is $Tr(g^{ab}) $. How does this work?</p>
+<p>Given any element $x \in T_6 \subset \mathbb{F}_{p^6}^* $ we can compute the 3-element set $C_x = { x,\sigma(x),\sigma(x^2) } $ and hence the characteristic polynomial<br>
+$~(t-x)(t-\sigma(x))(t-\sigma^2(x)) $</p>
+<p>$ = t^3 – (x+\sigma(x)+\sigma^2(x))t^2 + (x \sigma(x)+ x\sigma^2(x)+\sigma(x)\sigma^2(x))t – x \sigma(x)\sigma^2(x) $</p>
+<p>The first coefficient $x+\sigma(x)+\sigma^2(x) $ is the trace $Tr(x) $ and the second and third coefficients are respectively $Tr(x \sigma(x)) $ and the <strong>norm</strong> $N(x) $. Now, if $x \in T_6 $ one can show that</p>
+<p>$Tr(x \sigma(x)) = Tr(x)^p $ and $N(x)=1 $</p>
+<p>That is, from knowing only $Tr(x) $ we can compute the characteristic polynomial and hence recover the 3-element set ${ h,\sigma(h),\sigma^2(h) } $!</p>
+<p>If I give you $Tr(g^a) $ you can compute from it the 3-set ${ g^a,\sigma(g^a),\sigma^2(g^a) } $ and raise them all the the b-th power (b being your secret number) to obtain</p>
+<p>${ g^{ab},\sigma(g^a)^b,\sigma^2(g^a)^b } = { g^{ab},\sigma(g^{ab}),\sigma^2(g^{ab}) } $</p>
+<p>but then you also know our shared key $Tr(g^{ab}) = g^{ab}+\sigma(g^{ab})+\sigma^2(g^{ab}) $… Done!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/there-are-768-micro-sudokubes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/ecstr-aka-xtr/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-382 post type-post status-publish format-standard hentry category-featured tag-connes tag-representations entry">
+	</div><div class="post-241 post type-post status-publish format-standard hentry category-featured tag-cryptography entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/abc-on-adelic-bost-connes/">abc on adelic Bost-Connes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/key-compression/">key-compression</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 2, 2008 by lieven	</p>
+		Published January 4, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The adelic interpretation of the Bost-Connes Hecke algebra $\mathcal{H} $ is based on three facts we’ve learned so far :</p>
-<ol>
-<li>
-<p>The diagonal embedding of the rational numbers $\delta~:~\mathbb{Q} \rightarrow \prod_p \mathbb{Q}_p $ has its image in the adele ring $\mathcal{A} $. ( <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">details</a> )</p>
-</li>
-<li>
-<p>There is an exact sequence of semigroups $1 \rightarrow \mathcal{G} \rightarrow \mathcal{I} \cap \mathcal{R} \rightarrow \mathbb{N}^+_{\times} \rightarrow 1 $ where $\mathcal{I} $ is the idele group, that is the units of $\mathcal{A} $, where $\mathcal{R} = \prod_p \mathbb{Z}_p $ and where $\mathcal{G} $ is the group (!) $\prod_p \mathbb{Z}_p^* $. ( <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/adeles-and-ideles.html">details</a> )</p>
-</li>
-<li>
-<p>There is an isomorphism of additive groups $\mathbb{Q}/\mathbb{Z} \simeq \mathcal{A}/\mathcal{R} $. ( <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">details</a> )</p>
-</li>
-</ol>
-<p>Because $\mathcal{R} $ is a ring we have that $a\mathcal{R} \subset \mathcal{R} $ for any $a=(a_p)_p \in \mathcal{I} \cap \mathcal{R} $. Therefore, we have an induced ‘multiplication by $a $’ morphism on the additive group $\mathcal{A}/\mathcal{R} \rightarrow^{a.} \mathcal{A}/\mathcal{R} $ which is an epimorphism for all $a \in \mathcal{I} \cap \mathcal{R} $.</p>
-<p>In fact, it is easy to see that the equation $a.x = y $ for $y \in \mathcal{A}/\mathcal{R} $ has precisely $n_a = \prod_p p^{d(a)} $ solutions. In particular, for any $a \in \mathcal{G} = \prod_p \mathbb{Z}_p^* $, multiplication by $a $ is an isomorphism on $\mathcal{A}/\mathcal{R} = \mathbb{Q}/\mathbb{Z} $.</p>
-<p>But then, we can form the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/bc-stands-for-bi-crystalline-graded.html">crystalline semigroup graded</a> skew-group algebra $\mathbb{Q}(\mathbb{Q}/\mathbb{Z}) \bowtie (\mathcal{I} \cap \mathcal{R}) $. It is the graded vectorspace $\oplus_{a \in \mathcal{I} \cap \mathcal{R}} X_a \mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ with commutation relation<br>
-$Y_{\lambda}X_a = X_a Y_{a \lambda} $ for the base-vectors $Y_{\lambda} $ with $\lambda \in \mathbb{Q}/\mathbb{Z} $. Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">last time</a> we need to use approximation (or the Chinese remainder theorem) to determine the class of $a \lambda $ in $\mathbb{Q}/\mathbb{Z} $.</p>
-<p>We can also extend it to a bi-crystalline graded algebra because multiplication by $a \in \mathcal{I} \cap \mathcal{R} $ has a left-inverse which determines the commutation relations $Y_{\lambda} X_a^* = X_a^* (\frac{1}{n_a})(\sum_{a.\mu = \lambda} Y_{\mu}) $. Let us call this bi-crystalline graded algebra $\mathcal{H}_{big} $, then we have the following facts</p>
-<ol>
-<li>
-<p>For every $a \in \mathcal{G} $, the element $X_a $ is a unit in $\mathcal{H}_{big} $ and $X_a^{-1}=X_a^* $. Conjugation by $X_a $ induces on the subalgebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ the map $Y_{\lambda} \rightarrow Y_{a \lambda} $.</p>
-</li>
-<li>
-<p>Using the diagonal embedding $\delta $ restricted to $\mathbb{N}^+_{\times} $ we get an embedding of algebras $\mathcal{H} \subset \mathcal{H}_{big} $ and conjugation by $X_a $ for any $a \in \mathcal{G} $ sends $\mathcal{H} $ to itself. However, as the $X_a \notin \mathcal{H} $, the induced automorphisms are now outer!</p>
-</li>
-</ol>
-<p>Summarizing : the Bost-Connes Hecke algebra $\mathcal{H} $ encodes a lot of number-theoretic information :</p>
-<ul>
-<li>the <strong>additive</strong> structure is encoded in the sub-algebra which is the group-algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $  </li>
-<li>the <strong>multiplicative</strong> structure in encoded in the epimorphisms given by multiplication with a positive natural number (the commutation relation with the $X_m $  </li>
-<li>the <strong>automorphism group</strong> of $\mathbb{Q}/\mathbb{Z} $ extends to outer automorphisms of $\mathcal{H} $  </li>
-</ul>
-<p>That is, the Bost-Connes algebra can be seen as a <strong>giant mashup</strong> of number-theory of $\mathbb{Q} $. So, if one can prove something specific about this algebra, it is bound to have interesting number-theoretic consequences.</p>
-<p>But how will we study $\mathcal{H} $? Well, the bi-crystalline structure of it tells us that $\mathcal{H} $ is a ‘good’-graded algebra with part of degree one the group-algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $. This group-algebra is a formally smooth algebra and we study such algebras by studying their finite dimensional representations.</p>
-<p>Hence, we should study ‘good’-graded formally smooth algebras (such as $\mathcal{H} $) by looking at their <strong>graded</strong> representations. This will then lead us to Connes’ “fabulous states”…</p>
+			<p>The main application of tori to cryptography is <strong>to exchange keys more efficiently while preserving the same security standards</strong>.</p>
+<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=240">Diffie-Hellman key-exchange</a> one interchanges elements of the finite field $\mathbb{F}_q $ where $q=p^N $ is a prime-power of a large prime number $p $. If we call an element of the prime field $\mathbb{F}_p $ a <strong>pit</strong> (similar to <strong>bit</strong> when $p=2 $) then we can measure transmssions in pits. An element $h \in \mathbb{F}_q $ requires N pits, for we can write the finite field as the quotient of ring of polynomials $\mathbb{F}_p[x] $</p>
+<p>$\mathbb{F}_q = \frac{\mathbb{F}_p[x]}{(f(x))} $</p>
+<p>modulo an _irreducible_ polynomial $f(x) $ of degree N. Hence, any $h \in \mathbb{F}_q $ can be written as a polynomial of degree $&lt; N $,<br>
+$h = a_1 + a_2 x + \ldots + a_N x^{N-1} $<br>
+with all $a_i \in \mathbb{F}_p $, so we can represent $h=(a_1,a_2,\ldots,a_N) $ as N pits. Now, we are going to limit this number of pits (from $N $ to about $\phi(N) $ where $\phi $ is the <a href="http://en.wikipedia.org/wiki/Euler's_totient_function">Euler totient function</a>, that is the number of integers smaller than N and coprime to it) by restricting the elements $h $ to be transfered to a <strong>subgroup</strong> of the group of units of the finite field $\mathbb{F}_q^* $ while not compromising on the security of the public key system (the large order of the basic element $g \in \mathbb{F}_q^* $ of which $h $ is a power).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/hilbertTori.jpg" style="float:left;margin-right:10px;"> To see that this is indeed possible, let us consider the easiest case (that of $N=2 $) and keep the discussion tori-free (those of you who know more will realize that <a href="http://en.wikipedia.org/wiki/Hilbert's_Theorem_90">Hilbert’s Satz 90</a> is never too far away…). If $q=p^2 $ then the order of the cyclic group $\mathbb{F}_q^* $ is $p^2-1 = (p-1)(p+1) $ so in order to get a safe system let us choose the large prime number $p $ such that also <a href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/7/p1">tex</a>/2=r $ is a prime number.</p>
+<p>Right, now define $T_2 $ to be the subgroup of $\mathbb{F}_q^* $ of order $p+1 $ and let $g $ be a generator of it that we will use in the Diffie-Hellman exchange. Can we describe the element of $T_2 $ (our torus in disguise)? Take $d \in \mathbb{F}_p^* $ a non-square element, then we can write<br>
+$\mathbb{F}_q = \mathbb{F}_p(\sqrt{d}) $ and $T_2 = { a+b\sqrt{d}~:~(a+b\sqrt{d})^{p+1}=1 } $ (here, $a,b \in \mathbb{F}_p $). But we claim that<br>
+$~(a+b\sqrt{d})^p = a -b \sqrt{d} $. Indeed, $a^p=a,b^p=b $ and from <a href="http://en.wikipedia.org/wiki/Fermat's_little_theorem">Fermat’s little theorem</a> we deduce that</p>
+<p>$ -1 = (\frac{d}{p}) \equiv d^{\frac{p-1}{2}}~mod(p) $</p>
+<p>where the middle term is the <a href="http://en.wikipedia.org/wiki/Legendre_symbol">Legendre symbol</a> which is equal to -1 because d was a non-square modulo p. That is, we can then write $T_2 $ as the algebraic variety of dimension one defined over $\mathbb{F}_p $ and given by the equation</p>
+<p>$T_2 = { a+b\sqrt{d} \in \mathbb{F}_q^*~\mid~(a,b) \in \mathbb{F}^2~:~a^2-db^2=1 } $</p>
+<p>Because $T_2 $ is of dimension one over $\mathbb{F}_p $ we can hope that most of its elements can be represented by just <strong>one pit</strong> (instead of the two pits necessary to represent them as elements of $\mathbb{F}_q $). This is indeed the case, for we have explicit maps (in geometric terms, these maps show that $T_2 $ is a <strong>rational</strong> variety)</p>
+<p>$j~:~\mathbb{F}_p \rightarrow T_2~\quad~j(a) = \frac{a+\sqrt{d}}{a-\sqrt{d}}=\frac{a^2+d}{a^2-d}+\frac{2a}{a^2-d}\sqrt{d} $</p>
+<p>which has a well-defined invers on the complement of ${ 1,-1 } $</p>
+<p>$f~:~T_2 – { 1,-1 } \rightarrow \mathbb{F}_p~\quad~f(a+b\sqrt{d}) = \frac{1+a}{b} $</p>
+<p>From the right-hand description of $j(a) $ one deduces that indeed we have that $f(j(a))=a $. Using this we can indeed compress the Diffie-Hellman exchange by a factor 2.</p>
+<p>Instead of giving you the element $g^a \in T_2 $ computed using my secret number a, I’ll send you (using only one pit) the number $f(g^a) \in \mathbb{F}_p $. On this number, you can apply the j-function to recover $g^a $ and then compute the common key $~(g^a)^b = g^{ab} $ using your secret number b). Still, we didnt compromise on security because we used the most difficult elements around in $\mathbb{F}_q^* $. By going to higher dimensional tori one can even improve on the efficiency rate!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/abc-on-adelic-bost-connes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/key-compression/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-240 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-cryptography tag-puzzle tag-rationality entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/tori-crypto-diffie-hellman/">tori &amp; crypto : Diffie-Hellman or GCHQ?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 3, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="http://www.cs.biu.ac.il/~kunyav/">Boris Kunyavskii</a> arXived the paper <a href="http://arxiv.org/abs/0712.4061">Algebraic tori – thirty years after</a> dedicated to the 80th anniversary of V. E. Voskresenskii.  The goal is to give an overview of results of V. E. Voskresenskii on arithmetic and birational properties of algebraic tori which culminated in his monograph “Algebraic Tori” published in Russian 30 years ago. As Ive worked on this stuff a long time ago I glanced through the paper and it contains a nice summary of the work of V.E. Voskresenskii, and later of Jean-Louis Colliot-Thelene, Jean-Jacques Sansuc and David Saltman. To my surprise I also made a guest-appearance and even seem to have a conjecture (??!!). Fortunately the ‘conjecture’ turned out to be correct as was <a href="http://arxiv.org/abs/math/9907168">proved</a> by Nicole Lemire and Martin Lorenz. But a much bigger surprise (at least to me) is contained in the final section of the paper where applications of (stable) rationality of certain tori are given to primality testing and public key cryptography!</p>
+<blockquote><p>In [GPS]<br>
+the authors propose to use a similar idea of compression for using tori<br>
+in an even more recent cryptographic protocol (so-called pairing-based<br>
+cryptography). It is interesting to note that the efficiency (compression factor) of the above mentioned cryptosystems heavily depends on<br>
+rationality of tori under consideration (more precisely, on an explicit<br>
+rational parameterization of the underlying variety). As the tori used<br>
+by Rubin and Silverberg are known to be stably rational, the seemingly abstract question on rationality of a given stably rational torus<br>
+is moving to the area of applied mathematics. The fi&#129;rst challenging<br>
+problem here is to obtain an explicit rational parameterization of the<br>
+8-dimensional torus $T_{30} $ , deïfined over a fi&#129;nite fi&#129;eld k and splitting over<br>
+its cyclic extension L of degree 30. </p>
+<p>This is a particular case of a problem posed by Voskresenskii [Vo77,<br>
+Problem 5.12] 30 years ago. Let us hope that we will not have to wait<br>
+another 30 years for answering this question on a degree 30 extension.</p></blockquote>
+<p>That’s all it takes to get me seriously side-tracked… so the last couple of hours I’ve been reading up on this connection between tori and cryptography. I will spend a couple of posts on these beautiful results. The latest seems to be that, while rationality of $T_{30} $ is still unknown, one can use an explicit stable-rationality description of it to get a better bound than the XTR-system (the system corresponding to the torus $T_{6} $) which in turn is better than the LUC-system (corresponding to $T_2 $), which is turn is twice as efficient as the <a href="http://en.wikipedia.org/wiki/Diffie-Hellman">Diffie-Hellman key exchange system</a>… So let us start gently with the latter one…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/diffiehellman.jpg" style="float:left;margin-right:10px;"> Whitfield Diffie (r.) and Martin Hellman (m.) published in 1976 their public key-exchange system. Take a large prime power $q=p^N $, make it public and consider the finite field $\mathbb{F}_q $ which is known to have a cyclic group of units $\mathbb{F}^*_q $ of order $q-1 $. Now, take $g $ to be an element in it of large order (preferable a generator but that isnt necessary) and also make this element public.</p>
+<p>Now choose a random integer $a $ (your <strong>hidden secret</strong>) and compute the element $g^a \in \mathbb{F}_q $ and publicize this element. Suppose someone else published his/her element $g^b $ constructed from his/her secret integer $b $ then both you and this other person can compute from the published data and their secret numbers the element (the <strong>shared key</strong>)</p>
+<p>$g^{ab}=(g^b)^a = (g^a)^b $</p>
+<p>(because you know $a $ and the published $g^b $ and your correspondent knows $b $ and the published $g^a $) but <strong>nobody else can compute it</strong> from the public-available data only because discrete logarithms cannot be feasibly computed in the group $\mathbb{F}_q^* $. Hellman suggests to call this system the Diffie-Hellman-Merkl key-exchange (via <a href="http://www.livinginternet.com/i/is_crypt_pkc_inv.htm">this link</a>)</p>
+<blockquote><p>The first researchers to discover and publish the concepts of PKC were Whitfield Diffie and Martin Hellman from Stanford University, and Ralph Merkle from the University of California at Berkeley. As so often happens in the scientific world, the two groups were working independently on the same problem — Diffie and Hellman on public key cryptography and Merkle on public key distribution — when they became aware of each other’s work and realized there was synergy in their approaches. In Hellman’s words: “We each had a key part of the puzzle and while it’s true one of us first said X, and another of us first said Y, and so on, it was the combination and the back and forth between us that allowed the discovery.”</p></blockquote>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/williamson.jpg" style="float:right;margin-left:10px;"> And that was the full story until 1997. In December, 1997, it was revealed that researchers at the <a href="http://www.gchq.gov.uk/">GCHQ</a> organization did some work in the early 1970’s in the field of “non-secret encryption”. The people involved are <a href="http://en.wikipedia.org/wiki/James_H._Ellis">James Ellis</a>, <a href="http://en.wikipedia.org/wiki/Clifford_Cocks">Clifford Cocks</a> and <a href="http://en.wikipedia.org/wiki/Malcolm_Williamson_%28cryptographer%29">Malcolm Williamson (r.)</a>.</p>
+<p><a href="http://www.cesg.gov.uk/site/publications/media/ellis.pdf">Here</a> is a note by Ellis on his recollection of the history of ‘Non-secret encryption” :</p>
+<blockquote><p>Cryptography is a most unusual science. Most professional scientists aim to be the first to publish their work,<br>
+because it is through dissemination that the work realises its value. In contrast, the fullest value of cryptography<br>
+is realised by minimising the information available to potential adversaries. Thus professional cryptographers<br>
+normally work in closed communities to provide sufficient professional interaction to ensure quality while<br>
+maintaining secrecy from outsiders. Revelation of these secrets is normally only sanctioned in the interests<br>
+of historical accuracy after it has been demonstrated clearly that no further benefit can be obtained from<br>
+continued secrecy. <br>
+In keeping with this tradition it is now appropriate to tell the story of the invention and development within<br>
+CESG of non-secret encryption (NSE) which was our original name for what is now called PKC. The task of writing<br>
+this paper has devolved on me because NSE was my idea and I can therefore describe these early developments from<br>
+personal experience. No techniques not already public knowledge, or specific applications of NSE will be mentioned…</p></blockquote>
+<p>The once secret notes of Williamson are also available. <a href="http://www.mirrors.wiretapped.net/security/info/reference/cesg-publications/History/secenc.pdf">NON-SECRET ENCRYPTION USING A FINITE FIELD<br>
+by M J Williamson, 21 January 1974</a> and <a href="http://www.fi.muni.cz/usr/matyas/lecture/paper3.pdf">THOUGHTS ON CHEAPER NON-SECRET ENCRYPTION<br>
+M J Williamson, 10 August 1976</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/tori-crypto-diffie-hellman/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-209 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-conway tag-dedekind tag-groups tag-modular tag-permutation-representation tag-quivers tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/quivers-versus-quilts/">quivers versus quilts</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 2, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver4.jpg" style="float:right;margin-left:10px;"> We have <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=115">associated</a> to a subgroup of the modular group $PSL_2(\mathbb{Z}) $ a <strong>quiver</strong> (that is, an oriented graph). For example, one verifies that the fundamental domain of the subgroup $\Gamma_0(2) $ (an index 3 subgroup) is depicted on the right by the region between the thick lines with the identification of edges as indicated. The associated quiver is then</p>
+<p>\[<br>
+\xymatrix{i \ar[rr]^a \ar[dd]^b &amp; &amp; 1 \ar@/^/[ld]^h \ar@/_/[ld]_i \\<br>
+&amp; \rho \ar@/^/[lu]^d \ar@/_/[lu]_e \ar[rd]^f &amp; \\<br>
+0 \ar[ru]^g &amp; &amp; i+1 \ar[uu]^c}<br>
+\]</p>
+<p>The corresponding “dessin d’enfant” are the green edges in the picture. But, the red dot on the left boundary is identied with the red dot on the lower circular boundary, so the dessin of the modular subgroup $\Gamma_0(2) $ is</p>
+<p>\[<br>
+\xymatrix{| \ar@{-}[r] &amp; \bullet \ar@{-}@/^8ex/[r] \ar@{-}@/_8ex/[r] &amp; -}<br>
+\]</p>
+<p>Here, the three red dots (all of them even points in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a>) give (after the identification) the two points indicated by a $\mid $ whereas the blue dot (an odd point in the tessellation) is depicted by a $\bullet $. There is another ‘quiver-like’ picture associated to this dessin, a <strong>quilt</strong> of the modular subgroup $\Gamma_0(2) $ as studied by <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> and <a href="http://www.math.sjsu.edu/~hsu/">Tim Hsu</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quilt1.jpg" style="float:left;margin-right:10px;"> On the left, a quilt-diagram copied from Hsu’s book <a href="http://www.amazon.com/exec/obidos/ASIN/3540673970">Quilts : central extensions, braid actions, and finite groups</a>, exercise 3.3.9. This ‘quiver’ has also 5 vertices and 7 arrows as our quiver above, so is there a connection?</p>
+<p>A <strong>quilt</strong> is a gadget to study transitive permutation representations of the <strong>braid group</strong> $B_3 $ (rather than its quotient, the modular group $PSL_2(\mathbb{Z}) = B_3/\langle Z \rangle $ where $\langle Z \rangle $ is the cyclic center of $B_3 $. The $Z $-stabilizer subgroup of all elements in a transitive permutation representation of $B_3 $ is the same and hence of the form $\langle Z^M \rangle $ where M is called the <strong>modulus</strong> of the representation. The <strong>arrow-data</strong> of a quilt, that is the direction of certain edges and their labeling with numbers from $\mathbb{Z}/M \mathbb{Z} $ (which have to satisfy some requirements, the <strong>flow rules</strong>, but more about that another time) encode the Z-action on the permutation representation. The dimension of the representation is $M \times k $ where $k $ is the number of half-edges in the dessin. In the above example, the modulus is 5 and the dessin has 3 (half)edges, so it depicts a 15-dimensional permutation representation of $B_3 $.</p>
+<p>If we forget the Z-action (that is, the arrow information), we get a permutation representation of the modular group (that is a dessin). So, if we delete the labels and directions on the edges we get what Hsu calls a <strong>modular quilt</strong>, that is, a picture consisting of thick edges (the dessin) together with dotted edges which are called the <strong>seams</strong> of the modular quilt. The modular quilt is merely another way to depict a fundamental domain of the corresponding subgroup of the modular group. For the above example, we have the indicated correspondences between the fundamental domain of $\Gamma_0(2) $ in the upper half-plane (on the left) and as a modular quilt (on the right)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver4.jpg">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quilt2.jpg"></p>
+<p>That is, we can also get our quiver (or its opposite quiver) from the modular quilt by fixing the orientation of one 2-cell. For example, if we fix the orientation of the 2-cell $\vec{fch} $ we get our quiver back from the modular quilt</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quilt2.jpg" style="float:left;margin-right:10px;"><br>
+\[<br>
+\xymatrix{i \ar[rr]^a \ar[dd]^b &amp; &amp; 1 \ar@/^/[ld]^h \ar@/_/[ld]_i \\<br>
+&amp; \rho \ar@/^/[lu]^d \ar@/_/[lu]_e \ar[rd]^f &amp; \\<br>
+0 \ar[ru]^g &amp; &amp; i+1 \ar[uu]^c}<br>
+\]</p>
+<p></p>
+<p>This shows that the quiver (or its opposite) associated to a (conjugacy class of a) subgroup of $PSL_2(\mathbb{Z}) $ does not depend on the choice of embedding of the dessin (or associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">cuboid tree diagram</a>) in the upper half-plane. For, one can get the modular quilt from the dessin by adding one extra vertex for every connected component of the complement of the dessin (in the example, the two vertices corresponding to 0 and 1) and drawing a triangulation from them (the dotted lines or ‘seams’).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/quivers-versus-quilts/#comments">One Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -278,7 +362,7 @@ $Y_{\lambda}X_a = X_a Y_{a \lambda} $ for the base-vectors $Y_{\lambda} $ with $
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/8/">8</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -294,7 +378,7 @@ $Y_{\lambda}X_a = X_a Y_{a \lambda} $ for the base-vectors $Y_{\lambda} $ with $
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">382</span>
+        <span class="ssp-id" style="display:none">209</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

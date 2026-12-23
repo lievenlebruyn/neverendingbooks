@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,158 +147,205 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9722 post type-post status-publish format-standard hentry category-geometry category-groups category-number-theory tag-borcherds tag-carnahan tag-conway tag-lattice tag-leech tag-niemeier tag-norton tag-vetex-algebra entry">
+	<div class="post-7649 post type-post status-publish format-standard hentry category-geometry category-groups category-noncommutative tag-bost tag-connes tag-conway tag-marcolli tag-plazas entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice/">a monstrous unimodular lattice</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/">nc-geometry and moonshine?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published April 30, 2021 by lieven	</p>
+		Published January 12, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>An integral $n$-dimensional lattice $L$ is the set of all integral linear combinations<br>
+			<p>A well-known link between <a href="https://www.google.be/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwinqpa61NLYAhUKK1AKHdfyDoYQFggsMAA&amp;url=https%3A%2F%2Flievenlebruyn.github.io%2Fneverendingbooks%2Fconways-big-picture&amp;usg=AOvVaw1KUQS1klcoUcUa9xlKd7YP">Conway’s Big Picture</a> and non-commutative geometry is given by the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a>.</p>
+<p>This quantum statistical mechanical system encodes the arithmetic properties of cyclotomic extensions of $\mathbb{Q}$.</p>
+<p>The corresponding Bost-Connes algebra encodes the action by the power-maps on the roots of unity.</p>
+<p>It has generators $e_n$ and $e_n^*$ for every natural number $n$ and additional generators $e(\frac{g}{h})$ for every element in the additive group $\mathbb{Q}/\mathbb{Z}$ (which is of course isomorphic to the multiplicative group of roots of unity).</p>
+<p>The defining equations are<br>
 \[<br>
-L = \mathbb{Z} \lambda_1 \oplus \dots \oplus \mathbb{Z} \lambda_n \]<br>
-of base vectors $\{ \lambda_1,\dots,\lambda_n \}$ of $\mathbb{R}^n$, equipped with the usual (positive definite) inner product, satisfying<br>
+\begin{cases}<br>
+e_n.e(\frac{g}{h}).e_n^* = \rho_n(e(\frac{g}{h})) \\<br>
+e_n^*.e(\frac{g}{h}) = \Psi^n(e(\frac{g}{h}).e_n^* \\<br>
+e(\frac{g}{h}).e_n = e_n.\Psi^n(e(\frac{g}{h})) \\<br>
+e_n.e_m=e_{nm} \\<br>
+e_n^*.e_m^* = e_{nm}^* \\<br>
+e_n.e_m^* = e_m^*.e_n~\quad~\text{if $(m,n)=1$}<br>
+\end{cases}<br>
+\]</p>
+<p>Here $\Psi^n$ are the power-maps, that is $\Psi^n(e(\frac{g}{h})) = e(\frac{ng}{h}~mod~1)$, and the maps $\rho_n$ are given by<br>
 \[<br>
-(\lambda, \mu ) \in \mathbb{Z} \quad \text{for all $\lambda,\mu \in \mathbb{Z}$.} \]<br>
-But then, $L$ is contained in its dual lattice $L^* = Hom_{\mathbb{Z}}(L,\mathbb{Z})$, and if $L = L^*$ we say that $L$ is <em>unimodular</em>.</p>
-<p>If all $(\lambda,\lambda) \in 2 \mathbb{Z}$, we say that $L$ is an <em>even</em> lattice. Even unimodular lattices (such as the <a href="https://en.wikipedia.org/wiki/E8_lattice">$E_8$-lattice</a> or the $24$ <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>) are wonderful objects, but they can only live in dimensions $n$ which are multiples of $8$.</p>
-<p>Just like the <a href="https://en.wikipedia.org/wiki/Conway_group">Conway group</a> $Co_0 = .0$ is the group of rotations of the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> $\Lambda$, one might ask whether there is a very special lattice on which the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a> $\mathbb{M}$ acts faithfully by rotations. If such a lattice exists, it must live in dimension at least $196883$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://i.guim.co.uk/img/media/bc95794cf65cea461c38998357310576053a8cf9/0_55_1024_614/master/1024.jpg?width=445&amp;quality=45&amp;auto=format&amp;fit=max&amp;dpr=2&amp;s=48bd9bddca846a7afae589fd4fea01a3" width="100%"><br>
-Simon Norton (1952-2019) – <a href="https://www.theguardian.com/education/2019/feb/22/simon-norton-obituary">Photo Credit</a><br>
-</center>
-<p>A first hint of such a lattice is in Conway’s original paper <a href="https://eudml.org/doc/143210">A simple construction for the Fischer-Griess monster group</a> (but not in the corresponding chapter 29 of <a href="http://neilsloane.com/doc/splag.html">SPLAG</a>).</p>
-<p>Conway writes that <a href="https://en.wikipedia.org/wiki/Simon_P._Norton">Simon Norton</a> showed ‘by a very simple computations that does not even require knowledge of the conjugacy classes, that any $198883$-dimensional representation of the Monster must support an invariant algebra’, which, after adding an identity element $1$, we now know as the $196884$-dimensional <a href="https://en.wikipedia.org/wiki/Griess_algebra">Griess algebra</a>.</p>
-<p>Further, on page 529, Conway writes:</p>
-<blockquote><p>Norton has shown that the lattice $L$ spanned by vectors of the form $1,t,t \ast t’$, where $t$ and $t’$ are transposition vectors, is closed under the algebra multiplication and integral with respect to the doubled inner product $2(u,v)$. The dual quotient $L^*/L$ is cyclic of order some power of $4$, and we believe that in fact $L$ is unimodular.</p></blockquote>
-<p>Here, transposition vectors correspond to transpositions in $\mathbb{M}$, that is, elements of conjugacy class $2A$.</p>
-<p>I only learned about this lattice yesterday via the MathOverflow-post <a href="https://mathoverflow.net/questions/363373/a-lattice-with-monster-group-symmetries">A lattice with Monster group symmetries</a> by <a href="https://mathoverflow.net/users/39521/adam-p-goucher">Adam P. Goucher</a>.</p>
-<p>In his post, Adam considers the $196883$-dimensional lattice $L’ = L \cap 1^{\perp}$ (which has $\mathbb{M}$ as its rotation symmetry group), and asks for the minimal norm (squared) of a lattice point, which he believes is $448$, and for the number of minimal vectors in the lattice, which might be<br>
+\rho_n(e(\frac{g}{h})) = \sum e(\frac{i}{j}) \]<br>
+where the sum is taken over all $\frac{i}{j} \in \mathbb{Q}/\mathbb{Z}$ such that $n.\frac{i}{j}=\frac{g}{h}$.</p>
+<p>Conway’s Big Picture has as its vertices the (equivalence classes of) lattices $M,\frac{g}{h}$ with $M \in \mathbb{Q}_+$ and $\frac{g}{h} \in \mathbb{Q}/\mathbb{Z}$.</p>
+<p>The Bost-Connes algebra acts on the vector-space with basis the vertices of the Big Picture. The action is given by:<br>
 \[<br>
-2639459181687194563957260000000 = 9723946114200918600 \times 27143910000 \]<br>
-the number of oriented arcs in the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">Monster graph</a>.</p>
-<p>Here, the Monster graph has as its vertices the elements of $\mathbb{M}$ in conjugacy class $2A$ (which has $9723946114200918600$ elements) and with an edge between two vertices if their product in $\mathbb{M}$ again belongs to class $2A$, so the valency of the graph must be $27143910000$, as explained in  that old post <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation">the monster graph and McKay’s observation</a>.</p>
-<p>When I asked Adam whether he had more information about his lattice, he kindly informed me that Borcherds told him that the Norton lattice $L$ didn’t turn out to be unimodular after all, but that a unimodular lattice with monstrous symmetry had been constructed by <a href="http://www.math.tsukuba.ac.jp/~carnahan/">Scott Carnahan</a> in the paper <a href="https://www.emis.de/journals/SIGMA/2019/030/sigma19-030.pdf">A Self-Dual Integral Form of the Moonshine Module</a>.</p>
-<p></p><center><br>
-<img decoding="async" src="http://www.math.tsukuba.ac.jp/~carnahan/board.jpeg" width="100%"><br>
-Scott Carnahan – <a href="http://www.math.tsukuba.ac.jp/~carnahan/">Photo Credit</a><br>
-</center>
-<p>The major steps (or better, the little bit of it I could grasp in this short time) in the construction of this unimodular $196884$-dimensional monstrous lattice might put a smile on your face if you are an affine scheme aficionado.</p>
-<p>Already in his paper <a href="https://math.berkeley.edu/~reb/papers/va/va.pdf">Vertex algebras, Kac-Moody algebras, and the Monster</a>, Richard Borcherds described an integral form of any lattice vertex algebra. We’ll be interested in the lattice vertex algebra $V_{\Lambda}$ constructed from the Leech lattice $\Lambda$ and call its integral form $(V_{\Lambda})_{\mathbb{Z}}$.</p>
-<p>One constructs the <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine#The_monster_module">Moonshine module</a> $V^{\sharp}$ from $V_{\Lambda}$ by a process called ‘cyclic orbifolding’, a generalisation of the <a href="https://www.elsevier.com/books/vertex-operator-algebras-and-the-monster/frenkel/978-0-12-267065-7">original construction</a> by Frenkel, Lepowsky and Meurman. In fact, there are now no less than <a href="https://arxiv.org/abs/1707.02954">51 constructions of the moonshine module</a>.</p>
-<p>One starts with a fixed point free rotation $r_p$ of $\Lambda$ in $Co_0$ of prime order $p \in \{ 2,3,5,7,13 \}$, which one can lift to an automorphism $g_p$ of the vertex algebra $V_{\Lambda}$ of order $p$ giving an isomorphism $V_{\Lambda}/g_p \simeq V^{\sharp}$ of vertex operator algebras over $\mathbb{C}$.</p>
-<p>For two distinct primes $p,p’ \in \{ 2,3,5,7,13 \}$ if $Co_0$ has an element of order $p.p’$ one can find one such $r_{pp’}$ such that $r_{pp’}^p=r_{p’}$ and $r_{pp’}^{p’}=r_p$, and one can lift $r_{pp’}$ to an automorphism $g_{pp’}$ of $V_{\Lambda}$ such that $V_{\Lambda}/g_{pp’} \simeq V_{\Lambda}$ as vertex operator algebras over $\mathbb{C}$.</p>
-<p>Problem is that these lifts of automorphisms and the isomorphisms are not compatible with the integral form $(V_{\Lambda})_{\mathbb{Z}}$ of $V_{\Lambda}$, but ‘essentially’, they can be performed on<br>
-\[<br>
-(V_{\Lambda})_{\mathbb{Z}} \otimes_{\mathbb{Z}} \mathbb{Z}[\frac{1}{pp’},\zeta_{2pp’}] \]<br>
-where $\zeta_{2pp’}$ is a primitive $2pp’$-th root of unity. These then give a $\mathbb{Z}[\tfrac{1}{pp’},\zeta_{2pp’}]$-form on $V^{\sharp}$.</p>
-<p>Next, one uses a lot of subgroup information about $\mathbb{M}$ to prove that these $\mathbb{Z}[\tfrac{1}{pp’},\zeta_{2pp’}]$-forms of $V^{\sharp}$ have $\mathbb{M}$ as their automorphism group.</p>
-<p>Then, using all his for different triples in $\{ 2,3,5,7,13 \}$ one can glue and use faithfully flat descent to get an integral form $V^{\sharp}_{\mathbb{Z}}$ of the moonshine module with monstrous symmetry and such that the inner product on $V^{\sharp}_{\mathbb{Z}}$ is positive definite.</p>
-<p>Finally, one looks at the weight $2$ subspace of $V^{\sharp}_{\mathbb{Z}}$ which gives us <del datetime="2021-04-30T15:00:49+00:00">our</del> <em>Carnahan’s</em> $196884$-dimensional unimodular lattice with monstrous symmetry!</p>
-<p>Beautiful as this is, I guess it will be a heck of a project to deduce even the simplest of facts about this wonderful lattice from running through this construction.</p>
-<p>For example, what is the minimal length of vectors? What is the number of minimal length vectors? And so on. All info you might have is very welcome.</p>
+\begin{cases}<br>
+e_n \ast \frac{c}{d},\frac{g}{h} = \frac{nc}{d},\rho^m(\frac{g}{h})~\quad~\text{with $m=(n,d)$} \\<br>
+e_n^* \ast \frac{c}{d},\frac{g}{h} = (n,c) \times \frac{c}{nd},\Psi^{\frac{n}{m}}(\frac{g}{h})~\quad~\text{with $m=(n,c)$} \\<br>
+e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \frac{g}{h}<br>
+\end{cases}<br>
+\]</p>
+<p>This connection makes one wonder whether non-commutative geometry can shed a new light on monstrous moonshine?</p>
+<p>This question is taken up by <a href="http://scienti.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001544588">Jorge Plazas</a> in his paper <a href="https://arxiv.org/abs/1303.5168">Non-commutative geometry of groups like $\Gamma_0(N)$</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/JorgePlazas.jpeg" width="100%"></p>
+<p>Plazas shows that the bigger Connes-Marcolli $GL_2$-system also acts on the Big Picture. An intriguing quote:</p>
+<p>“Our interest in the $GL_2$-system comes from the fact that its thermodynamic properties encode the arithmetic theory of modular functions to an extend which makes it possible for us to capture aspects of moonshine theory.”</p>
+<p>Looks like the right kind of paper to take along when I disappear next week for some time in the French mountains…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-monstrous-unimodular-lattice/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9691 post type-post status-publish format-standard hentry category-art category-geometry category-stories tag-escher tag-impossible-geometry tag-lorentz tag-versteeg entry">
+	</div><div class="post-7627 post type-post status-publish format-standard hentry category-geometry category-groups tag-conway tag-doyle tag-gilman tag-huson tag-mckay tag-sebbar tag-thurston entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/eschers-stairs/">Escher’s stairs</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/">Everything’s wrappable to a sphere</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published April 28, 2021 by lieven	</p>
+		Published January 11, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Stairways feature prominently in several drawings by <a href="https://en.wikipedia.org/wiki/M._C._Escher">Maurits Cornelis (“Mauk”) Escher</a>, for example in this lithograph print <a href="https://en.wikipedia.org/wiki/Relativity_(M._C._Escher)">Relativity</a> from 1953.<br>
-</p><center><br>
-<img decoding="async" src="https://heemkunderenkum.nl/wp-content/uploads/2015/01/escher1.jpg" width="100%"><br>
-Relativity (M. C. Escher) – <a href="https://heemkunderenkum.nl/de-arnhemse-jaren-van-maurits-cornelis-escher-2/">Photo Credit</a><br>
-</center>
-<p>From its <a href="https://en.wikipedia.org/wiki/Relativity_(M._C._Escher)">Wikipedia page</a>:</p>
-<blockquote><p>In the world of ‘Relativity’, there are three sources of gravity, each being orthogonal to the two others.<br>
-Each inhabitant lives in one of the <a href="https://en.wikipedia.org/wiki/Gravitational_potential">gravity wells</a>, where normal physical laws apply.<br>
-There are sixteen characters, spread between each gravity source, six in one and five each in the other two.<br>
-The apparent confusion of the lithograph print comes from the fact that the three gravity sources are depicted in the same space.<br>
-The structure has seven stairways, and each stairway can be used by people who belong to two different gravity sources.</p></blockquote>
-<p>Escher’s inspiration for “Relativity” (h/t <a href="https://twitter.com/GerardWesty31/status/1386374176118874112">Gerard Westendorp on Twitter</a>) were his recollections of the staircases in his old secondary school in Arnhem, the <a href="https://rijksmonumenten.nl/monument/516846/lorentz-hbs/arnhem/">Lorentz HBS</a>.<br>
-The name comes from the Dutch physicist and Nobel prize winner <a href="https://en.wikipedia.org/wiki/Hendrik_Lorentz">Hendrik Antoon Lorentz</a> who attended from 1866 to 1869, the “Hogere Burger School” in Arnhem, then at a different location (Willemsplein).</p>
+			<p>One of the better opening quotes of a paper:</p>
+<p><strong>“Even quite ungainly objects, like chairs and tables, will become almost spherical if you wrap them in enough newspaper.”</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wrap.jpg"></p>
+<p>The paper in question is <a href="https://people.uwm.edu/ancel/files/2017/04/Conway.Orbifold-Notation-for-Surface-Groups.1990-2d6oy2f.pdf">The orbifold notation for surface groups</a> by John Conway.</p>
+<p>Here’s Conway talking leisurely about Thurston’s idea to capture the acting group via the topology of the orbifold space and his own <a href="https://en.wikipedia.org/wiki/Orbifold_notation">notation for such orbifolds</a>.</p>
 <p></p><center><br>
-<img decoding="async" src="https://imgg.rgcdn.nl/2146c26f8703449381776a30b315232a/opener/Inspiratie-van-Escher-verkocht.jpg" width="100%"><br>
-Stairways Lorentz HBS in Arnhem – <a href="https://www.omroepgelderland.nl/nieuws/2019011/Inspiratie-van-Escher-verkocht">Photo Credit</a><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8z6T-7ovA5Q?start=209" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
 </center>
-<p>Between 1912 and 1918 Mauk Escher attended the Arnhem HBS, located in the Schoolstraat and build in 1904-05 by the architect <a href="https://nl.wikipedia.org/wiki/Gerrit_Versteeg">Gerrit Versteeg</a>. The school building is constructed around a monumental central stairway.</p>
-<p></p><center><br>
-<img decoding="async" src="https://docplayer.nl/docs-images/91/106563182/images/1-0.jpg" width="100%"><br>
-Arnhem HBS – G. Versteeg 1904-05 – <a href="https://docplayer.nl/106563182-Gemeente-arnhem-schoolgebouw-voormalige-lorentz-h-b-s-schoolstraat-35-arnhem-bouwhistorische-quick-scan-en-waardenbepaling.html">Photo Credit</a><br>
-</center>
-<p></p><center><br>
-<img decoding="async" src="https://heemkunderenkum.nl/wp-content/uploads/2015/01/escher7.jpg" width="100%"><br>
-Plan HBS-Arnhem by G. Versteeg – <a href="https://heemkunderenkum.nl/de-arnhemse-jaren-van-maurits-cornelis-escher-2/">Photo Credit</a><br>
-</center>
-<p>If you flip the picture below in the vertical direction, the two side-stairways become accessible to figures living in an opposite gravitation field.</p>
-<p></p><center><br>
-<img decoding="async" src="https://www.museumkijker.nl/wp-content/uploads/2014/11/B-Escher-HBS-Arnhem-centrale-trappenhuis-impressie-Foto-Studio-Gerrit-Schreurs-2014-600x587.jpg" width="100%"><br>
-Central staircase HBS Arnhem – <a href="https://www.museumkijker.nl/de-hel-van-arnhem-van-maurits-escher-voortaan-paleis-lange-voorhout/b-escher-hbs-arnhem-centrale-trappenhuis-impressie-foto-studio-gerrit-schreurs-2014/">Photo Credit</a><br>
-</center>
-<p>There’s an excellent post on the <a href="https://heemkunderenkum.nl/de-arnhemse-jaren-van-maurits-cornelis-escher-2/">Arnhem-years of Mauk Escher</a> by Pieter van der Kuil. Unfortunately (for most of you) in Dutch, but perhaps Google translate can do its magic here.</p>
+<p>Here’s another version of the paper, with illustrations: <a href="https://www.researchgate.net/publication/263488290_The_Orbifold_Notation_for_Two-Dimensional_Groups">The orbifold notation for two-dimensional groups</a>, by Conway and Daniel H. Huson.</p>
+<p>A very accessible account are these lecture notes:</p>
+<p><a href="https://www.math.dartmouth.edu//~doyle/docs/gi/gi.pdf">A field guide to the orbifolds</a>, notes from class on “Geometry and the Imagination” in Minneapolis, with John Conway, Peter Doyle, Jane Gilman and Bill Thurston, on June 17–28, 1991.</p>
+<p>And, here are notes by Thurston on <a href="http://library.msri.org/books/gt3m/PDF/1.pdf">The Geometry and Topology of Three-Manifolds</a>, including stuff about orbifolds.</p>
+<p>I came across these papers struggling my way through <a href="http://www.ams.org/journals/proc/2004-132-08/S0002-9939-04-07421-0/S0002-9939-04-07421-0.pdf">On the discrete groups of moonshine</a> by Conway, McKay and Sebbar.</p>
+<p>On the genus $0$ property of moonshine groups they have this to say:</p>
+<p>“As for groups of the form $(n|h)+e,f,\dots$, the genus can be determined from the fundamental regions using the <a href="https://en.wikipedia.org/wiki/Riemann%E2%80%93Hurwitz_formula">Riemann-Hurwitz formula</a>. Since most of the groups are not subgroups of the modular group, the calculations of the genus, <em>which cannot be produced here because of their length</em>, are carried out by finding the elliptic fixed points and the cone points in the orbifolds attached to the fundamental regions. The Euler characteristic of the orbifold determines the genus of the group. See [paper] for more details on orbifold techniques.”</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/eschers-stairs/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9248 post type-post status-publish format-standard hentry category-books category-geometry category-stories tag-boston tag-deutsch tag-haxo tag-mobius tag-paris entry">
+	</div><div class="post-7256 post type-post status-publish format-standard hentry category-geometry category-math tag-grothendieck entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/ghost-metro-stations/">Ghost metro stations</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-seminar-at-the-ens/">Grothendieck seminar at the ENS</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published April 1, 2021 by lieven	</p>
+		Published October 19, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways">the strange logic of subways</a> I’ve used a small part of the Parisian metro-map to illustrate some of the bi-Heyting operations on directed graphs.<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/met5.jpg" width="100%"><br>
-</center>
-<p>Little did I know that this metro-map gives only a partial picture of the underground network. The Parisian metro has several <a href="https://en.wikipedia.org/wiki/Ghost_stations_of_the_Paris_M%C3%A9tro">ghost stations</a>, that is, stations that have been closed to the public and are no longer used in commercial service. One of these is the <a href="https://en.wikipedia.org/wiki/Haxo_(Paris_M%C3%A9tro)">Haxo metro station</a>.</p>
+			<p>Next week, the brand new <a href="http://www.math.ens.fr/seminaire_G/#1">séminaire « Lectures grothendieckiennes »</a> will kick off on Tuesday October 24th at 18hr (h/t <a href="http://www-lmpa.univ-littoral.fr/~stubbe/">Isar Stubbe</a>).</p>
 <p></p><center><br>
-<img decoding="async" src="https://www.affiches-parisiennes.com/content/images/2020/01/09/9624/400483456124b9fef2448b-ld.jpg" width="100%"><br>
-Haxo metro station – <a href="https://www.affiches-parisiennes.com/haxo-le-fantome-oublie-du-grand-paris-9624.html">Photo Credit</a><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothLectures.jpg"><br>
 </center>
-<p>The station is situated on a line which was constructed in the 1920s between Porte des Lilas (line 3bis) and Pré-Saint-Gervais (line 7bis), see light and dark green on the map above . A single track was built linking Place des Fêtes to Porte des Lilas, known as la voie des Fêtes, with one intermediate station, Haxo.</p>
+<p>There will be one talk a month, on a tuesday evening from 18hr-20hr. Among the lecturers are the ‘usual suspects’:</p>
+<p><a href="http://www.ihes.fr/~cartier/">Pierre Cartier</a> (October 24th) will discuss the state of functional analysis before Grothendieck entered the scene in 1948 and effectively ‘killed the subject’ (said Dieudonné).</p>
+<p><a href="http://www.alainconnes.org/en/">Alain Connes</a> (November 7th) will talk on the origins of Grothendieck’s introduction of toposes.</p>
+<p>In fact, toposes will likely be a recurrent topic of the seminar.</p>
+<p><a href="https://www.laurentlafforgue.org/">Laurant Lafforgue</a>‘s title will be ‘La notion de vérité selon Grothendieck'(January 9th) and on March 6th there will be a lecture by <a href="http://www.oliviacaramello.com/">Olivia Caramello</a>.</p>
+<p>Also, <a href="http://philosophy.case.edu/faculty/colin-mclarty/">Colin McLarty</a> will speak about them on May 3rd: “Nonetheless one should learn the language of topos: Grothendieck on building houses”.</p>
+<p>The closing lecture will be delivered by <a href="https://webusers.imj-prg.fr/~georges.maltsiniotis/">Georges Maltsiniotis</a> on June 5th 2018.</p>
+<p>Further Grothendieck news, there’s the exhibition of a sculpture by Nina Douglas, the wife of <a href="http://scgp.stonybrook.edu/people/faculty/bios/michael-r-douglas">Michael Douglas</a>, at the Simons Center for Geometry and Physics (h/t <a href="http://www.math.stonybrook.edu/~jstarr/">Jason Starr</a>).</p>
 <p></p><center><br>
-<img decoding="async" src="http://jcpatat.nerim.net/paris/metro/haxo.gif" width="80%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Grothendieck1.jpg"><br>
 </center>
-<p>For traffic in the other direction, another track was constructed linking Porte des Lilas to Pré Saint-Gervais, with no intermediate station, called la voie navette. Haxo would have been a single-direction station with only one platform.</p>
-<p>But, it was never used, and no access to street level was ever constructed. Occasional special enthusiast trains call at Haxo for <a href="https://www.flickr.com/photos/fcrozat/245840137/in/set-72157594288422194/">photography</a>.</p>
+<p>It depicts Grothendieck as shepherd. The lambs in front of him have Riemann surfaces inserted into them and on the staff is Grothendieck’s ‘Hexenkuche’ (his proof of the Riemann-Roch theorem).</p>
 <p></p><center><br>
-<img decoding="async" src="https://www.affiches-parisiennes.com/content/images/2020/01/09/9624/1280px-voiesnavette-fetes-plandesvoies-ld.jpg" width="100%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Grothendieck2.jpg"><br>
 </center>
-<p>Apart from the Haxo ‘station morte’ (dead station), these maps show another surprise, a ‘quai mort’ (dead platform) known as <a href="https://www.francetvinfo.fr/culture/cinema/metro-porte-des-lilas-la-station-fantome-reservee-au-cinema_3330561.html">Porte des Lilas – Cinema</a>. You can hire this platform for a mere 200.000 Euro/per day for <a href="https://fr.wikipedia.org/wiki/Porte_des_Lilas_(m%C3%A9tro_de_Paris)#Station_%C2%AB_Cin%C3%A9ma_%C2%BB">film shooting</a>.</p>
-<p>For example, <a href="https://fr.wikipedia.org/wiki/Le_Fabuleux_Destin_d%27Am%C3%A9lie_Poulain">Le fabuleux destin d’Amelie Poulin</a> has a scene shot there. In the film the metro station is called ‘Abbesses’ (3.06 into the clip)</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/WGD78ycQn_8?start=186" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>There is a project to re-open the ghost station Haxo for public transport. From a mathematical perspective, this may be dangerous.</p>
-<p>Remember <a href="https://lievenlebruyn.github.io/neverendingbooks/the-subway-singularity">the subway singularity?</a></p>
-<p>In the famous story <a href="https://openlab.citytech.cuny.edu/elliseng1710sp2018/files/2018/02/AJ-Deutsch-A-Subway-Named-Mobius.pdf">A subway named Mobius</a> by A. J. Deutsch, the Boylston shuttle on the Boiston subway went into service on March 3rd, tying together the seven principal lines, on four different levels. A day later, train 86 went missing on the Cambridge-Dorchester line…</p>
-<p>The Harvard algebraist R. Tupelo suggested the train might have hit a node, a singularity. By adding the <a href="https://en.wikipedia.org/wiki/Boylston_(MBTA_station)">Boylston</a> shuttle, the connectivity of the subway system had become infinite…</p>
-<p>Now that we know of the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways">strange logic of subways</a>, an alternative explanation of this accident might be that by adding the Boylston shuttle, the logic of the Boston subway changed dramatically.</p>
-<p>This can also happen in Paris.</p>
-<p>I know, I’ve linked already to the movie <a href="https://en.wikipedia.org/wiki/Moebius_(1996_film)">‘Moebius’</a> by Gustavo Mosquera, based on Deutsch’s story, set in Buenos Aires.</p>
-<p>But, if you have an hour to spend, here it is again.</p>
-<p> <iframe src="https://player.vimeo.com/video/70886609?title=0&amp;byline=0&amp;portrait=0" width="640" height="512" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/ghost-metro-stations/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-seminar-at-the-ens/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7160 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/">How to dismantle scheme theory?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 24, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In several of his <a href="http://www.kurims.kyoto-u.ac.jp/~motizuki/travel-english.html">talks</a> on <strong>#IUTeich</strong>, Mochizuki argues that usual scheme theory over $\mathbb{Z}$ is not suited to tackle problems such as the <a href="https://en.wikipedia.org/wiki/Abc_conjecture">ABC-conjecture</a>.</p>
+<p>The idea appears to be that ABC involves both the additive and multiplicative nature of integers, making rings into ‘2-dimensional objects’ (and clearly we use both ‘dimensions’ in the theory of schemes).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch1.jpg" class="alignnone size-full wp-image-7161"></p>
+<p>So, perhaps we should try to ‘dismantle’ scheme theory, and replace it with something like geometry over the <a href="https://en.wikipedia.org/wiki/Field_with_one_element">field with one element $\mathbb{F}_1$</a>.</p>
+<p>The usual $\mathbb{F}_1$ mantra being: ‘forget all about the additive structure and only retain the multiplicative monoid’.</p>
+<p>So perhaps there is yet another geometry out there, forgetting about the multiplicative structure, and retaining just the addition…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch2.jpg" class="alignnone size-full wp-image-7163"></p>
+<p>This made me wonder.</p>
+<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/forgetting-cant-be-that-hard-can-it">forgetting can’t be that hard, can it?</a>-post we have seen that the forgetful functor</p>
+<p>\[<br>
+F_{+,\times}~:~\mathbf{rings} \rightarrow \mathbf{sets} \]</p>
+<p>(that is, forgetting both multiplicative and additive information of the ring) is representable by the polynomial ring $\mathbb{Z}[x]$.</p>
+<p>So, what about our ‘dismantling functors’ in which we selectively forget just one of these structures:</p>
+<p>\[<br>
+F_+~:~\mathbf{rings} \rightarrow \mathbf{monoids} \quad \text{and} \quad F_{\times}~:~\mathbf{rings} \rightarrow \mathbf{abelian~groups} \]</p>
+<p>Are these functors representable too?</p>
+<p>Clearly, ring maps from $\mathbb{Z}[x]$ to our ring $R$ give us again the elements of $R$. But now, we want to encode the way two of these elements add (or multiply).</p>
+<p>This can be done by adding extra structure to the ring $\mathbb{Z}[x]$, namely a comultiplication $\Delta$ and a counit $\epsilon$</p>
+<p>\[<br>
+\Delta~:~\mathbb{Z}[x] \rightarrow \mathbb{Z}[x] \otimes \mathbb{Z}[x] \quad \text{and} \quad \epsilon~:~\mathbb{Z}[x] \rightarrow \mathbb{Z} \]</p>
+<p>The idea of the comultiplication being that if we have two elements $r,s \in R$ with corresponding ring maps $f_r~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto r$ and $f_s~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto s$, composing their tensorproduct with the comultiplication</p>
+<p>\[<br>
+f_v~:~\mathbb{Z}[x] \rightarrow^{\Delta}  \mathbb{Z}[x] \otimes \mathbb{Z}[x] \rightarrow^{f_r \otimes f_s} R<br>
+ \]</p>
+<p>determines another element $v \in R$ which we can take either the product $v=r.s$ or sum $v=r+s$, depending on the comultiplication map $\Delta$.</p>
+<p>The role of the counit is merely sending $x$ to the identity element of the operation.</p>
+<p>Thus, if we want to represent the functor forgetting the addition, and retaining the multiplication we have to put on $\mathbb{Z}[x]$ the structure of a <strong>biring</strong></p>
+<p>\[<br>
+\Delta(x) = x \otimes x \quad \text{and} \quad \epsilon(x) = 1 \]</p>
+<p>(making $x$ into a ‘group-like’ element for Hopf-ists).</p>
+<p>The functor $F_{\times}$ forgetting the multiplication but retaining the addition is represented by the <strong>Hopf-ring</strong> $\mathbb{Z}[x]$, this time with</p>
+<p>\[<br>
+\Delta(x) = x \otimes 1 + 1 \otimes x \quad \text{and} \quad \epsilon(x) = 0 \]</p>
+<p>(that is, this time $x$ becomes a ‘primitive’ element).</p>
+<p>Perhaps this adds another feather of weight to the proposal in which one defines algebras over the field with one element $\mathbb{F}_1$ to be birings over $\mathbb{Z}$, with the co-ring structure playing the role of descent data from $\mathbb{Z}$ to $\mathbb{F}_1$.</p>
+<p>As, for example, in my note <a href="https://arxiv.org/abs/1509.00749">The coordinate biring of $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$.</a></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7062 post type-post status-publish format-standard hentry category-games category-geometry tag-delaunay-triangulation tag-football tag-voronoi-cell entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-geometry-of-football/">The geometry of football</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 1, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Soon, we will be teaching computational geometry courses to football commentators.</p>
+<p>If a player is going to be substituted we’ll hear sentences like: “no surprise he’s being replaced, his Voronoi cell has been shrinking since the beginning of the second half!”</p>
+<p>David Sumpter, the author of <a href="https://www.amazon.co.uk/Soccermatics-Mathematical-Adventures-Beautiful-Bloomsbury/dp/1472924126">Soccermatics: Mathematical Adventures in the Beautiful Game</a>, wrote a nice article over at Medium <a href="https://medium.com/@Soccermatics/the-geometry-of-attacking-football-bee87e7a749#.96e2dx2wz">The geometry of attacking football</a>.</p>
+<p>As an example, he took an attack of Barcelona against Panathinaikos.</p>
+<p></p><center><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/03/0-zVleqXRgKXhVmnQ6.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/03/0-zVleqXRgKXhVmnQ6.jpg" alt="" width="650" height="431" class="alignnone size-full wp-image-7066"></a><br>
+</center>
+<p>and explained the passing possibilities in terms of the <a href="https://en.wikipedia.org/wiki/Delaunay_triangulation">Delaunay triangulation</a> between the Barca-players (the corresponding <a href="https://en.wikipedia.org/wiki/Voronoi_diagram">Voronoi cell decomposition</a> is in the header picture).</p>
+<p>He concludes: “It is not only their skill on the ball, but also their geometrically accurate positioning that allows them to make the pass.”</p>
+<p><a href="http://www.ajaime.utad.pt/">Jaime Sampaoi</a> produced a short video of changing Voronoi cells from kick-off by the blue team, with the red team putting pressure until a faulty pass is given, leading to a red-attack and a goal. All in 29 seconds.</p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAz9mDlsWgQ" frameborder="0" allowfullscreen></iframe><br>
+</center>
+<p>I’d love to turn this feature on when watching an actual game.</p>
+<p>Oh, and please different cell-colours for the two teams.</p>
+<p>And, a remote control to highlight the Voronoi cell of a particular player.</p>
+<p>Please?</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-geometry-of-football/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -312,7 +359,7 @@ Haxo metro station – <a href="https://www.affiches-parisiennes.com/haxo-le-fan
 <span aria-current="page" class="page-numbers current">13</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/14/">14</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/34/">34</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/21/">21</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/14/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -328,7 +375,7 @@ Haxo metro station – <a href="https://www.affiches-parisiennes.com/haxo-le-fan
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">9248</span>
+        <span class="ssp-id" style="display:none">7062</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

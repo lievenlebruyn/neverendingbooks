@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,206 +147,306 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9129 post type-post status-publish format-standard hentry category-games category-geometry category-stories tag-boole tag-heyting tag-logic tag-reyes tag-smullyan tag-subway tag-wally entry">
+	<div class="post-6258 post type-post status-publish format-standard hentry category-geometry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways/">The strange logic of subways</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/car-crashes-in-scheme-theory/">Car crashes in scheme theory</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 5, 2021 by lieven	</p>
+		Published November 7, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<blockquote><p>“A subway is just a hole in the ground, and that hole is a maze.”</p>
-<p>“The map is the last vestige of the old system. If you can’t read the map, you can’t use the subway.”</p>
-<p>Eddie Jabbour in <a href="https://www.nytimes.com/2007/04/22/nyregion/thecity/22map.html?ex=1334894400&amp;en=9dca907b8de19651&amp;ei=5124&amp;partner=permalink&amp;exprod=permalink">Can he get there from here? (NYT)</a>
-</p></blockquote>
-<p>Sometimes, lines between adjacent stations can be uni-directional (as in the Paris Metro map below in the right upper corner, 7bis). So, it is best to view a subway map as a <strong>directed</strong> graph, with vertices the different stations, and directed arrows when there’s a service connecting two adjacent stations.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/met5.jpg" width="100%"><br>
-</center>
-<p>Aha! But, directed graphs form a presheaf <a href="https://en.wikipedia.org/wiki/Topos">topos</a>. So, each and every every subway in the world comes with its own logic, its own bi-<a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting</a> algebra!</p>
-<p>Come again…?</p>
-<p>Let’s say <a href="https://en.wikipedia.org/wiki/Where%27s_Wally%3F">Wally</a> (or Waldo, or <a href="https://fr.wikipedia.org/wiki/O%C3%B9_est_Charlie_%3F">Charlie</a>) is somewhere in the Paris metro, and we want to find him. One can make statements like:</p>
-<p>$P$ = “Wally is on line 3bis from Gambetta to Porte des Lilas.”, or</p>
-<p>$Q$ = “Wally is traveling along line 11.”</p>
-<p>Each sentence pinpoints Wally’s location to some directed <strong>subgraph</strong> of the full Paris metro digraph, let’s call this subgraph the <strong>‘scope’</strong> of the sentence.</p>
-<p>We can connect such sentences with logical connectives $\vee$ or $\wedge$ and the scope will then be the union or intersection of the respective scopes.</p>
-<p>The scope of $P \vee Q$ is the directed subgraph of line 11 (in both directions) together with the directed subgraph of line 3bis from Gambetta to Porte des Lilas.</p>
-<p>The scope of $P \wedge Q$ is just the vertex corresponding to <a href="https://en.wikipedia.org/wiki/Porte_des_Lilas_(Paris_M%C3%A9tro)">Porte des Lilas</a>.</p>
-<p>The scope of the negation $\neg R$ of a sentence $R$ is the subgraph complement of the scope of $R$, so it is the full metro graph minus all vertices and directed edges in $R$-scope, together with all directed edges starting or ending in one of the deleted vertices.</p>
-<p>For example, the scope of $\neg P$ does not contain directed edges along 3bis in the reverse direction, nor the edges connecting Gambetta to Pere Lachaise, and so on.</p>
-<p>In the Paris metro logic the <a href="https://en.wikipedia.org/wiki/Double_negation#:~:text=In%20propositional%20logic%2C%20double%20negation,sign%20%E2%89%A1%20expresses%20logical%20equivalence">law of double negation</a> does not hold.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/met5.jpg" width="100%"><br>
-</center>
-<p>$\neg \neg P \not= P$ as both statements have different scopes. For example, the reverse direction of line 3bis is part of the scope of $\neg \neg P$, but not of $P$.</p>
-<p>So, although the scope of $P \wedge \neg P$ is empty, that of $P \vee \neg P$ is <strong>not</strong> the full digraph.</p>
-<p>The logical operations $\vee$, $\wedge$ and $\neg$ do not turn the partially ordered set of all directed subgraphs of the Paris metro into  a <a href="https://en.wikipedia.org/wiki/Boolean_algebra">Boolean algebra</a> structure, but rather a <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a>.</p>
-<p>Perhaps we were too drastic in removing all “problematic edges” from the scope of $\neg R$ (those with a source or target station belonging to the scope of $R$)?</p>
-<p>We might have kept all problematic edges, and added the missing source and/or target stations to get the scope of another negation of $R$: $\sim R$.</p>
-<p>Whereas the scope of $\neg \neg R$ always contains that of $R$, the scope of $\sim \sim R$ is contained in $R$’s scope.</p>
-<p>The scope of $R \vee \sim R$ will indeed be the whole graph, but now $R \wedge \sim R$ does no longer have to be empty. For example, $P \wedge \sim P$ has as its scope all stations on line 3bis.</p>
-<p>In general $R \wedge \sim R$ will be called the ‘boundary’ $\partial(R)$ of $R$. It consists of all stations within $R$’s scope that are connected to the outside of $R$’s scope.</p>
-<p>The logical operations $\vee$, $\wedge$, $\neg$ and $\sim$ make the partially ordered set of all directed subgraphs of the Paris metro into a <a href="https://ncatlab.org/nlab/show/co-Heyting+algebra">bi-Heyting algebra</a>.</p>
-<p>There’s plenty more to say about all of this (and I may come back to it later). For the impatient, there’s the paper by Reyes and Zolfaghari: <a href="https://www.jstor.org/stable/30227088?seq=1#metadata_info_tab_contents">Bi-Heyting Algebras, Toposes and Modalities</a>.</p>
-<p>Right now, I’m more into exploring whether this setting can be used to revive an old project of mine: <a href="https://lievenlebruyn.github.io/neverendingbooks/heyting-smullyanesque-problems">Heyting Smullyanesque problems</a> (btw. the algebra in that post is <strong>not</strong> Heyting, oops!).</p>
+			<p>What do you get when two cars crash head on at full speed?</p>
+<p>A heap of twisted metal.</p>
+<p>What do you get when two tiny cars crash head on at full speed?</p>
+<p>A smaller heap of twisted metal.</p>
+<p>In the limit, what do you get when two point cars crash head on at full speed?</p>
+<p>A point of twisted metal?</p>
+<p>No, you get a point car with a better GPS system!</p>
+<p>Huh?</p>
+<p>All a point can see of a function is its own value. Call this a basic, grade one GPS.</p>
+<p>When two points collide you’ll get a grade two GPS: not only does it give you its value, but also the tendency of the function in a tiny neighbourhood of the point.</p>
+<p>It doesn’t matter whether the two point-cars collide along a line, or in the plane or in 24-dimensional space, you’ll always get the same grade two GPS.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/10/carcrash-1.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/10/carcrash-1.jpg" alt="carcrash" width="1278" height="555" class="alignnone size-full wp-image-6583"></a></p>
+<p>Things become more interesting when three or more point-cars crash together.</p>
+<p>For three point-cars colliding in the plane a crash-scene investigator can tell from the resulting grade three GPS whether they crashed along a curve, or more randomly.</p>
+<p>Again, if this crash happened in a higher dimensional space, you’d still have only hese two types of grade three GPS’s.</p>
+<p>And if 4 point-cars pile up?</p>
+<p>Then, there are 4 possible types of grade four GP-systems. For crashes of 5 point cars there are 9 possible types, and so on.</p>
+<p>Always a finite number?</p>
+<p>Hah, no! Seven or more point-cars can pile up in infinitely many ways.</p>
+<p>How on earth would you prove such a thing?</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/carcrash21.jpg"></p>
+<p>A bit of classical geometry, and an extra bit of GIT.</p>
+<p>If you’d try to describe all possible 7-car configurations up to isomorphisms, one of the subproblems you run into is to classify all possible intersections of two quadrics in $\mathbb{P}^3$. These usually give you an elliptic curve, and there is a 1-parameter family of those.</p>
+<p>Wow!</p>
+<p>It only gets better.</p>
+<p>Let’s say a grade n GPS knows $n$ behavioural facts about functions, among which its value, in some locally closed neighborhood of the point.</p>
+<p>Does such a GPS necessarily comes from the collision of n point cars in some high dimensional space?</p>
+<p>Or put differently, can you unravel any GPS into n distinct point cars, just before they crash?</p>
+<p>The way you ask this I suspect you’re going to tell me it’s not always possible. But, I haven’t the faintest clue on how to approach such a problem.</p>
+<p>You’re right, it’s not always possible.</p>
+<p>There exist grade 8 GPS’s which you can’t get from smashing 8 point cars in a 4 or higher dimensional space.</p>
+<p>And you’ll need some scheme theory to prove this.</p>
+<p>It’s pretty easy to show that the component containing n distinct point-cars in the scheme of all possible n-point configurations has dimension $n^2$. Follows because the automorphism group of n distinct point-cars is just the group of all permutations of the n points.</p>
+<p>All grade n GPS’s made from massive car collisions are points in that component.<br>
+But then, the tangent space in such a point must have dimension at least $n^2$.</p>
+<p>And then, all one has to do is to engineer a grade n GPS with a smaller dimensional tangent space.</p>
+<p>A Berkeley group of 9 geometrical engineers did just that: Jonah Blasiak, Dustin Cartwright, David Eisenbud, Daniel Erman, Mark Haiman, Bjorn Poonen, Bernd Sturmfels, Mauricio Velasco, and Bianca Viray.</p>
+<p>Here’s their simplest example:</p>
+<p>$\mathbb{C}[a, b, c, d]/(a^2, ab, b^2, c^2, cd, d^2, ad − bc)$</p>
+<p>Details can be found here:</p>
+<p>B. Poonen : <a href="http://www-math.mit.edu/~poonen/papers/moduli.pdf">The moduli space of commutative algebras of finite rank</a>.</p>
+<p>B. Poonen : <a href="http://www-math.mit.edu/~poonen/papers/dimension6.pdf">Isomorphism types of commutative algebras of finite rank over an algebraically closed field</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/car-crashes-in-scheme-theory/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9083 post type-post status-publish format-standard hentry category-geometry category-gov tag-aperiodic-tiling tag-conway tag-cut-and-project tag-tiling entry">
+	</div><div class="post-6555 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2/">Conway’s musical sequences (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/">Toposes alive and kicking at IHES</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 3, 2021 by lieven	</p>
+		Published October 8, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A <a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences">Conway musical sequence</a> is an infinite word in $L$ and $S$, containing no two consecutive $S$’s nor three consecutive $L$’s, such that all its inflations remain musical sequences.</p>
-<p>We’ve seen that such musical sequences encode an aperiodic tiling of the line in short ($S$) and long ($L$) intervals, and that such tilings are all finite locally isomorphic.</p>
-<p>But, apart from the middle $C$-sequences (the one-dimensional cartwheel tilings) we gave no examples of such tilings (or musical sequences). Let’s remedy this!</p>
-<p>Take any real number $c$ as long as it is not an integral combination of $1$ and $\tfrac{1}{\tau}$ (with $\tau$ the <a href="https://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a>) and assign to any integer $a \in \mathbb{Z}$ a tile<br>
-\[<br>
-P_c(a) = \begin{cases} S \\ L \end{cases} ~\text{iff}~\lceil c+(a+1)\frac{1}{\tau} \rceil – \lceil c+a \frac{1}{\tau} \rceil = \begin{cases} 0 \\ 1 \end{cases} \]<br>
-(instead of ceilings we might have taken floors, because of the restriction on $c$).</p>
-<p>With a little bit of work we see that the deflated word determined by $P_c$ is again of this type, more precisely $def(P_c) = P_{-(c-\lfloor c \rfloor)\frac{1}{\tau}}$. But then it also follows that inflated words are of this type, meaning that all $P_c$ define a musical sequence.</p>
-<p>Let’s just check that these sequences satisfy the gluing restrictions. If there is no integer between $c+a\tfrac{1}{\tau}$ and $c+(a+1)\tfrac{1}{\tau}$, because $2 \tfrac{1}{\tau} \approx 1.236$ there must be an interval in the preceding and the following $\tfrac{1}{\tau}$-interval, showing that an $S$ in the sequence has an $L$ on its left and right, so there are no two consecutive $S$’s in the sequences.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap4.jpg" width="90%"><br>
-</center>
-<p>Similarly, if two consecutive $\tfrac{1}{\tau}$-intervals have an integer in them, the next interval cannot contain an integer as $3 \tfrac{1}{\tau} \approx 1.854 <br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap5.jpg" width="90%"><br>
-</p>
-<p>Now we come to the essential point: these sequences can be obtained by the <a href="https://tilings.math.uni-bielefeld.de/glossary/cut-and-project/">cut-and-project method</a>.</p>
-<p>Take the line $L$ through the origin with slope $\tfrac{1}{\tau}$ and $L^{\perp}$ the line perpendicular it.</p>
-<p>Consider the unit square $H$ and $H_{\vec{\gamma}}=H + \vec{\gamma}$ its translation under a shift vector $\vec{\gamma}=(\gamma_x,\gamma_y)$ and let $\pi$ (or $\pi^{\perp}$) be the orthogonal projection of the plane onto $L$ (or onto $L^{\perp}$). One quickly computes that<br>
-\[<br>
-\pi(a,b) = (\frac{\tau^2 a + \tau b}{1+\tau^2},\frac{\tau a + b}{1+\tau^2}) \quad \text{and} \quad<br>
-\pi^{\perp}(a,b) = (\frac{a-\tau b}{1+\tau^2},\frac{\tau^2b-\tau a}{1+\tau^2}) \]<br>
-In the picture, we take $\vec{\gamma}=(c,-\tau c)$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap1.jpg" width="70%"><br>
-</center>
-<p>The <strong>window</strong> $W$ will be the strip, parallel with $L$ with basis $\pi^{\perp}(H_{\vec{\gamma}})$.</p>
-<p>We <strong>cut</strong> the standard lattice $\mathbb{Z}^2$, of all points with integer coordinates in the plane, by retricting to the window $\mathcal{P}=\mathbb{Z}^2 \cap W$.</p>
-<p>Next, we <strong>project</strong> $\mathcal{P}$ onto the line $L$, and we get a set of endpoints of intervals which divide the line $L$ into short intervals of length $\tfrac{1}{\sqrt{1+\tau^2}}$ and long intervals of length $\tfrac{\tau}{\sqrt{1+\tau^2}}$.</p>
-<p>For $(a,b) \in W$, the interval will be short if $(a,b+1) \in W$ and long if $(a+1,b) \in W$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap2.jpg" width="80%"><br>
-</center>
-<p>Because these intervals differ by a factor $\tau$ in length, we get a tiling of the line by short intervals $S$ and long intervals $L$. It is easy to see that they satisfy the gluing restrictions (remember, no two consecutive short intervals and no three consecutive long intervals): the horizontal width of the window $W$ is $1+\tau \approx 2.618$ (so there cannot be three consecutive long intervals in the projection) and the vertical width of the window $W$ is $1+\tfrac{1}{\tau} = \tau \approx 1.618$ so there cannot be two consecutive short intervals in the projection.</p>
-<p>Ready for the punchline?</p>
-<p>The sequence obtained from projecting $\mathcal{P}$ is equal to the sequence $P_{(1+\tau^2)c}$. So, we get all musical sequences of this form from the cut-and-project method!</p>
-<p>On $L^{\perp}$ the two end-points of the window are<br>
-\[<br>
-\begin{cases}<br>
-\pi^{\perp}(c+1,-\tau c) = (\frac{(1+\tau^2)c+1}{1+\tau^2},- \tau \frac{(1+\tau^2)c+1}{1+\tau^2}) \\<br>
- \pi^{\perp}(c,-\tau c+1) = (\frac{(1+\tau^2)c-\tau}{1+\tau^2},-\tau \frac{(1+\tau^2)c-\tau}{1+\tau^2})<br>
- \end{cases} \]<br>
-Therefore, a point $(a,b) \in \mathbb{Z}^2$ lies in the window $W$ if and only if<br>
-\[<br>
-(1+\tau^2)c-\tau <br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap6.jpg" width="90%"><br>
-</p>
-<p>and from the inequalities above this implies that both $(a+1,b+1)$ and $(a+1,b+2)$ are in $W$, giving a short interval $S$ in the projection.</p>
-<p>(2) : If $\lceil (1+\tau^2)c + (b+1)\tau \rceil – \lceil (1+\tau^2)c+b \tau \rceil =1$, then there must be an integer $a$ such that $(1+\tau^2)c+b \tau <br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cap7.jpg" width="90%"><br>
-</p>
-<p>giving from the inequalities that both $(a+1,b+1)$ and $(a+2,b+1)$ are in $W$, giving a long interval $L$ in the projection, finishing the proof.</p>
+			<p> After 50 years, vivid interest in topos theory seems to have returned to one of the most prestigious research institutes, the <a href="http://www.ihes.fr/jsp/site/Portal.jsp?page_id=218">IHES</a>. Last november, there was the meeting <a href="https://indico.math.cnrs.fr/event/747/">Topos a l’IHES</a>.</p>
+<p>At the meeting, <a href="http://fr.viadeo.com/fr/profile/c%C3%A9line.loozen">Celine Loozen</a> filmed a documentary which is supposed to have as its title “Unifying Worlds”. Its very classy trailer is now on YouTube (via <a href="https://plus.google.com/+DavidRoberts/posts/X5vDFScbA1S">+David Roberts</a>).</p>
+<p><iframe width="640" height="360" src="https://www.youtube.com/embed/pO7dQ48mshU" frameborder="0" allowfullscreen></iframe></p>
+<p>How did topos theory, a topic considered by most to be far too abstract to be useful to main stream mathematics, suddenly return in such force?</p>
+<p>It always helps when a couple of world-class mathematicians become interest in the topic, for their own particular reasons. Clearly, the topic gathers considerable momentum if these people are all permanent members of the IHES.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/AlainConnes.jpg" width="100%"></p>
+<p>A lot of geometric information is contained in the category of all sheaves on the geometric object. Topos theory offers a way to construct ‘geometries’ out of nothing, that is, out of arbitrary categories.</p>
+<p>Take your favourite category $\mathbf{C}$, then “presheaves” on $\mathbf{C}$ are defined to be contravariant functors $\mathbf{C} \rightarrow \mathbf{Sets}$. For any <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topology</a> on $\mathbf{C}$ one can then restrict to the sub-category of “sheaves” for this topology, and that’s your typical topos.</p>
+<p>Alain Connes got interested in topos theory because he observed that even for the most trivial of categories, such as the monoid category with just one object and endomorphisms the multiplicative semigroup $\mathbb{N}_{\geq 1}^{\times}$, and taking the coarsest of all Grothendieck topologies, one gets interesting objects of baffling complexity.</p>
+<p>One of the ‘invariants’ one can associate to a topos is its collection of “points”. Together with Katia Consani, Connes computed in <a href="https://arxiv.org/abs/1502.05580">Geometry of the Arithmetic Site</a> that the collection of points of this simple presheaf topos is exactly the set of adele classes $\mathbb{Q}^{\ast}_+ \backslash \mathbb{A}^f_{\mathbb{Q}} / \hat{\mathbb{Z}}^{\ast}$.</p>
+<p>Here’s what Connes himself said about this revelation (followed by an attempted translation):</p>
+<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————</p>
+<p>(50.36)</p>
+<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
+<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
+<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
+<p>This is really remarkable, because what does it mean?</p>
+<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
+<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
+<p><strong>But in fact, reality is completely different!</strong></p>
+<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
+<p>It relies only on the natural numbers, viewed multiplicatively.</p>
+<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
+<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
+<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
+<p>(52.27)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/PierreCartier.jpg" width="100%"></p>
+<p>Pierre Cartier has a very wide interest in mathematical theories, the wilder the better: Witt rings, motifs, cosmic Galois groups, toposes…</p>
+<p>He must have been one of the first people to speak about toposes at the Bourbaki seminar. In february 1978 he gave the talk <a href="http://archive.numdam.org/ARCHIVE/SB/SB_1977-1978__20_/SB_1977-1978__20__123_0/SB_1977-1978__20__123_0.pdf">Logique, categories et faisceaux, d’apres F. Lawvere et M. Tierney</a> (and dedicated to Grothendieck’s 50th birthday).</p>
+<p>He also gave the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">opening lecture of the Topos a l’IHES conference</a>.</p>
+<p>In this fragment of an interview with Stephane Dugowson and Anatole Khelif in 2014 he plays down his own role in the development of topos theory, compared to his contributions in other fields, such as motifs.</p>
+<p><iframe loading="lazy" width="640" height="360" src="//www.youtube.com/embed/eZ85Fyl8jrk?rel=0&amp;start=2784&amp;end=2869" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————-</p>
+<p>(46:24)</p>
+<p>Well, I didn’t invest much time in topos theory.</p>
+<p>Except, I once gave a talk at the Bourbaki seminar on the use of topos theory in logic, such as the independence of the axiom of choice, that is, on the idea of forcing.</p>
+<p>But, it was just this talk, I didn’t do anything original in it.</p>
+<p>Then there is nonstandard analysis, where one can formulate certain things in terms of topos theory. When I got interested in nonstandard analysis, I had this possible application of topos theory in mind.</p>
+<p>At the moment when you have a nonstandard model of the integers or more generally of set theory, then one has two models of set theory, that is two different toposes, and then one obviously tries to compare them.</p>
+<p>In that sense, I was completely aware of the fact that everything I was doing could be expressed in the language of toposes,or at least in the philosophy of toposes.</p>
+<p>I haven’t made any important contributions in that theory, for me it merely remained a tool.</p>
+<p>(47:49)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/LaurantLafforgue.jpg" width="100%"></p>
+<p>Laurent Lafforgue says he spend hundredths and hundredths of hours talking to Olivia Caramello about topos theory.</p>
+<p>She must have been quite convincing. The last couple of years Lafforgue is a fierce advocate of Caramello’s work.</p>
+<p>Her basic idea is that the same topos can arise from two very different mathematical settings (that is, two different categories with Grothendieck topologies can have equivalent categories of sheaves).</p>
+<p>The hope then is to translate results from one theory to the other, or as she expresses it, toposes can be used as “bridges” between different mathematical topics.</p>
+<p>At the moment though, is seems a bit far fetched for this idea to be relevant to the Langlands programme.</p>
+<p>Caramello and Lafforgue have just a paper out: <a href="http://preprints.ihes.fr/2016/M/M-16-26.pdf">Sur la dualit´e des topos et de leurs pr´esentations et ses applications : une introduction</a>.</p>
+<p>The paper is based on a lecture Lafforgue gave in April in Nantes. Here’s the video:</p>
+<p><iframe loading="lazy" width="640" height="360" src="//videos.univ-nantes.fr/player/index.php?f=http://videos.univ-nantes.fr/medias/2016/04/91b0f14c5f4c72c1872f9a57ce2af5c2.mp4&amp;w=480&amp;h=270&amp;i=&amp;extrah=0&amp;live=&amp;alt=&amp;noshare=" frameborder="0" allowfullscreen></iframe></p>
+<p>In the introduction they write:</p>
+<p>“It is our conviction that the theory of toposes and their representations, with its essential and structural ambiguity, is destined to have an impact on mathematics comparable to the impact group theory has had from the moment, some decades after its discovery by Galois, the mathematical community began to understand it.”</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8955 post type-post status-publish format-standard hentry category-geometry category-gov category-groups tag-conway tag-cut-and-project tag-musical-sequence tag-penrose tag-penrose-tiling tag-tilings entry">
+	</div><div class="post-6518 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/">Conway’s musical sequences</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/">The group algebra of all algebraic numbers</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 2, 2021 by lieven	</p>
+		Published October 5, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Before we’ll come to applications of <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals">quasicrystals to viruses</a> it is perhaps useful to illustrate essential topics such as deflation, inflation, aperiodicity, local isomorphism and the cut-and project method in the simplest of cases, that of $1$-dimensional tilings.</p>
-<p>We want to tile the line $\mathbb{R}^1$ with two kinds of tiles, short ($S$) and ($L$) long intervals, differing by a <a href="https://en.wikipedia.org/wiki/Golden_ratio">golden ratio</a> factor $\tau=\tfrac{1}{2}(1+\sqrt{5}) \approx 1.618$.<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms1.jpg" width="50%"><br>
-</center>
-<p>Clearly, no two tiles may overlap and we impose a <strong>gluing restriction</strong>: there can be no two consecutive $S$-intervals in the tiling, and no three consecutive $L$-intervals.</p>
-<p>The <strong>code</strong> of a tiling is a doubly infinite word in $S$ and $L$ such that there are no two consecutive $S$’s nor three consecutive $L$’s. For example<br>
-\[<br>
-\sigma = \dots LSLLSLS\underline{L}LSLLSL \dots \]<br>
-We underline one tile to distinguish the sequence from shifts of it.</p>
-<p><strong>Conway’s musical sequences</strong> will be special codes (or tilings), allowing for the inverse operations of <strong>inflation</strong> and <strong>deflation</strong>, terms coined by <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> in relation to Penrose tilings. The musical sequences are important to understand Conway’s worms (sometimes called “wormholes”) which are strings of Long and Short bow ties in a Penrose tiling, and to measure the distances between Amman bars. In fact, many of the properties of Penrose tilings and $3$-dimensional quasicrystals (for example, local isomorphism) have their counterparts for tilings having a musical sequence as code.</p>
-<p></p><center><br>
-<img decoding="async" src="https://static01.nyt.com/images/2020/04/18/obituaries/14Conway1/14Conway1-facebookJumbo.jpg" width="80%"><br>
-</center>
-<p>Conway’s investigations of Penrose tiles held up work on the <a href="https://en.wikipedia.org/wiki/ATLAS_of_Finite_Groups">ATLAS-project</a> and caused some problems at home:</p>
-<blockquote><p>“In pursuing his investigations, he unsurped some of his wife Eileen’s territory, covering the dining table with an infinite nuisance of tiles. He cut them out himself, causing his right hand to hurt with cramps for days. To Eileen’s dismay, he studied the dining table mosaic for a year, relegating family meals to the kitchen and prohibiting dinner parties.”</p>
-<p>From <a href="https://siobhanroberts.com/genius-at-play/">“Genius at Play – The curious mind of John Horton Conway”</a> by Siobhan Roberts
-</p></blockquote>
-<p>Let’s investigate inflation and deflation of these tilings.</p>
-<p>The point of the golden factor $\tau$ is to allow for <strong>deflation</strong>. That is, we can replace a tiling by another one with tiles $S$ and $L$ both a factor $\tfrac{1}{\tau}=\tau-1 \approx 0.618$ smaller than the original tiles. If the original $S$-tile has length $a$ (and the $L$-tile length $\tau a$), then the new tile $S$ wil have length $\tfrac{1}{\tau}a$ and the new $L$-tile length $a$.<br>
-We do this by replacing each old $S$-tile by a new $L$-tile, and to break up any old $L$-tile in a new $L$ and new $S$-tile, as $\tau a = a + \tfrac{1}{\tau}a$ (note that $\tau^2=\tau+1$)<br>
-</p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms2.jpg" width="70%"><br>
-</center>
-<p>To get the code of the deflated tiling we replace each letter $S$ by a letter $L$ and each $L$ by $LS$. The underlined letter will be the first letter of the deflated underlined letter in the original sequence. The deflated sequence of the one above is<br>
-\[<br>
-def(\sigma) = \dots LSLLSLSLLSL\underline{L}SLSLLSLSLLS \dots \]<br>
-and it is easy to see that the deflated tiling satisfies again the gluing condition.</p>
-<p>Certain of these tilings (not all!) allow for an inverse to deflation, called <strong>inflation</strong>, increasing the size of the tiles by a factor $\tau$.</p>
-<p>Starting from a tiling we divide each $L$-tile in half and these mid-points will be end-points of the tiles in the new tiling, erasing all endpoints of the original one. The inflated tiling will have two sorts of tiles, a new short one $S$ of length $\tau a$ obtained from the end-half of an original $L$-tile, followed b the start-half of an original $L$-tile, and a new long tile $L$ of length $\tau^2 a = (\tau+1) a$, made of the end-half of an original $L$, followed by an original $S$, followed by the start-half of an original $L$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/cms3.jpg" width="70%"><br>
-</center>
-<p>We get the code of the inflated tiling by replacing first each $L$ by $ll$ and subsequently replace each word $lSl$ by a letter $L$ and each $ll$ by $S$. An example,<br>
-\[<br>
-\sigma = \dots LSLLSLSLLSL\underline{L}SLSLLSLSLLS \dots \\<br>
-\dots llSllllSllSllllSlll\underline{l}SllSllllSllSllllS \dots \\<br>
-inf(\sigma) = \dots (l)LSLLSLS\underline{L}LSLLS(lS) \dots \]</p>
-<p>But, the inflated tiling may no longer satisfy the gluing condition. An example<br>
-\[<br>
-\dots LSLSLSL \dots \mapsto \dots llSllSllSll \dots \mapsto \dots (l)LLL(l) \dots \]</p>
-<p>A <strong>Conway musical sequence</strong> is the code of a tiling $\sigma$ such that all its consecutive inflations $inf^n(\sigma)$ satisfy the gluing condition. For the corresponding <strong>Conway tiling</strong> $\sigma$ we have that<br>
-\[<br>
-def(inf(\sigma))=\sigma=inf(def(\sigma)) \]</p>
-<p>Let’s construct at least two such Conway tilings (later we’ll see that there are uncountably many). Take $C_n=def^n(LS\underline{L})$ and write it in a special form to highlight symmetries.<br>
-\begin{eqnarray*}<br>
-C_0 =&amp; (L.S)\underline{L} \\<br>
-C_1 =&amp; L(S.L)\underline{L}S \\<br>
-C_2 =&amp; LSL(L.S)\underline{L}SL \\<br>
-C_3 =&amp; LSLLSL(S.L)\underline{L}SLLS \\<br>
-C_4 =&amp; LSLLSLSLLSL(L.S)\underline{L}SLLSLSL<br>
-\end{eqnarray*}</p>
-<p>The even terms have middle-part $(L.S)$ and the odd ones $(S.L)$. The remaing left and right parts are each others reflexion (or part of it). This is easily seen by induction as are the inclusions<br>
-\[<br>
-C_0 \subset C_2 \subset C_4 \subset \dots \subset C_{even}  \quad \text{and} \quad C_1 \subset C_3 \subset C_5 \subset \dots \subset C_{odd} \]</p>
-<p>$C_{even}$ and $C_{odd}$ are special Conway musical sequences, called the <strong>middle $C$-sequences</strong>, and are each others inflation and deflation. If you are familiar with Penrose tilings, these are the $1$-dimensional counterparts of the cartwheel Penrose tiling (here with the $10$ Conway worms emanating from the center, and with the borders of the first few cartwheels drawn).</p>
-<p></p><center><br>
-<img decoding="async" src="https://ksuweb.kennesaw.edu/~sedwar77/tile/aperiodic/penrose2/worms.gif" width="80%"><br>
-</center>
-<p>A direct consequence of inflation on Conway’s musical sequences is that the corresponding tiling is <strong>aperiodic</strong>, that is, it has no translation symmetry.</p>
-<p>For, inflation only depends on the local configuration of tiles, so if translation by $R$ is a symmetry of a musical sequence $\sigma$ then it is also a symmetry of $inf(\sigma)$, and so also of $inf^n(\sigma)$. But for large $n$ we will have that $R Returning to the middle C-sequences, what was the point of starting with $C_0 = LSL$? Well, it follows directly from the gluing restrictions that any letter in a musical sequence is part of a subword $LSL$ of $\sigma$. But then, every finite subword $W$ of $\sigma$ is also a subword of $C_{2n}$ for some large $n$.</p>
-<p></p>For, let $d$ be the length of the interval corresponding to $W$ and choose $n$ such that $d &gt; \tau^{2n} a$ then the interval of the line corresponding to $W$ is contained in a single tile in $inf^{2n}(\sigma)$ and this tile belongs to a subword $LSL$ of $inf^{2n}(\sigma)$. But then $W$ will be a subword of the $2n$-th deflation of that interval $LSL \subset inf^{2n}(\sigma)$, which is $C_{2n}$.
-<p></p>Or, as Conway would phrase it with respect to Penrose tilings (quote again from Siobhan Roberts’ book)
-<blockquote><p>“Every points is in the cartwheel somewhere. If you jab your finger anywhere, on any point anywhere on teh pattern, you are part of a cartwheel. The whole ting is overlapping cartwheels.”</p></blockquote>
-<p></p>An immediate consequence is the <strong>local isomorphism theorem</strong>: Every subword of a musical sequence $\sigma$ appears infinitely many times as subword of any other musical sequence. That is, one cannot distinguish two tilings of the line with musical sequence codes from each other by looking at finite intervals!
-<p></p>The argument is similar to the one above. The finite interval corresponding to the subword lies in a unique tile of $inf^n(\sigma)$ for $n$ large enough. Now, take another musical sequence $\mu$ and consider any of the infinitely many tiles of the same type  in $inf^n(\mu)$, then $def^n$ of such a tile will contain the subword in $\phi$.
-<p></p>Another time, we’ll see that musical sequences can be produced by the ‘cut-and-project’-method (what I called the ‘windows’-method <a href="https://lievenlebruyn.github.io/neverendingbooks/gov-2-viruses-and-quasi-crystals">before</a>).<br>
-This time we will project parts of the standard $2$-dimensional lattice $\mathbb{Z}^2$ onto the line, which is a lot easier to visualise than de Bruijn’s projection from $\mathbb{R}^5$ to produce Penrose tilings or the projection from six dimensional space to harvest quasicrystals.
+			<p> Some weeks ago, Robert Kucharczyk and Peter Scholze found a topological realisation of the ‘hopeless’ part of the absolute Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$. That is, they constructed a compact connected space $M_{cyc}$ such that etale covers of it correspond to Galois extensions of the cyclotomic field $\mathbb{Q}_{cyc}$. This gives, at least in theory, a handle on the hopeless part of the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$, see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots">the previous post in this series</a>.</p>
+<p>Here, we will get halfway into constructing $M_{cyc}$. We will try to understand the topology of the prime ideal spectrum $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ of the complex group algebra of the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all non-zero algebraic numbers.</p>
+<p>[section_title text=”Pontryagin duals”]</p>
+<p>Take an Abelian locally compact group $A$ (for example, an Abelian group equipped with the discrete topology), then its <a href="https://en.wikipedia.org/wiki/Pontryagin_duality">Pontryagin dual</a> $A^{\vee}$ is the space of all continuous group morphisms $A \rightarrow \mathbb{S}^1$ to the unit circle $\mathbb{S}^1$ endowed with the compact open topology.</p>
+<p>There are these topological properties of the locally compact group $A^{\vee}$:</p>
+<p>– $A^{\vee}$ is compact if and only if $A$ has the discrete topology,</p>
+<p>– $A^{\vee}$ is connected if and only if $A$ is a torsion free group,</p>
+<p>– $A^{\vee}$ is totally disconnected if and only if $A$ is a torsion group.</p>
+<p>If we take the additive group of rational numbers with the discrete topology, the dual space $\mathbb{Q}^{\vee}$ is the one-dimensional <a href="https://en.wikipedia.org/wiki/Solenoid_(mathematics)">solenoid</a></p>
+<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Smale-Williams_Solenoid_Large.png" width="100%"></p>
+<p>It is a compact and connected group, but is not path connected. In fact, it path connected components can be identified with the finite adele classes $\mathbb{A}_f/\mathbb{Q} = \widehat{\mathbb{Z}}/\mathbb{Z}$ where $\widehat{\mathbb{Z}}$ is the ring of profinite integers.</p>
+<p>Keith Conrad has an excellent readable paper on this fascinating object: <a href="http://www.math.uconn.edu/~kconrad/blurbs/gradnumthy/characterQ.pdf">The character group of $\mathbb{Q}$</a>. Or you might have a look at <a href="https://lievenlebruyn.github.io/neverendingbooks/mathbfextmathbbqmathbbz-and-the-solenoid-widehatmathbbq">this post</a>.</p>
+<p>[section_title text=”The multiplicative group of algebraic numbers”]</p>
+<p>A torsion element $x$ in the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all algebraic numbers must satisfy $x^N=1$ for some $N$ so is a root of unity, so we have the exact sequence of Abelian groups</p>
+<p>$0 \rightarrow \pmb{\mu}_{\infty} \rightarrow \overline{\mathbb{Q}}^{\times} \rightarrow \overline{\mathbb{Q}}^{\times}_{tf} \rightarrow 0$</p>
+<p>where the last term is the maximal torsion-free quotient of $\overline{\mathbb{Q}}^{\times}$. By Pontryagin duality this gives us an exact sequence of compact topological groups</p>
+<p>$0 \rightarrow (\overline{\mathbb{Q}}^{\times}_{tf})^{\vee} \rightarrow (\overline{\mathbb{Q}}^{\times})^{\vee} \rightarrow \pmb{\mu}^{\vee}_{\infty} \rightarrow 0$</p>
+<p>Here, the left-most space is connected and $\pmb{\mu}^{\vee}_{\infty}$ is totally disconnected. That is, the connected components of $(\overline{\mathbb{Q}}^{\times})^{\vee}$ are precisely the translates of the connected subgroup $(\overline{\mathbb{Q}}^{\times}_{tf})^{\vee}$.</p>
+<p>[section_title text=”Prime ideal spectra”]</p>
+<p>The short exact sequence of Abelian groups gives a short exact sequence of the corresponding group schemes</p>
+<p>$0 \rightarrow \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) \rightarrow  \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}] \rightarrow \mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \rightarrow 0$</p>
+<p>The torsion free abelian group $\overline{\mathbb{Q}}^{\times}_{tf}$ is the direct limit $\underset{\rightarrow}{lim}~M_i$ of finitely generated abelian groups $M_i$ and as the corresponding group algebra $\mathbb{C}[M_i] = \mathbb{C}[x_1,x_1^{-1},\cdots, x_k,x_k^{-1}]$, we have that $\mathbf{Spec}(\mathbb{C}[M_i])$ is connected. But then this also holds for</p>
+<p>$\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) = \underset{\leftarrow}{lim}~\mathbf{Spec}(\mathbb{C}[M_i])$</p>
+<p>The underlying group of $\mathbb{C}$-points of $\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}])$ is $\pmb{\mu}_{\infty}^{\vee}$ and is therefore totally disconnected. But then we have</p>
+<p>$\pi_0(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}]) \simeq \pi_0(\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \simeq \pmb{\mu}_{\infty}^{\vee}$</p>
+<p>and, more importantly, for the etale fundamental group</p>
+<p>$\pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}],x) \simeq \pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}],y)$</p>
+<p>So, we have to compute the latter one. Again, write the torsion-free quotient as a direct limit of finitely generated torsion-free Abelian groups and recall that connected etale covers of $\mathbf{Spec}(\mathbb{C}[M_i])=\mathbf{Spec}(\mathbb{C}[x_1,x_1^{-1},\cdots,x_k,x_k^{-1}])$  are all of the form $\mathbf{Spec}(\mathbb{C}[N])$, where $N$ is a subgroup of $M_i \otimes \mathbb{Q}$ that contains $M_i$ with finite index (that is, adjoining roots of the $x_i$).</p>
+<p>Again, this goes through the limit and so a connected etale cover of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}])$ would be determined by a subgroup of the $\mathbb{Q}$-vectorspace $\overline{\mathbb{Q}}^{\times}_{tf} \otimes \mathbb{Q}$ containing $\overline{\mathbb{Q}}^{\times}_{tf}$ with finite index.</p>
+<p>But, $\overline{\mathbb{Q}}^{\times}_{tf}$ is already a $\mathbb{Q}$-vectorspace as we can take arbitrary roots in it (remember we’re using the multiplicative structure). That is, $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ is simply connected!</p>
+<p>[section_title text=”Bringing in the Galois group”]</p>
+<p>Now, we’re closing in on the mysterious space $M_{cyc}$. Clearly, it cannot be the complex points of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ as this has no proper etale covers, but we still have to bring the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ into the game.</p>
+<p>The group algebra $\mathbb{C}[\overline{\mathbb{Q}}^{\times}]$ is a commutative and cocommutative Hopf algebra, and all the elements of the Galois group act on it as Hopf-automorphisms, so it is natural to consider the fixed Hopf algebra</p>
+<p>$H_{cyc}=\mathbb{C}[\overline{\mathbb{Q}}^{\times}]^{\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})}$</p>
+<p>This Hopf algebra has an interesting alternative description as a subalgebra of the <a href="https://lievenlebruyn.github.io/neverendingbooks/big-witt-vectors-for-everyone-12">Witt ring</a> $W(\mathbb{Q}_{cyc})$, bringing it into the realm of $\mathbb{F}_1$-geometry.</p>
+<p>This ring of Witt vectors has as its underlying set of elements $1 + \mathbb{Q}_{cyc}[[t]]$ of formal power series in $\mathbb{Q}_{cyc}[[t]]$. Addition on this set is defined by <em>multiplication</em> of power series. The surprising fact is that we can then put a ring structure on it by demanding that the product $\odot$ should obey the rule that for all $a,b \in \mathbb{Q}_{cyc}$ we have</p>
+<p>$(1-at) \odot (1-bt) = 1 – ab t$</p>
+<p>In this mind-boggling ring the Hopf algebra $H_{cyc}$ is the subring consisting of all power series having a rational expression of the form</p>
+<p>$\frac{1+a_1t+a_2t^2+ \cdots + a_n t^n}{1+b_1 t + b_2 t^2 + \cdots + b_m t^m}$</p>
+<p>with all $a_i,b_j \in \mathbb{Q}_{cyc}$.</p>
+<p>We can embed $\pmb{\mu}_{\infty}$ by sending a root of unity $\zeta$ to $1 – \zeta t$, and then the desired space $M_{cyc}$ will be close to</p>
+<p>$\mathbf{Spec}(H_{cyc} \otimes_{\mathbb{Z}[\pmb{\mu}_{\infty}]} \mathbb{C})$</p>
+<p>but I’ll spare the details for another time.</p>
+<p>In case you want to know more about the title-picture, quoting from John Baez’ post <a href="http://math.ucr.edu/home/baez/roots/">The Beauty of Roots</a>:</p>
+<p>“Sam Derbyshire decided to to make a high resolution plot of some roots of polynomials. After some experimentation, he decided that his favorite were polynomials whose coefficients were all 1 or -1 (not 0). He made a high-resolution plot by computing all the roots of all polynomials of this sort having degree ≤ 24. That’s $2^{24}$ polynomials, and about $24 \times 2^{24}$ roots — or about 400 million roots! It took Mathematica 4 days to generate the coordinates of the roots, producing about 5 gigabytes of data.”</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/beautyroots.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-musical-sequences/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6378 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots/">Topology and the symmetries of roots</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 21, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> We know embarrassingly little about the symmetries of the roots of all polynomials with rational coefficients, or if you prefer, the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
+<p>In the title picture the roots of polynomials of degree $\leq 4$ with small coefficients are plotted and coloured by degree: blue=4, cyan=3, red=2, green=1. Sums and products of roots are again roots and by a symmetry we mean a map on all roots, sending sums to sums and products to products and leaving all the green dots (the rational numbers) fixed.</p>
+<p>John Baez has an excellent post on <a href="http://math.ucr.edu/home/baez/roots/">the beauty of roots</a>, including a picture of all polynomials of degree $\leq 5$ with integer coefficients between $-4$ and $4$ and, this time, colour-coded by: grey=2, cyan=3, red=4 and black=5.</p>
+<p><img decoding="async" width="100%" alt="beauty of roots" src="http://matrix.cmi.ua.ac.be/DATA3/roots5.jpg"></p>
+<p>In both pictures there’s a hint of the unit circle, black in the title picture and spanning the ‘white gaps’ in the picture above.</p>
+<p>If we’d only consider the sub-picture of all (sums and products of) roots including the rational numbers on the horizontal axis and the roots of unity on the unit circle we’d get the cyclotomic field $\mathbb{Q}_{cyc} = \mathbb{Q}(\mu_{\infty})$. Here we know all symmetries: they are generated by taking powers of the roots of unity. That is, we know all about the Galois group $Gal(\mathbb{Q}_{cyc}/\mathbb{Q})$.</p>
+<p>The ‘missing’ symmetries, that is the Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ remained a deep mystery, <em>until last week…</em></p>
+<p>[section_title text=”The oracle speaks”]</p>
+<p> On september 15th, Robert Kucharczyk and Peter Scholze (aka the <a href="https://www.quantamagazine.org/20160628-peter-scholze-arithmetic-geometry-profile/">“oracle of arithmetic”</a> according to Quanta-magazine) arXived their paper <a href="http://arxiv.org/abs/1609.04717">Topological realisations of absolute Galois groups</a>.</p>
+<p><img decoding="async" width="100%" alt="Peter Scholze" src="https://www.quantamagazine.org/wp-content/uploads/2016/06/Scholze_1K.jpg"></p>
+<p>They discovered a concrete compact connected Hausdorff space $M_{cyc}$ such that Galois extensions of $\mathbb{Q}_{cyc}$ correspond to connected etale covers of $M_{cyc}$.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/2foldcover.jpg" align="left"> Let’s look at a finite field $\mathbb{F}_p$. Here, Galois extensions of $\mathbb{F}_p$ (and there is just one such extension of degree $n$, upto isomorphism) correspond to connected etale covers of the circle $S^1$.</p>
+<p>An etale map $X \rightarrow S^1$ is such that every circle point has exactly $n$ pre-images. Here again, up to homeomorphism, there is a unique such $n$-fold cover of $S^1$ (the picture on the left gives the cover for $n=2$).</p>
+<p>.</p>
+<p>If we replace $\mathbb{F}_p$ by the cyclotomic field $\mathbb{Q}_{cyc}$ then the compact space $M_{cyc}$ replaces the circle $S^1$. So, if we take a splitting polynomial of degree $n$ with coefficients in $\mathbb{Q}_{cyc}$, then there is a corresponding etale $n$-fold cover $X \rightarrow M_{cyc}$ such that for a specific point $p$ in $M_{cyc}$ its pre-images correspond to the roots of the polynomial. Nice!</p>
+<p>Sadly, there’s a catch. Even though we have a concrete description of $M_{cyc}$ it turns out to be a horrible infinite dimensional space, it is connected but not path-connected, and so on.</p>
+<p>Even Peter Scholze says it’s unclear whether new results can be proved from this result (see around 39.15 in his Next Generation Outreach Lecture).</p>
+<p>Btw. if your German is ok, this talk is a rather good introduction to classical Galois theory and etale fundamental groups, including the <a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy">primes=knots analogy</a>.</p>
+<p></p><center><br>
+<iframe loading="lazy" width="640" height="360" src="https://www.youtube.com/embed/3i1OCeW6i_w?rel=0" frameborder="0" allowfullscreen></iframe><br>
+</center>
+<p>[section_title text=”the imaginary field with one element”]</p>
+<p>Of course there’s no mention of it in the Kucharczyk-Scholze paper, but this result is excellent news for those trying to develop a geometry over the imaginary field with one element $\mathbb{F}_1$ and hope to apply this theory to problems in number theory.</p>
+<p>As a side remark, some of these people have just published a book with the EMS Publishing House: <a href="https://www.ems-ph.org/books/book.php?proj_nr=204">Absolute arithmetic and $\mathbb{F}_1$-geometry</a></p>
+<p></p><center><br>
+<img decoding="async" src="https://www.ems-ph.org/img/books/thas_mini_2016.jpg"><br>
+</center>
+<p>The basic idea is that the collection of all prime numbers, $\mathbf{Spec}(\mathbb{Z})$ is far too large an object to be a terminal object (as it is in schemes). One should therefore extend the setting of schemes to so called $\mathbb{F}_1$-schemes, in which $\mathbf{Spec}(\mathbb{Z})$ is some higher dimensional object.</p>
+<p>Initially, one hoped that $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$ might look like a curve, so that one could try to mimick Weil’s proof of the Riemann hypothesis for curves to prove the genuine Riemann hypothesis.</p>
+<p>But, over the last decade it became clear that $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$ looks like an infinite dimensional space, a bit like the space $M_{cyc}$ above.</p>
+<p>I’ll spare this to a couple of follow-up posts, but for now I’ll leave you with the punchline:</p>
+<p>The compact connected Hausdorff space $M_{cyc}$ of Kucharczyk and Scholze is nothing but the space of complex points of $\mathbf{Spec}(\mathbb{Q}_{cyc})/\mathbb{F}_1$!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6359 post type-post status-publish format-standard hentry category-france category-geometry category-math category-stories tag-grothendieck tag-lasserre tag-maltsiniotis entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2/">Grothendieck’s gribouillis (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 31, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p> We left the story of <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis">Grothendieck’s Lasserre notes</a> early 2015, uncertain whether they would ever be made public.</p>
+<p>Some things have happened since.</p>
+<p>Georges Maltsiniotis gave a talk at the Gothendieck conference in Montpellier in june 2015 having as title “Grothendieck’s manuscripts in Lasserre”, raising perhaps even more questions.</p>
+<p>Philippe Douroux, a journalist at the French newspaper “Liberation”, had a few months ago his book out <a href="https://www.amazon.fr/Alexandre-Grothendieck-traces-dernier-math%C3%A9matiques/dp/2370730854">“Alexandre Grothendieck, sur les traces du dernier genie des mathematiques”</a>. In the first and final couple of chapters he gives details on Grothendieck’s years in Lasserre.</p>
+<p></p><center><br>
+<img decoding="async" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/Douroux.jpg"></center>
+<p>In chapter 46 “Que reste-t-il du tresor de Grothendieck?” (what is left of Grothendieck’s treasure?) he recounts what has happened to the ‘Lasserre gribouillis’ and this allows us to piece together some of the jigsaw-puzzle.</p>
+<p><strong>Maltsiniotis’ talk</strong></p>
+<p> These days you don’t have to be present at a conference to get the gist of a talk you’re interested in. That is, if at least one of the people present is as helpful as Damien Calaque was in this case. A couple of email exchanges later I was able to get this post out on Google+:</p>
+<p><!-- Place this tag where you want the widget to render. --></p>
+<div class="g-post" data-href="https://plus.google.com/+lievenlebruyn/posts/2L5wgoQFgLK"></div>
+<p>Below is the relevant part of the picture taken by Edouard Balzin, mentioned in the post.</p>
+<p><img decoding="async" alt="Maltsiniotis blackboard Grothendieck conference" src="http://matrix.cmi.ua.ac.be/DATA3/MaltsiniotisTalk.jpg" width="100%"></p>
+<p>The first three texts are given with plenty of details and add up to say 5000 pages. The fifth text is only given the approximate timing 1993-1998, although they present the bulk of the material (30000 pages).</p>
+<p>A few questions come to mind:</p>
+<p>– Why didn’t Maltsiniotis give more detail on the largest part of the collection?<br>
+– There seem to be at least 15000 pages missing in this roundup (previously, the collection was estimates at about 50000 pages). Were they destroyed?<br>
+– What happened to the post-1998 writings? We know from <a href="http://grothendiecklefilm.tumblr.com/">a certain movie</a> that Grothendieck kept on writing until the very end.</p>
+<p><strong>Douroux’ book</strong></p>
+<p> If you have read Scharlau’s biographical texts on Grothendieck’s life, the middle part of Douroux’ book “Alexandre Grothendieck, sur les traces du dernier genie des mathematiques” will not be too surprising.</p>
+<p>However, the first 5 and final 3 chapters contain a lot of unknown information (at least to me) about his life in Lasserre. The story of ‘his last friend Michel’ is particularly relevant.</p>
+<p>Michel is a “relieur” (book-binder) and Grothendieck used his services to have carton boxes made, giving precise specifications as to their dimensions in mms, to contain his writings.</p>
+<p>In the summer of 2000 there’s a clash between the two, details in chapter 4 “la brouille du relieur”. As a result, all writings from 2000-2014 are not as neatly kept as those before.</p>
+<p>Each box is given a number, from 1 to the last one: 41.</p>
+<p>In chapter 46 we are told that Georges Maltsiniotis spend two days in Lasserre consulting the content of the first 16 boxes, written between 1992 and 1994. He gives also additional information on the content:</p>
+<p>Carton box 1 : “Geometrie elementaire schematique” contains 1100 pages of algebra and algebraic geometry which Maltsiniotis classifies as “assez classique” but which Douroux calls ‘this is solid mathematics on which one has to work hard to understand’ and a bit later (apparently quoting Michel Demasure) ‘we will need 50 years to transform these notes into accessible mathematics’.</p>
+<p>Carton boxes 2-4 : “Structure de la psyche” (3700 pages) also being (according to Douroux) ‘a mathematical text in good form’.</p>
+<p>Carton boxes 5-16 : Philosophical and mystical reflexions, among which “Psyche et structure” and “Probleme du mal” (7500 pages).</p>
+<p>That is, we have an answer to most of the questions raised by Maltsiniotis talk. He only consulted the first 16 boxes, had a quick look at the other boxes and estimated they were ‘more of the same’ and packaged them all together in approximately 30000 pages of ‘Probleme du mal’. Probably he underestimated the number of pages in the 41 boxes containing all writings upto the summer of 2000.</p>
+<p>Remains the problem to guess the amount of post 2000 writings. Here’s a picture taken by Leila Schneps days after Grothendieck’s death in Lasserre:</p>
+<p><img decoding="async" alt="Grothendieck boxes in Lasserre" src="http://matrix.cmi.ua.ac.be/DATA3/Boxes2.jpg" width="100%"></p>
+<p>You will notice the expertly Michel-made carton boxes and a quick count of the middle green and rightmost red metallic box reveals that one could easily pack these 41 carton boxes in 3 metallic cases.</p>
+<p>So, a moderate guess on the number of post 2000 pages is : 35000.</p>
+<p>Why? Read on.</p>
+<p><strong>What does this have to do with the Paris attacks?</strong></p>
+<p><img decoding="async" alt="Grothendieck boxes in Lasserre" src="http://matrix.cmi.ua.ac.be/DATA3/ParisAttacks.jpg" width="100%"></p>
+<p>November 13th 2015 is to the French what 9/11 is to Americans (and 22 March 2016 is to Belgians, I’m sad to add).</p>
+<p>It is also precisely one year after Grothendieck passed away in Saint-Girons.</p>
+<p>On that particular day, the family decided to hand the Grothendieck-collection over to the Bibliotheque Nationale. (G’s last wishes were that everything he ever wrote was to be transferred to the BNF, thereby revoking his infamous letter of 2010, within 7 months after his death, or else had to be destroyed. So, to the letter of his will everything he left should have been destroyed by now. But fortunately none of it is, because 7 months is underestimating the seriousness with which the French ‘notaires’ carry out their trade, I can testify from personal experience).</p>
+<p>While the attacks on the Bataclan and elsewhere were going on, a Mercedes break with on board Alexandre Jr. and Jean-Bernard, a librarian specialised in ancient writings, was approaching Paris from Lasserre. On board: 5 metallic cases, 2 red ones, 1 green and 2 blues (so Leila’s picture missed 1 red).</p>
+<p>At about 2 into the night they arrived at the ‘commissariat du Police’ of the 6th arrondissement, and delivered the cases. It is said that the cases weighted around 400 kg (that is 80kg/case). As in all things Grothendieck concerned, this seems a bit over-estimated.</p>
+<p>Anyway, that’s the last place we know to hold Grothendieck’s Lasserre gribouillis.</p>
+<p>There’s this worrying line in Douroux’ book : ‘Who will get hold of them? The BNF? An american university? A math-obsessed billionaire?’</p>
+<p>Let’s just hope for the best. That the initial plan to open up the gribouillis to the mathematical community at large will become a reality.</p>
+<p>If I counted correctly, there are at least two of these metallic cases full of un-read post 2000 writings. To be continued…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -360,7 +460,7 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 <span aria-current="page" class="page-numbers current">16</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/17/">17</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/34/">34</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/21/">21</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/17/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -376,7 +476,7 @@ This time we will project parts of the standard $2$-dimensional lattice $\mathbb
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8955</span>
+        <span class="ssp-id" style="display:none">6359</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

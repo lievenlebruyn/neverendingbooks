@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,139 +147,159 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-376 post type-post status-publish format-standard hentry category-featured tag-connes tag-puzzle entry">
+	<div class="post-157 post type-post status-publish format-standard hentry category-featured tag-puzzle tag-sudoku entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/chinese-remainders-and-adele-classes/">Chinese remainders and adele classes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mini-sudokube/">mini-sudokube</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 31, 2008 by lieven	</p>
+		Published December 29, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Ore.html">Oystein Ore</a> mentions the following puzzle from Brahma-Sphuta-Siddhanta (Brahma’s Correct System) by <a href="http://en.wikipedia.org/wiki/Brahmagupta">Brahmagupta</a> :</p>
-<blockquote><p>An old woman goes to market and a horse steps on her basket and crashes the eggs. The rider offers to pay for the damages and asks her how many eggs she had brought. She does not remember the exact number, but when she had taken them out two at a time, there was one egg left. The same happened when she picked them out three, four, five, and six at a time, but when she took them seven at a time they came out even. What is the smallest number of eggs she could have had?</p></blockquote>
-<p>Here’s a similar problem from “Advanced Number Theory” by Harvey Cohn (( always, i wonder how one might ‘discreetly request’ these remainders… )) :</p>
-<blockquote><p>Exercise 5 : In a game for guessing a person’s age x, one discreetly requests three remainders : r1 when x is divided by 3, r2 when x is divided by 4, and r3 when x is divided by 5. Then x=40 r1 + 45 r2 + 36 r3 modulo 60.</p></blockquote>
-<p>Clearly, these problems are all examples of the <a href="http://en.wikipedia.org/wiki/Chinese_remainder_theorem">Chinese Remainder Theorem</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sunzige.gif"> Chinese because one of the first such problems was posed by Sunzi  [Sun Tsu] (4th century AD)<br>
-in the book Sunzi Suanjing. (( according to <a href="http://www.chinapage.com/math/crt.html">ChinaPage</a> the answer is contained in the song on the left hand side. ))</p>
-<blockquote><p>There are certain things whose number is unknown.<br>
-      Repeatedly divided by 3, the remainder is 2;<br>
-      by 5 the remainder is 3; <br>
-      and by 7 the remainder is 2.<br>
-      What will be the number?  
-</p></blockquote>
-<p>The Chinese Remainder Theorem asserts that when $N=n_1n_2 \ldots n_k $ with the $n_i $ pairwise coprime, then there is an isomorphism of abelian groups $\mathbb{Z}/N \mathbb{Z} \simeq \mathbb{Z}/n_1 \mathbb{Z} \times \mathbb{Z}/n_2 \mathbb{Z} \times \ldots \times \mathbb{Z}/n_k \mathbb{Z} $. Equivalently, given coprime numbers $n_i $ one cal always solve the system of congruence identities</p>
-<p>$\begin{cases} x \equiv a_1~(\text{mod}~n_1) \\ x \equiv a_2~(\text{mod}~n_2) \\ \vdots \\ x \equiv a_k~(\text{mod}~n_k) \end{cases} $</p>
-<p>and all integer solutions are congruent to each other modulo $N=n_1 n_2 \ldots n_k $.</p>
-<p>We will need this classical result to prove that<br>
-$\mathbb{Q}/\mathbb{Z} \simeq \mathcal{A}/\mathcal{R} $<br>
-where (as <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/adeles-and-ideles.html">last time</a>) $\mathcal{A} $ is the additive group of all <strong>adeles</strong> and where $\mathcal{R} $ is the subgroup $\prod_p \mathbb{Z}_p $ (i’ll drop all ‘hats’ from now on, so the p-adic numbers are $\mathbb{Q}_p = \hat{\mathbb{Q}}_p $ and the p-adic integers are denoted $\mathbb{Z}_p = \hat{\mathbb{Z}}_p $).</p>
-<p>As we will have to do calculations with p-adic numbers, it is best to have them in a canonical form using <strong>digits</strong>. A system of digits $\mathbf{D} $ of $\mathbb{Q}_p $ consists of zero and a system of representatives of units of $\mathbb{Z}_p^* $ modulo $p \mathbb{Z}_p $. The most obvious choice of digits is $\mathbf{D} = { 0,1,2,\ldots,p-1 } $ which we will use today. (( later we will use another system of digits, the Teichmuller digits using $p-1 $-th root of unities in $\mathbb{Q}_p $. )) Fixing a set of digits $\mathbf{D} $, any p-adic number $a_p \in \mathbb{Q}_p $ can be expressed uniquely in the form</p>
-<p>$a_p = \sum_{n=deg(a_p)}^{\infty} a_p(n) p^n $ with all ‘coefficients’ $a_p(n) \in \mathbf{D} $ and $deg(a_p) $ being the lowest p-power occurring in the description of $a_p $.</p>
-<p>Recall that an adele is an element $a = (a_2,a_3,a_5,\ldots ) \in \prod_p \mathbb{Q}_p $ such that for almost all prime numbers p $a_p \in \mathbb{Z}_p $ (that is $deg(a_p) \geq 0 $). Denote the finite set of primes p such that $deg(a_p) &lt; 0 $ with $\mathbf{P} = { p_1,\ldots,p_k } $ and let $d_i = -deg(a_{p_i}) $. Then, with $N=p_1^{d_1}p_2^{d_2} \ldots p_k^{d_k} $ we have that $N a_{p_i} \in \mathbb{Z}_{p_i} $. Observe that for all other prime numbers $q \notin \mathbf{P} $ we have $~(N,q)=1 $ and therefore $N $ is invertible in $\mathbb{Z}_q $.</p>
-<p>Also $N = p_i^{d_i} K_i $ with $K_i \in \mathbb{Z}_{p_i}^* $. With respect to the system of digits $\mathbf{D} = { 0,1,\ldots,p-1 } $ we have</p>
-<p>$N a_{p_i} = \underbrace{K_i \sum_{j=0}^{d_i-1} a_{p_i}(-d_i+j) p_i^j}_{= \alpha_i} + K_i \sum_{j \geq d_i} a_{p_i}(-d_i+j)p_i^j \in \mathbb{Z}_{p_i} $</p>
-<p>Note that $\alpha_i \in \mathbb{Z} $ and the Chinese Remainder Theorem asserts the existence of an integral solution $M \in \mathbb{Z} $ to the system of congruences</p>
-<p>$\begin{cases} M \equiv \alpha_1~\text{modulo}~p_1^{d_1} \\<br>
-M \equiv \alpha_2~\text{modulo}~p_2^{d_2} \\<br>
-\vdots \\ M \equiv \alpha_k~\text{modulo}~p_k^{d_k} \end{cases} $</p>
-<p>But then, for all $1 \leq i \leq k $ we have $N a_{p_i} – M = p_i^{d_i} \sum_{j=0}^{\infty} b_i(j) p^j $ (with the $b_i(j) \in \mathbf{D} $) and therefore</p>
-<p>$a_{p_i} – \frac{M}{N} = \frac{1}{K_i} \sum_{j=0}^{\infty} b_i(j) p^j \in \mathbb{Z}_{p_i} $</p>
-<p>But for all other primes $q \notin \mathbf{P} $ we have that $\alpha_q \in \mathbb{Z}_q $ and that $N \in \mathbb{Z}_q^* $ whence for those primes we also have that $\alpha_q – \frac{M}{N} \in \mathbb{Z}_q $.</p>
-<p>Finally, observe that the diagonal embedding of $\mathbb{Q} $ in $\prod_p \mathbb{Q}_p $ lies entirely in the adele ring $\mathcal{A} $ as a rational number has only finitely many primes appearing in its denominator. Hence, identifying $\mathbb{Q} \subset \mathcal{A} $ via the diagonal embedding we can rephrase the above as</p>
-<p>$a – \frac{M}{N} \in \mathcal{R} = \prod_p \mathbb{Z}_p $</p>
-<p>That is, any adele class $\mathcal{A}/\mathcal{R} $ has as a representant a rational number. But then, $\mathcal{A}/\mathcal{R} \simeq \mathbb{Q}/\mathbb{Z} $ which will allow us to give an adelic version of the Bost-Connes algebra!</p>
-<p>Btw. there were 301 eggs.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube.jpg" style="float:left;margin-right:10px;"> Via <a href="http://kea-monad.blogspot.com/2007/12/dear-santa.html">the Arcadian functor</a> I learned of the existence of the <a href="http://en.wikipedia.org/wiki/Sudokube">Sudokube</a> (picture on the left).</p>
+<blockquote><p>Sudokube is a variation on a Rubik’s Cube in which each face resembles one-ninth of a Sudoku grid: the numbers from one to nine. This makes solving the cube slightly more difficult than a conventional Rubik’s Cube because each number must be in the right place and the centre cubies must also be in the correct orientation. </p></blockquote>
+<p>A much more interesting Sudoku-variation of the cube was invented two weeks ago by one of my freshmen-grouptheory students and was dubbed the <strong>mini-sudokube</strong> by him. Here’s the story.</p>
+<p>At the end of my grouptheory course I let the students write a paper to check whether they have research potential. This year the assignment was to read through the paper <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/minisudoku.pdf">mini-sudokus and groups</a> by Carlos Arcos, Gary Brookfield and Mike Krebs, and do something original with it.</p>
+<p>Mini-Sudoku is the baby $2 \times 2 $ version of Sudoku. Below a trivial problem and its solution</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/microsudoku1.jpg" width="500"></p>
+<p>Of course most of them took the safe road and explained in more detail a result of the paper. Two of them were more original. One used the mini-sudoku solutions to find solutions for 4×4 sudokus, but the most original contribution came from Ibrahim Belkadi who wanted to count all <strong>mini-sudokubes</strong>. A <strong>mini-sudokube</strong> is a cube with a mini-sudoku solution on all 6 of its sides <strong>BUT NUMBERS CARRY OVER CUBE-EDGES</strong>. That is, if we have as the mini-sudoku given by the central square below on the top-face of the cube, then on the 4 side-faces we have already one row filled in.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube2.jpg" width="500"></p>
+<p>The problem then is to find out how many compatible solutions there are. It is pretty easy to see that top- and bottom-faces determine all squares of the cube, but clearly not all choices are permitted. For example, with the above top-face fixed there are exactly 4 solutions. Let ${ a,b } = { 1,4 } $ and ${ c,d } = { 2,3 } $ then these four solutions are given below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube3.jpg" width="500"></p>
+<p>Putting one of these solutions (or any other) on a $4 \times 4 $-Rubik cube would make a more interesting puzzle, I think. I’ve excused Ibrahim from having to take examination on condition that he writes down what he can prove on his mini-sudokubes by that time. Looking forward to it!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/chinese-remainders-and-adele-classes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mini-sudokube/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-372 post type-post status-publish format-standard hentry category-featured tag-connes tag-galois tag-topology entry">
+	</div><div class="post-115 post type-post status-publish format-standard hentry category-featured tag-modular tag-quivers tag-superpotential entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/adeles-and-ideles/">adeles and ideles</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-group-and-superpotentials-2/">the modular group and superpotentials (2)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 29, 2008 by lieven	</p>
+		Published December 28, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Before we can even attempt to describe the adelic description of the Bost-Connes Hecke algebra and its symmetries, we’d probably better recall the construction and properties of adeles and ideles. Let’s start with the <a href="http://amadeus.inria.fr/gaubert/papers.html">p-adic numbers</a> $\hat{\mathbb{Z}}_p $ and its field of fractions $\hat{\mathbb{Q}}_p $. For p a prime number we can look at the finite rings $\mathbb{Z}/p^n \mathbb{Z} $ of all integer classes modulo $p^n $. If two numbers define the same element in $\mathbb{Z}/p^n\mathbb{Z} $ (meaning that their difference is a multiple of $p^n $), then they certainly define the same class in any $\mathbb{Z}/p^k \mathbb{Z} $ when $k \leq n $, so we have a sequence of ringmorphisms between finite rings</p>
-<p>$ \ldots \rightarrow^{\phi_{n+1}} \mathbb{Z}/p^n \mathbb{Z} \rightarrow^{\phi_n} \mathbb{Z}/p^{n-1}\mathbb{Z} \rightarrow^{\phi_{n-1}} \ldots \rightarrow^{\phi_3} \mathbb{Z}/p^2\mathbb{Z} \rightarrow^{\phi_2} \mathbb{Z}/p\mathbb{Z} $</p>
-<p>The ring of <strong>p-adic integers</strong> $\hat{\mathbb{Z}}_p $ can now be defined as the collection of all (infinite) sequences of elements $~(\ldots,x_n,x_{n-1},\ldots,x_2,x_1) $ with $x_i \in \mathbb{Z}/p^i\mathbb{Z} $ <strong>such that</strong><br>
-$\phi_i(x_i) = x_{i-1} $ for all natural numbers $i $. Addition and multiplication are defined componentswise and as all the maps $\phi_i $ are ringmorphisms, this produces no compatibility problems.</p>
-<p>One can put a topology on $\hat{\mathbb{Z}}_p $ making it into a compact ring. Here’s the trick : all components $\mathbb{Z}/p^n \mathbb{Z} $ are finite so they are compact if we equip these sets with the discrete topology (all subsets are opens). But then, <a href="http://en.wikipedia.org/wiki/Tychonoff's_theorem">Tychonov’s product theorem</a> asserts that the product-space $\prod_n \mathbb{Z}/n \mathbb{Z} $ with the product topology  is again a compact topological space. As $\hat{\mathbb{Z}}_p $ is a closed subset, it is compact too.</p>
-<p>By construction, the ring $\hat{\mathbb{Z}}_p $ is a domain and hence has a field of fraction which we will denote by $\hat{\mathbb{Q}}_p $. These rings give the p-local information of the rational numbers $\mathbb{Q} $. We will now ‘glue together’ these local data over all possible prime numbers $p $ into <strong>adeles</strong>. So, forget the above infinite product used to define the p-adics, below we will work with another infinite product, one factor for each prime number.</p>
-<p>The <strong>adeles</strong> $\mathcal{A} $ are the restricted product of the $\hat{\mathbb{Q}}_p $ over $\hat{\mathbb{Z}}_p $ for all prime numbers p. By ‘restricted’ we mean that elements of $\mathcal{A} $ are exactly those infinite vectors $a=(a_2,a_3,a_5,a_7,a_{11},\ldots ) = (a_p)_p \in \prod_p \hat{\mathbb{Q}}_p $ such that all but finitely of the components $a_p \in \hat{\mathbb{Z}}_p $. Addition and multiplication are defined component-wise and the restriction condition is compatible with both adition and multiplication. So, $\mathcal{A} $ is the <strong>adele ring</strong>. Note that most people call this $\mathcal{A} $ the finite Adeles as we didn’t consider infinite places, i will distinguish between the two notions by writing adeles resp. Adeles for the finite resp. the full blown version. The adele ring $\mathcal{A} $ has as a subring the infinite product $\mathcal{R} = \prod_p \hat{\mathbb{Z}}_p $. If you think of $\mathcal{A} $ as a version of $\mathbb{Q} $ then $\mathcal{R} $ corresponds to $\mathbb{Z} $ (and next time we will see that there is a lot more to this analogy).</p>
-<p>The <strong>ideles</strong> are the group of invertible elements of the ring $\mathcal{A} $, that is, $\mathcal{I} = \mathcal{A}^{\ast} $. That s, an element is an infinite vector $i = (i_2,i_3,i_5,\ldots) = (i_p)_p $ with all $i_p \in \hat{\mathbb{Q}}_p^* $ and for all but finitely many primes we have that $i_p \in \hat{\mathbb{Z}}_p^* $.</p>
-<p>As we will have to do explicit calculations with ideles and adeles we need to recall some facts about the structure of the unit groups $\hat{\mathbb{Z}}_p^* $ and $\hat{\mathbb{Q}}_p^* $. If we denote $U = \hat{\mathbb{Z}}_p^* $, then projecting it to the unit group of each of its components we get for each natural number n an exact sequence of groups</p>
-<p>$1 \rightarrow U_n \rightarrow U \rightarrow (\mathbb{Z}/p^n \mathbb{Z})^* \rightarrow 1 $. In particular, we have that $U/U_1 \simeq (\mathbb{Z}/p\mathbb{Z})^* \simeq \mathbb{Z}/(p-1)\mathbb{Z} $ as the group of units of the finite field $\mathbb{F}_p $ is cyclic of order p-1. But then, the induced exact sequence of finite abalian groups below splits</p>
-<p>$1 \rightarrow U_1/U_n \rightarrow U/U_n \rightarrow \mathbb{F}_p^* \rightarrow 1 $ and as the unit group $U = \underset{\leftarrow}{lim} U/U_n $ we deduce that $U = U_1 \times V $ where $\mathbb{F}_p^* \simeq V = { x \in U | x^{p-1}=1 } $ is the specified unique subgroup of $U $ of order p-1. All that remains is to determine the structure of $U_1 $. If $p \not= 2 $, take $\alpha = 1 + p \in U_1 – U_2 $ and let $\alpha_n \in U_1/U_n $ denote the image of $\alpha $, then one verifies that $\alpha_n $ is a cyclic generator of order $p^{n-1} $ of $U_1/U_n $.</p>
-<p>But then, if we denote the isomorphism $\theta_n~:~\mathbb{Z}/p^{n-1} \mathbb{Z} \rightarrow U_1/U_n $ between the ADDITIVE group $\mathbb{Z}/p^{n-1} \mathbb{Z} $ and the MULTIPLICATIVE group $U_1/U_n $ by the map $z \mapsto \alpha_n^z $, then we have a compatible commutative diagram</p>
-<p>[tex]\xymatrix{\mathbb{Z}/p^n \mathbb{Z} \ar[r]^{\theta_{n+1}} \ar[d] &amp; U_1/U_{n+1} \ar[d] \\<br>
-\mathbb{Z}/p^{n-1} \mathbb{Z} \ar[r]^{\theta_n} &amp; U_1/U_n}[/tex]</p>
-<p>and as $U_1 = \underset{\leftarrow}{lim}~U_1/U_n $ this gives an isomorphism between the multiplicative group $U_1 $ and the additive group of $\hat{\mathbb{Z}}_p $. In case $p=2 $ we have to start with an element $\alpha \in U_2 – U_3 $ and repeat the above trick. Summarizing we have the following structural information about the unit group of p-adic integers</p>
-<p>$\hat{\mathbb{Z}}_p^* \simeq \begin{cases} \hat{\mathbb{Z}}_{p,+} \times \mathbb{Z}/(p-1)\mathbb{Z}~(p \not= 2) \\ \hat{\mathbb{Z}}_{2,+} \times \mathbb{Z}/2 \mathbb{Z}~(p=2) \end{cases}$</p>
-<p>Because every unit in $\hat{\mathbb{Q}}_p^* $ can be written as $p^n u $ with $u \in \hat{\mathbb{Z}}_p^* $ we deduce from this also the structure of the unit group of the p-adic field</p>
-<p>$\hat{\mathbb{Q}}_p^* \simeq \begin{cases} \mathbb{Z} \times \hat{\mathbb{Z}}_{p,+} \times \mathbb{Z}/(p-1)\mathbb{Z}~(p \not= 2) \\ \mathbb{Z} \times \hat{\mathbb{Z}}_{2,+} \times \mathbb{Z}/2 \mathbb{Z}~(p=2) \end{cases} $</p>
-<p>Right, now let us start to make the connection with the apparently abstract ringtheoretical post from last time where we introduced <strong>semigroup crystalline graded</strong> rings without explaining why we wanted that level of generality.</p>
-<p>Consider the semigroup $\mathcal{I} \cap \mathcal{R} $, that is all ideles $i = (i_p)_p $ with all $i_p = p^{n_p} u_p $ with $u_p \in \hat{\mathbb{Z}}_p^* $ and $n_p \in \mathbb{N} $ with $n_p=0 $ for all but finitely many primes p. Then, we have an exact sequence of semigroups</p>
-<p>$1 \rightarrow \mathcal{G} \rightarrow \mathcal{I} \cap \mathcal{R} \rightarrow^{\pi} \mathbb{N}^+_{\times} \rightarrow 1 $ where the map is defined (with above notation) $\pi(i) = \prod_p p^{n_p} $ and exactness follows from the above structural results when we take $\mathcal{G} = \prod_p \hat{\mathbb{Z}}_p^* $.</p>
-<p>This gives a glimpse of where we are heading. Last time we identified the Bost-Connes Hecke algebra $\mathcal{H} $ as a bi-crystalline group graded algebra determined by a $\mathbb{N}^+_{\times} $-semigroup crystalline graded algebra over the group algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $. Next, we will entend this construction starting from a $\mathcal{I} \cap \mathcal{R} $-semigroup crystalline graded algebra over the same group algebra. The upshot is that we will have a natural action by automorphisms of the group $\mathcal{G} $ on the Bost-Connes algebra. And… the group $\mathcal{G} = \prod_p \hat{\mathbb{Z}}_p^* $ is the Galois group of the cyclotomic field extension $\mathbb{Q}^{cyc} $!</p>
-<p>But, in order to begin to understand this, we will need to brush up our rusty knowledge of algebraic number theory…</p>
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=63">Last time</a> we have that that one can represent (the conjugacy class of) a finite index subgroup of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ by a <strong>Farey symbol</strong> or by a <strong>dessin</strong> or by its <strong>fundamental domain</strong>. Today we will associate a <strong>quiver</strong> to it.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver1.jpg" style="float:left;margin-right:10px;"> For example, the modular group itself is represented by the Farey symbol<br>
+[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] or by its dessin (the green circle-edge) or by its fundamental domain which is the region of the upper halfplane bounded by the red and blue vertical boundaries. Both the red and blue boundary consist of TWO edges which are identified with each other and are therefore called a and b. These edges carry a natural orientation given by circling counter-clockwise along the boundary of the marked triangle (or clockwise along the boundary of the upper unmarked triangle having $\infty $ as its third vertex). That is the edge a is oriented from $i $ to $0 $ (or from $i $ to $\infty $) and the edge b is oriented from $0 $ to $\rho $ (or from $\infty $ to $\rho $) and the green edge c (which is an inner edge so carries no identifications) from $\rho $ to $i $. That is, the fundamental region consists of two triangles, glued together along their boundary which is the oriented cycle $\vec{abc} $ consistent with the fact that the compactification of $\mathcal{H}/\Gamma $ is the 2-sphere $S^2 = \mathbb{P}^1_{\mathbb{C}} $. Under this identification the triangle-boundary  abc can be seen to circle the equator whereas the top triangle gives the upper half sphere and the lower triangle the lower half sphere. Emphasizing the orientation we can depict the triangle-boundary as the <strong>quiver</strong></p>
+<p>[tex]\xymatrix{i \ar[rd]_a &amp; &amp; \rho \ar[ll]_c \\ &amp; 0 \ar[ru]_b}[/tex]</p>
+<p>embedded in the 2-sphere. Note that <strong>quiver</strong> is just a fancy name for an oriented graph…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver2.jpg" style="float:left;margin-right:10px;"> Okay, let’s look at the next case, that of the unique index 2 subgroup $\Gamma_2 $ represented by the Farey symbol [tex]\xymatrix{\infty \ar@{-}[r]_{\bullet} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] or the dessin (the two green edges) or by its fundamental domain consisting of the 4 triangles where again the left and right vertical boundaries are to be identified in parts.</p>
+<p>That is we have 6 edges on the 2-sphere $\mathcal{H}/\Gamma_2 = S^2 $ all of them oriented by the above rule. So, for example the lower-right triangle is oriented as $\vec{cfb} $. To see how this oriented graph (the quiver) is embedded in $S^2 $ view the big lower region (cdab) as the under hemisphere and the big upper region (abcd) as the upper hemisphere. So, the two green edges together with a and b are the equator and the remaining two yellow edges form the two parts of a bigcircle connecting the north and south pole. That is, the graph are the cut-lines if we cut the sphere in 4 equal parts. The corresponding quiver-picture is</p>
+<p>[tex]\xymatrix{&amp; i \ar@/^/[dd]^f \ar@/_/[dd]_e &amp; \\<br>
+\rho^2 \ar[ru]^d &amp; &amp; \rho \ar[lu]_c \\<br>
+&amp; 0 \ar[lu]^a \ar[ru]_b &amp;}[/tex]</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver3.jpg" style="float:left;margin-right:10px;"> As a mental check, verify that the index 3 subgroup determined by the Farey symbol [tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\circ} &amp; 1 \ar@{-}[r]_{\circ} &amp; \infty}[/tex] , whose fundamental domain with identifications is given on the left, has as its associated quiver picture</p>
+<p>[tex]\xymatrix{&amp; &amp; \rho \ar[lld]_d \ar[ld]^f \ar[rd]^e &amp; \\<br>
+i \ar[rrd]_a &amp; i+1 \ar[rd]^b &amp; &amp; \omega \ar[ld]^c \\<br>
+&amp; &amp; 0 \ar[uu]^h \ar@/^/[uu]^g \ar@/_/[uu]_i &amp;}[/tex]</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver4.jpg" style="float:right;margin-left:10px;"> whereas the index 3 subgroup determined by the Farey symbol [tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{1} &amp; 1 \ar@{-}[r]_{\circ} &amp; \infty}[/tex], whose fundamental domain with identifications is depicted on the right, has as its associated quiver</p>
+<p>[tex]\xymatrix{i \ar[rr]^a \ar[dd]^b &amp; &amp; 1 \ar@/^/[ld]^h \ar@/_/[ld]_i \\<br>
+&amp; \rho \ar@/^/[lu]^d \ar@/_/[lu]_e \ar[rd]^f &amp; \\<br>
+0 \ar[ru]^g &amp; &amp; i+1 \ar[uu]^c}[/tex]</p>
+<p>Next time, we will use these quivers to define superpotentials…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/adeles-and-ideles/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-group-and-superpotentials-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-371 post type-post status-publish format-standard hentry category-featured tag-connes tag-simples entry">
+	</div><div class="post-79 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-blogging tag-geometry tag-grothendieck tag-mathieu tag-modular tag-noncommutative tag-permutation-representation tag-representations tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/bc-stands-for-bi-crystalline-graded/">BC stands for Bi-Crystalline graded</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/recycled-dessins/">recycled : dessins</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 26, 2008 by lieven	</p>
+		Published December 27, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Towards the end of the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/bost-connes-for-ringtheorists.html">Bost-Connes for ringtheorists</a> post I freaked-out because I realized that the commutation morphisms with the $X_n^* $ were given by non-unital algebra maps. I failed to notice the obvious, that algebras such as $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ have plenty of <strong>idempotents</strong> and that this mysterious ‘non-unital’ morphism was nothing else but multiplication with an idempotent…</p>
-<p>Here a sketch of a ringtheoretic framework in which the Bost-Connes Hecke algebra $\mathcal{H} $ is a motivating example (the details should be worked out by an eager 20-something). Start with a <strong>suitable</strong> semi-group $S $, by which I mean that one must be able to invert the elements of $S $ and obtain a group $G $ of which all elements have a canonical form $g=s_1s_2^{-1} $. Probably semi-groupies have a name for these things, so if you know please drop a comment.</p>
-<p>The next ingredient is a <strong>suitable</strong> ring $R $. Here, suitable means that we have a semi-group morphism<br>
-$\phi~:~S \rightarrow End(R) $ where $End(R) $ is the semi-group of all ring-endomorphisms of $R $ satisfying the following two (usually strong) conditions :</p>
-<ol>
-<li>
-<p>Every $\phi(s) $ has a right-inverse, meaning that there is an ring-endomorphism $\psi(s) $ such that $\phi(s) \circ \psi(s) = id_R $ (this implies that all $\phi(s) $ are in fact <strong>epi-morphisms</strong> (surjective)), and</p>
-</li>
-<li>
-<p>The composition $\psi(s) \circ \phi(s) $ usually is NOT the identity morphism $id_R $ (because it is zero on the kernel of the epimorphism $\phi(s) $) but we require that there is an idempotent $E_s \in R $ (that is, $E_s^2 = E_s $) such that $\psi(s) \circ \phi(s) = id_R E_s $</p>
-</li>
-</ol>
-<p>The point of the first condition is that the $S $-semi-group graded ring $A = \oplus_{s \in S} X_s R $ is <strong>crystalline</strong> graded (crystalline group graded rings were introduced by Fred Van Oystaeyen and Erna Nauwelaarts) meaning that for every $s \in S $ we have in the ring $A $ the equality $X_s R = R X_s $ where this is a free right $R $-module of rank one. One verifies that this is equivalent to the existence of an epimorphism $\phi(s) $ such that for all $r \in R $ we have $r X_s = X_s \phi(s)(r) $.</p>
-<p>The point of the second condition is that this semi-graded ring $A$ can be naturally embedded in a $G $-graded ring $B = \oplus_{g=s_1s_2^{-1} \in G} X_{s_1} R X_{s_2}^* $ which is <strong>bi-crystalline</strong> graded meaning that for all $r \in R $ we have that $r X_s^*= X_s^* \psi(s)(r) E_s $.</p>
-<p>It is clear from the construction that under the given conditions (and probably some minor extra ones making everything stand) the group graded ring $B $ is determined fully by the semi-group graded ring $A $.</p>
-<p><strong>what does this general ringtheoretic mumbo-jumbo have to do with the BC- (or Bost-Connes) algebra $\mathcal{H} $?</strong></p>
-<p>In this particular case, the semi-group $S $ is the multiplicative semi-group of positive integers $\mathbb{N}^+_{\times} $ and the corresponding group $G $ is the multiplicative group $\mathbb{Q}^+_{\times} $ of all positive rational numbers.</p>
-<p>The ring $R $ is the rational group-ring $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ of the torsion-group $\mathbb{Q}/\mathbb{Z} $. Recall that the elements of $\mathbb{Q}/\mathbb{Z} $ are the rational numbers $0 \leq \lambda &lt; 1 $ and the group-law is ordinary addition and forgetting the integral part (so merely focussing on the ‘after the comma’ part). The group-ring is then</p>
-<p>$\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] = \oplus_{0 \leq \lambda &lt; 1} \mathbb{Q} Y_{\lambda} $ with multiplication linearly induced by the multiplication on the base-elements $Y_{\lambda}.Y_{\mu} = Y_{\lambda+\mu} $.</p>
-<p>The epimorphism determined by the semi-group map $\phi~:~\mathbb{N}^+_{\times} \rightarrow End(\mathbb{Q}[\mathbb{Q}/\mathbb{Z}]) $ are given by the algebra maps defined by linearly extending the map on the base elements $\phi(n)(Y_{\lambda}) = Y_{n \lambda} $ (observe that this is indeed an epimorphism as every base element $Y_{\lambda} = \phi(n)(Y_{\frac{\lambda}{n}}) $.</p>
-<p>The right-inverses $\psi(n) $ are the ring morphisms defined by linearly extending the map on the base elements $\psi(n)(Y_{\lambda}) = \frac{1}{n}(Y_{\frac{\lambda}{n}} + Y_{\frac{\lambda+1}{n}} + \ldots + Y_{\frac{\lambda+n-1}{n}}) $ (check that these are indeed ring maps, that is that $\psi(n)(Y_{\lambda}).\psi(n)(Y_{\mu}) = \psi(n)(Y_{\lambda+\mu}) $.</p>
-<p>These are indeed right-inverses satisfying the idempotent condition for clearly $\phi(n) \circ \psi(n) (Y_{\lambda}) = \frac{1}{n}(Y_{\lambda}+\ldots+Y_{\lambda})=Y_{\lambda} $ and</p>
-<p>$\begin{eqnarray} \psi(n) \circ \phi(n) (Y_{\lambda}) =&amp; \psi(n)(Y_{n \lambda}) = \frac{1}{n}(Y_{\lambda} + Y_{\lambda+\frac{1}{n}} + \ldots + Y_{\lambda+\frac{n-1}{n}}) \\ =&amp; Y_{\lambda}.(\frac{1}{n}(Y_0 + Y_{\frac{1}{n}} + \ldots + Y_{\frac{n-1}{n}})) = Y_{\lambda} E_n \end{eqnarray} $</p>
-<p>and one verifies that $E_n = \frac{1}{n}(Y_0 + Y_{\frac{1}{n}} + \ldots + Y_{\frac{n-1}{n}}) $ is indeed an idempotent in $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $. In the previous posts in this series we have already seen that with these definitions we have indeed that the BC-algebra is the bi-crystalline graded ring</p>
-<p>$B = \mathcal{H} = \oplus_{\frac{m}{n} \in \mathbb{Q}^+_{\times}} X_m \mathbb{Q}[\mathbb{Q}/\mathbb{Z}] X_n^* $</p>
-<p>and hence is naturally constructed from the skew semi-group graded algebra $A = \oplus_{m \in \mathbb{N}^+_{\times}} X_m \mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $.</p>
-<p>This (probably) explains why the BC-algebra $\mathcal{H} $ is itself usually called and denoted in $C^* $-algebra papers the skew semigroup-algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] \bowtie \mathbb{N}^+_{\times} $ as this subalgebra (our crystalline semi-group graded algebra $A $) determines the Hecke algebra completely.</p>
-<p>Finally, the bi-crystalline idempotents-condition works well in the settings of von Neumann regular algebras (such as all limits of finite dimensional semi-simples, for example $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $) because such algebras excel at <strong>idempotents galore</strong>…</p>
+			<p>In a couple of days I’ll be blogging for 4 years… and I’m in the process of resurrecting about 300 posts from a database-dump made in june. For example <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=68">here’s</a> my first post ever which is rather naive. This conversion program may last for a couple of weeks and I apologize for all unwanted pingbacks it will produce.</p>
+<p>I’ll try to convert chunks of related posts in one go, so that I can at least give them correct self-references. Today’s work consisted in rewriting the posts of my virtual course, in march of this year, on dessins d’enfants and its connection to noncommutative geometry (a precursor of what Ive been blogging about recently). These posts were available through the <a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS">PDF-archive</a> but are from now on open to the internal search-function. Here are the internal links and a short description of their contents</p>
+<ul>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=64">The best rejected proposal ever</a> on Grothendieck’s programme and Belyi maps.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=62">Monsieur Mathieu</a> on the dessins of $M_{12} $ and $M_{24} $.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=65">The cartographers’ groups 1</a> on the free product structure of $PSL_2(\mathbb{Z}) $ and related groups.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=66">The cartographers’ groups 2</a> continuation and a simpler proof due to Alperin.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=75">Anabelian geometry</a> on sources of representations of the modular group.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=76">The noncommutative manifold of a Riemann surface</a> a mental picture to get all finite dimensional representations of the coordinate ring of a curve.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=77">Noncommutative curves and their manifolds</a> extension to twisted curves.  </li>
+<li><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=78">Permutation representations of monodromy groups</a> how dessins give such representations.  </li>
+</ul>
+<p>Besides, I’ve added a few scattered old posts, many more to follow…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/bc-stands-for-bi-crystalline-graded/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/recycled-dessins/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-63 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-modular tag-noncommutative tag-permutation-representation tag-simples tag-superpotential entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-group-and-superpotentials-1/">the modular group and superpotentials (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 26, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here I will go over the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=61">last post</a> at a more leisurely pace, focussing on a couple of far more trivial examples. Here’s the goal : <strong>we want to assign a quiver-superpotential to any subgroup of finite index of the modular group</strong>. So fix such a subgroup $\Gamma’ $ of the modular group $\Gamma=PSL_2(\mathbb{Z}) $ and consider the associated permutation representation of $\Gamma $ on the left-cosets $\Gamma/\Gamma’ $. As $\Gamma \simeq C_2 \ast C_3 $ this representation is determined by the action of the order 2 and order 3 generators of the modular group. There are a number of combinatorial gadgets to control the subgroup $\Gamma’ $ and the associated permutation representation : (generalized) <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbols</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">dessins d’enfants</a>.</p>
+<p>Recall that the modular group acts on the upper-halfplane (the ‘hyperbolic plane’) by Moebius transformations, so to any subgroup $\Gamma’ $ we can associate a fundamental domain for its restricted action. The dessins and the Farey symbols give us a particular choice of these fundamental domains. Let us consider the two most trivial subgroups of all : the modular group itself (so $\Gamma/\Gamma $ is just one element and therefore the associated permutation representation is just the trivial representation) and the unique index two subgroup $\Gamma_2 $ (so there are two cosets $\Gamma/\Gamma_2 $ and the order 2 generator interchanges these two while the order 3 generator acts trivially on them). The fundamental domains of $\Gamma $ (left) and $\Gamma_2 $ (right) are depicted below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy2.jpg" style="float:left;margin-right:10px;">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy1.jpg" style="float:right;margin-left:10px;"></p>
+<p>In both cases the fundamental domain is bounded by the thick black (hyperbolic) edges. The left-domain consists of two hyperbolic triangles (the upper domain has $\infty $ as the third vertex) and the right-domain has 4 triangles. In general, if the subgroup $\Gamma’ $ has index n, then its fundamental domain will consist of $2n $ hyperbolic triangles. Note that these triangles are part of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> so really depict the action of $PGL_2(\mathbb{Z} $ and any $\Gamma $-hyperbolic triangle consists of one black and one white triangle in Dedekind’s coloring. We will indicate the color of a triangle by a black circle if the corresponding triangle is black. Of course, the bounding edges of the fundamental domain need to be identified and the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> is a notation device to clarify this. The Farey symbols of the above domains are<br>
+[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] and [tex]\xymatrix{\infty \ar@{-}[r]_{\bullet} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] respectively. In both cases this indicates that the two bounding edges on the left are to be identified as are the two bounding edges on the right (so, in particular, after identification $\infty $ coincides with $0 $). Hence, after identification, the $\Gamma $ domain consists of two triangles on the vertices ${ 0,i,\rho } $ (where $\rho=e^{2 \pi i}{6} $) (the blue dots) sharing all three edges, the $\Gamma_2 $ domain consists of 4 triangles on the 4 vertices ${ 0,i,\rho,\rho^2 } $ (the blue dots). In general we have three types of vertices : <strong>cusps</strong> (such as 0 or $\infty $), <strong>even vertices</strong> (such as $i $ where there are 4 hyperbolic edges in the Dedekind tessellation) and <strong>odd vertices</strong> (such as $\rho $ and $\rho^2 $ where there are 6 hyperbolic edges in the tessellation).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessin1.jpg" style="float:left;margin-right:10px;"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessin2.jpg" style="float:right;margin-left:10px;"> Another combinatorial gadget assigned to the fundamental domain is the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">cuboid tree diagram</a> or <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">dessin</a>. It consists of all odd and even vertices on the boundary of the domain, together with all odd and even vertices in the interior. These vertices are then connected with the hyperbolic edges connecting them. If we color the even vertices red and the odds blue we have the indicated dessins for our two examples (the green pictures). An <strong>half-edge</strong> is an edge connecting a red and a blue vertex in the dessin and we number all half-edges. So, the $\Gamma $-dessin has 1 half-edge whereas the $\Gamma_2 $-dessin has two (in general, the number of these half-edges is equal to the index of the subgroup). Observe also that every triangle has exactly one half-edge as one of its three edges. The dessin gives all information to calculate the permutation representation on the coset-set $\Gamma/\Gamma’ $ : the action of the order 2 generator of $\Gamma $ is given by taking for each <strong>internal</strong> red vertex the two-cycle $~(a,b) $ where a and b are the numbers of the two half-edges connected to the red vertex and the action of the order 3 generator is given by taking for every <strong>internal</strong> blue vertex the three cycle $~(c,d,e) $ where c, d and e are the numbers of the three half-edges connected to the blue vertex <strong>in counter-clockwise ordering</strong>. Our two examples above are a bit too simplistic to view this in action. There are no internal blue vertices, so the action of the order 3 generator is trivial in both cases. For $\Gamma $ there is also no red internal vertex, whence this is indeed the trivial representation whereas for $\Gamma_2 $ there is one internal red vertex, so the action of the order 2 generator is given by $~(1,2) $, which is indeed the representation representation on $\Gamma/\Gamma_2 $. In general, if the index of the subgroup $\Gamma’ $ is n, then we call the subgroup of the symmetric group on n letters $S_n $ generated by the action-elements of the order 2 and order 3 generator the <strong>monodromy group</strong> of the permutation representation (or of the subgroup). In the trivial cases here, the monodromy groups are the trivial group (for $\Gamma $) and $C_2 $ (for $\Gamma_2 $).</p>
+<p>As a safety-check let us work out all these concepts in the next simplest examples, those of some subgroups of index 3. Consider the Farey symbols</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\circ} &amp; 1 \ar@{-}[r]_{\circ} &amp; \infty}[/tex] and<br>
+[tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{1} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy3.jpg" style="float:left;margin-right:10px;"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cy4.jpg" style="float:right;margin-left:10px;"> In these cases the fundamental domain consists of 6 triangles with the indicated vertices (the blue dots). The distinction between the two is that in the first case, one identifies the two edges of the left, resp. bottom, resp. right boundary (so, in particular, 0,1 and $\infty $ are identified) whereas in the second one identifies the two edges of the left boundary and identifies the edges of the bottom with those of the right boundary (here, 0 is identified only with $\infty $ but also $1+i $ is indetified with $\frac{1}{2}+\frac{1}{2}i $).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dessin3.jpg" style="float:right;margin-left:10px;"> In both cases the dessin seems to be the same (and given by the picture on the right). However, in the first case all three red vertices are distinct hence there are no internal red vertices in this case whereas in the second case we should identify the bottom and right-hand red vertex which then becomes an internal red vertex of the dessin!</p>
+<p>Hence, if we order the three green half-edges 1,2,3 starting with the bottom one and counting counter-clockwise we see that in both cases the action of the order 3-generator of $\Gamma $ is given by the 3-cycle $~(1,2,3) $. The action of the order 2-generator is trivial in the first case, while given by the 2-cycle $~(1,2) $ in the second case. Therefore, the monodromy group is the cylic group $C_3 $ in the first case and is the symmetric group $S_3 $ in the second case.</p>
+<p>Next time we will associate a <strong>quiver</strong> to these vertices and triangles as well as a cubic <strong>superpotential</strong> which will then allow us to define a noncommutative algebra associated to any subgroup of the modular group. The monodromy group of the situation will then reappear as a group of algebra-automorphisms of this noncommutative algebra!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-modular-group-and-superpotentials-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-61 post type-post status-publish format-standard hentry category-featured tag-arty tag-arxiv tag-calabi-yau tag-dedekind tag-hyperbolic tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-quivers tag-riemann tag-simples tag-superpotential entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/">Superpotentials and Calabi-Yaus</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 22, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Yesterday, <a href="http://www.math.uu.nl/people/stienstra/">Jan Stienstra</a> gave a talk at <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a> entitled “Quivers, superpotentials and Dimer Models”. He started off by telling that the talk was based on a paper he put on the arXiv <a href="http://arxiv.org/abs/0711.0464">Hypergeometric Systems in two Variables, Quivers, Dimers and Dessins d’Enfants</a> but that he was not going to say a thing about dessins but would rather focuss on the connection with superpotentials instead…pleasing some members of the public, while driving others to utter despair.</p>
+<p>Anyway, it gave me the opportunity to figure out for myself what dessins might have to do with <strong>dimers</strong>, whathever these beasts are. Soon enough he put on a slide containing the definition of a dimer and from that moment on I was lost in my own thoughts… realizing that a <strong>dessin d’enfant had to be a dimer for the Dedekind tessellation of its associated Riemann surface!</strong><br>
+and a few minutes later I could slap myself on the head for not having thought of this before :</p>
+<blockquote><p>There is a natural way to associate to a Farey symbol (aka a permutation representation of the modular group) a quiver and a superpotential (aka a necklace) defining (conjecturally) a Calabi-Yau algebra! Moreover, different embeddings of the cuboid tree diagrams in the hyperbolic plane may (again conjecturally) give rise to all sorts of arty-farty fanshi-wanshi dualities…</p></blockquote>
+<p>I’ll give here the details of the simplest example I worked out during the talk and will come back to general procedure later, when I’ve done a reference check. I don’t claim any originality here and probably all of this is contained in Stienstra’s paper or in some physics-paper, so if you know of a reference, please leave a comment. Okay, remember the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> ?</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif"></p>
+<p>So, all hyperbolic triangles we will encounter below are colored black or white. Now, take a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> and consider its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> in the hyperbolic plane. If we start with the Farey symbol</p>
+<p>[tex]\xymatrix{\infty \ar@{-}_{(1)}[r] &amp; 0 \ar@{-}_{\bullet}[r] &amp; 1 \ar@{-}_{(1)}[r] &amp; \infty} [/tex]</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimer.jpg" style="float:left;margin-right:10px;"> we get the special polygonal region bounded by the thick edges, the vertical edges are identified as are the two bottom edges. Hence, this fundamental domain has 6 vertices (the 5 blue dots and the point at $i \infty $) and 8 hyperbolic triangles (4 colored black, indicated by a black dot, and 4 white ones).</p>
+<p>Right, now let us associate a <strong>quiver</strong> to this triangulation (which embeds the quiver in the corresponding Riemann surface). The vertices of the triangulation are also the vertices of the quiver (so in our case we are going for a quiver with 6 vertices). Every hyperbolic edge in the triangulation gives one arrow in the quiver between the corresponding vertices. The orientation of the arrow is determined by the color of a triangle of which it is an edge : if the triangle is black, we run around its edges counter-clockwise and if the triangle is white we run over its edges clockwise (that is, the orientation of the arrow is independent of the choice of triangles to determine it). In our example, there is one arrows directed from the vertex at $i $ to the vertex at $0 $, whether you use the black triangle on the left to determine the orientation or the white triangle on the right. If we do this for all edges in the triangulation we arrive at the quiver below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimerquiver.jpg" width="500"></p>
+<p>where x,y and z are the three finite vertices on the $\frac{1}{2} $-axis from bottom to top and where I’ve used the physics-convention for double arrows, that is there are two F-arrows, two G-arrows and two H-arrows. Observe that the quiver is of <strong>Calabi-Yau type</strong> meaning that there are as much arrows coming into a vertex as there are arrows leaving the vertex.</p>
+<p>Now that we have our quiver we determine the <strong>superpotential</strong> as follows. Fix an orientation on the Riemann surface (for example counter-clockwise) and sum over all black triangles the product of the edge-arrows counterclockwise <strong>MINUS</strong> sum over all white triangles<br>
+the product of the edge arrows counterclockwise. So, in our example we have the cubic superpotential</p>
+<p>$IH’B+HAG+G’DF+FEC-BHI-H’G’A-GFD-CEF’ $</p>
+<p>From this we get the associated noncommutative algebra, which is the quotient of the path algebra of the above quiver modulo the following ‘commutativity relations’</p>
+<p>$\begin{cases} GH &amp;=G’H’ \\ IH’ &amp;= IH \\ FE &amp;= F’E \\ F’G’ &amp;= FG \\ CF &amp;= CF’ \\ EC &amp;= GD \\ G’D &amp;= EC \\ HA &amp;= DF \\ DF’ &amp;= H’A \\ AG &amp;= BI \\ BI &amp;= AG’ \end{cases} $</p>
+<p>and <strong>morally</strong> this should be a Calabi-Yau algebra (( can someone who knows more about CYs verify this? )). This concludes the walk through of the procedure. Summarizing : <strong>to every Farey-symbol one associates a Calabi-Yau quiver and superpotential, possibly giving a Calabi-Yau algebra!</strong></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -293,7 +313,7 @@ $\phi~:~S \rightarrow End(R) $ where $End(R) $ is the semi-group of all ring-end
 <span aria-current="page" class="page-numbers current">8</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/9/">9</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/9/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -309,7 +329,7 @@ $\phi~:~S \rightarrow End(R) $ where $End(R) $ is the semi-group of all ring-end
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">371</span>
+        <span class="ssp-id" style="display:none">61</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

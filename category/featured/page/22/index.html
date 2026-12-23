@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,63 +147,372 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-16 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-puzzle entry">
+	<div class="post-318 post type-post status-publish format-standard hentry category-featured tag-geometry tag-non-commutative tag-noncommutative tag-representations tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-2/">The 15-puzzle groupoid (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-for-aggregates/">A for aggregates</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 19, 2007 by lieven	</p>
+		Published January 9, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=14">the 15-puzzle groupoid 1</a> we have seen that the legal positions of the classical <a href="http://en.wikipedia.org/wiki/Fifteen_puzzle">15-puzzle</a> are the objects of a category in which every morphism is an isomorphism (a <a href="http://en.wikipedia.org/wiki/Groupoid">groupoid</a> ). Today, we will show that there are exactly  10461394944000 objects (legal positions) in this groupoid. The crucial fact is that positions with the hole in a fixed place can be identified with the elements of the alternating group $A_{15} $, a fact first proved by <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Story.html">William Edward Story</a> in 1879 in a note published in the American Journal of Mathematics.</p>
-<p>Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=14">last time</a> that the positions reachable from the initial position can be encoded as $\boxed{\tau} $ where $\tau $ is the permutation on 16 elements (the 15 numbered squares and 16 for the hole) such that $\tau(i) $ tells what number in the position lies on square $i $ of the initial position. The set of all reachable positions are the objects of our category. A morphism $\boxed{\tau} \rightarrow \boxed{\sigma} $ is a legal sequence of slide-moves starting from position $\boxed{\tau} $ and ending at position $\boxed{\sigma} $. That is,</p>
-<p>$\boxed{\sigma} = (16,i_k)(16,i_{k-1}) \cdots (16,i_2)(16,i_1) \boxed{\tau} $</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-2/">Continue reading<span class="screen-reader-text">The 15-puzzle groupoid (2)</span></a></div>
+			<p>Let us<br>
+begin with a simple enough question : what are the points of a<br>
+non-commutative variety? Anyone? Probably you\’d say something like :<br>
+standard algebra-geometry yoga tells us that we should associate to a<br>
+non-commutative algebra $A$ on object, say $X_A$ and an arbitrary<br>
+variety is then build from \’gluing\’ such things together. Ok, but what<br>
+is $X_A$?   Commutative tradition whispers $X_A=\mathbf{spec}~A$ the<br>
+[prime spectrum][1] of $A$, that is, the set of all twosided prime<br>
+ideals $P$ (that is, if $aAb \subset P$ then either $a \in P$ or $b \in<br>
+P$) and \’points\’ of $\mathbf{spec}~A$ would then correspond to<br>
+_maximal_ twosided ideals. The good news is that in this set-up, the<br>
+point-set comes equipped with a natural topology, the [Zariski<br>
+topology][2]. The bad news is that the prime spectrum is rarely<br>
+functorial in the noncommutative world. That is, if $\phi~:~A<br>
+\rightarrow B$ is an algebra morphism then $\phi^{-1}(P)$ for $P \in<br>
+\mathbf{spec}~B$ is not always a prime ideal of $A$. For example, take<br>
+$\phi$ the inclusion map $\begin{bmatrix} C[x] &amp; C[x] \\ (x) &amp; C[x]<br>
+\end{bmatrix} \subset \begin{bmatrix} C[x] &amp; C[x] \\ C[x] &amp; C[x]<br>
+\end{bmatrix}$ and $P$ the prime ideal $\begin{bmatrix} (x) &amp; (x) \\ (x)<br>
+&amp; (x) \end{bmatrix}$ then $P Cap \begin{bmatrix} C[x] &amp; C[x] \\ (x) &amp;<br>
+C[x] \end{bmatrix} = P$ but the corresponding quotient is<br>
+$\begin{bmatrix} C &amp; C \\ 0 &amp; C \end{bmatrix}$ which is not a prime<br>
+algebra so $\phi^{-1}(P)$ is not a prime ideal of the smaller algebra.<br>
+Failing this, let us take for $X_A$ something which obviously is<br>
+functorial and worry about topologies later. Take $X_A = \mathbf{rep}~A$<br>
+the set of all finite dimensional representations of $A$, that is<br>
+$\mathbf{rep}~A = \bigsqcup_n \mathbf{rep}_n~A$ where $\mathbf{rep}_n~A<br>
+= \{ Chi~:~A \rightarrow M_n(C)~\}$ with $Chi$ an algebra morphism. Now,<br>
+for any algebra morphism $\phi~:~A \rightarrow B$ there is an obvious<br>
+map $\mathbf{rep}~B \rightarrow \mathbf{rep}~A$ sending $Chi \mapsto Chi<br>
+Circ \phi$. Alernatively, $\mathbf{rep}_n~A$ is the set of all<br>
+$n$-dimensional left $A$-modules $M_{Chi} = C^n_{Chi}$ with $a.m =<br>
+Chi(m)m$. As such, $\mathbf{rep}~A$ is not merely a set but a<br>
+$C$-_category_, that is, all objects are $C$-vectorspaces and all<br>
+morphisms $Hom(M,N)$ are $C$-vectorspaces (the left $A$-module<br>
+morphisms). Moreover, it is an _additive_ category, that is if<br>
+$Chi,\psi$ are representations then we also have a direct sum<br>
+representation $Chi \oplus \psi$ defined by $a \mapsto \begin{bmatrix}<br>
+Chi(a) &amp; 0 \\ 0 &amp; \psi(a) \end{bmatrix}$.   Returning at the task at<br>
+hand let us declare a _non-commutative variety_ $X$ to be (1) _an<br>
+additive_ $C$-_category_ which \’locally\’ looks like $\mathbf{rep}~A$<br>
+for some non-commutative algebra $A$ (even if we do not know at the<br>
+momemt what we mean by locally as we do not have defined a topology,<br>
+yet). Let is call objects of teh category $X$ the \’points\’ of our<br>
+variety and $X$ being additive allows us to speak of _indecomposable_<br>
+points (that is, those objects that cannot be written as a direct sum of<br>
+non-zero objects). By the local description of $X$ an indecomposable<br>
+point corresponds to an indecomposable representation of a<br>
+non-commutative algebra and as such has a local endomorphism algebra<br>
+(that is, all non-invertible endomorphisms form a twosided ideal). But<br>
+if we have this property for all indecomposable points,our category $X$<br>
+will be a Krull-Schmidt category so it is natural to impose also the<br>
+condition (2) : every point of $X$ can be decomposed uniquely into a<br>
+finite direct sum of indecomposable points. Further, as the space of<br>
+left $A$-module morphisms between two finite dimensional modules is<br>
+clearly finite dimensional we have also the following strong finiteness<br>
+condition (3) : For all points $x,y \in X$ the space of morphisms<br>
+$Hom(x,y)$ is a finite dimensional $C$-vectorspace.   In their book<br>
+[Representations of finite-dimensional algebras][3], Peter Gabriel and<br>
+Andrei V. Roiter call an additive category such that all endomorphism<br>
+algebras of indecomposable objects are local algebras and such that all<br>
+morphism spaces are finite dimensional an _aggregate_. So, we have a<br>
+first tentative answer to our question   **the points of a<br>
+non-commutative variety are the objects of an aggregate**   Clearly, as<br>
+$\mathbf{rep}~A$ has stronger properties like being an _Abelian<br>
+category_ (that is, morphisms allow kernels and cokernels) it might also<br>
+be natural to replace \’aggregate\’ by \’Abelian Krull-Schmidt category<br>
+with finite dimensional homs\’ but if Mr. Abelian Category himself finds<br>
+the generalization to aggregates useful I\’m not going to argue about<br>
+this.   Are all aggregates of the form $\mathbf{rep}~A$ or are there<br>
+other interesting examples? A motivating commutative example is : the<br>
+category of all coherent modules $Coh(Y)$ on a _projective_ variety $Y$<br>
+form an aggegate giving us a mental picture of what we might expect of a<br>
+non-commutative variety. Clearly, the above tentative answer cannot be<br>
+the full story as we haven\’t included the topological condition of<br>
+being locally of the form $\mathbf{rep}~A$ yet, but we will do that in<br>
+the next episode _B for Bricks_.     [1]:<br>
+http://planetmath.org/encyclopedia/PrimeSpectrum.html    [2]:<br>
+http://planetmath.org/encyclopedia/ZariskiTopology.html    [3]:<br>
+<iframe title="Representations of Finite-Dimensional Algebras: 73 (Encyclopaedia of Mathematical Sciences, 73)" type="text/html" width="500" height="550" frameborder="0" allowfullscreen style="max-width:100%" src="https://read.amazon.co.uk/kp/card?preview=inline&amp;linkCode=kpd&amp;ref_=k4w_oembed_fATw9g0m8Sh9yK&amp;asin=3540629904&amp;tag=kpembed-20"></iframe><br>
+1/ref=sr_1_8_1/026-3923724-4530018  </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-for-aggregates/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-15 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-riemann tag-simples entry">
+	</div><div class="post-214 post type-post status-publish format-standard hentry category-featured tag-mac tag-modular entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-1/">Hexagonal Moonshine (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/isbn-prefix/">ISBN prefix</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 18, 2007 by lieven	</p>
+		Published December 27, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Over at the <a href="http://kea-monad.blogspot.com/index.html">Arcadian Functor</a>, Kea is continuing her series of blog posts on M-theory (the M is supposed to mean either Monad or Motif). A recurrent motif in them is the <a href="http://en.wikipedia.org/wiki/Hexagon">hexagon</a> and now I notice hexagons popping up everywhere. I will explain some of these observations here in detail, hoping that someone, more in tune with recent technology, may have a use for them.</p>
-<p>The three string <a href="http://en.wikipedia.org/wiki/Braid_group">braid group</a> $B_3 $ is expected to play a crucial role in understanding <a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a> so we should know more about it, for example about its finite dimensional representations. Now, _M geometry_ is pretty good at classifying finite dimensional representations provided the algebra is “smooth” which imples that for every natural number n the variety $\mathbf{rep}_n~A $ of n-dimensional representations of A is a manifold. Unfortunately, the group algebra $A=\mathbb{C} B_3 $ of the three string braid group is singular as we will see in a moment and the hunt for singularities in low dimensional representation varieties will reveal hexagons.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-1/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (1)</span></a></div>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ISBNecht.jpg" style="float:left;margin-right:10px;">   How to sell<br>
+modular arithmetic to students only interested in literature? Well, try<br>
+to explain the structure of <a href="http://www.isbn-international.org/en/whatis.html">ISBN-numbers</a><br>
+“The ISBN (International Standard Book Number) is a unique<br>
+machine-readable identification number, which marks any book<br>
+unmistakably. This number is defined in ISO Standard 2108. The number<br>
+has been in use now for 30 years and has revolutionised the<br>
+international book-trade. 166 countries and territories are officially<br>
+ISBN members. The ISBN accompanies a publication from its production<br>
+onwards.” The ISBN-number of a book is a ten-digit number divided into<br>
+four parts, separated by hyphens telling you a lot about the ambitions<br>
+and location of the book’ publisher.  I’ll explain some of it by<br>
+telling how I obtained the barcode for the first book to be published by<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/">neverendingbooks.org</a> (see<br>
+picture). The first part is the <a href="http://www.isbn-international.org/en/identifiers.html">group<br>
+identifier</a> and identifies a country, area or language area<br>
+participating in the ISBN system. For the Netherlands and the Flemish<br>
+speaking part of Belgium this identifier is <strong>90</strong>. Hence,<br>
+depending on your location you have to approach different agencies in<br>
+order to obtain an ISBN-number. If you are living in the US all you have<br>
+to do is to invent a name for your PublishingHouse, get your Visa-card<br>
+out and visit <a href="https://commerce.bowker.com/standards/home/index.asp">isbn.org</a><br>
+. For smaller groups the process is more personal. The first time I<br>
+tried to apply for an ISBN-number with <a href="http://www.boekenbank.be/publiek/index.cfm">De Boekenbank</a> I<br>
+messed up and got immediately an email telling me what I did wrong. I<br>
+replied explaining what NeverEndingBooks had in mind and asked advice on<br>
+how to set it up properly. I’m sure I’ll need this personal contact<br>
+again in the near future. The second part is the _Publisher<br>
+Identifier_ or _prefix_. I didn’t know this before but the<br>
+very definition of a _publisher_ is the person or company<br>
+registering a book’s ISBN. Hence, if you intend to publish a series of<br>
+books your local ISBN-agency has to reserve a certain amount of<br>
+ISBN-numbers for you, all having the same start-block (the prefix). The<br>
+shorter the prefix the more ambitious the PublishingHouse. The<br>
+registered prefix of NeverEndingBooks is <strong>90809390</strong> which<br>
+tells the experienced ISBN-watcher that we intend in the next years to<br>
+publish “only” ten books. If you have more energy you can also apply<br>
+for a series of 100, 1000 or even 10000 ISBN-numbers but the amount of<br>
+money needed to register these series increases quickly‚Ä¶ The third<br>
+part of the ISBN-number is the _title identifier_ so for our<br>
+first book it is just <strong>1</strong>. However, in order to register<br>
+it you have to provide the agency (minimally) with a title and<br>
+publication date (fortunately, author, price, number of pages etc. are<br>
+optional at this stage). Anyway, the first real deadline for<br>
+NeverEndingBooks will be may 15th 2005! And now it is time to return<br>
+to modular arithmetic, the fourth part is a _check digit_. The<br>
+check digit is the last digit of an ISBN. It is calculated on a modulus<br>
+11 with  weights 10-2, using X in lieu of 10 where ten would occur as a<br>
+check digit. This means that each of the first nine digits of the ISBN<br>
+ excluding the check digit  itself is multiplied by a number<br>
+ranging from 10 to 2 and that the resulting sum of  the products, plus<br>
+the check digit, must be divisible by 11 without a remainder. In our<br>
+case, we have the following numbers(weights) <strong>9(10) 0(9) 8(8)<br>
+0(7) 9(6) 3(5) 9(4) 0(3) 1(2)</strong> We have to multiply the numbers<br>
+with their weight and add them all up,<br>
+<strong>90+0+64+0+54+15+36+0+2=261=8(mod 11)</strong> whence the check<br>
+digit should be <strong>3</strong>. For example, I know already that the<br>
+ISBN-number of the second book to be published by NeverEndingBooks will<br>
+be 90-809390-2-1 but, due to lacking information, it will take a while<br>
+before it can be registered.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/isbn-prefix/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-14 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-conway tag-noncommutative tag-puzzle tag-symmetry entry">
+	</div><div class="post-344 post type-post status-publish format-standard hentry category-featured tag-cuntz tag-galois tag-geometry tag-kontsevich tag-non-commutative tag-quillen tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/">The 15-puzzle groupoid (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/from-galois-to-nog/">From Galois to NOG</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 17, 2007 by lieven	</p>
+		Published December 22, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Before we go deeper into <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=13">Conway’s M(13) puzzle</a>, let us consider a more commonly known sliding puzzle: the <a href="http://en.wikipedia.org/wiki/Fifteen_puzzle">15-puzzle</a>. A heated discussion went on a couple of years ago at sci-physics-research, starting with <a href="http://www.lns.cornell.edu/spr/2003-09/msg0053729.html">this message</a>. <a href="http://motls.blogspot.com/">Lubos Motl</a> argued that group-theory is sufficient to analyze the problem and that there is no reason to resort to groupoids (‘The human(oids) who like groupoids…’ and other goodies, in pre-blog but vintage Motl-speak) whereas ‘Jason’ defended his viewpoint that a groupoid is the natural symmetry for this puzzle.</p>
-<p>I’m mostly with Lubos on this. All relevant calculations are done in the symmetric group $S_{16} $ and (easy) grouptheoretic results such as the distinction between even and odd permutations or the generation of the alternating groups really crack the puzzle. At the same time, if one wants to present this example in class, one has to be pretty careful to avoid confusion between permutations encoding positions and those corresponding to slide-moves. In making such a careful analysis, one is bound to come up with a structure which isn’t a group, but is precisely what some people prefer to call a groupoid (if not a 2-group…).</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/">Continue reading<span class="screen-reader-text">The 15-puzzle groupoid (1)</span></a></div>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galois2.jpg" alt=""><br>
+<a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Galois.html">Evariste Galois (1811-1832)</a> must rank pretty high on the all-time<br>
+list of moving last words. Galois was mortally wounded in a duel he<br>
+fought with Perscheux d\’Herbinville on May 30th 1832, the reason for<br>
+the duel not being clear but certainly linked to a girl called<br>
+Stephanie, whose name appears several times as a marginal note in<br>
+Galois\’ manuscripts (see illustration). When he died in the arms of his<br>
+younger brother Alfred he reportedly said “Ne pleure pas, j\’ai besoin<br>
+de tout mon courage pour mourir ‚àö‚Ä† 20 ans”.   In this series I\’ll<br>
+start with a pretty concrete problem in Galois theory and explain its<br>
+elegant solution by <a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a> and <a href="http://alpha.luc.ac.be/Research/Algebra/Members/michel_id.html">Michel Van den Bergh</a>.<br>
+Next, I\’ll rephrase the problem in non-commutative geometry lingo,<br>
+generalise it to absurd levels and finally I\’ll introduce a coalgebra<br>
+(yes, a co-algebra…) that explains it all. But, it will take some time<br>
+to get there.   Start with your favourite basefield $k$ of<br>
+characteristic zero (take $k = \mathbb{Q}$ if you have no strong<br>
+preference of your own). Take three elements $a,b,c$ none of which<br>
+squares, then what conditions (if any) must be imposed on $a,b,c$ and $n<br>
+\in \mathbb{N}$ to construct a <a href="http://planetmath.org/encyclopedia/CentralSimpleAlgebra.html">central simple algebra</a> $\Sigma$ of<br>
+dimension $n^2$ over the function field of an algebraic $k$-variety such<br>
+that the three quadratic fieldextensions $k\sqrt{a}, k\sqrt{b}$ and<br>
+$k\sqrt{c}$ embed into $\Sigma$?   Aidan and Michel show in \’Division<br>
+algebra coproducts of index $n$\’ (Trans. Amer. Math. Soc. 341 (1994),<br>
+505-517) that the only condition needed is that $n$ is an even number.<br>
+In fact, they work a lot harder to prove that one can even take $\Sigma$<br>
+to be a <a href="http://planetmath.org/encyclopedia/DivisionRing.html">division algebra</a>.   They start with the <em>algebra free<br>
+product</em> $A = k\sqrt{a} \ast k\sqrt{b} \ast k\sqrt{c}$ which is a pretty<br>
+monstrous algebra. Take three letters $x,y,z$ and consider all<br>
+non-commutative words in $x,y$ and $z$ <em>without repetition</em> (that is, no<br>
+two consecutive $x,y$ or $z$\’s). These words form a $k$-basis for $A$<br>
+and the multiplication is induced by concatenation of words subject to<br>
+the simplifying relations $x.x=a,y.y=b$ and $z.z=c$.</p>
+<p>Next, they look<br>
+at the affine $k$-varieties $\mathbf{rep}(n) A$ of $n$-dimensional<br>
+$k$-representations of $A$ and their irreducible components. In the<br>
+parlance of $\mathbf{geometry@n}$, these irreducible components correspond<br>
+to the minimal primes of the level $n$-approximation algebra $\int(n) A$.<br>
+Aidan and Michel worry a bit about reducedness of these components but<br>
+nowadays we know that $A$ is an example of a non-commutative manifold (a<br>
+la Cuntz-Quillen or Kontsevich-Rosenberg) and hence all representation<br>
+varieties $\mathbf{rep}<em>n A$ are smooth varieties (whence reduced) though<br>
+they may have several connected components.   To determine the number of<br>
+irreducible (which in this case, is the same as connected) components<br>
+they use _Galois descent</em>, that is, they consider the algebra $A<br>
+\otimes_k \overline{k}$ where $\overline{k}$ is the algebraic closure of<br>
+$k$. The algebra $A \otimes_k \overline{k}$ is the group-algebra of the<br>
+group free product $\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z}<br>
+\ast \mathbb{Z}/2\mathbb{Z}$. (to be continued…)   A digression :   I<br>
+cannot resist the temptation to mention the <em>tetrahedral snake problem</em><br>
+in relation to such groups. If one would have started with $4$ quadratic<br>
+fieldextensions one would get the free product $G =<br>
+\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z} \ast<br>
+\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z}$. Take a supply of<br>
+<a href="http://mathworld.wolfram.com/Tetrahedron.html">tetrahedra</a> and glue them together along common faces so that any<br>
+tertrahedron is glued to maximum two others. In this way one forms a<br>
+tetrahedral-snake and the problem asks whether it is possible to make<br>
+such a snake having the property that the orientation of the<br>
+\’tail-tetrahedron\’ in $\mathbb{R}^3$ is exactly the same as the<br>
+orientation of the \’head-tetrahedron\’. This is <em>not</em> possible and the<br>
+proof of it uses the fact that there are no non-trivial relations<br>
+between the four generators $x,y,z,u$ of $\mathbb{Z}/2\mathbb{Z} \ast<br>
+\mathbb{Z}/2\mathbb{Z} \ast \mathbb{Z}/2\mathbb{Z} \ast<br>
+\mathbb{Z}/2\mathbb{Z}$ which correspond to reflections wrt. a face of<br>
+the tetrahedron (in fact, there are no relations between these<br>
+reflections other than each has order two, so the subgroup generated by<br>
+these four reflections is the group $G$). More details can be found in<br>
+Stan Wagon\’s excellent book <a href="http://www.amazon.co.uk/exec/obidos/ASIN/0521457041/qid=1103717828/sr=1-1/ref=sr_1_8_1/026-3923724-4530018">The Banach-tarski paradox</a>, p.68-71.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/from-galois-to-nog/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-197 post type-post status-publish format-standard hentry category-featured tag-games tag-puzzle entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/snortgo-2/">snortGO</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 17, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/snortgo2.jpg" alt=""></p>
+<p>Before I&apos;m bogged down by the changes let me<br>
+return to the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=129">snortGO<br>
+puzzle</a>. Recall that in <strong>snortGO</strong> black and white take<br>
+turns in placing a Go-stone on the board respecting the rule that no<br>
+stones of opposite colour may be adjacent. <a href="http://www.blue-arena.com/mewt/">Javier</a> is right that snortGo<br>
+with an empty starting board having an odd number of rows and columns is<br>
+a first player&apos;s win (place your first stone on the central spot and<br>
+respond to your opponent&apos;s moves by reflecting them along the<br>
+center). <br> Still, one can compose realistic end-game problems (as<br>
+in the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=129">previous snortGo post</a> where the problem was : prove that the position is a first<br>
+player&apos;s win and indicate a winning move for both black and white).<br>
+To start the analysis let us remove all spots which are unavailable for<br>
+both players (as depicted in the top picture). Some of the remaining<br>
+spots are available to just one player (the central free spots and the<br>
+two in the top left corner). One counts that black has 5 such central<br>
+spots and white 4 (including the top left corner). So, all the genuine<br>
+action is happening in the three remaining corner regions for which one<br>
+can calculate the exact value following the rules of <a href="http://sps.nus.edu.sg/~limchuwe/cgt/cgt6.htm">combinatorial game<br>
+theory</a> where bLack is playing Left and white Right (so the free<br>
+spots for black add up to +5 whereas those for white add up to -4). It<br>
+is pretty easy to work out the exact values of the corner subgames  </p>
+<p> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/snortgo3.jpg" alt="">  </p>
+<p>To find the value of the total game we have to sum up these<br>
+values which can either be done by hand (use <a href="http://sps.nus.edu.sg/~limchuwe/cgt/cgt7.htm">this</a> and <a href="http://sps.nus.edu.sg/~limchuwe/cgt/cgt8.htm">this</a> to get<br>
+started and use the inductive rule $G+H = \\{ G^L+H,G+H^L \\vert<br>
+G^R+H,G+H^R \\}$) or using <a href="http://cgsuite.sourceforge.net/">combinatorial game suite</a> to<br>
+verify that this sum is equal to $\\{ \\{ 3 \\vert 2 \\} \\vert -1 \\}$<br>
+which is a fuzzy game (that is, confused with zero or a first<br>
+player&apos;s win). To find the actual winning moves just try out the<br>
+Left (bLack) and Right (white) options in the corner games to find out<br>
+that there is a unique winning move for white and there are just 2<br>
+winning moves for bLack, all indicated in the pictures below.  </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/snortgo4.jpg" alt=""></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/snortgo5.jpg" alt="">  </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/snortgo-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-196 post type-post status-publish format-standard hentry category-featured tag-conway tag-geometry tag-puzzle tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/quintominal-dodecahedra/">quintominal dodecahedra</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 15, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/missing.jpg" alt="" style="float:left;margin-right:10px;"><br>
+A _quintomino_ is a regular pentagon having all its sides<br>
+colored by five different colours. Two quintominoes are the same if they<br>
+can be transformed into each other by a symmetry of the pentagon (that<br>
+is, a cyclic rotation or a flip of the two faces). It is easy to see<br>
+that there are exactly 12 different quintominoes. On the other hand,<br>
+there are also exactly 12 pentagonal faces of a <a href="http://mathworld.wolfram.com/Dodecahedron.html">dodecahedron</a><br>
+whence the puzzling question whether the 12 quintominoes can be joined<br>
+together (colours mathching) into a dodecahedron. <br> According to<br>
+the <a href="http://www.recreomath.qc.ca/dict_quintomino.htm">Dictionnaire de<br>
+mathematiques recreatives</a> this can be done and John Conway found 3<br>
+basic solutions in 1959. These 3 solutions can be found from the<br>
+diagrams below, taken from page 921 of the reprinted <a href="http://www.amazon.co.uk/exec/obidos/ASIN/1568811446/qid%3D1103110022/026-3923724-4530018">Winning Ways for your Mathematical<br>
+Plays (volume 4)</a> where they are called _the_ three<br>
+quintominal dodecahedra giving the impression that there are just 3<br>
+solutions to the puzzle (up to symmetries of the dodecahedron). Here are<br>
+the 3 Conway solutions  </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quintominoes.jpg" alt=""></p>
+<p>One projects the dodecahedron down from the top face which is<br>
+supposed to be the quintomino where the five colours red (1), blue (2),<br>
+yellow (3), green (4) and black(5) are ordered to form the quintomino of<br>
+type A=12345. Using the other quintomino-codes it is then easy to work<br>
+out how the quintominoes fit together to form a coloured dodecahedron.<br>
+<br> In preparing to explain this puzzle for my geometry-101 course I<br>
+spend a couple of hours working out a possible method to prove that<br>
+these are indeed the only three solutions. The method is simple : take<br>
+one or two of the bottom pentagons and fill then with mathching<br>
+quintominoes, then these more or less fix all the other sides and<br>
+usually one quickly runs into a contradiction. <br> However, along the<br>
+way I found one case (see top picture) which seems to be a _new_<br>
+quintominal dodecahedron. It can&apos;t be one of the three Conway-types<br>
+as the central quintomino is of type F. Possibly I did something wrong<br>
+(but what?) or there are just more solutions and Conway stopped after<br>
+finding the first three of them… <br> Update (with help from <a href="http://alpha.luc.ac.be/Research/Algebra/Members/michel_id.html"><br>
+Michel Van den Bergh</a>) Here is an elegant way to construct<br>
+&apos;new&apos; solutions from existing ones, take a permutation $\\sigma<br>
+\\in S_5$ permuting the five colours and look on the resulting colored<br>
+dodecahedron (which again is a solution) for the (new) face of type A<br>
+and project from it to get a new diagram. Probably the correct statement<br>
+of the quintominal-dodecahedron-problem is : find all solutions up to<br>
+symmetries of the dodecahedron _and_ permutations of the colours.<br>
+Likely, the 3 Conway solutions represent the different orbits under this<br>
+larger group action. Remains the problem : to which orbit belongs the<br>
+top picture??</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/quintominal-dodecahedra/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -217,7 +526,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <span aria-current="page" class="page-numbers current">22</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/23/">23</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/23/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -233,7 +542,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">14</span>
+        <span class="ssp-id" style="display:none">196</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

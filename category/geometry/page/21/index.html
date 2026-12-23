@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,121 +147,172 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7649 post type-post status-publish format-standard hentry category-geometry category-groups category-noncommutative tag-bost tag-connes tag-conway tag-marcolli tag-plazas entry">
+	<div class="post-435 post type-post status-publish format-standard hentry category-geometry category-groups tag-galois tag-groups tag-klein tag-modular tag-puzzle tag-riemann tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/">nc-geometry and moonshine?</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-buckyball-symmetries/">the buckyball symmetries</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 12, 2018 by lieven	</p>
+		Published June 27, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A well-known link between <a href="https://www.google.be/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwinqpa61NLYAhUKK1AKHdfyDoYQFggsMAA&amp;url=https%3A%2F%2Flievenlebruyn.github.io%2Fneverendingbooks%2Fconways-big-picture&amp;usg=AOvVaw1KUQS1klcoUcUa9xlKd7YP">Conway’s Big Picture</a> and non-commutative geometry is given by the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a>.</p>
-<p>This quantum statistical mechanical system encodes the arithmetic properties of cyclotomic extensions of $\mathbb{Q}$.</p>
-<p>The corresponding Bost-Connes algebra encodes the action by the power-maps on the roots of unity.</p>
-<p>It has generators $e_n$ and $e_n^*$ for every natural number $n$ and additional generators $e(\frac{g}{h})$ for every element in the additive group $\mathbb{Q}/\mathbb{Z}$ (which is of course isomorphic to the multiplicative group of roots of unity).</p>
-<p>The defining equations are<br>
-\[<br>
-\begin{cases}<br>
-e_n.e(\frac{g}{h}).e_n^* = \rho_n(e(\frac{g}{h})) \\<br>
-e_n^*.e(\frac{g}{h}) = \Psi^n(e(\frac{g}{h}).e_n^* \\<br>
-e(\frac{g}{h}).e_n = e_n.\Psi^n(e(\frac{g}{h})) \\<br>
-e_n.e_m=e_{nm} \\<br>
-e_n^*.e_m^* = e_{nm}^* \\<br>
-e_n.e_m^* = e_m^*.e_n~\quad~\text{if $(m,n)=1$}<br>
-\end{cases}<br>
-\]</p>
-<p>Here $\Psi^n$ are the power-maps, that is $\Psi^n(e(\frac{g}{h})) = e(\frac{ng}{h}~mod~1)$, and the maps $\rho_n$ are given by<br>
-\[<br>
-\rho_n(e(\frac{g}{h})) = \sum e(\frac{i}{j}) \]<br>
-where the sum is taken over all $\frac{i}{j} \in \mathbb{Q}/\mathbb{Z}$ such that $n.\frac{i}{j}=\frac{g}{h}$.</p>
-<p>Conway’s Big Picture has as its vertices the (equivalence classes of) lattices $M,\frac{g}{h}$ with $M \in \mathbb{Q}_+$ and $\frac{g}{h} \in \mathbb{Q}/\mathbb{Z}$.</p>
-<p>The Bost-Connes algebra acts on the vector-space with basis the vertices of the Big Picture. The action is given by:<br>
-\[<br>
-\begin{cases}<br>
-e_n \ast \frac{c}{d},\frac{g}{h} = \frac{nc}{d},\rho^m(\frac{g}{h})~\quad~\text{with $m=(n,d)$} \\<br>
-e_n^* \ast \frac{c}{d},\frac{g}{h} = (n,c) \times \frac{c}{nd},\Psi^{\frac{n}{m}}(\frac{g}{h})~\quad~\text{with $m=(n,c)$} \\<br>
-e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \frac{g}{h}<br>
-\end{cases}<br>
-\]</p>
-<p>This connection makes one wonder whether non-commutative geometry can shed a new light on monstrous moonshine?</p>
-<p>This question is taken up by <a href="http://scienti.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001544588">Jorge Plazas</a> in his paper <a href="https://arxiv.org/abs/1303.5168">Non-commutative geometry of groups like $\Gamma_0(N)$</a></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/JorgePlazas.jpeg" width="100%"></p>
-<p>Plazas shows that the bigger Connes-Marcolli $GL_2$-system also acts on the Big Picture. An intriguing quote:</p>
-<p>“Our interest in the $GL_2$-system comes from the fact that its thermodynamic properties encode the arithmetic theory of modular functions to an extend which makes it possible for us to capture aspects of moonshine theory.”</p>
-<p>Looks like the right kind of paper to take along when I disappear next week for some time in the French mountains…</p>
+			<p>The <a href="http://en.wikipedia.org/wiki/Truncated_icosahedron">buckyball</a> is without doubt the <a href="http://www.euro2008.uefa.com/">hottest mahematical object</a> at the moment (at least in Europe). Recall that the buckyball (middle) is a mixed form of two Platonic solids</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/bucky1.jpg"><br>
+</center>
+<p>the <a href="http://en.wikipedia.org/wiki/Icosahedron">Icosahedron</a> on the left and the <a href="http://en.wikipedia.org/wiki/Dodecahedron">Dodecahedron</a> on the right.</p>
+<p>For those of you who don’t know anything about football, it is that other ball-game, best described via a quote from the English player <a href="http://en.wikipedia.org/wiki/Gary_Lineker">Gary Lineker</a></p>
+<blockquote><p>“Football is a game for 22 people that run around, play the ball, and one referee who makes a slew of mistakes, and in the end Germany always wins.”</p></blockquote>
+<p>We still have a few days left hoping for a better ending… Let’s do some bucky-maths : what is the rotation symmetry group of the buckyball?</p>
+<p>For starters, dodeca- and icosahedron are <strong>dual solids</strong>, meaning that if you take the center of every face of a dodecahedron and connect these points by edges when the corresponding faces share an edge, you’ll end up with the icosahedron (and conversely). Therefore, both solids (as well as their mixture, the buckyball) will have the same group of rotational symmetries. Can we at least determine the number of these symmetries?</p>
+<p>Take the dodecahedron and fix a face. It is easy to find a rotation taking this face to anyone of its five adjacent faces. In group-slang : the rotation automorphism group acts <strong>transitively</strong> on the 12 faces of the dodecohedron. Now, how many of them fix a given face? These can only be rotations with axis through the center of the face and there are exactly 5 of them preserving the pentagonal face. So, in all we have $12 \times 5 = 60 $ rotations preserving any of the three solids above. By composing two of its elements, we get another rotational symmetry, so they form a <strong>group</strong> and we would like to determine what that group is.</p>
+<p>There is one group that springs to mind $A_5 $, the subgroup of all <strong>even</strong> permutations on 5 elements. In general, the <a href="http://en.wikipedia.org/wiki/Alternating_group">alternating group</a> has half as many elements as the full permutation group $S_n $, that is $\frac{1}{2} n! $ (for multiplying with the involution (1,2) gives a bijection between even and odd permutations). So, for $A_5 $ we get 60 elements and we can list them :</p>
+<ul>
+<li>the trivial permutation$~() $, being the identity.  </li>
+<li>permutations of order two with cycle-decompostion $~(i_1,i_2)(i_3,i_4) $, and there are exactly 15 of them around when all numbers are between 1 and 5.  </li>
+<li>permutations of order three with cycle-form $~(i_1,i_2,i_3) $ of which there are exactly 20.  </li>
+<li>permutations of order 5 which have to form one full cycle $~(i_1,i_2,i_3,i_4,i_5) $. There are 24 of those.  </li>
+</ul>
+<p>Can we at least view these sets of elements as rotations of the buckyball? Well, a dodecahedron has 12 pentagobal faces. So there are 4 nontrivial rotations of order 5 for every 2 opposite faces and hence the dodecaheder (and therefore also the buckyball) has indeed 6×4=24 order 5 rotational symmetries.</p>
+<p>The icosahedron has twenty triangles as faces, so any of the 10 pairs of opposite faces is responsible for two non-trivial rotations of order three, giving us 10×2=20 order 3 rotational symmetries of the buckyball.</p>
+<p>The order two elements are slightly harder to see. The icosahedron has 30 edges and there is a plane going through each of the 15 pairs of opposite edges splitting the icosahedron in two. Hence rotating to interchange these two edges gives one rotational symmetry of order 2 for each of the 15 pairs.</p>
+<p>And as 24+20+15+1(identity) = 60 we have found all the rotational symmetries and we see that they pair up nicely with the elements of $A_5 $. But do they form isomorphic groups? In other words, can the buckyball see the <strong>5</strong> in the group $A_5 $.</p>
+<p>In a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">previous post</a> I’ve shown that one way to see this 5 is as the number of inscribed cubes in the dodecahedron. But, there is another way to see the five based on the order 2 elements described before.</p>
+<p>If you look at pairs of opposite edges of the icosahedron you will find that they really come in triples such that the planes determined by each pair are mutually orthogonal (it is best to feel this on ac actual icosahedron). Hence there are 15/3 = 5 such triples of mutually orthogonal symmetry planes of the icosahedron and of course any rotation permutes these triples. It takes a bit of more work to really check that this action is indeed the natural permutation action of $A_5 $ on 5 elements.</p>
+<p>Having convinced ourselves that the group of rotations of the buckyball is indeed the alternating group $A_5 $, we can reverse the problem : can the alternating group $A_5 $ <strong>see</strong> the buckyball???</p>
+<p>Well, for starters, it can ‘see’ the icosahedron in a truly amazing way. Look at the conjugacy classes of $A_5 $. We all know that in the full symmetric group $S_n $ elements belong to the same conjugacy class if and only if they have the same cycle decomposition and this is proved using the fact that the conjugation f a cycle $~(i_1,i_2,\ldots,i_k) $ under a permutation $\sigma \in S_n $ is equal to the cycle $~(\sigma(i_1),\sigma(i_2),\ldots,\sigma(i_k)) $ (and this gives us also the candidate needed to conjugate two partitions into each other).</p>
+<p>Using this trick it is easy to see that all the 15 order 2 elements of $A_5 $ form one conjugacy class, as do the 20 order 3 elements. However, the 24 order 5 elements split up in two conjugacy classes of 12 elements as the permutation needed to conjugate $~(1,2,3,4,5) $ to $~(1,2,3,5,4) $ is $~(4,5) $ but this is <strong>not</strong> an element of $A_5 $.</p>
+<p>Okay, now take one of these two conjugacy classes of order 5 elements, say that of $~(1,2,3,4,5) $. It consists of 12 elements, 12 being also the number of <strong>vertices</strong> of the icosahedron. So, is there a way to identify the elements in the conjugacy class to the vertices in such a way that we can describe the edges also in terms of group-computations in $A_5 $?</p>
+<p>Surprisingly, this is indeed the case as is demonstrated in a marvelous paper by Kostant <a href="http://www.ams.org/notices/199509/kostant.pdf">“The graph of the truncated icosahedron and the last letter of Galois”</a>.</p>
+<blockquote><p>Two elements $a,b $ in the conjugacy class C share an edge if and only if their product $a.b \in A_5 $ still belongs to the conjugacy class C!
+</p></blockquote>
+<p>So, for example $~(1,2,3,4,5).(2,1,4,3,5) = (2,5,4) $ so there is no edge between these elements, but on the other hand $~(1,2,3,4,5).(5,3,4,1,2)=(1,5,2,4,3) $ so there is an edge between these! It is no coincidence that $~(5,3,4,1,2)=(2,1,4,3,5)^{-1} $ as inverse elements correspond in the bijection to opposite vertices and for any pair of non-opposite vertices of an icosahedron it is true that either they are neighbors or any one of them is the neighbor of the opposite vertex of the other element.</p>
+<p>If we take $u=(1,2,3,4,5) $ and $v=(5,3,4,1,2) $ (or any two elements of the conjugacy class such that u.v is again in the conjugacy class), then one can describe all the vertices of the icosahedron group-theoretically as follows</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/conjA5.jpg"><br>
+</center>
+<p>Isn’t that nice? Well yes, you may say, but that is just the icosahedron. Can the group $A_5 $ also see the buckyball?</p>
+<p>Well, let’s try a similar strategy : the buckyball has 60 vertices, exactly as many as there are elements in the group $A_5 $. Is there a way to connect certain elements in a group according to fixed rules? Yes, there is such a way and it is called the <a href="http://en.wikipedia.org/wiki/Cayley_graph">Cayley Graph</a> of a group. It goes like this : take a set of generators ${ g_1,\ldots,g_k } $ of a group G, then connect two group element $a,b \in G $ with an edge if and only if $a = g_i.b $ or $b = g_i.a $ for some of the generators.</p>
+<p>Back to the alternating group $A_5 $. There are several sets of generators, one of them being the elements ${ (1,2,3,4,5),(2,3)(4,5) } $. In the paper mentioned before, Kostant gives an impressive group-theoretic proof of the fact that the Cayley-graph of $A_5 $ with respect to these two generators is indeed the buckyball!</p>
+<p>Let us allow to be lazy for once and let <a href="http://modular.math.washington.edu/sage/">SAGE</a> do the hard work for us,  and let us just watch the outcome. Here’s how that’s done</p>
+<blockquote><p>A=PermutationGroup([‘(1,2,3,4,5)’,'(2,3)(4,5)’]) <br>
+B=A.cayley_graph() <br>
+B.show3d()</p></blockquote>
+<p>The outcone is a nice 3-dimensional picture of the buckyball. Below you can see a still, and, if you click on it you will get a 3-dimensional model of it (first click the ‘here’ link in the new window and then you’d better control-click and set the zoom to 200% before you rotate it)</p>
+<p></p><center><br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/jmoldata/bucky2.html" target="_blank" rel="noopener"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/bucky2.jpg"><br>
+</a><br>
+</center>
+<p>Hence, viewing this Cayley graph from different points we have convinced ourselves that it is indeed the buckyball. In fact, most (truncated) Platonic solids appear as Cayley graphs of groups with respect to specific sets of generators. For later use here is a (partial) survey (taken from <a href="http://www.geocities.com/jaapsch/puzzles/cayley.htm">Jaap’s puzzle page</a>)</p>
+<p></p><center><br>
+<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/jaap1.jpg"><br>
+</center>
+<p><strong>Tetrahedron :</strong> $C_2 \times C_2,[(12)(34),(13)(24),(14)(23)] $ <br>
+<strong>Cube :</strong> $D_4,[(1234),(13)] $<br>
+<strong>Octahedron :</strong> $S_3,[(123),(12),(23)] $<br>
+<strong>Dodecahedron :</strong>  <strong>IMPOSSIBLE</strong><br>
+<strong>Icosahedron :</strong> $A_4,[(123),(234),(13)(24)] $</p>
+<p></p><center><br>
+<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/jaap2.jpg"><br>
+</center>
+<p><strong>Truncated tetrahedron :</strong> $A_4,[(123),(12)(34)] $<br>
+<strong>Cuboctahedron :</strong> $A_4,[(123),(234)] $<br>
+<strong>Truncated cube :</strong> $S_4,[(123),(34)] $<br>
+<strong>Truncated octahedron :</strong> $S_4,[(1234),(12)] $<br>
+<strong>Rhombicubotahedron :</strong> $S_4,[(1234),(123)] $<br>
+<strong>Rhombitruncated cuboctahedron :</strong> <strong>IMPOSSIBLE</strong><br>
+<strong>Snub cuboctahedron :</strong> $S_4,[(1234),(123),(34)] $</p>
+<p></p><center><br>
+<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/jaap3.jpg"><br>
+</center>
+<p><strong>Icosidodecahedron :</strong> <strong>IMPOSSIBLE</strong><br>
+<strong>Truncated dodecahedron :</strong> $A_5,[(124),(23)(45)] $<br>
+<strong>Truncated icosahedron :</strong> $A_5,[(12345),(23)(45)] $<br>
+<strong>Rhombicosidodecahedron :</strong> $A_5,[(12345),(124)] $<br>
+<strong>Rhombitruncated icosidodecahedron :</strong> <strong>IMPOSSIBLE</strong><br>
+<strong>Snub Icosidodecahedron :</strong> $A_5,[(12345),(124),(23)(45)] $</p>
+<p>Again, all these statements can be easily verified using SAGE via the method described before. Next time we will go further into the Kostant’s group-theoretic proof that the buckyball is the Cayley graph of $A_5 $ with respect to (2,5)-generators as this calculation will be crucial in the description of the <strong>buckyball curve</strong>, the genus 70 Riemann surface discovered by <a href="http://www.personal.soton.ac.uk/ds1/">David Singerman</a> and<br>
+Pablo Martin which completes the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">trinity</a> corresponding to the Galois trinity</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/buckybb1.jpg" width="100%"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-buckyball-symmetries/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7627 post type-post status-publish format-standard hentry category-geometry category-groups tag-conway tag-doyle tag-gilman tag-huson tag-mckay tag-sebbar tag-thurston entry">
+	</div><div class="post-430 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-brain tag-conway tag-differential tag-galois tag-geometry tag-groups tag-hexagonal tag-hyperbolic tag-klein tag-manin tag-mathieu tag-modular tag-monster tag-symmetry tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/">Everything’s wrappable to a sphere</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/">Arnold’s trinities</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 11, 2018 by lieven	</p>
+		Published June 17, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>One of the better opening quotes of a paper:</p>
-<p><strong>“Even quite ungainly objects, like chairs and tables, will become almost spherical if you wrap them in enough newspaper.”</strong></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wrap.jpg"></p>
-<p>The paper in question is <a href="https://people.uwm.edu/ancel/files/2017/04/Conway.Orbifold-Notation-for-Surface-Groups.1990-2d6oy2f.pdf">The orbifold notation for surface groups</a> by John Conway.</p>
-<p>Here’s Conway talking leisurely about Thurston’s idea to capture the acting group via the topology of the orbifold space and his own <a href="https://en.wikipedia.org/wiki/Orbifold_notation">notation for such orbifolds</a>.</p>
+			<p><img decoding="async" src="http://www.fields.utoronto.ca/programs/scientific/96-97/arnold/arnold.jpg" hspace="10" style="float:left;margin-right:10px;">Referring to the triple of exceptional Galois groups $L_2(5),L_2(7),L_2(11) $ and its connection to the Platonic solids I <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">wrote</a> : “It sure seems that surprises often come in triples…”. Briefly I considered replacing triples by trinities, but then, I didnt want to sound too mystic…</p>
+<p>David Corfield of the <a href="http://golem.ph.utexas.edu/category/2008/06/the_mathematical_sublime.html">n-category cafe</a> and <a href="http://dialinf.wordpress.com/2008/06/11/the-sublime/">a dialogue on infinity</a> (and perhaps other blogs I’m unaware of) pointed me to the paper <a href="http://www.pdmi.ras.ru/~arnsem/Arnold/arnlect2.ps.gz">Symplectization, complexification and mathematical trinities</a> by <a href="http://en.wikipedia.org/wiki/Vladimir_Arnold">Vladimir I. Arnold</a>. (Update : <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/ArnoldTrinities.pdf">here</a> is a PDF-conversion of the paper)</p>
+<p>The paper is a write-up of the second in a series of three lectures Arnold gave in june 1997 at the meeting in the <a href="http://www.fields.utoronto.ca/">Fields Institute</a> dedicated to his 60th birthday. The goal of that lecture was to explain some mathematical dreams he had.</p>
+<blockquote><p>The next dream I want to present is an even more fantastic set of theorems and conjectures. Here I also have no theory and actually the ideas form a kind of religion rather than mathematics.<br>
+The key observation is that in mathematics one encounters many trinities. I shall present a list of examples. The main dream (or conjecture) is that all these trinities are united by some rectangular “commutative diagrams”.<br>
+I mean the existence of some “functorial” constructions connecting different trinities. The knowledge of the existence of these diagrams provides some new conjectures which might turn to be true theorems.
+</p></blockquote>
+<p>Follows a list of 12 trinities, many taken from Arnold’s field of expertise being differential geometry. I’ll restrict to the more algebraically inclined ones.</p>
+<p><strong>1 :</strong> “The first trinity everyone knows is”</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity3.jpg"></p>
+<p>where $\mathbb{H} $ are the Hamiltonian <a href="http://en.wikipedia.org/wiki/Quaternion">quaternions</a>. The trinity on the left may be natural to differential geometers who see real and complex and hyper-Kaehler manifolds as distinct but related beasts, but I’m willing to bet that most algebraists would settle for the trinity on the right where $\mathbb{O} $ are the <a href="http://en.wikipedia.org/wiki/Octonion">octonions</a>.</p>
+<p><strong>2 :</strong> The next trinity is that of the exceptional Lie algebras <a href="http://en.wikipedia.org/wiki/E6_(mathematics)">E6</a>, <a href="http://en.wikipedia.org/wiki/E7_(mathematics)">E7</a> and <a href="http://en.wikipedia.org/wiki/E8_(mathematics)">E8</a>.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity4.jpg"></p>
+<p>with corresponding Dynkin-Coxeter diagrams</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/dynkins.jpg"></p>
+<p>Arnold has this to say about the apparent ubiquity of Dynkin diagrams in mathematics.</p>
+<blockquote><p>Manin told me once that the reason why we always encounter this list in many different mathematical classifications is its presence in the hardware of our brain (which is thus unable to discover a more complicated scheme). <br>
+I still hope there exists a better reason that once should be discovered.</p></blockquote>
+<p>Amen to that. I’m quite hopeful human evolution will overcome the limitations of Manin’s brain…</p>
+<p><strong>3 :</strong> Next comes the Platonic trinity of the <a href="http://en.wikipedia.org/wiki/Tetrahedron">tetrahedron</a>, <a href="http://en.wikipedia.org/wiki/Cube">cube</a> and <a href="http://en.wikipedia.org/wiki/Dodecahedron">dodecahedron</a></p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity5.jpg"></p>
 <p></p><center><br>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/8z6T-7ovA5Q?start=209" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+<img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/240px-Tetrahedron.svg.png" width="200"> <img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/240px-Hexahedron.svg.png" width="200"><img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/6/66/POV-Ray-Dodecahedron.svg/240px-POV-Ray-Dodecahedron.svg.png" width="200"><br>
 </center>
-<p>Here’s another version of the paper, with illustrations: <a href="https://www.researchgate.net/publication/263488290_The_Orbifold_Notation_for_Two-Dimensional_Groups">The orbifold notation for two-dimensional groups</a>, by Conway and Daniel H. Huson.</p>
-<p>A very accessible account are these lecture notes:</p>
-<p><a href="https://www.math.dartmouth.edu//~doyle/docs/gi/gi.pdf">A field guide to the orbifolds</a>, notes from class on “Geometry and the Imagination” in Minneapolis, with John Conway, Peter Doyle, Jane Gilman and Bill Thurston, on June 17–28, 1991.</p>
-<p>And, here are notes by Thurston on <a href="http://library.msri.org/books/gt3m/PDF/1.pdf">The Geometry and Topology of Three-Manifolds</a>, including stuff about orbifolds.</p>
-<p>I came across these papers struggling my way through <a href="http://www.ams.org/journals/proc/2004-132-08/S0002-9939-04-07421-0/S0002-9939-04-07421-0.pdf">On the discrete groups of moonshine</a> by Conway, McKay and Sebbar.</p>
-<p>On the genus $0$ property of moonshine groups they have this to say:</p>
-<p>“As for groups of the form $(n|h)+e,f,\dots$, the genus can be determined from the fundamental regions using the <a href="https://en.wikipedia.org/wiki/Riemann%E2%80%93Hurwitz_formula">Riemann-Hurwitz formula</a>. Since most of the groups are not subgroups of the modular group, the calculations of the genus, <em>which cannot be produced here because of their length</em>, are carried out by finding the elliptic fixed points and the cone points in the orbifolds attached to the fundamental regions. The Euler characteristic of the orbifold determines the genus of the group. See [paper] for more details on orbifold techniques.”</p>
+<p>Clearly one can argue against this trinity as follows : a tetrahedron is a bunch of triangles such that there are exactly 3 of them meeting in each vertex, a cube is a bunch of squares, again 3 meeting in every vertex, a dodecahedron is a bunch of pentagons 3 meeting in every vertex… and we can continue the pattern. What should be a bunch a hexagons such that in each vertex exactly 3 of them meet? Well, only one possibility : it must be the <a href="http://en.wikipedia.org/wiki/Hexagonal_tiling">hexagonal tiling</a> (on the left below). And in normal Euclidian space we cannot have a bunch of septagons such that three of them meet in every vertex, but in hyperbolic geometry this is still possible and leads to the <a href="http://math.ucr.edu/home/baez/klein.html">Klein quartic</a> (on the right). Check out this wonderful post by John Baez for more on this.</p>
+<p></p><center><br>
+<img decoding="async" src="http://math.ucr.edu/home/baez/KleinDualInsideOut.gif" width="300"><br>
+</center>
+<p><strong>4 :</strong> The trinity of the rotation symmetry groups of the three Platonics</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity6.jpg"></p>
+<p>where $A_n $ is the <a href="http://en.wikipedia.org/wiki/Alternating_group">alternating group</a> on n letters and $S_n $ is the <a href="http://en.wikipedia.org/wiki/Symmetric_group">symmetric group</a>.</p>
+<p>Clearly, any rotation of a Platonic solid takes vertices to vertices, edges to edges and faces to faces. For the tetrahedron we can easily see the 4 of the group $A_4 $, say the 4 vertices. But what is the 4 of $S_4 $ in the case of a cube? Well, a cube has 4 body-diagonals and they are permuted under the rotational symmetries. The most difficult case is to see the $5 $ of $A_5 $ in the dodecahedron. Well, here’s the solution to this riddle</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cubedode.jpg"><br>
+</center>
+<p>there are exactly 5 inscribed cubes in a dodecahedron and they are permuted by the rotations in the same way as $A_5 $.</p>
+<p><strong>7 :</strong> The seventh trinity involves complex polynomials in one variable</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity7.jpg"></p>
+<p>the Laurant polynomials and the <strong>modular polynomials</strong> (that is, rational functions with three poles at 0,1 and $\infty $.</p>
+<p><strong>8 :</strong> The eight one is another beauty</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity8.jpg"></p>
+<p>Here ‘numbers’ are the ordinary complex numbers $\mathbb{C} $, the ‘trigonometric numbers’ are the quantum version of those (aka q-numbers) which is a one-parameter deformation and finally, the ‘elliptic numbers’ are a two-dimensional deformation. If you ever encountered a Sklyanin algebra this will sound familiar.</p>
+<p>This trinity is based on a paper of Turaev and Frenkel and I must come back to it some time…</p>
+<p>The paper has some other nice trinities (such as those among Whitney, Chern and Pontryagin classes) but as I cannot add anything sensible to it, let us include a few more algebraic trinities. The first one attributed by Arnold to <a href="http://en.wikipedia.org/wiki/John_McKay_(mathematics)">John McKay</a></p>
+<p><strong>13 :</strong> A trinity parallel to the exceptional Lie algebra one is</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity9.jpg"></p>
+<p>between the 27 straight lines on a cubic surface, the 28 bitangents on a quartic plane curve and the 120 tritangent planes of a canonic sextic curve of genus 4.</p>
+<p><strong>14 :</strong> The exceptional Galois groups</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity10.jpg"></p>
+<p>explained <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">last time</a>.</p>
+<p><strong>15 :</strong> The associated curves with these groups as symmetry groups (as in the previous post)</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity11.jpg"></p>
+<p>where the ? refers to the mysterious genus 70 curve. I’ll check with one of the authors whether there is still an embargo on the content of this paper and if not come back to it in full detail.</p>
+<p><strong>16 :</strong> The three generations of <a href="http://en.wikipedia.org/wiki/Sporadic_group">sporadic groups</a></p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity12.jpg"></p>
+<p><strong>Do you have other trinities you’d like to worship?</strong></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-7256 post type-post status-publish format-standard hentry category-geometry category-math tag-grothendieck entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-seminar-at-the-ens/">Grothendieck seminar at the ENS</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published October 19, 2017 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Next week, the brand new <a href="http://www.math.ens.fr/seminaire_G/#1">séminaire « Lectures grothendieckiennes »</a> will kick off on Tuesday October 24th at 18hr (h/t <a href="http://www-lmpa.univ-littoral.fr/~stubbe/">Isar Stubbe</a>).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothLectures.jpg"><br>
-</center>
-<p>There will be one talk a month, on a tuesday evening from 18hr-20hr. Among the lecturers are the ‘usual suspects’:</p>
-<p><a href="http://www.ihes.fr/~cartier/">Pierre Cartier</a> (October 24th) will discuss the state of functional analysis before Grothendieck entered the scene in 1948 and effectively ‘killed the subject’ (said Dieudonné).</p>
-<p><a href="http://www.alainconnes.org/en/">Alain Connes</a> (November 7th) will talk on the origins of Grothendieck’s introduction of toposes.</p>
-<p>In fact, toposes will likely be a recurrent topic of the seminar.</p>
-<p><a href="https://www.laurentlafforgue.org/">Laurant Lafforgue</a>‘s title will be ‘La notion de vérité selon Grothendieck'(January 9th) and on March 6th there will be a lecture by <a href="http://www.oliviacaramello.com/">Olivia Caramello</a>.</p>
-<p>Also, <a href="http://philosophy.case.edu/faculty/colin-mclarty/">Colin McLarty</a> will speak about them on May 3rd: “Nonetheless one should learn the language of topos: Grothendieck on building houses”.</p>
-<p>The closing lecture will be delivered by <a href="https://webusers.imj-prg.fr/~georges.maltsiniotis/">Georges Maltsiniotis</a> on June 5th 2018.</p>
-<p>Further Grothendieck news, there’s the exhibition of a sculpture by Nina Douglas, the wife of <a href="http://scgp.stonybrook.edu/people/faculty/bios/michael-r-douglas">Michael Douglas</a>, at the Simons Center for Geometry and Physics (h/t <a href="http://www.math.stonybrook.edu/~jstarr/">Jason Starr</a>).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Grothendieck1.jpg"><br>
-</center>
-<p>It depicts Grothendieck as shepherd. The lambs in front of him have Riemann surfaces inserted into them and on the staff is Grothendieck’s ‘Hexenkuche’ (his proof of the Riemann-Roch theorem).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Grothendieck2.jpg"><br>
-</center>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-seminar-at-the-ens/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -272,11 +323,7 @@ e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \f
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/">1</a>
 <span class="page-numbers dots">…</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/20/">20</a>
-<span aria-current="page" class="page-numbers current">21</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/22/">22</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/34/">34</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/22/">Next</a></div>
+<span aria-current="page" class="page-numbers current">21</span></div>
 	</nav></section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
@@ -291,7 +338,7 @@ e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \f
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7256</span>
+        <span class="ssp-id" style="display:none">430</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

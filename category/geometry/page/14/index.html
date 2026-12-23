@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,235 +147,227 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>geometry</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9422 post type-post status-publish format-standard hentry category-geometry category-groups tag-kneser tag-leech tag-niemeier entry">
+	<div class="post-7053 post type-post status-publish format-standard hentry category-geometry category-stories entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/know-thy-neighbours/">Know thy neighbours</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-subway-singularity/">The subway singularity</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 24, 2021 by lieven	</p>
+		Published February 27, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Two lattices $L$ and $L’$ in the same vector space are called <strong>neighbours</strong> if their intersection $L \cap L’$ is of index two in both $L$ and $L’$.</p>
-<p>In 1957, <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Martin Kneser</a> gave a method to find all unimodular lattices (of the same dimension and signature) starting from one such unimodular lattice, finding all its neighbours, and repeating this with the new lattices obtained.</p>
-<p>In other words, <strong>Kneser’s neighbourhood graph</strong>, with vertices the unimodular lattices (of fixed dimension and signature) and edges between them whenever the lattices are neighbours, is connected.</p>
-<p></p><center><br>
-<img decoding="async" src="https://opc.mfo.de/photoNormal?id=19761" width="60%"><br>
-Martin Kneser (1928-2004) – <a href="https://opc.mfo.de/detail?photo_id=19761">Photo Credit</a><br>
-</center>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour">Last time</a>, we’ve constructed the Niemeier lattice $(A_1^{24})^+$ from the binary Golay code $\mathcal{C}_{24}$<br>
-\[<br>
-L = (A_1^{24})^+ = \mathcal{C}_{24} \underset{\mathbb{F}_2}{\times} (A_1^{24})^* = \{ \tfrac{1}{\sqrt{2}} \vec{v} ~|~\vec{v} \in \mathbb{Z}^{\oplus 24},~v=\vec{v}~mod~2 \in \mathcal{C}_{24} \} \]<br>
-With hindsight, we know that $(A_1^{24})^+$ is the unique neighbour of the Leech lattice in the Kneser neighbourhood graph of the positive definite, even unimodular $24$-dimensional lattices, aka the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>.</p>
-<p>Let’s try to construct the Leech lattice $\Lambda$ from $L=(A_1^{24})^+$ by Kneser’s neighbour-finding trick.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/NeighbourGraph24.jpg" width="60%"><br>
-</center>
-<p>Sublattices of $L$ of index two are in one-to-one correspondence with non-zero elements in $L/2L$. Take $l \in L – 2L$ and $m \in L$ such that the inner product  $l.m$ is odd, then<br>
-\[<br>
-L_l = \{ x \in L~|~l.x~\text{is even} \} \]<br>
-is an index two sublattice because $L = L_l \sqcup (L_l+m)$. By definition $l.x$ is even for all $x \in L_l$ and therefore $\frac{l}{2} \in L_l^*$. We have this situation<br>
-\[<br>
-L_l \subsetneq L = L^* \subsetneq L_l^* \]<br>
-and $L_l^*/L_l \simeq \mathbb{F}_2 \oplus \mathbb{F}_2$, with the non-zero elements represented by $\{ \frac{l}{2}, m, \frac{l}{2}+m \}$. That is,<br>
-\[<br>
-L_l^* = L_l \sqcup (L_l+m) \sqcup (L_l+\frac{l}{2}) \sqcup (L_l+(\frac{l}{2}+m)) \]<br>
-This gives us three lattices<br>
-\[<br>
-\begin{cases}<br>
-M_1 &amp;= L_l \sqcup (L_l+m) = L \\<br>
-M_2 &amp;= L_l \sqcup (L_l+\frac{l}{2}) \\<br>
-M_3 &amp;= L_l \sqcup (L_l+(\frac{l}{2}+m))<br>
-\end{cases}<br>
-\]<br>
-and all three of them are unimodular because<br>
-\[<br>
-L_l \subsetneq M_i \subseteq M_i^* \subsetneq L_l^* \]<br>
-and $L_l$ is of index $4$ in $L_l^*$.</p>
-<p>Now, let’s assume the norm of $l$, that is, $l.l \in 4 \mathbb{Z}$. Then, either the norm of $\frac{l}{2}$ is odd (but then the norm of $\frac{l}{2}+m$ must be even), or the norm of $\frac{l}{2}$ is even, in which case the norm of $\frac{l}{2}+m$ is odd.</p>
-<p>That is, either $M_2$ or $M_3$ is an even unimodular lattice, the other one being an odd unimodular lattice.</p>
-<p>Let’s take for $l$ and $m$ the vectors $\lambda = \frac{1}{\sqrt{2}} (1,1,\dots,1) \in L – 2L$ and $\mu = \sqrt{2}(1,0,\dots,0) \in L$, then<br>
-\[<br>
-\lambda.\lambda = \frac{1}{2}\times 24 = 12 \quad \text{and} \quad \mu.\lambda = 1 \]<br>
-Because $\frac{\lambda}{2}.\frac{\lambda}{2} = \frac{12}{4}=3$ is odd, we have that<br>
-\[<br>
-\Lambda = L_{\lambda} \sqcup (L_{\lambda} + (\frac{\lambda}{2} + \mu)) \]<br>
-is an even unimodular lattice, which is the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a>, and<br>
-\[<br>
-\Lambda_{odd} = L_{\lambda} \sqcup (L_{\lambda} + \frac{\lambda}{2}) \]<br>
-is an odd unimodular lattice, called the <a href="http://www.math.rwth-aachen.de/~Gabriele.Nebe/LATTICES/oddLeech.html">odd Leech lattice</a>.</p>
-<p></p><center><br>
-<img decoding="async" src="https://mathshistory.st-andrews.ac.uk/Biographies/Leech/Leech.jpeg" width="50%"><br>
-John Leech (1926-1992) – <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Leech/pictdisplay/">Photo Credit</a><br>
-</center>
-<p>Let’s check that these are indeed the Leech lattices, meaning that they do not contain roots (vectors of norm two).</p>
-<p>The only roots in $L = (A_1^{24})^+$ are the $48$ roots of $A_1^{24}$ and they are of the form $\pm \sqrt{2} [ 1, 0^{23} ]$, but none of them lies in $L_{\lambda}$ as their inproduct with $\lambda$ is one. So, all non-zero vectors in $L_{\lambda}$ have norm $\geq 4$.</p>
-<p>As for the other part of $\Lambda$ and $\Lambda_{odd}$<br>
-\[<br>
-(L_{\lambda} + \frac{\lambda}{2}) \sqcup (L_{\lambda} + \mu + \frac{\lambda}{2}) = (L_{\lambda} \sqcup (L_{\lambda}+\mu))+\frac{\lambda}{2} = L + \frac{\lambda}{2} \]<br>
-From the description of $L=(A_1^{24})^+$ it follows that every coordinate of a vector in $L + \frac{\lambda}{2}$ is of the form<br>
-\[<br>
-\frac{1}{\sqrt{2}}(v+\frac{1}{2}) \quad \text{or} \quad \frac{1}{\sqrt{2}}(v+\frac{3}{2}) \]<br>
-with $v \in 2 \mathbb{Z}$, with the second case instances forming a codeword in $\mathcal{C}_{24}$. In either case, the square of each of the $24$ coordinates is $\geq \frac{1}{8}$, so the norm of such a vector must be $\geq 3$, showing that there are no roots in this region either.</p>
-<p>If one takes for $l$ a vector of the form $\frac{1}{\sqrt{2}} v = \frac{1}{\sqrt{2}}[1^a,0^{24-a}]$ where $a=8,12$ or $16$ and $v \in \mathcal{C}_{24}$, takes $m=\mu$ as before, and repeats the construction, one gets the other Niemeier-neighbours of $(A_1^{24})^+$, that is, the lattices $(A_2^{12})^+$, $(A_3^8)^+$ and $(D_4^6)^+$.</p>
-<p>For $a=12$ one needs a slightly different argument, see section 0.2 of <a href="https://math.berkeley.edu/~reb/papers/thesis/thesis.pdf">Richard Borcherds’ Ph.D. thesis</a>.</p>
+			<p>The <a href="https://en.wikipedia.org/wiki/Massachusetts_Bay_Transportation_Authority#Subways_and_elevated_railways">Boston subway</a> is a complex system, spreading out from a focus at Park Street.</p>
+<p>On March 3rd, the Boylston shuttle went into service, tying together the seven principal lines, on four different levels.</p>
+<p>A day later, train 86 went missing on the Cambridge-Dorchester line.</p>
+<p>The Harvard algebraist R. Tupelo suggested the train might have hit a node, a singularity. By adding the <a href="https://en.wikipedia.org/wiki/Boylston_(MBTA_station)">Boylston</a> shuttle, the connectivity of the subway system had become infinite…</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/03/boylstonsh.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/03/boylstonsh.jpg" alt="" width="1200" height="500" class="alignnone size-full wp-image-7055"></a></p>
+<p>Never heard of this tragic incident?</p>
+<p>Time to read up on <a href="https://en.wikipedia.org/wiki/Armin_Joseph_Deutsch">A.J. Deutsch</a>’s classic ‘A subway named Moebius’ from 1950. A 12 page pdf of this short story is available via the <a href="http://www.rioranchomathcamp.com/Topology/SubwayNamedMobius.pdf">Rio Rancho Math Camp</a>.</p>
+<p>The ‘explanation’ given in the story is that the Moebius strip has a singularity. Before you yell that this is impossible, have a look at <a href="http://www.icms.org.uk/downloads/soapbubble/Goldstein.pdf">this</a> or <a href="http://www.pnas.org/content/107/51/21979.full">that</a>.</p>
+<p>A ‘non spatial  network’ where ‘an exclusion principle operates’, Deutsch’s story says.</p>
+<p>Here’s another take.</p>
+<p>The train took the exceptional fiber branch, instead of remaining on the desingularisation?</p>
+<p>Whatever really happened, it’s a fun read, mathematics clashing with bureaucracy.</p>
+<p>In 1996 Gustavo Mosquera directed the film <a href="https://en.wikipedia.org/wiki/Moebius_(1996_film)">‘Moebius’</a>, set in Buenos Aires, loosely based on Deutsch’s story.</p>
+<p>Here’s the full version (90 min.), with subtitles. Have fun!</p>
+<p> <iframe src="https://player.vimeo.com/video/70886609?title=0&amp;byline=0&amp;portrait=0" width="640" height="512" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></p>
+<p><a href="https://vimeo.com/70886609">MOEBIUS dirigido por Gustavo Mosquera</a> from <a href="https://vimeo.com/ucine">Universidad del Cine</a> on <a href="https://vimeo.com/">Vimeo</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/know-thy-neighbours/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-subway-singularity/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9394 post type-post status-publish format-standard hentry category-geometry category-groups tag-conway tag-hamming tag-kneser tag-leech tag-niemeier tag-pless tag-sloan tag-steiner tag-witt entry">
+	</div><div class="post-7051 post type-post status-publish format-standard hentry category-geometry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour/">The Leech lattice neighbour</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/forgetting-cant-be-that-hard-can-it/">Forgetting can’t be that hard, can it?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 23, 2021 by lieven	</p>
+		Published February 24, 2017 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here’s the upper part of <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Kneser</a>‘s neighbourhood graph of the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>:</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/A124Leech.jpg" width="80%"><br>
-</center>
-<p>The <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> has a unique neighbour, that is, among the $23$ remaining Niemeier lattices there is a unique one, $(A_1^{24})^+$, sharing an index two sub-lattice with the Leech.</p>
-<p>How would you try to construct $(A_1^{24})^+$, an even unimodular lattice having the same roots as $A_1^{24}$?</p>
-<p>The root lattice $A_1$ is $\sqrt{2} \mathbb{Z}$. It has two roots $\pm \sqrt{2}$, determinant $2$, its dual lattice is $A_1^* = \tfrac{1}{\sqrt{2}} \mathbb{Z}$ and we have $A_1^*/A_1 \simeq C_2 \simeq \mathbb{F}_2$.</p>
-<p>Thus, $A_1^{24}= \sqrt{2} \mathbb{Z}^{\oplus 24}$ has $48$ roots, determinant $2^{24}$, its dual lattice is $(A_1^{24})^* = \tfrac{1}{\sqrt{2}} \mathbb{Z}^{\oplus 24}$ and the quotient group $(A_1^{24})^*/A_1^{24}$ is $C_2^{24}$ isomorphic to the additive subgroup of $\mathbb{F}_2^{\oplus 24}$.</p>
-<p>A larger lattice $A_1^{24} \subseteq L$ of index $k$ gives for the dual lattices an extension $L^* \subseteq (A_1^{24})^*$, also of index $k$. If $L$ were unimodular, then the index has to be $2^{12}$ because we have the situation<br>
-\[<br>
-A_1^{24} \subseteq L = L^* \subseteq (A_1^{24})^* \]<br>
-So, Kneser’s glue vectors form a $12$-dimensional subspace $\mathcal{C}$ in $\mathbb{F}_2^{\oplus 24}$, that is,<br>
-\[<br>
-L = \mathcal{C} \underset{\mathbb{F}_2}{\times} (A_1^{24})^* = \{ \tfrac{1}{\sqrt{2}} \vec{v} ~|~\vec{v} \in \mathbb{Z}^{\oplus 24},~v=\vec{v}~mod~2 \in \mathcal{C} \} \]<br>
-Because $L = L^*$, the linear code $\mathcal{C}$ must be self-dual meaning that $v.w = 0$ (in $\mathbb{F}_2$) for all $v,w \in \mathcal{C}$. Further, we want that the roots of $A_1^{24}$ and $L$ are the same, so the minimal number of non-zero coordinates in $v \in \mathcal{C}$ must be $8$.</p>
-<p>That is, $\mathcal{C}$ must be a <a href="https://en.wikipedia.org/wiki/Dual_code#:~:text=A%20self%2Ddual%20code%20is,which%20are%20not%20doubly%20even.">self-dual</a> binary code of length $24$ with <a href="https://en.wikipedia.org/wiki/Hamming_distance">Hamming distance</a> $8$.</p>
-<p></p><center><br>
-<img decoding="async" src="https://www.tuencyclopedie.nl/images/thumb/b/b9/Lemma_71_Foto_1.jpg/300px-Lemma_71_Foto_1.jpg" width="80%"><br>
-Marcel Golay (1902-1989) – <a href="https://www.tuencyclopedie.nl/index.php?title=Golay_M.J.E.">Photo Credit</a><br>
-</center>
-<p>We now know that there is a unique such code, the (extended) <a href="https://en.wikipedia.org/wiki/Binary_Golay_code#:~:text=In%20mathematics%20and%20electronics%20engineering,finite%20sporadic%20groups%20in%20mathematics.">binary Golay code</a>, $\mathcal{C}_{24}$, which has</p>
-<ul>
-<li>one vector of weight $0$</li>
-<li>$759$ vectors of weight $8$ (called ‘octads’)</li>
-<li>$2576$ vectors of weight $12$ (called ‘dodecads’)</li>
-<li>$759$ vectors of weight $16$</li>
-<li>one vector of weight $24$</li>
-</ul>
-<p>The $759$ octads form a <a href="https://en.wikipedia.org/wiki/Steiner_system#:~:text=A%20Steiner%20system%20with%20parameters,contained%20in%20exactly%20one%20block.">Steiner system</a> $S(5,8,24)$ (that is, for any $5$-subset $S$ of the $24$-coordinates there is a unique octad having its non-zero coordinates containing $S$).</p>
-<p>Witt constructed a Steiner system $S(5,8,24)$ in his 1938 paper “Die $5$-fach transitiven Gruppen von Mathieu”, so it is not unthinkable that he checked the subspace of $\mathbb{F}_2^{\oplus 24}$ spanned by his $759$ octads to be $12$-dimensional and self-dual, thereby constructing the Niemeier-lattice $(A_1^{24})^+$  <a href="https://lievenlebruyn.github.io/neverendingbooks/witt-and-his-niemeier-lattices">on that sunday in 1940</a>.</p>
-<p>John Conway classified all nine self-dual codes of length $24$ in which the weight<br>
-of every codeword is a multiple of $4$. Each one of these codes $\mathcal{C}$ gives a Niemeier lattice $\mathcal{C} \underset{\mathbb{F}_2}{\times} (A_1^{24})^*$, all but one of them having more roots than $A_1^{24}$.</p>
-<p><a href="https://en.wikipedia.org/wiki/Vera_Pless">Vera Pless</a> and <a href="https://en.wikipedia.org/wiki/Neil_Sloane">Neil Sloan</a> classified all $26$ <a href="https://www.researchgate.net/publication/251812065_Binary_self-dual_codes_of_length_24">binary self-dual codes of length $24$</a>.</p>
+			<p>Geometers will tell you there are two ways to introduce affine schemes.</p>
+<p>You can use structure sheaves. That is, compute all prime ideals of your ring and turn them into a space. Then, put a sheaf of rings on this space by localisation. You’ll get your ring back taking global sections.</p>
+<p>Or, you might try the ‘functor of points’. That is, you take any other ring. Compute all ring-morphisms from yours to that one. You’ll recover your ring from <a href="https://en.wikipedia.org/wiki/Yoneda_lemma">Yoneda’s lemma</a>.</p>
+<p>And here’s the funny part.</p>
+<p>Scheme-theorists claim there’s no differences between these two approaches. They are ‘equivalent’, as they prefer to say.</p>
+<p>Do you believe them?</p>
+<p>Let’s look at an example. </p>
+<p>Take the ring of all polynomials with integer coefficients, $\mathbb{Z}[x]$. </p>
+<p>Do you know all its prime ideals?</p>
+<p>Sure, you’ll say.</p>
+<p>There’s zero because it’s a domain. Then there are the ‘curves’. These are all prime numbers and all irreducible polynomials because it’s a <a href="https://en.wikipedia.org/wiki/Unique_factorization_domain">UFD</a>.</p>
+<p>And then there are the ‘points’. They depend on a prime number $p$ and an irreducible polynomial which does not factor over $p$.</p>
+<p>Not exactly rocket science, is it?</p>
+<p>Okay, now let’s take them all together into a <a href="https://en.wikipedia.org/wiki/Zariski_topology">space</a>.</p>
+<p>Can you picture the intersection points of different curves? Let’s keep it simple. Take the curve given by a prime number $p$ and the one given by an irreducible polynomial $F(x)$. How do they intersect?</p>
+<p>Easy! They are the factors of $F(x)$ modulo $p$.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/03/mumfordfull.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/03/mumfordfull.jpg" alt="" width="1200" height="500" class="alignnone size-full wp-image-7058"></a></p>
+<p>Right, but can you picture this pattern for all prime numbers at once?</p>
+<p>That depends on $F(x)$. David Mumford <a href="http://pbelmans.ncag.info/blog/atlas/">sketched</a> the situation for $x^2+1$.</p>
+<p>If $-1$ is a square modulo $p$, then $F(x)$ splits in two factors giving two points, such as along $5$. If not, $F(x)$ remains irreducible over $p$ and gives a thicker point like over $3$ or $7$. Except for the ‘odd’ case over $2$ where $F(x)$ is a square. <a href="https://en.wikipedia.org/wiki/Quadratic_reciprocity">Gauss knew already</a> the situation for every prime.</p>
+<p>But, what about arbitrary polynomials?</p>
+<p>That’s a lot more difficult. <a href="https://en.wikipedia.org/wiki/Chebotarev's_density_theorem">Chebotarev</a> knew how to get their Galois group from the factors at all primes.</p>
+<p>So, you’ll need to solve deep problems in number theory before you can picture this space. The structure of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$ to name one.</p>
+<p>I’m afraid nobody understands the space of all prime ideals of $\mathbb{Z}[x]$ completely, let alone its structure sheaf.</p>
+<p>What about the other approach? Let’s try to understand the functor of points of $\mathbb{Z}[x]$. </p>
+<p>Take any ring $R$. We need to figure out all ring-maps $\mathbb{Z}[x] \rightarrow R$. But, we know such a map once we know the image of $x$. That is, there are as many ring-maps as there are elements in the set $R$.</p>
+<p>Forgetting all about addition and multiplication on $R$. It is just the <a href="https://en.wikipedia.org/wiki/Forgetful_functor">forgetful functor</a> from rings to sets.</p>
+<p>And they claim this is equivalent to solving deep problems in number theory?</p>
+<p>Forgetting can’t be that hard, can it?</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-leech-lattice-neighbour/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/forgetting-cant-be-that-hard-can-it/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-9280 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-stories tag-dynkin tag-kneser tag-lattices tag-leech tag-lie tag-niemeier tag-weyl tag-witt entry">
+	</div><div class="post-6998 post type-post status-publish format-standard hentry category-geometry category-personal category-rants category-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/witt-and-his-niemeier-lattices/">Witt and his Niemeier lattices</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/stirring-a-cup-of-coffee/">Stirring a cup of coffee</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 19, 2021 by lieven	</p>
+		Published December 23, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><strong>Sunday, January 28th 1940, Hamburg</strong></p>
-<p><a href="https://en.wikipedia.org/wiki/Ernst_Witt">Ernst Witt</a> wants to get two papers out of his system because he knows he’ll have to enter the Wehrmacht in February.</p>
-<p>The first one, <a href="https://www.semanticscholar.org/paper/Spiegelungsgruppen-und-Aufz%C3%A4hlung-halbeinfacher-Witt/165e95a3eabc637a3d0a8c909d02a7f38f52a333">“Spiegelungsgruppen und Aufzählung halbeinfacher Liescher Ringe”</a>, contains his own treatment of the root systems of semisimple Lie algebras and their reflexion groups, following up on previous work by Killing, Cartan, Weyl, van der Waerden and Coxeter.</p>
-<p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/ErnstWitt_PaulBernays_etc_1932_MFO.jpg?1616138270884" width="100%"><br>
-</center>
-<p>(Photo: Natascha Artin, Nikolausberg 1933): From left to right: Ernst Witt; Paul Bernays; Helene Weyl; <a href="https://en.wikipedia.org/wiki/Hermann_Weyl">Hermann Weyl</a>; Joachim Weyl, Emil Artin; Emmy Noether; Ernst Knauf; unknown woman; Chiuntze Tsen; Erna Bannow (later became wife of Ernst Witt)</p>
-<p>Important for our story is that this paper contains the result stating that integral lattices generated by norm 2 elements are direct sums of root systems of the simply laced Dynkin diagrans $A_n, D_n$ and $E_6,E_7$ or $E_8$ (Witt uses a slightly different notation).</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DynkinDiagrams.jpg" width="50%"><br>
-</center>
-<p>In each case, Witt knows of course the number of roots and the determinant of the Gram matrix<br>
-\[<br>
-\begin{array}{c|cc}<br>
-&amp; \# \text{roots} &amp; \text{determinant} \\<br>
-\hline<br>
-A_n &amp; n^2+n &amp; n+1 \\<br>
-D_n &amp; 2n^2-2n &amp; 4 \\<br>
-E_6 &amp; 72 &amp; 3 \\<br>
-E_7 &amp; 126 &amp; 2 \\<br>
-E_8 &amp; 240 &amp; 1<br>
-\end{array}<br>
-\]<br>
-The second paper <a href="https://www.semanticscholar.org/paper/Eine-Identit%C3%A4t-zwischen-Modulformen-zweiten-Grades-Witt/ff9a4e216014bf433dc870eebf07baf6d9630a7c">“Eine Identität zwischen Modulformen zweiten Grades”</a> proves that there are just two positive definite even unimodular lattices (those in which every squared length is even, and which have one point per unit volume, that is, have determinant one) in dimension sixteen, $E_8 \oplus E_8$ and $D_{16}^+$. Previously, <a href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/14/https/en.wikipedia.org/wiki/Louis_J._Mordell">Louis Mordell</a> showed that the only unimodular even lattice in dimension $8$ is $E_8$.</p>
-<p>The connection with modular forms is via their theta series, listing the number of lattice points of each squared length<br>
-\[<br>
-\theta_L(q) = \sum_{m=0}^{\infty} \#\{ \lambda \in L : (\lambda,\lambda)=m \} q^{m} \]<br>
-which is a modular form of weight $n/2$ ($n$ being the dimension which must be divisible by $8$) in case $L$ is a positive definitive even unimodular lattice.</p>
-<p>The algebra of all modular forms is generated by the Eisenstein series $E_2$ and $E_3$ of weights $4$ and $6$, so in dimension $8$ we have just one possible theta series<br>
-\[<br>
-\theta_L(q) = E_2^2 = 1+480 q^2+ 61920 q^4+ 1050240 q^6+ \dots \]</p>
-<p>It is interesting to read Witt’s proof of his main result (Satz 3) in which he explains how he constructed the possible even unimodular lattices in dimension $16$.</p>
-<p>He knows that the sublattice of $L$ generated by the $480$ norm two elements must be a direct sum of root lattices. His knowledge of the number of roots in each case tells him there are only two possibilities<br>
-\[<br>
-E_8 \oplus E_8 \qquad \text{and} \qquad D_{16} \]<br>
-The determinant of the Gram matrix of $E_8 \oplus E_8$ is one, so this one is already unimodular. The remaining possibility<br>
-\[<br>
-D_{16} = \{ (x_1,\dots,x_{16}) \in \mathbb{Z}^{16}~|~x_1+ \dots + x_{16} \in 2 \mathbb{Z} \} \]<br>
-has determinant $4$ so he needs to add further lattice points (necessarily contained in the dual lattice $D_{16}^*$) to get it unimodular. He knows the coset representatives of $D_{16}^*/D_{16}$:<br>
-\[<br>
-\begin{cases}<br>
-[0]=(0, \dots,0) &amp;~\text{of norm $0$} \\<br>
-[1]=(\tfrac{1}{2},\dots,\tfrac{1}{2}) &amp;~\text{of norm $4$} \\<br>
-[2]=(0,\dots,0,1) &amp;~\text{of norm $1$} \\<br>
-[3]=(\tfrac{1}{2},\dots,\tfrac{1}{2},-\tfrac{1}{2}) &amp;~\text{of norm $4$}<br>
-\end{cases}<br>
-\]<br>
-and he verifies that the determinant of $D_{16}^+=D_{16}+([1]+D_{16})$ is indeed one (btw. adding coset $[3]$ gives an isomorphic lattice). Witt calls this procedure to arrive at the correct lattices forced (‘zwangslaufig’).</p>
-<p>So, how do you think Witt would go about finding even unimodular lattices in dimension $24$?</p>
-<p>To me it is clear that he would start with a direct sum of root lattices whose dimensions add up to $24$, compute the determinant of the Gram matrix and, if necessary, add coset classes to arrive at a unimodular lattice.</p>
-<p>Today we would call this procedure ‘adding glue’, after <a href="https://en.wikipedia.org/wiki/Martin_Kneser">Martin Kneser</a>, who formalised this procedure in 1967.</p>
-<p>On January 28th 1940, Witt writes that he found more than $10$ different classes of even unimodular lattices in dimension $24$ (without giving any details) and mentioned that the determination of the total number of such lattices will not be entirely trivial (‘scheint nicht ganz leicht zu sein’).</p>
-<p>The complete classification of all $24$ even unimodular lattices in dimension $24$ was achieved by <a href="https://en.wikipedia.org/wiki/Hans-Volker_Niemeier">Hans Volker Niemeier</a> in his <a href="https://www.mathgenealogy.org/id.php?id=57076">1968 Ph.D. thesis</a> “Definite quadratische Formen der Dimension 24 und Diskriminante 1”, under the direction of Martin Kneser. Naturally, these lattices are now known as the <a href="https://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>.</p>
-<p><strong>Which of the Niemeier lattices were known to Witt in 1940?</strong></p>
-<p>There are three obvious certainties: $E_8 \oplus E_8 \oplus E_8$, $E_8 \oplus D_{16}^+$ (both already unimodular, the second by Witt’s work) and $D_{24}^+$ with a construction analogous to the one of $D_{16}^+$.</p>
-<p>To make an educated guess about the remaining Witt-Niemeier lattices we can do two things:</p>
-<ol>
-<li>use our knowledge of Niemeier lattices to figure out which of these Witt was most likely to stumble upon, and</li>
-<li>imagine how he would adapt his modular form approach in dimension $16$ to dimension $24$.</li>
-</ol>
-<p>Here’s Kneser’s neighbourhood graph of the Niemeier lattices. Its vertices are the $24$ Niemeiers and there’s an edge between $L$ and $M$ whenever the intersection $L \cap M$ is of index $2$ in both $L$ and $M$. In this case, $L$ and $M$ are called neighbours.</p>
-<p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Neighborhood_graph_of_Niemeier_lattices.svg/1080px-Neighborhood_graph_of_Niemeier_lattices.svg.png" width="60%"><br>
-</center>
-<p>Although the theory of neighbours was not known to Witt, the graph may give an indication of how likely it is to dig up a new Niemeier lattice by poking into an already discovered one.<br>
-The three certainties are the three lattices at the bottom of the neighborhood graph, making it more likely for the lattices in the lower region to be among Witt’s list.</p>
-<p>For the other approach, the space of modular forms of weight $12$ is two dimensional, with a basis formed by the series<br>
-\[<br>
-\begin{cases}<br>
-E_6(q) = 1 + \tfrac{65520}{691}(q+2049 q^2 + 177148 q^3+4196353q^4+\dots \\<br>
-\Delta(q) = q-24 q^2+252q^3-1472q^4+ \dots<br>
-\end{cases}<br>
- \]</p>
-<p>If you are at all with me, Witt would start with a lattice $R$ which is a direct sum of root lattices, so he would know the number of its roots (the norm $2$ vectors in $R$), let’s call this number $r$. Now, he wants to construct an even unimodular lattice $L$ containing $R$, so the theta series of both $L$ and $R$ must start off with $1 + r q^2 + \dots$. But, then he knows<br>
-\[<br>
-\theta_L(q) = E_6(q) + (r-\frac{65520}{691})\Delta(q) \]<br>
-and comparing coefficients of $\theta_L(q)$ with those of $\theta_R(q)$ will give him an idea what extra vectors he has to throw in.</p>
-<p>If we’re generous to Witt (and frankly, why shouldn’t we), we may believe that he used his vast knowledge of Steiner systems (a few years earlier he wrote the definite paper on the Mathieu groups, and a paper on Steiner systems) to construct in this way the lattices $(A_1^{24})^+$ and $(A_2^{12})^+$.</p>
-<p>The ‘glue’ for $(A_1^{24})^+$ is coming from the <a href="https://en.wikipedia.org/wiki/Binary_Golay_code#:~:text=The%20extended%20binary%20Golay%20code,bit%20errors%20can%20be%20detected.">extended binary Golay code</a>, which itself uses the Steiner system $S(5,8,24)$. $(A_2^{12})^+$ is constructed using the <a href="https://en.wikipedia.org/wiki/Ternary_Golay_code#:~:text=The%20extended%20ternary%20Golay%20code,as%20the%20ternary%20Golay%20code.">extended ternary Golay code</a>, based on the Steiner system $S(5,6,12)$.</p>
-<p>The one thing that would never have crossed his mind that sunday in 1940 was to explore the possibility of an even unimodular 24-dimensional lattice $\Lambda$ without any roots!</p>
-<p>One with $r=0$, and thus with a theta series starting off as<br>
-\[<br>
-\theta_{\Lambda}(q) = 1 + 196560 q^4 + 16773120 q^6 + \dots \]<br>
-No, he did <strong>not</strong> find the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> that day.</p>
-<p>If he would have stumbled upon it, it would have simply blown his mind.</p>
-<p>It would have been so much against all his experiences and intuitions that he would have dropped everything on the spot to write a paper about it, or at least, he would have mentioned in his ‘more than $10$ lattices’-claim that, surprisingly, one of them was an even unimodular lattice without any roots.</p>
+			<p>Please allow for a couple of end-of-semester bluesy ramblings. I just finished grading the final test of the last of five courses I lectured this semester.</p>
+<p>Most of them went, I believe, rather well.</p>
+<p>As always, it was fun to teach an introductory group theory course to second year physics students.</p>
+<p>Personally, I did enjoy our Lie theory course the most, given for a mixed public of both mathematics and physics students. We did the spin-group $SU(2)$ and its connection with $SO_3(\mathbb{R})$ in gruesome detail, introduced the other classical groups, and proved complete reducibility of representations. The funnier part was applying this to the $U(1) \times SU(2) \times SU(3)$-representation of the standard model and its extension to the $SU(5)$ GUT.</p>
+<p>Ok, but with a sad undertone, was the second year course on representations of finite groups. Sad, because it was the last time I’m allowed to teach it. My younger colleagues decided there’s no place for RT on the new curriculum.</p>
+<p>Soit.</p>
+<p>The final lecture is often an eye-opener, or at least, I hope it is/was.</p>
+<p>Here’s the idea: someone whispers in your ear that there might be a simple group of order $60$. Armed with only the Sylow-theorems and what we did in this course we will determine all its conjugacy classes, its full character table, and finish proving that this mysterious group is none other than $A_5$.</p>
+<p>Right now I’m just a tad disappointed only a handful of students came close to solving the same problem for order $168$ this afternoon.</p>
+<p>Clearly, I gave them ample extra information: the group only has elements of order $1,2,3,4$ and $7$ and the centralizer of one order $2$ element is the dihedral group of order $8$. They had to determine the number of distinct irreducible representations, that is, the number of conjugacy classes. Try it yourself (Solution at the end of this post).</p>
+<p>For months I felt completely deflated on Tuesday nights, for I had to teach the remaining two courses on that day.</p>
+<p>There’s this first year Linear Algebra course. After teaching for over 30 years it was a first timer for me, and probably for the better. I guess 15 years ago I would have been arrogant enough to insist that the only way to teach linear algebra properly was to do representations of quivers…</p>
+<p>Now, I realise that linear algebra is perhaps the only algebra course the majority of math-students will need in their further career, so it is best to tune its contents to the desires of the other colleagues: inproducts, determinants as volumes, Markov-processes and the like.</p>
+<p>There are thousands of linear algebra textbooks, the one feature they all seem to lack is conciseness. What kept me going throughout this course was trying to come up with the shortest proofs ever for standard results. No doubt, next year the course will grow on me.</p>
+<p>Then, there was a master course on algebraic geometry (which was supposed to be on scheme theory, moduli problems such as the classification of fat points (as in the <a href="https://lievenlebruyn.github.io/neverendingbooks/car-crashes-in-scheme-theory">car crash post</a>, etale topology and the like) which had a bumpy start because class was less prepared on varieties and morphisms than I had hoped for.</p>
+<p>Still, judging on the quality of the papers students are beginning to hand in (today I received one doing serious stuff with stacks) we managed to cover a lot of material in the end.</p>
+<p>I’m determined to teach that first course on algebraic geometry myself next year.</p>
+<p>Which brought me wondering about the ideal content of such a course.</p>
+<p>Half a decade ago I wrote a couple of posts such as <a href="https://lievenlebruyn.github.io/neverendingbooks/mumfords-treasure-map">Mumford’s treasure map</a>, <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-functor-of-points">Grothendieck’s functor of points</a>, <a href="https://lievenlebruyn.github.io/neverendingbooks/manins-geometric-axis">Manin’s geometric axis</a> and the like, which are still quite readable.</p>
+<p>In the functor of points-post I referred to a comment thread <a href="https://sbseminar.wordpress.com/2009/08/06/algebraic-geometry-without-prime-ideals/">Algebraic geometry without prime ideals</a> at the Secret Blogging Seminar.</p>
+<p>As I had to oversee a test this afternoon, I printed out all comments (a full 29 pages!) and had a good time reading them. At the time I favoured the POV advocated by David Ben-Zvi and Jim Borger (functor of points instead of locally ringed schemes).</p>
+<p>Clearly they are right, but then so was I when I thought the ‘right’ way to teach linear algebra was via quiver-representations…</p>
+<p>We’ll see what I’ll try out next year.</p>
+<p>You may have wondered about the title of this post. It’s derived from a paper Raf Bocklandt (of the Korteweg-de Vries Institute in Amsterdam) arXived some days ago: <a href="https://arxiv.org/abs/1612.06820">Reflections in a cup of coffee</a>, which is an extended version of a Brouwer-lecture he gave. Raf has this to say about the Brouwer fixed-point theorem.</p>
+<p>“The theorem is usually explained in worldly terms by looking at a cup of coffee. In this setting it states that no matter how you stir your cup, there will always be a point in the liquid that did not change position and if you try to move that part by further stirring you will inevitably move some other part back into its original position. Legend even has it that Brouwer came up with the idea while stirring in a real cup, but whether this is true we’ll never know. What is true however is that Brouwers refections on the topic had a profound impact on mathematics and would lead to lots of new developments in geometry.”</p>
+<p>I wish you all a pleasant end of 2016 and a much better 2017.</p>
+<p>—</p>
+<p>As to the 168-solution: Sylow says there are 8 7-Sylows giving 48 elements of order 7. The centralizer of each of them must be $C_7$ (given the restriction on the order of elements) so two conjugacy classes of them. Similarly each conjugacy class of an order 3 element must contain 56 elements. There is one conjugacy class of an order 2 element having 21 elements (because the centralizer is $D_4$) giving also a conjugacy class of an order 4 element consisting of 42 elements. Together with the identity these add up to 168 so there are 6 irreducible representations.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/witt-and-his-niemeier-lattices/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/stirring-a-cup-of-coffee/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6958 post type-post status-publish format-standard hentry category-geometry category-stories entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/where-are-grothendiecks-writings-2/">Where are Grothendieck’s writings? (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 19, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A couple of days ago, there was yet another article by Philippe Douroux on Grothendieck’s Lasserre writings <a href="http://www.liberation.fr/debats/2016/12/15/inestimables-mathematiques-avez-vous-donc-un-prix_1535510">“Inestimables mathématiques, avez-vous donc un prix?”</a> in the French newspaper Liberation.</p>
+<p>Not that there is much news to report.</p>
+<p>I’ve posted on this before: <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis">Grothendieck’s gribouillis</a>, <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2">Grothendieck’s gribouillis (2)</a>, and more recently <a href="https://lievenlebruyn.github.io/neverendingbooks/where-are-grothendiecks-writings">Where are Grothendieck’s writings?</a></p>
+<p>In that last post I claimed that the five metallic cases containing Grothendieck’s Lasserre notes were in a white building behind the police station of the sixth arrondissement of Paris.</p>
+<p>I was wrong.</p>
+<p>There’s a detail in <a href="http://www.liberation.fr/auteur/4337-philippe-douroux">Douroux’ articles</a> I forgot to follow-up before.</p>
+<p>Here’s the correct location:</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/locationjpg.jpg" width="100%"></p>
+<p><strong>What went wrong?</strong></p>
+<p>Here’s my ‘translation’ of part of chapter 46 of Douroux’ book <a href="https://www.amazon.fr/Alexandre-Grothendieck-traces-dernier-math%C3%A9matiques/dp/2370730854">“Alexandre Grothendieck, sur les traces du dernier genie des mathematiques”</a>:</p>
+<p>“On November 13th 2015, while the terrorist-attacks on the Bataclan and elsewhere were going on, a Mercedes break with on board Alexandre Jr. Grothendieck and Jean-Bernard, a librarian specialised in ancient writings, was approaching Paris from Lasserre. On board: 5 metallic cases, 2 red ones, 1 green and 2 blues.</p>
+<p>At about 2 into the night they arrived at the ‘commissariat du Police’ of the 6th arrondissement. Jean-Bernard pushed open a heavy blue carriage porch, crossed the courtyard opened a second door and then a third one and delivered the cases.”</p>
+<p>It all seemed to fit together: the ‘commissariat’ has a courtyard (but then, so do most buildings in the neighborhood) and has a blue carriage porch:</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/12/portepolicejpg.jpg"><img loading="lazy" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/12/portepolicejpg.jpg" alt="portepolicejpg" width="1847" height="611" class="alignnone size-full wp-image-6980"></a></p>
+<p>What went wrong?</p>
+<p>I should have trusted Google-translate instead.</p>
+<p>It translates the original text “…il garait sa voiture pres du commissariat…” more correctly into “…he parked his car near the police station…”. ‘Near’ as apposed to ‘at’…</p>
+<p>We should have looked for a location <em>close</em> to the police station.</p>
+<p>And, I should have looked up “Jean-Bernard, a librarian specialised in ancient writings”.</p>
+<p><strong>Who is Jean-Bernard?</strong></p>
+<p>In Douroux’ latest article there’s this sentence:</p>
+<p>“Dès lors, on comprend mieux le travail de Jean-Bernard Gillot, libraire à Paris et expert en livres anciens et manuscrits scientifiques pour lequel les cinq malles contenant les écrits de Lasserre représentent l’affaire d’une vie.”</p>
+<p>I’m not even going to make an attempt at translation, you know which tool to use if needed. Suffice it to say that the mysterious Jean-Bernard is no other than <a href="http://thebookofmorbidcuriosities.com/collectors/jean-bernard-gillot/">Jean-Bernard Gillot</a>.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/12/JBGillotjpg.jpg"><img loading="lazy" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/12/JBGillotjpg.jpg" alt="jbgillotjpg" width="705" height="314" class="alignnone size-full wp-image-6984"></a></p>
+<p>In 2005, Jean-Bernard Gillot took over the <a href="http://www.alainbrieux.com/">Librairie Alain Brieux</a>, specialising in ancient scientific books and objects. <a href="http://www.germanopratines.fr/l-esprit/librairies/librairie-alain-brieux/">Here’s</a> a brief history of this antiques shop.</p>
+<p>Relevant to our quest is that it is located 48, rue Jacob in Paris, just around the corner of the Police Station of the 6th arrondissement.</p>
+<p>And, there is a beautiful heavy blue carriage porch, leading to an interior courtyard…</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/12/porteLibrairiejpg.jpg"><img loading="lazy" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2016/12/porteLibrairiejpg.jpg" alt="portelibrairiejpg" width="1171" height="401" class="alignnone size-full wp-image-6987"></a></p>
+<p>A quick look at the <a href="http://www.alainbrieux.com/objets-amoc1289.html">vast amount of scientific objects</a> (such as these <a href="http://www.alainbrieux.com/batons-de-neper-ou-napier-s-bones-amo68379.html">Napier’s bones</a>) indicates that there must be adequate and ample storage space in the buildings behind the shop.</p>
+<p>This is where the five metallic cases containing the Lasserre writings are at this moment.</p>
+<p><strong>What’s next?</strong></p>
+<p>We’re lightyears removed from Maltsiniotis’ optimistic vision, broadcast at the Grothendieck conference in Montpellier last year, that the BNF would acquire the totality of the writings and make them available to the mathematical community at large.</p>
+<p>Apart from Maltsiniotis’ cursory inventory of (part of) the 93.000 pages, nobody knows what’s inside these five boxes, making it impossible to put a price tag on them.</p>
+<p>Perhaps, the family should grant some bloggers access to the cases, in return for a series of (live)posts on what they’ll find inside…?!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/where-are-grothendiecks-writings-2/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6935 post type-post status-publish format-standard hentry category-books category-geometry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-much-to-spend-on-catbooks/">how much to spend on (cat)books?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 9, 2016 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>My favourite tags on MathOverflow are <a href="http://mathoverflow.net/questions/tagged/big-list?sort=votes&amp;pageSize=15">big-lists</a>, <a href="http://mathoverflow.net/questions/tagged/big-picture">big-picture</a>, <a href="http://mathoverflow.net/questions/tagged/soft-question">soft-question</a>,<br>
+<a href="http://mathoverflow.net/questions/tagged/reference-request">reference-request</a> and the like.</p>
+<p>Often, answers to such tagged questions contain sound reading advice, style: “road-map to important result/theory X”.</p>
+<p>Two more K to go, so let’s spend <a href="https://lievenlebruyn.github.io/neverendingbooks/lets-spend-3k-on-mathbooks">some more money</a>.</p>
+<p>[section_title text=”Category theory”]</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/catbookspng.png"></p>
+<p>One of the problems with my master course on algebraic geometry is that the students are categorical virgins.</p>
+<p>They’ve been studying specific categories, functors, natural transformations and more all over their bachelor years, without knowing the terminology.</p>
+<p>It then helps to illustrate these concepts with examples. For example that the determinant is a natural transformation, or that $\mathbb{C}[t]$ represents the functor forgetting the ring structure.</p>
+<p>The more examples the merrier. I like Riehl’s example that in the category of graphs, the complete graph $K_n$ represents the functor assigning to a graph the set of all its $n$-colourings.</p>
+<p>So, I had a look at the MathOverflow question <a href="http://mathoverflow.net/questions/69251/is-mac-lane-still-the-best-place-to-learn-category-theory">Is Mac Lane still the best place to learn category theory?</a>.</p>
+<p>It is always a good idea to support authors offering a free online version of their book.</p>
+<p><a href="https://www.amazon.com/Abstract-Concrete-Categories-Dover-Mathematics/dp/0486469344">Abstract and Concrete Categories: The Joy of Cats</a> by J. Adamek,H. Herrlich and G. Strecker. Blurb: “This up-to-date introductory treatment employs the language of category theory to explore the theory of structures. Its unique approach stresses concrete categories, and each categorical notion features several examples that clearly illustrate specific and general cases.”</p>
+<p>Free online version : <a href="http://katmat.math.uni-bremen.de/acc/acc.pdf">The Joy of Cats</a></p>
+<p><a href="https://www.amazon.com/Category-Theory-Sciences-MIT-Press/dp/0262028131">Category Theory for the Sciences</a> by David Spivak. Blurb: “Using databases as an entry to category theory, it begins with sets and functions, then introduces the reader to notions that are fundamental in mathematics: monoids, groups, orders, and graphs — categories in disguise. After explaining the “big three” concepts of category theory — categories, functors, and natural transformations — the book covers other topics, including limits, colimits, functor categories, sheaves, monads, and operads. The book explains category theory by examples and exercises rather than focusing on theorems and proofs. It includes more than 300 exercises, with solutions.”</p>
+<p>Free online version: <a href="http://math.mit.edu/~dspivak/CT4S.pdf">Category theory for scientists</a></p>
+<p><a href="https://www.amazon.com/Category-Theory-Context-Aurora-Originals/dp/048680903X">Category Theory in Context</a> by Emily Riehl. Blurb: “Suitable for advanced undergraduates and graduate students in mathematics, the text provides tools for understanding and attacking difficult problems in algebra, number theory, algebraic geometry, and algebraic topology. Drawing upon a broad range of mathematical examples from the categorical perspective, the author illustrates how the concepts and constructions of category theory arise from and illuminate more basic mathematical ideas. ”</p>
+<p>Free online version: <a href="http://www.math.jhu.edu/~eriehl/context.pdf">Category theory in context</a></p>
+<p>Now, for the heavier stuff.</p>
+<p><a href="http://mathoverflow.net/questions/74642/if-i-want-to-study-jacob-luries-books-higher-topoi-theory-derived-ag-what">If I want to study Jacob Lurie’s books “Higher Topoi Theory”, “Derived AG”, what prerequisites should I have?</a></p>
+<p><a href="http://press.uchicago.edu/ucp/books/book/chicago/S/bo5956688.html">Simplicial Objects in Algebraic Topology</a> by Peter May. Blurb: “Since it was first published in 1967, Simplicial Objects in Algebraic Topology has been the standard reference for the theory of simplicial sets and their relationship to the homotopy theory of topological spaces. ”</p>
+<p>Free online version: <a href="http://www.math.uchicago.edu/~may/BOOKS/Simp.djvu">Simplicial Objects in Algebraic Topology</a> (h/t David Roberts via the comments)</p>
+<p><a href="https://www.amazon.com/Concise-Algebraic-Topology-Lectures-Mathematics/dp/0226511839">A Concise Course in Algebraic Topology</a> by Peter May. Blurb: “J. Peter May’s approach reflects the enormous internal developments within algebraic topology over the past several decades, most of which are largely unknown to mathematicians in other fields. But he also retains the classical presentations of various topics where appropriate. Most chapters end with problems that further explore and refine the concepts presented. ”</p>
+<p>Free online version: <a href="http://www.maths.ed.ac.uk/~aar/papers/maybook.pdf">A Concise Course in Algebraic Topology</a></p>
+<p>Or in Lurie’s words: “To read Higher Topos Theory, you’ll need familiarity with ordinary category theory and with the homotopy theory of simplicial sets (Peter May’s book “Simplicial Objects in Algebraic Topology” is a good place to learn the latter). Other topics (such as classical topos theory) will be helpful for motivation.”</p>
+<p>He also has a suggestion for the classic topos theory stuff:</p>
+<p>“”Sheaves in Geometry and Logic” by Moerdijk and MacLane is a pretty good read (as is Uncle John, but I’ve never seen topos theory in there).”</p>
+<p>I’ve had this book on permanent loan from our library over the past two years, so it’s about time to have my own copy.</p>
+<p><a href="https://www.amazon.com/Sheaves-Geometry-Logic-Introduction-Universitext/dp/0387977104">Sheaves in Geometry and Logic: A First Introduction to Topos Theory</a> by Mac Lane and Moerdijk. Blurb: “Sheaves arose in geometry as coefficients for cohomology and as descriptions of the functions appropriate to various kinds of manifolds. Sheaves also appear in logic as carriers for models of set theory. This text presents topos theory as it has developed from the study of sheaves. Beginning with several examples, it explains the underlying ideas of topology and sheaf theory as well as the general theory of elementary toposes and geometric morphisms and their relation to logic.”</p>
+<p><a href="https://www.amazon.com/Higher-Theory-AM-170-Mathematics-Studies/dp/0691140499">Higher Topos Theory</a> by Jacob Lurie. Blurb: “Higher category theory is generally regarded as technical and forbidding, but part of it is considerably more tractable: the theory of infinity-categories, higher categories in which all higher morphisms are assumed to be invertible. In Higher Topos Theory, Jacob Lurie presents the foundations of this theory, using the language of weak Kan complexes introduced by Boardman and Vogt, and shows how existing theorems in algebraic topology can be reformulated and generalized in the theory’s new language. The result is a powerful theory with applications in many areas of mathematics.”</p>
+<p>Free online version: <a href="http://www.math.harvard.edu/~lurie/papers/highertopoi.pdf">Higher topos theory</a></p>
+<p>Although it is unlikely that I can use this left-over money from a grant to pre-order a book, let’s try</p>
+<p><a href="https://www.amazon.com/Theories-Sites-Toposes-mathematical-topos-theoretic/dp/019875891X">Theories, Sites, Toposes: Relating and studying mathematical theories through topos-theoretic ‘bridges’</a> by Olivia Caramello. Blurb: “According to Grothendieck, the notion of topos is “the bed or deep river where come to be married geometry and algebra, topology and arithmetic, mathematical logic and category theory, the world of the continuous and that of discontinuous or discrete structures”. It is what he had “conceived of most broad to perceive with finesse, by the same language rich of geometric resonances, an “essence” which is common to situations most distant from each other, coming from one region or another of the vast universe of mathematical things”. ”</p>
+<p>And, as I also teach a course on the history of mathematics, let’s include:</p>
+<p><a href="https://www.amazon.com/Tool-Object-Philosophy-Networks-Historical/dp/376437523X">Tool and Object: A History and Philosophy of Category Theory</a> by Ralph Krömer. Blurb: “This book describes the history of category theory whereby illuminating its symbiotic relationship to algebraic topology, homological algebra, algebraic geometry and mathematical logic and elaboratively develops the connections with the epistemological significance.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-much-to-spend-on-catbooks/#comments">One Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -389,7 +381,7 @@ No, he did <strong>not</strong> find the <a href="https://en.wikipedia.org/wiki/
 <span aria-current="page" class="page-numbers current">14</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/15/">15</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/34/">34</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/21/">21</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/geometry/page/15/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -405,7 +397,7 @@ No, he did <strong>not</strong> find the <a href="https://en.wikipedia.org/wiki/
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">9280</span>
+        <span class="ssp-id" style="display:none">6935</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
