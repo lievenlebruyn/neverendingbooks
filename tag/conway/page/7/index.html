@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,130 +147,278 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Conway</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7603 post type-post status-publish format-standard hentry category-games tag-col tag-conway tag-norton tag-siegel tag-snort tag-wolfe entry">
+	<div class="post-4003 post type-post status-publish format-standard hentry category-games tag-conway tag-games tag-lenstra tag-nim tag-nim-multiplication tag-nimbers tag-onag tag-turning-corners entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-snortgo-endgame/">a SNORTgo endgame</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-play-nimbers/">How to play Nimbers?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 21, 2018 by lieven	</p>
+		Published January 7, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://en.wikipedia.org/wiki/Col_(game)#Snort">SNORT</a>, invented by Simon NORTon is a map-coloring game, similar to COL. Only, this time, neighbours may not be coloured differently.</p>
-<p>SNORTgo, similar to <a href="https://lievenlebruyn.github.io/neverendingbooks/a-colgo-endgame">COLgo</a>, is SNORT played with go-stones on a go-board. That is, adjacent stones must have the same colour.</p>
-<p>SNORT is a ‘hot’ game, meaning that each player is eager to move as most moves will improve your position. In COL players are reluctant to move, because a move limits your next moves.</p>
-<p>For this reason, SNORT positions are much harder to evaluate, and one needs the full force of Conways’s <a href="https://en.wikipedia.org/wiki/On_Numbers_and_Games">ONAG</a>.</p>
-<p>Here’s a SNORTgo endgame. <strong>Who has a winning strategy?</strong>, and what is the first move in that strategy?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/SnortGo1.png" width="100%"></p>
-<p>The method to approach such an endgame is similar to that in <a href="https://lievenlebruyn.github.io/neverendingbooks/a-colgo-endgame">COLgo</a>. First we remove all dead spots from the board.</p>
-<p>What remains, are a 4 spots available only to Right (white) and 5 spots available only to Left (bLack). Further, there a 3 ‘live’ regions: the upper righthand corner and the two lower corners.</p>
-<p>The value of these corners must be computed inductively.</p>
-<p>Here’s the answer:</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/SnortGo3.png" width="100%"></p>
-<p>For example, Right’s best option in the left-most game (corresponding to the upper righthand corner of the endgame) is to put his stone on N12, resulting in a game in which neither player can move (the zero game).</p>
-<p>On the other hand, Left can put a stone at either N11, N12 or N13 leaving a game in which she has two more moves, whereas Right han none (the $2$ game).</p>
-<p>The other positions are computed similarly.</p>
-<p>To get the value of the endgame we have to sum up all these values.</p>
-<p>This can either be done using the addition rule given in ONAG, or by using programs in combinatorial game theory.</p>
-<p>There’s <a href="">Combinatorial Game Suite</a>, developed by Aaron Siegel. But, for some reason I can no longer use it on macOS High Sierra.</p>
-<p>Fortunately, the older program <a href="http://homepages.gac.edu/~wolfe/games/">David Wolfe’s toolkit</a> is still available, and runs on my MacBook.</p>
-<p>The sum game evaluates to $\{ \{3|2 \}|-1 \}$, which is a ‘fuzzy’ game, that is, its value is confused with $0$.</p>
-<p>This means that the first player to move has a winning strategy in the endgame.</p>
-<p>Can you spot the (unique) winning move for Right (white) and one (of two) winning move for Left (bLack)?</p>
-<p><strong>Spoiler alert</strong> : solution in the comments.</p>
+			<p>Nimbers is a 2-person game, winnable only if you understand the arithmetic of the finite fields $\mathbb{F}_{2^{2^n}} $ associated to Fermat 2-powers.</p>
+<p>It is played on a rectangular array (say a portion of a Go-board, for practical purposes) having a finite number of stones at distinct intersections. Here’s a typical position</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers1.jpg"></p>
+<p>The players alternate making a move, which is either</p>
+<ul>
+<li>removing one stone, or  </li>
+<li>moving a stone to a spot on the same row (resp. the same column) strictly to the left (resp. strictly lower), and if there’s already a stone on this spot, both stones are removed, or  </li>
+<li>adding stones to the empty corners of a rectangle having as its top-right hand corner a chosen stone and removing stones at the occupied corners  </li>
+</ul>
+<p>Here we illustrate two possible moves from the above position, in the first we add two new stones and remove 2 existing stones, in the second we add three new stones and remove only the top right-hand stone.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers2.jpg"></p>
+<p>As always, the last player able to move wins the game!</p>
+<p>Note that Nimbers is equivalent to Lenstra’s ‘turning corners’-game (as introduced in his paper <a href="https://openaccess.leidenuniv.nl/bitstream/1887/2125/1/346_027.pdf">Nim-multiplication</a> or mentioned in Winning Ways Chapter 14, page 473).</p>
+<p>If all stones are placed on the left-most column (or on the bottom row) one quickly realizes that this game reduces to classical <a href="http://en.wikipedia.org/wiki/Nim">Nim</a> with Nim-heap sizes corresponding to the stones (for example, the left-most stone corresponds to a heap of size 3).</p>
+<p>Nim-addition $n \oplus m $ is defined inductively by</p>
+<p>$n \oplus m = mex(n’ \oplus m,n \oplus m’) $</p>
+<p>where $n’ $ is any element of ${ 0,1,\ldots,n-1 } $ and $m’ $ any element of ${ 0,1,\ldots,m-1 } $ and where ‘mex’ stands for Minimal EXcluded number, that is the smallest natural number which isn’t included in the set. Alternatively, one can compute $n \oplus m $ buy writing $n $ and $m $ in binary and add these binary numbers without carrying-over. It is well known that a winning strategy for Nim tries to shorten one  Nim-heap  such that the Nim-addition of the heap-sizes equals zero.</p>
+<p>This allows us to play Nimber-endgames, that is, when all the stones have been moved to  the left-column or the bottom row.</p>
+<p>To evaluate general Nimber-positions it is best to add another row and column, the coordinate axes of the array</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers3.jpg"></p>
+<p>and so our stones lie at positions (1,3), (4,7), (6,4), (10,3) and (14,8). In this way all legal moves follow the rectangle-rule when we allow rectangles to contain corners on the added coordinate axes. For example, removing a stone is achieved by taking a rectangle with two sides on the  added axes, and, moving a stone to the left (or the bottom) is done by taking a rectangle with one side at the x-axes (resp. the y-axes)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers4.jpg"></p>
+<p>However, the added stones on the coordinate axes are considered dead and may be removed from the game. This observation allows us to compute the Grundy number of a stone at position (m,n) to be</p>
+<p>$G(m,n)=mex(G(m’,n’) \oplus G(m’,n) \oplus G(m,n’)~:~0 \leq m’ &lt; m, 0 \leq n’ &lt; n) $</p>
+<p>and so by induction these Grundy numbers are equal to the <a href="http://en.wikipedia.org/wiki/Nimber">Nim-multiplication</a> $G(m,n) = m \otimes n $ where</p>
+<p>$m \otimes n = mex(m’ \otimes n’ \oplus m’ \otimes n \oplus m \otimes n’~:~0 \leq m’ &lt; m, 0 \leq n’ &lt; n) $</p>
+<p>Thus, we can evaluate any Nimbers-position with stone-coordinates smaller than $2^{2^n} $ by calculating in a finite field using the identification (as for example in the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-odd-knights-of-the-round-table.html">odd Knights of the round table-post</a>) $\mathbb{F}_{2^{2^n}} = \{ 0,1,2,\ldots,2^{2^n}-1 \} $</p>
+<p>For example, when all stones lie in a 15×15 grid (as in the example above), all calculations can be performed using</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/16field2.jpg"></p>
+<p>Here, we’ve identified the non-zero elements of $\mathbb{F}_{16} $ with 15-th roots of unity, allowing us to multiply, and we’ve paired up couples $(n,n \oplus 1) $ allowing u to reduce nim-addition to nim-multiplication via</p>
+<p>$n \oplus m = (n \otimes \frac{1}{m}) \otimes (m \oplus 1) $</p>
+<p>In particular, the stone at position (14,8) is equivalent to a Nim-heap of size $14 \otimes 8=10 $. The nim-value of the original position is equal to 8</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers1.jpg"></p>
+<p>Suppose your opponent lets you add one extra stone along the diagonal if you allow her to start the game, where would you have to place it and be certain you will win the game?</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-snortgo-endgame/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-play-nimbers/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7776 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative tag-borcherds tag-conway tag-duncan tag-jack-daniels tag-norton tag-ogg tag-ono tag-pizer tag-plazas tag-ricard tag-tits entry">
+	</div><div class="post-3907 post type-post status-publish format-standard hentry category-absolute category-noncommutative category-number-theory tag-conway tag-galois-theory tag-mac tag-nim-multiplication tag-onag tag-roots-of-unity entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-non-commutative-jack-daniels-problem/">a non-commutative Jack Daniels problem</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/seating-the-first-few-billion-knights/">Seating the first few billion Knights</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 20, 2018 by lieven	</p>
+		Published December 30, 2010 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/jackdanielsMoonshine.jpg"></p>
-<p>At a seminar at the College de France in 1975, Tits wrote down the order of the monster group</p>
-<p>\[<br>
-\# \mathbb{M} = 2^{46}.3^{20}.5^9.7^6.11^2.13^3.17·19·23·29·31·41·47·59·71 \]</p>
-<p><a href="https://en.wikipedia.org/wiki/Andrew_Ogg">Andrew Ogg</a>, who attended the talk, noticed that the prime divisors are precisely the primes $p$ for which the characteristic $p$ super-singular $j$-invariants are all defined over $\mathbb{F}_p$.</p>
-<p>Here’s Ogg’s paper on this: <a href="http://www.numdam.org/article/SDPP_1974-1975__16_1_A4_0.pdf">Automorphismes de courbes modulaires</a>,  Séminaire Delange-Pisot-Poitou. Théorie des nombres, tome 16, no 1 (1974-1975).</p>
-<p>Ogg offered a bottle of Jack Daniels for an explanation of this coincidence.</p>
-<p>Even <a href="https://en.wikipedia.org/wiki/Richard_Borcherds">Richard Borcherds</a> didn’t claim the bottle of Jack Daniels, though his proof of the monstrous moonshine conjecture is believed to be the best explanation, at present.</p>
-<p>A few years ago, John Duncan and Ken Ono posted a paper <a href="https://arxiv.org/abs/1411.5354">“The Jack Daniels Problem”</a>, in which they prove that monstrous moonshine implies that if $p$ is not one of Ogg’s primes it cannot be a divisor of $\# \mathbb{M}$. However, the other implication remains mysterious.</p>
-<p>Duncan and Ono say:</p>
-<p>“This discussion does not prove that every $p ∈ \text{Ogg}$ divides $\# \mathbb{M}$. It merely explains how the first principles of moonshine suggest this implication. Monstrous moonshine is the proof. Does this then provide a completely satisfactory solution to Ogg’s problem? Maybe or maybe not. Perhaps someone will one day furnish a map from the characteristic $p$ supersingular $j$-invariants to elements of order $p$ where the group structure of $\mathbb{M}$ is apparent.”</p>
-<p>I don’t know whether they claimed the bottle, anyway.</p>
-<p>But then, what is the <strong>non-commutative Jack Daniels Problem</strong>?</p>
-<p>A footnote on the first page of Conway and Norton’s ‘Monstrous Moonshine’ paper says:</p>
-<p>“Very recently, A. Pizer has shown these primes are the only ones that satisfy a certain conjecture of Hecke from 1936 relating modular forms of weight $2$ to quaternion algebra theta-series.”</p>
-<p>Pizer’s paper is <a href="https://msp.org/pjm/1978/79-2/pjm-v79-n2-p16-s.pdf">“A note on a conjecture of Hecke”</a>.</p>
-<p>Maybe there’s a connection between monstrous moonshine and the arithmetic of integral quaternion algebras. Some hints:</p>
-<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">commutation relations in the Big Picture</a> are reminiscent of the <a href="http://www.m-hikari.com/imf/imf-2012/41-44-2012/perngIMF41-44-2012.pdf">meta-commutation relations for Hurwitz quaternions</a>, originally due to Conway in his booklet on Quaternions and Octonions.</p>
-<p>The fact that the $p$-tree in the Big Picture has valency $p+1$ comes from the fact that the Brauer-Severi of $M_2(\mathbb{F}_p)$ is $\mathbb{P}^1_{\mathbb{F}_p}$. In fact, the Big Picture should be related to the Brauer-Severi scheme of $M_2(\mathbb{Z})$.</p>
-<p>Then, there’s Jorge Plazas claiming that Connes-Marcolli’s $GL_2$-system <a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine">might be related to moonshine</a>.</p>
-<p>One of the first things I’ll do when I return is to run to the library and get our copy of Shimura’s ‘Introduction to the arithmetic theory of automorphic functions’.</p>
-<p>Btw. the bottle in the title image is not a Jack Daniels but the remains of a bottle of Ricard, because I’m still in the French mountains.</p>
+			<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-odd-knights-of-the-round-table.html">odd Knight of the round table problem</a> asks for a consistent placement of the n-th Knight in the row at an odd root of unity, compatible with the two different realizations of the algebraic closure of the field with two elements.</p>
+<p>The first identifies the multiplicative group of its non-zero elements with the group of all odd complex roots of unity, under complex multiplication. The second uses Conway’s ‘simplicity rules’ in ONAG to define an addition and multiplication on the set of all ordinal numbers.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/16field2.jpg"></p>
+<p>Here’s the seating arrangement for the first 15 knights. Conway proved that all finite ordinals smaller than $2^{2^i} $ form a subfield of $\overline{\mathbb{F}}_2 $. The first non-trivial one being $\{ 0,1,2,3 \} $ with smallest multiplicative generator $2 $, whence we place Knight 2 at $e^{2 i \pi/3} $ and as $2^2=3 $ we know where to place the third Knight.</p>
+<p>The next subfield is made of the numbers $\{ 0,1,2,\ldots,13,14,15 \} $ and its non-zero numbers form a cyclic group of order 15. Hence we need to find the smallest generator of this group satisfying the additional property of being compatible with the earlier seating, that is, its fifth power must equal to 2. Checking the multiplication table reproduced <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-odd-knights-of-the-round-table.html">here</a> one verifies that the wanted generator is 4 and so we place Knight 4 at $e^{\frac{2 \pi i}{15}} $ and as all the ordinals smaller than 16 are powers of 4 this tells us where to place the Knights until we get to the 15th in the row.</p>
+<p>In february we were able to <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/seating-the-first-few-thousand-knights.html">seat the first few thousand Knights</a> by showing by hand that 32 is the smallest ordinal such that its 15-th power is equal to 4 and using <a href="http://www.sagemath.org/">SAGE</a> that 1051 is the smallest ordinal whose 257-th power equals 32. These calculations enabled us to seat the Knights until we get to the 65536-th in the row.</p>
+<p>Today I managed to show that 1361923 is the smallest ordinal such that its 65537-th power equals 1051. You can verify this statement in SAGE using the method explained in the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/seating-the-first-few-thousand-knights.html">february post</a></p>
+<p><verbatim><br>
+sage: R.=GF(2)[]</verbatim></p>
+<p>sage: S. =<br>
+R.quotient((x^2+x+1,y^2+y+x,z^2+z+x*y,t^2+t+x*y*z,u^2+u+x*y*z*t))</p>
+<p>sage: (c*e+b*e+a*b*c*d+b*c*d+a*b*d+a+1)^65537<br>
+ c^2 + b*d + a + 1<br>
+</p>
+<p>(It takes a bit longer to check minimality of 1361923). That is, we have to seat Knight 1361923 at $e^{\frac{2 \pi i}{4294967295}} $ and because all the numbers smaller than 4294967296 are powers of 1361923 we have seating arrangements for the first 4294967295 Knights!</p>
+<p>I did try the same method in february but ran into time- and memory-problems on my 2.4Ghz 2Gb MacBook. Today I upgraded from Sage 3.3 to Sage 4.6 and this version is a lot faster (using the 64-bit architecture) and also appears to be much better at memory-management. Thank you, Sage-community!</p>
+<p>Wishing you all a lot of mathematical (and other) fun in the prime-number year 2011.</p>
+<p>atb :: lieven.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-non-commutative-jack-daniels-problem/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/seating-the-first-few-billion-knights/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7755 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative tag-conway tag-mionster tag-moonshine entry">
+	</div><div class="post-3717 post type-post status-publish format-standard hentry category-stories tag-artin tag-conway tag-games tag-golay-code tag-groups tag-history tag-lattices tag-leech-lattice tag-mac tag-mathieu tag-modular tag-monster tag-moonshine tag-noether tag-symmetry tag-witt entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-2/">the monstrous moonshine picture – 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/so-who-did-discover-the-leech-lattice/">So, who did discover the Leech lattice?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 19, 2018 by lieven	</p>
+		Published December 20, 2010 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Time to wrap up my calculations on the <strong>moonshine picture</strong>, which is the subgraph of <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">Conway’s Big Picture</a> needed to describe all <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">171 moonshine groups</a>.</p>
-<p>No doubt I’ve made mistakes. All corrections are welcome. The starting point is the list of 171 moonshine groups which are in <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">the original Monstrous Moonshine paper</a>.</p>
-<p>The backbone is given by the $97$ number lattices, which are closed under taking divisors and were found by <a href="https://lievenlebruyn.github.io/neverendingbooks/chomp-and-the-moonshine-thread">looking at</a> all divisors of the numbers $N=n \times h$ for the 171 moonshine groups of the form $N+e,f,\dots$ or $(n|h)+e,f,\dots$.</p>
-<p>The Hasse-diagram of this poset (under division) is here (click on the image to get a larger version)</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/colouredthread.png"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/colouredthread.png" width="100%"></a></p>
-<p>There are seven types of coloured numbers, each corresponding to number-lattices which have the same local structure in the moonshine picture, as in <a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda">the previous post</a>.</p>
-<p>The white numbered lattices have no further edges in the picture.</p>
-<p>The yellow number lattices (2,10,14,18,22,26,32,34,40,68,80,88,90,112,126,144,180,208 = 2M) have local structure</p>
-<p>\[<br>
-\xymatrix{&amp; \color{yellow}{2M} \ar@{-}[r] &amp; M \frac{1}{2}} \]</p>
-<p>The green number lattices (3,15,21,39,57,93,96,120 = 3M) have local structure</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{3} \ar@[red]@{-}[r] &amp; \color{green}{3M} \ar@[red]@{-}[r] &amp; M \frac{2}{3}} \]</p>
-<p>The blue number lattices (4,16,20,28,36,44,52,56,72,104 = 4M) have as local structure</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{2} \ar@{-}[d] &amp; &amp; M \frac{1}{4} \ar@{-}[d] \\<br>
-2M \ar@{-}[r] &amp; \color{blue}{4M} \ar@{-}[r] &amp; 2M \frac{1}{2} \ar@{-}[d] \\<br>
-&amp; &amp; M \frac{3}{4}} \]</p>
-<p>where the leftmost part is redundant as they are already included in the yellow-bit.</p>
-<p>The purple number lattices (6,30,42,48,60 = 6M) have local structure</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{3} \ar@[red]@{-}[d] &amp; 2M \frac{1}{3} &amp; M \frac{1}{6} \ar@[red]@{-}[d] &amp; \\<br>
-3M \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{purple}{6M} \ar@{-}[r] \ar@[red]@{-}[u] \ar@[red]@{-}[d] &amp; 3M \frac{1}{2} \ar@[red]@{-}[r] \ar@[red]@{-}[d] &amp; M \frac{5}{6} \\<br>
-M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
-<p>where again the lefmost part is redundant, and I forgot to add the central part in the previous post… (updated now).</p>
-<p>The unique brown number lattice 8 has local structure</p>
-<p>\[<br>
-\xymatrix{&amp; &amp; 1 \frac{1}{4} \ar@{-}[d] &amp; &amp; 1 \frac{1}{8} \ar@{-}[d] &amp; \\<br>
-&amp; 1 \frac{1}{2} \ar@{-}[d] &amp; 2 \frac{1}{2} \ar@{-}[r] \ar@{-}[d] &amp; 1 \frac{3}{4} &amp; 2 \frac{1}{4} \ar@{-}[r] &amp; 1 \frac{5}{8} \\<br>
-1 \ar@{-}[r] &amp; 2 \ar@{-}[r] &amp; 4 \ar@{-}[r] &amp; \color{brown}{8} \ar@{-}[r] &amp; 4 \frac{1}{2} \ar@{-}[d] \ar@{-}[u] &amp; \\<br>
-&amp; &amp; &amp; 1 \frac{7}{8} \ar@{-}[r] &amp; 2 \frac{3}{4} \ar@{-}[r] &amp; 1 \frac{3}{8}} \]</p>
-<p>The local structure in the two central red number lattices (not surprisingly 12 and 24) looks like the image in the previous post, but I have to add some ‘forgotten’ lattices.</p>
-<p>That’ll have to wait…</p>
+			<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/noetherWitt.png"></p>
+<p>
+For the better part of the 30ties, <a href="http://en.wikipedia.org/wiki/Ernst_Witt">Ernst Witt</a> (1) did hang out with the rest of the ‘Noetherknaben’, the group of young mathematicians around <a href="http://en.wikipedia.org/wiki/Emmy_Noether">Emmy Noether</a> (3) in Gottingen.</p>
+<p>
+In 1934 Witt became <a href="http://en.wikipedia.org/wiki/Helmut_Hasse">Helmut Hasse</a>‘s assistent in Gottingen, where he qualified as a university lecturer in 1936. By 1938 he has made enough of a name for himself to be offered a lecturer position in Hamburg and soon became an associate professor, the down-graded position held by <a href="http://en.wikipedia.org/wiki/Emil_Artin">Emil Artin</a> (2) until he was forced to emigrate in 1937.</p>
+<p>
+A former fellow student of him in Gottingen, Erna Bannow (4), had gone earlier to Hamburg to work with Artin. She continued her studies with Witt and finished her Ph.D. in 1939. In 1940 Erna Bannow and Witt married.</p>
+<p>
+So, life was smiling on Ernst Witt that sunday january 28th 1940, both professionally and personally. There was just one cloud on the horizon, and a rather menacing one. He was called up by the Wehrmacht and knew he had to enter service in february. For all he knew, he was spending the last week-end with his future wife… (later in february 1940, Blaschke helped him to defer his military service by one year).</p>
+<p>
+Still, he desperately wanted to finish his paper before entering the army, so he spend most of that week-end going through the final version and submitted it on monday, as the published paper shows.</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wittpaperend.png"></p>
+<p>
+In the 70ties, Witt suddenly claimed he did discover the <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> $ {\Lambda} $ that sunday. <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/who-discovered-the-leech-lattice.html">Last time</a> we have seen that the only written evidence for Witt’s claim is one sentence in his 1941-paper Eine Identität zwischen Modulformen zweiten Grades. “Bei dem Versuch, eine Form aus einer solchen Klassen wirklich anzugeben, fand ich mehr als 10 verschiedene Klassen in $ {\Gamma_{24}} $.”</p>
+<p>
+But then, why didn’t Witt include more details of this sensational lattice in his paper?</p>
+<p>
+Ina Kersten recalls on page 328 of Witt’s collected papers : “In his colloquium talk “Gitter und Mathieu-Gruppen” in Hamburg on January 27, 1970, Witt said that in 1938, he had found nine lattices in $ {\Gamma_{24}} $ and that later on January 28, 1940, while studying the Steiner system $ {S(5,8,24)} $, he had found two additional lattices $ {M} $ and $ {\Lambda} $ in $ {\Gamma_{24}} $. He continued saying that he had then given up the tedious investigation of $ {\Gamma_{24}} $ because of the surprisingly low contribution</p>
+<p></p><p align="center">$ \displaystyle | Aut(\Lambda) |^{-1} &lt; 10^{-18} $</p>
+<p>
+to the Minkowski density and that he had consented himself with a short note on page 324 in his 1941 paper.”</p>
+<p>
+In the last sentence he refers to the fact that the sum of the inverse orders of the automorphism groups of all even unimodular lattices of a given dimension is a fixed rational number, the Minkowski-Siegel mass constant. In dimension 24 this constant is</p>
+<p></p><p align="center">$ \displaystyle \sum_{L} \frac{1}{| Aut(L) |} = \frac {1027637932586061520960267}{129477933340026851560636148613120000000} \approx 7.937 \times 10^{-15} $</p>
+<p>
+That is, Witt was disappointed by the low contribution of the Leech lattice to the total constant and concluded that there might be thousands of new even 24-dimensional unimodular lattices out there, and dropped the problem.</p>
+<p>
+If true, the story gets even better : not only claims Witt to have found the lattices $ {A_1^{24}=M} $ and $ {\Lambda} $, but also enough information on the Leech lattice in order to compute the order of its automorphism group $ {Aut(\Lambda)} $, aka the <a href="http://en.wikipedia.org/wiki/Conway_group">Conway group</a> $ {Co_0 = .0} $ the dotto-group!</p>
+<p>
+Is this possible? Well fortunately, the difficulties one encounters when trying to compute the order of the automorphism group of the Leech lattice from scratch, is one of the better documented mathematical stories around.</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/weekendCambridge.png"></p>
+<p>
+The books <a href="http://www.amazon.co.uk/Error-Correcting-through-Packings-Mathematical-Monographs/dp/0883850370/">From Error-Correcting Codes through Sphere Packings to Simple Groups</a> by Thomas Thompson, <a href="http://www.amazon.co.uk/Symmetry-Monster-greatest-quests-mathematics/dp/0192807234/">Symmetry and the monster</a> by Mark Ronan, and <a href="http://www.amazon.co.uk/Finding-Moonshine-Mathematicians-Journey-Symmetry/dp/0007214626/">Finding moonshine</a> by Marcus du Sautoy tell the story in minute detail.</p>
+<p>
+It took <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> 12 hours on a 1968 saturday in Cambridge to compute the order of the dotto group, using the knowledge of Leech and McKay on the properties of the Leech lattice and with considerable help offered by <a href="http://en.wikipedia.org/wiki/John_G._Thompson">John Thompson</a> via telephone.</p>
+<p>
+But then, John Conway is one of the fastest mathematicians the world has known. The prologue of his book <a href="http://www.amazon.co.uk/Numbers-Games-John-H-Conway/dp/1568811276/">On numbers and games</a> begins with : “Just over a quarter of a century ago, for seven consecutive days I sat down and typed from 8:30 am until midnight, with just an hour for lunch, and ever since have described this book as “having been written in a week”.”</p>
+<p>
+Conway may have written a book in one week, Ernst Witt did complete his entire Ph.D. in just one week! In a letter of August 1933, his sister told her parents : “He did not have a thesis topic until July 1, and the thesis was to be submitted by July 7. He did not want to have a topic assigned to him, and when he finally had the idea, he started working day and night, and eventually managed to finish in time.”</p>
+<p>
+So, if someone might have beaten John Conway in fast-computing the dottos order, it may very well have been Witt. Sadly enough, there is a lot of circumstantial evidence to make Witt’s claim highly unlikely.</p>
+<p>
+For starters, psychology. Would you spend your last week-end together with your wife to be before going to war performing an horrendous calculation?</p>
+<p>
+Secondly, mathematical breakthroughs often arise from newly found insight. At that time, Witt was also working on his paper on root lattices “Spiegelungsgrupen and Aufzähling halbeinfacher Liescher Ringe” which he eventually submitted in january 1941. Contained in that paper is what we know as Witt’s lemma which tells us that for any integral lattice the sublattice generated by vectors of norms 1 and 2 is a direct sum of root lattices.</p>
+<p>
+This leads to the trick of trying to construct unimodular lattices by starting with a direct sum of root lattices and ‘adding glue’. Although this gluing-method was introduced by Kneser as late as 1967, Witt must have been aware of it as his 16-dimensional lattice $ {D_{16}^+} $ is constructed this way.</p>
+<p>
+If Witt wanted to construct new 24-dimensional even unimodular lattices in 1940, it would be natural for him to start off with direct sums of root lattices and trying to add vectors to them until he got what he was after. Now, all of the Niemeier-lattices are constructed this way, except for the Leech lattice!</p>
+<p></p><p align="center"><img decoding="async" width="300" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GlueLattices.jpg"></p>
+<p>
+I’m far from an expert on the Niemeier lattices but I would say that Witt definitely knew of the existence of $ {D_{24}^+} $, $ {E_8^3} $ and $ {A_{24}^+} $ and that it is quite likely he also constructed $ {(D_{16}E_8)^+, (D_{12}^2)^+, (A_{12}^2)^+, (D_8^3)^+} $ and possibly $ {(A_{17}E_7)^+} $ and $ {(A_{15}D_9)^+} $. I’d rate it far more likely Witt constructed another two such lattices on sunday january 28th 1940, rather than discovering the Leech lattice.</p>
+<p>
+Finally, wouldn’t it be natural for him to include a remark, in his 1941 paper on root lattices, that not every even unimodular lattices can be obtained from sums of root lattices by adding glue, the Leech lattice being the minimal counter-example?</p>
+<p>
+If it is true he was playing around with the Steiner systems that sunday, it would still be a pretty good story he discovered the lattices $ {(A_2^{12})^+} $ and $ {(A_1^{24})^+} $, for this would mean he discovered the Golay codes in the process!</p>
+<p>
+Which brings us to our next question : who discovered the Golay code?</p>
+<p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/so-who-did-discover-the-leech-lattice/#respond">Leave a Comment</a></span>		</p></div>
+	</article>
+	</div><div class="post-3373 post type-post status-publish format-standard hentry category-stories tag-conway tag-groups tag-hexagonal tag-leech-lattice tag-mathieu tag-modular tag-niemeier tag-witt entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/who-discovered-the-leech-lattice/">Who discovered the Leech lattice?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published November 30, 2010 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>
+The Leech lattice was, according to <a href="http://en.wikipedia.org/wiki/Leech_lattice">wikipedia</a>, ‘originally discovered by Ernst Witt in 1940, but he did not publish his discovery’ and it ‘was later re-discovered in 1965 by John Leech’. However, there is very little evidence to support this claim.</p>
+<p>
+</p><p><b> The facts </b></p>
+<p></p><p>
+What is certain is that <a href="http://en.wikipedia.org/wiki/John_Leech_(mathematician)">John Leech</a> discovered in 1965 an amazingly dense 24-dimensional lattice $ {\Lambda} $ having the property that unit balls around the lattice points touch, each one of them having exactly 196560 neighbors. The paper ‘Notes on sphere packings’ appeared in 1967 in the Canad. J. Math. 19, 251-267.</p>
+<p>
+Compare this to the optimal method to place pennies on a table, leading to the <a href="http://en.wikipedia.org/wiki/Hexagonal_tiling">hexagonal tiling</a>, each penny touching exactly 6 others. Similarly, in dimension 8 the densest packing is the <a href="http://en.wikipedia.org/wiki/E8_lattice">E8 lattice</a> in which every unit ball has exactly 240 neighbors.</p>
+<p>
+The <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> $ {\Lambda} $ can be characterized as the unique unimodular positive definite even lattice such that the length of any non-zero vector is at least two.</p>
+<p>
+The list of all positive definite even unimodular lattices, $ {\Gamma_{24}} $, in dimension 24 was classified later by <a href="http://en.wikipedia.org/wiki/Hans-Volker_Niemeier">Hans-Volker Niemeier</a> and are now known as the 24 <a href="http://en.wikipedia.org/wiki/Niemeier_lattice">Niemeier lattices</a>.</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Niemeier.png"></p>
+<p>
+For the chronology below it is perhaps useful to note that, whereas Niemeier’s paper did appear in 1973, it was <a href="http://bit.ly/eDxv7p">submitted</a> april 5th 1971 and is just a minor rewrite of Niemeier’s <a href="http://genealogy.math.ndsu.nodak.edu/id.php?id=57076">Ph.D.</a> “Definite quadratische Formen der Dimension 24 und Diskriminante 1” obtained in 1968 from the University of Göttingen with advisor <a href="http://genealogy.math.ndsu.nodak.edu/id.php?id=21259">Martin Kneser</a>.</p>
+<p>
+</p><p><b> The claim </b></p>
+<p></p><p>
+On page 328 of <a href="http://www.amazon.co.uk/Collected-Papers-Abhandlungen-Ernst-Witt/dp/3540570616/">Ernst Witt’s Collected Papers</a> Ina Kersten recalls that Witt gave a colloquium talk on January 27, 1970 in Hamburg entitled “Gitter und Mathieu-Gruppen” (Lattices and Mathieu-groups). In this talk Witt claimed to have found nine lattices in $ {\Gamma_{24}} $ as far back as 1938 and that on January 28, 1940 he found two additional lattices $ {M} $ and $ {\Lambda} $ while studying the <a href="http://en.wikipedia.org/wiki/Steiner_system">Steiner system</a> $ {S(5,8,24)} $.</p>
+<p>
+On page 329 of the collected papers is a scan of the abstract Witt wrote in the colloquium book in Bielefeld where he gave a talk “Uber einige unimodularen Gitter” (On certain unimodular lattices) on January 28, 1972</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wittclaim.jpg"></p>
+<p>
+Here, Witt claims that he found three new lattices in $ {\Gamma_{24}} $ on January 28, 1940 as the lattices $ {M} $, $ {M’} $ and $ {\Lambda} $ ‘feiern heute ihren 32sten Gebursttag!’ (celebrate today their 32nd birthday).</p>
+<p>
+He goes on telling that the lattices $ {M} $ and $ {\Lambda} $ were number 10 and 11 in his list of lattices in $ {\Gamma_{24}} $ in his paper “Eine Identität zwischen Modulformen zweiten Grades” in the Abh. Math. Sem. Univ. Hamburg 14 (1941) 323-337 and he refers in particular to page 324 of that paper.</p>
+<p>
+He further claims that he computed the orders of their automorphism groups and writes that $ {\Lambda} $ ‘wurde 1967 von Leech wieder-entdeckt’ (was re-discovered by Leech in 1967) and that its automorphism group $ {G(\Lambda)} $ was studied by John Conway. Recall that Conway’s investigations of the automorphism group of the Leech lattice led to the discovery of three new sporadic groups, the <a href="http://en.wikipedia.org/wiki/Conway_group">Conway groups</a> $ {Co_1,Co_2} $ and $ {Co_3} $.</p>
+<p>
+However, Witt’s 1941-paper does not contain a numbered list of 24-dimensional lattices. In fact, apart from $ {E_8+E_8+E_8} $ is does not contain a single lattice in $ {\Gamma_{24}} $. The only relevant paragraph is indeed on page 324</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wittclaim2.png"></p>
+<p>
+He observes that Mordell already proved that there is just one lattice in $ {\Gamma_8} $ (the $ {E_8} $-lattice) and that the main result of his paper is to prove that there are precisely two even unimodular 16-dimensional lattices : $ {E_8+E_8} $ and another lattice, now usually called the 16-dimensional Witt-lattice.</p>
+<p>
+He then goes on to observe that Schoeneberg knew that $ {\# \Gamma_{24} &gt; 1} $ and so there must be more lattices than $ {E_8+E_8+E_8} $ in $ {\Gamma_{24}} $. Witt concludes with : “In my attempt to find such a lattice, I discovered more than 10 lattices in $ {\Gamma_{24}} $. The determination of $ {\# \Gamma_{24}} $ does not seem to be entirely trivial.”</p>
+<p>
+Hence, it is fair to assume that by 1940 Ernst Witt had discovered at least 11 of the 24 Niemeier lattices. Whether the Leech lattice was indeed lattice 11 on the list is anybody’s guess.</p>
+<p>
+Next time we will look more closely into the historical context of Witt’s 1941 paper.</p>
+<p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/who-discovered-the-leech-lattice/#comments">One Comment</a></span>		</p></div>
+	</article>
+	</div><div class="post-2855 post type-post status-publish format-standard hentry category-games category-number-theory tag-conway tag-fun tag-galois tag-games tag-mac tag-onag tag-ordinals tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/seating-the-first-few-thousand-knights/">Seating the first few thousand Knights</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 3, 2010 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The Knight-seating problems asks for a consistent placing of n-th Knight at an odd root of unity, compatible with the two different realizations of the algebraic closure of the field with two elements.<br>
+The first identifies the multiplicative group of its non-zero elements with the group of all odd complex roots of unity, under complex multiplication. The second uses Conway’s ‘simplicity rules’ to define an addition and multiplication on the set of all ordinal numbers.</p>
+<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-odd-knights-of-the-round-table.html">odd Knights of the round table</a>-problem asks for a specific one-to-one correspondence between two realizations of ‘the’ algebraic closure $\overline{\mathbb{F}_2} $ of the field of two elements.</p>
+<p>The first identifies the multiplicative group of its non-zero elements with the group of all odd complex roots of unity, under complex multiplication. The addition on $\overline{\mathbb{F}_2} $ is then recovered by inducing an involution on the odd roots, pairing the one corresponding to x to the one corresponding to x+1.</p>
+<p>The second uses Conway’s ‘simplicity rules’ to define an addition and multiplication on the set of all ordinal numbers. Conway proves in <a href="http://en.wikipedia.org/wiki/On_Numbers_and_Games">ONAG</a> that this becomes an algebraically closed field of characteristic two and that $\overline{\mathbb{F}_2} $ is the subfield of all ordinals smaller than $\omega^{\omega^{\omega}} $. The finite ordinals (the natural numbers) form the quadratic closure of $\mathbb{F}_2 $.</p>
+<p>On the natural numbers the Conway-addition is binary addition without carrying and Conway-multiplication is defined by the properties that two different Fermat-powers $N=2^{2^i} $ multiply as they do in the natural numbers, and, Fermat-powers square to its sesquimultiple, that is $N^2=\frac{3}{2}N $. Moreover, all natural numbers smaller than $N=2^{2^{i}} $ form a finite field $\mathbb{F}_{2^{2^i}} $. Using distributivity, one can write down a multiplication table for all 2-powers.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nim2powers.jpg"><br>
+</center>
+<p>The Knight-seating problems asks for a consistent placing of n-th Knight $K_n $ at an odd root of unity, compatible with the two different realizations of $\overline{\mathbb{F}_2} $. Last time, we were able to place the first 15 Knights as below, and asked where you would seat $K_{16} $</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/Knights16.jpg"><br>
+</center>
+<p>$K_4 $ was placed at $e^{2\pi i/15} $ as 4 was the smallest number generating the ‘Fermat’-field $\mathbb{F}_{2^{2^2}} $ (with multiplicative group of order 15) subject to the compatibility relation with the generator 2 of the smaller Fermat-field $\mathbb{F}_2 $ (with group of order 15) that $4^5=2 $.</p>
+<p>To include the next Fermat-field $\mathbb{F}_{2^{2^3}} $ (with multiplicative group of order 255) consistently, we need to find the smallest number n generating the multiplicative group and satisfying the compatibility condition $n^{17}=4 $. Let’s first concentrate on finding the smallest generator : as 2 is a generator for 1st Fermat-field $\mathbb{F}_{2^{2^1}} $ and 4 a generator for the 2-nd Fermat-field $\mathbb{F}_{2^{2^2}} $ a natural conjecture might be that 16 is a generator for the 3-rd Fermat-field $\mathbb{F}_{2^{2^3}} $ and, more generally, that $2^{2^i} $ would be a generator for the next field $\mathbb{F}_{2^{2^{i+1}}} $.</p>
+<p>However, an “exercise” in the 1978-paper by Hendrik Lenstra <a href="https://openaccess.leidenuniv.nl/bitstream/1887/2125/1/346_027.pdf">Nim multiplication</a> asks : “Prove that $2^{2^i} $ is a primitive root in the field $\mathbb{F}_{2^{2^{i+1}}} $ if and only if i=0 or 1.”</p>
+<p>I’ve struggled with several of the ‘exercises’ in Lenstra’s paper to the extend I feared Alzheimer was setting in, only to find out, after taking pen and paper and spending a considerable amount of time calculating, that they are indeed merely exercises, when looked at properly… (Spoiler-warning : stop reading now if you want to go through this exercise yourself).</p>
+<p>In the picture above I’ve added in red the number $x(x+1)=x^2+1 $ to each of the involutions. Clearly, for each pair these numbers are all distinct and we see that for the indicated pairing they make up all numbers strictly less than 8.</p>
+<p>By Conway’s simplicity rules (or by checking) the pair (16,17) gives the number 8. In other words, the equation<br>
+$x^2+x+8 $ is an irreducible polynomial over $\mathbb{F}_{16} $ having as its roots in $\mathbb{F}_{256} $ the numbers 16 and 17. But then, 16 and 17 are conjugated under the Galois-involution (the Frobenius $y \mapsto y^{16} $). That is, we have $16^{16}=17 $ and $17^{16}=16 $ and hence $16^{17}=8 $. Now, use the multiplication table in $\mathbb{F}_{16} $ given in the previous post (or compute!) to see that 8 is of order 5 (and NOT a generator). As a consequence, the multiplicative order of 16 is 5×17=85 and so 16 cannot be a generator in $\mathbb{F}_{256} $.<br>
+For general i one uses the fact that $2^{2^i} $ and $2^{2^i}+1 $ are the roots of the polynomial $x^2+x+\prod_{j&lt;i} 2^{2^j} $ over $\mathbb{F}_{2^{2^i}} $ and argues as before.</p>
+<p>Right, but then what is the minimal generator satisfying $n^{17}=4 $? By computing we see that the pairings of all numbers in the range 16…31 give us all numbers in the range 8…15 and by the above argument this implies that the 17-th powers of all numbers smaller than 32 must be different from 4. But then, the smallest candidate is 32 and one verifies that indeed $32^{17}=4 $ (use the multiplication table given before).</p>
+<p>Hence, we must place Knight $K_{32} $ at root $e^{2 \pi i/255} $ and place the other Knights prior to the 256-th at the corresponding power of 32. I forgot the argument I used to find-by-hand the requested place for Knight 16, but one can verify that $32^{171}=16 $ so we seat $K_{16} $ at root $e^{342 \pi i/255} $.</p>
+<p>But what about Knight $K_{256} $? Well, by this time I was quite good at squaring and binary representations of integers, but also rather tired, and decided to leave that task to the computer.</p>
+<p>If we denote Nim-addition and multiplication by $\oplus $ and $\otimes $, then Conway’s simplicity results in ONAG establish a field-isomorphism between $~(\mathbb{N},\oplus,\otimes) $ and the field $\mathbb{F}_2(x_0,x_1,x_2,\ldots ) $ where the $x_i $ satisfy the Artin-Schreier equations</p>
+<p>$x_i^2+x_i+\prod_{j &lt; i} x_j = 0 $</p>
+<p>and the i-th Fermat-field $\mathbb{F}_{2^{2^i}} $ corresponds to $\mathbb{F}_2(x_0,x_1,\ldots,x_{i-1}) $. The correspondence between numbers and elements from these fields is given by taking $x_i \mapsto 2^{2^i} $. But then, wecan write every 2-power as a product of the $x_i $ and use the binary representation of numbers to perform all Nim-calculations with numbers in these fields.</p>
+<p>Therefore, a quick and dirty way (and by no means the most efficient) to do Nim-calculations in the next Fermat-field consisting of all numbers smaller than 65536, is to use <a href="http://www.sagemath.org/">sage</a> and set up the field $\mathbb{F}_2(x_0,x_1,x_2,x_3) $ by</p>
+<pre>
+R. =GF(2)[]
+S.=R.quotient((x^2+x+1,y^2+y+x,z^2+z+x*y,t^2+t+x*y*z))
+</pre>
+<p>To find the smallest number generating the multiplicative group and satisfying the additional compatibility condition $n^{257}=32 $ we have to find the smallest binary number $i_1i_2 \ldots i_{16} $ (larger than 255) satisfying</p>
+<pre>
+(i1*a*b*c*t+i2*b*c*t+i3*a*c*t+i4*c*t+i5*a*b*t+i6*b*t+
+i7*a*t+i8*t+i9*a*b*c+i10*b*c+i11*a*c+i12*c+i13*a*b+
+i14*b+i15*a+i16)^257=a*c
+</pre>
+<p>It takes a 2.4GHz 2Gb-RAM MacBook not that long to decide that the requested generator is 1051 (killing another optimistic conjecture that these generators might be 2-powers). So, we seat Knight<br>
+$K_{1051} $ at root $e^{2 \pi i/65535} $ and can then arrange seatings for all Knight queued up until we reach the 65536-th! In particular, the first Knight we couldn’t place before, that is Knight $K_{256} $, will be seated at root $e^{65826 \pi i/65535} $.</p>
+<p>If you’re lucky enough to own a computer with more RAM, or have the patience to make the search more efficient and get the seating arrangement for the next Fermat-field, please drop a comment.</p>
+<p>I’ll leave you with another Lenstra-exercise which shouldn’t be too difficult for you to solve now : “Prove that $x^3=2^{2^i} $ has three solutions in $\mathbb{N} $ for each $i \geq 2 $.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/seating-the-first-few-thousand-knights/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -284,7 +432,7 @@ M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
 <span aria-current="page" class="page-numbers current">7</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/8/">8</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/26/">26</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/8/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -300,7 +448,7 @@ M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7755</span>
+        <span class="ssp-id" style="display:none">2855</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,99 +147,430 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>noncommutative</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-37 post type-post status-publish format-standard hentry category-featured tag-geometry tag-latex tag-m-geometry tag-noncommutative tag-quivers tag-representations tag-simples entry">
+	<div class="post-287 post type-post status-publish format-standard hentry category-featured tag-noncommutative tag-rationality tag-representations tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/">M-geometry (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-4/">noncommutative topology (4)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published September 15, 2007 by lieven	</p>
+		Published February 9, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Take an affine $\mathbb{C} $-algebra A (not necessarily commutative). We will assign to it a strange object called the <strong>tangent-quiver</strong> $\vec{t}~A $, compute it in a few examples and later show how it connects with existing theory and how it can be used. This series of posts can be seen as the promised notes of my talks at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">GAMAP-workshop</a> but in reverse order… If some of the LaTeX-pictures are not in the desired spots, please size and resize your browser-window and they will find their intended positions.</p>
-<p>A <strong>vertex</strong> $v $ of $\vec{t}~A $ corresponds to the isomorphism class of a finite dimensional <strong>simple</strong> A-representations $S_v $ and between any two such vertices, say $v $ and $w $, the number of directed <strong>arrows</strong> from $v $ to $w $ is given by the dimension of the Ext-space</p>
-<p>$dim_{\mathbb{C}}~Ext^1_A(S_v,S_w) $</p>
-<p>Recall that this Ext-space counts the equivalence classes of short exact sequences of A-representations</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] &amp; V \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>where two such sequences (say with middle terms V resp. W) are equivalent if there is an A-isomorphism $V \rightarrow^{\phi} W $ making the diagram below commutative</p>
-<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] \ar[d]^{id_{S_w}} &amp; V \ar[r] \ar[d]^{\phi} &amp; S_v \ar[r] \ar[d]^{id_{S_v}} &amp; 0 \\\<br>
-0 \ar[r] &amp; S_w \ar[r] &amp; W \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
-<p>The Ext-space measures how many non-split extensions there are between the two simples and is always a finite dimensional vectorspace. So the <strong>tangent quiver</strong> $\vec{t}~A $ has the property that in all vertices there are at most finitely many loops and between any two vertices there are a finite number of directed arrows, but in principle a vertex may be the origin of arrows connecting it to infinitely many other vertices.</p>
-<p>Right, now let us at least motivate the terminology. Let $X $ be a (commutative) affine variety with coordinate ring $A = \mathbb{C}[X] $ then what is $\vec{t}~A $ in this case? To begin, as $\mathbb{C}[X] $ is commutative, all its finite dimensional simple representations are one-dimensional and there is one such for every <strong>point</strong> $x \in X $. Therefore, the vertices of $\vec{t}~A $ correspond to the points of the affine variety $X $. The simple A-representation $S_x $ corresponding to a point $x $ is just evaluating polynomials in $x $. Moreover, if $x \not= y $ then there are no non-split extensions between $S_x $ and $S_y $ (a commutative semi-local algebra splits as a direct sum of locals), therefore in $\vec{t}~A $ there can only be loops and no genuine arrows between different vertices. Finally, the number of loops in the vertex corresponding to the point $x $ can be computed using the fact that the self-extensions can be identified with the <strong>tangent space</strong> at $x $, that is</p>
-<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C}[X]}(S_x,S_x) = dim_{\mathbb{C}}~T_x~X $</p>
-<p>That is, if $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety $X $, then the quiver $\vec{t}~A $ is the set of points of $X $ having in each point $x $ as many loops as the dimension of the tangent space $T_x~X $. So, in this case, the quiver $\vec{t}~A $ contains all information about tangent spaces to the variety and that’s why we call it the <strong>tangent quiver</strong>.</p>
-<p>Let’s go into the noncommutative wilderness. A first, quite trivial, example is the <strong>group algebra</strong> $A = \mathbb{C} G $ of a finite group $G $, then the simple A-representations are just the irreducible G-representations and as the group algebra is <strong>semi-simple</strong> every short exact sequence splits so all Ext-spaces are zero. That is, in this case the tangent quiver $\vec{t}~A $ in just a finite set of vertices (as many as there are irreducible G-representations) and no arrows nor loops.</p>
-<p>Now you may ask whether there are examples of tangent quivers having arrows apart from loops. So, take another easy finite dimensional example : the <strong>path algebra</strong> $A = \mathbb{C} Q $ of a finite quiver $Q $ <strong>without oriented cycles</strong>. Recall that the path algebra is the vectorspace having as basis all vertices and all oriented paths in the quiver Q (and as there are no cycles, this basis is finite) and multiplication is induced by concatenation of paths. Here an easy example. Suppose the quiver Q looks like</p>
-<p>[tex]\xymatrix{\vtx{} \ar[r] &amp; \vtx{} \ar[r] &amp; \vtx{}}[/tex]</p>
-<p>then the path algebra is 6 dimensional as there are 3 vertices, 2 paths of length one (the arrows) and one path of length two (going from the leftmost to the rightmost vertex). The concatenation rule shows that the three vertices will give three idempotents in A and one easily verifies that the path algebra can be identified with upper-triangular $3 \times 3 $ matrices</p>
-<p>$\mathbb{C} Q \simeq \begin{bmatrix} \mathbb{C} &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; 0 &amp; \mathbb{C} \end{bmatrix} $</p>
-<p>where the diagonal components correspond to the vertices, the first offdiagonal components to the two arrows and the corner component corresponds to the unique path of length two. Right, for a general finite quiver without oriented cycles is the quite easy to see that all finite dimensional simples are one-dimensional and correspond to the vertex-idempotents, that is every simple is of the form $S_v = e_v \mathbb{C} Q e_v $ where $e_v $ is the vertex idempotent. No doubt, you can guess what the <strong>tangent quiver</strong> $\vec{t}~A = \vec{t}~\mathbb{C} Q $ will be, can’t you?</p>
+			<p>For a<br>
+qurve (aka formally smooth algebra) A a *block* is a (possibly infinite<br>
+dimensional over the basefield) left A-module X such that its<br>
+endomorphism algebra $D = End_A(X)$ is a division algebra and X<br>
+(considered as a right D-module) is finite dimensional over D. If a<br>
+block X is finite dimensional over the basefield, we call it a *brick*<br>
+(aka a *Schur representation*). We want to endow the set of all blocks<br>
+with a topology and look at the induced topology on the subset of<br>
+bricks.  It is an old result due to <a href="http://www.mathematik.uni-bielefeld.de/~ringel/">Claus Ringel</a><br>
+that there is a natural one-to-one correspondence between blocks of A<br>
+and algebra epimorphisms (in the categorical sense meaning that identify<br>
+equality of morphisms to another algebra) $A \rightarrow M_n(D) =<br>
+End_D(X_D)$. This result is important as it allows us to define a<br>
+partial order on teh set of all A-blocks via the notion of<br>
+*specialization*.  If X and Y are two A-blocks with corresponding<br>
+epimorphisms $A \rightarrow M_n(D),~A \rightarrow M_m(E)$ we say that Y<br>
+is a specialization of X and we denote $X \leq Y$ provided there is an<br>
+epimorphism $A \rightarrow B$ making the diagram below commute</p>
+<p>$\xymatrix{&amp; M_n(D) \\\ A \ar[ru] \ar[r] \ar[rd] &amp; B \ar[u]^i<br>
+\ar[d]^p \\\ &amp; M_m(E)} $</p>
+<p>where i is an inclusion and p is a<br>
+onto. This partial ordering was studied by <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Cohn.html">Paul Cohn</a>, <a href="http://math.berkeley.edu/~gbergman/">George Bergman</a> and<br>
+<a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a> who use<br>
+the partial order to define the _closed subsets_ of blocks to be<br>
+those closed under specialization.</p>
+<p>   There are two important<br>
+constructions of A-blocks for a qurve A. One is Aidan’s construction of<br>
+a universal localization wrt. a *Sylvester rank function* (and which<br>
+should be of use in noncommutative rationality problems), the other<br>
+comes from invariant theory and is related to Markus Reineke’s monoid in<br>
+the special case when A is the path algebra of a quiver. Let X be a<br>
+GL(n)-closed irreducible subvariety of an irreducible component of<br>
+n-dimensional A-representations such that X contains a brick (and hence<br>
+a Zariski open subset of bricks), then taking PGL(n)-equivariant maps<br>
+from X to $M_n(\mathbb{C})$ determines a block (by inverting all central<br>
+elements).  Now, take a *sensible* topology on the set of all A-bricks.<br>
+I would go for defining as the open wrt. a block X, the set of all<br>
+A-bricks which become simples after extending by the epimorphism<br>
+determined by a block Y such that $Y \leq X$. (note that this seems to<br>
+be different from the topology coming from the partial ordering…).<br>
+Still, wrt. this topology one can then again define a *noncommutative<br>
+topology* on the Abelian category  $\mathbf{rep}~A$ of all finite<br>
+dimensional A-representations<br>
+but this time using filtrations with successive quotients being bricks<br>
+rather than simples.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-4/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-31 post type-post status-publish format-standard hentry category-imath tag-geometry tag-noncommutative entry">
+	</div><div class="post-286 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-brain tag-foaf tag-geometry tag-google tag-noncommutative tag-tracks entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/">GAMAP and new Antwerp blog</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/get-your-brain-subscribed-to/">get your brain subscribed to</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 27, 2007 by lieven	</p>
+		Published February 8, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In recent years, Ive used this blog to post the programs of our summer-schools on noncommutative algebra and noncommutative geometry. As Ive promised to maintain a webpage for all announcements of the Antwerp Ring Theory Seminar (ARTS) and feel more comfortable with a blog-environment (compared to the straight MYSQL-coding of the present <a href="https://lievenlebruyn.github.io/neverendingbooks/algebra/seminar.php">Arts website</a> ), Ive set up a new blog for this purpose : <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/artsblog.jpg" align="center/"></p>
-<p>Clearly it would be a shame not to use the full power of this blog-environment. Hence, if you are somewhat connected to the ARTS (a present or former member, a visitor, a student or, as far as Im concerned, a partner of one of those) and like to blog at <strong>theARTS</strong>, just tell me and you will have authoring-privileges.</p>
-<p>If you are interested in the program of the 2007 summer-school <strong>“Geometric and Algebraic Methods with Applications in Physics”</strong> head over to the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">official website</a> also available from theARTS header-bar. Ive been told that there is still some money left if you want to attend this summer-school as a Socrates (meaning EU) student. Leave a comment at theARTS and someone will contact you.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/">Continue reading<span class="screen-reader-text">GAMAP and new Antwerp blog</span></a></div>
+			<p>In the<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238">‘subscribe<br>
+to my brain’ post</a> I promised to blog on how-to get your own </p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png"></p>
+<p>button up and running on your homepage.  It seems rather unlikely<br>
+that I’ll ever keep that promise if I don’t do it right away. So, here<br>
+we go for a quick tour :</p>
+<p><strong>step 1 : set up a rudimentary<br>
+FoaF-file</strong> : read the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/foaf/">FoaF post</a> if<br>
+you dont know what it’s all about. The easiest way to get a simple<br>
+FoaF-file of your own is to go to the <a href="http://www.ldodds.com/foaf/foaf-a-matic.html">FoaF-a-matic<br>
+webpage</a> and fill in the details you feel like broadcasting over the<br>
+web, crucial is your name and email information (for later use) but<br>
+clearly the more details you fill out and the more Friends you add the<br>
+more useful your file becomes. Click on the ‘foaf-me’ button and<br>
+copy the content created. Observe that there is no sign of my email<br>
+adress, it is encrypted in the _mbox_sha1sum_ data. Give this<br>
+file a name like _foaf.rdf_ or _myname.rdf_ and put it on<br>
+your webserver to make it accessible. Also copy your<br>
+_mbox_sha1sum_ info for later <a href="http://rdfweb.org/topic/Smushing">smushing</a>.</p>
+<p><strong>step 2 : subscribe to online services and modify your<br>
+online-life accordingly</strong> : probably you have already a few of<br>
+these accounts, but if not, take a free subscription just for fun and<br>
+(hopefully) later usage to the following sites :</p>
+<ul>
+<li><a href="http://del.icio.us/">del.icio.us</a> a social bookmarks manager
+</li>
+<li><a href="http://www.citeulike.org/">citeUlike</a> a service to<br>
+organise your academic papers  </li>
+<li><a href="http://www.connotea.org/">connotea</a> a reference management<br>
+service for scientists  </li>
+<li><a href="http://www.bloglines.com/">bloglines</a> a web-based personal news<br>
+aggregator  </li>
+<li><a href="http://www.43things.com/">43things</a> a<br>
+‘What do you want to do with your life?’ service  </li>
+<li><a href="http://www.audioscrobbler.net/">audioscrobbler</a> a database that<br>
+tracks listening habits and does wonderful things with statistics  </li>
+<li><a href="http://www.backpackit.com/">backpackit</a> a ‘be better organized’ service (Update october 2017 : Tom Howard emails: “I thought I’d reach out because we’ve just updated our guide which reviews the best alternatives to Backpack. Here’s the <a href="https://blogging.im/backpack-alternatives">link</a>”   </li>
+<li><a href="http://www.flickr.com/">flickr</a> an online photo management and<br>
+sharing application  </li>
+<li><a href="http://www.technorati.com/">technorati</a> a Google-for-weblogs
+</li>
+<li><a href="http://upcoming.org/">upcoming</a> a social event<br>
+calendar  </li>
+<li><a href="http://webjay.org/">webjay</a> a playlist<br>
+community  </li>
+</ul>
+<p>So far, I’m addicted to del.icio.us and use<br>
+citeUlike but hardly any of the others (but I may come back to this<br>
+later). The great thing about these services is that you get more<br>
+value-information back if you feed more into the system. For example, if<br>
+you use del.icio.us as your ‘public’ bookmarks-file you get to<br>
+know how many other people have bookmarked the same site and you can<br>
+access their full bookmarks which often is a far more sensible way to<br>
+get at the information you are after than mindless Googling. So, whereas<br>
+I was at first a bit opposed to the exhibisionist-character of these<br>
+services (after all, anyone with web-access can have a look at<br>
+‘your’ info), I’ve learned that the ‘social’ feature of<br>
+these services can be beneficial to get the right information I want.<br>
+Hence, the hardest part is not to get an account with these services but<br>
+to adopt your surfing behavior in such a way that you maximize this<br>
+added value. And, as I mentioned before, I’m doing badly myself but hope<br>
+that things will improve…</p>
+<p><strong>step 3 : turn these<br>
+accounts into an OPML file</strong> : Knowing the URL of your foaf-file<br>
+and sha1-info (step 1) and your online accounts, go to the <a href="http://www.ldodds.com/foaf/online-account">FOAF Online Account<br>
+Description Generator</a> and feed it with your data. You will then get<br>
+another foaf-file back (save the source in a file such as<br>
+_accounts.rdf_ and put it on your webserver). Read the Lost Boy’s<br>
+posts <a href="http://www.ldodds.com/blog/archives/000217.html">Subscribe to my<br>
+brain</a> and <a href="http://www.ldodds.com/blog/archives/000218.html">foaf:<br>
+OnlineAccount Generator</a> for more background info. Then, use the <a href="http://www.ldodds.com/foaf/brain-subscribe">SubscribeToMyBrain-<br>
+form</a> to get an OPML-file out of the account.rdf file and your sha1.<br>
+Save the source as _mybrain.opml_.</p>
+<p><strong>step 4 :<br>
+add/delete information you want</strong> : The above method uses generic<br>
+schemes to deduce relevant RSS-data from an account name, which works<br>
+for some services, but doesn’t for all. So, if you happen to know the<br>
+URL of RSS-feeds for one of these services, you can always add it<br>
+manually to the OPML-file (or delete data you don’t want to<br>
+publish…). My own attitude is to make all public web-data<br>
+available and to leave it to the subscriber to unsubscribe those parts<br>
+of my brain (s)he is not interested in. I know there are people whoo are<br>
+mainly interested to find out whether I put another paper online, would<br>
+tolerate some weblog-posts but have no interest in my musical tast,<br>
+whereas there are others who would like me to post more on 43things,<br>
+flickr or upcoming and don’t give a damn about my mathematics…<br>
+Apart from these online subscriptions, it is also a good idea to include<br>
+additional RSS-feeds you produce, such as those of your weblog or use my<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=239">Perl<br>
+script</a> to have your own arXiv-feeds.</p>
+<p><strong>step 5 : make<br>
+your ‘subscribe to my brain’-button</strong> : Now, put the<br>
+OPML-file on your webserver, put the button</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png"></p>
+<p>on your<br>
+homepage and link it to the file. Also, add information on your site,<br>
+similar to the one I gave in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238">my own<br>
+subscription post</a> so that your readers know what to do when do want<br>
+to subscribe to (parts of) your brain. Finally, (and optionally though<br>
+I’d wellcome it) send me an email with your URL so that I can subscribe<br>
+(next time you’re in Antwerp I’ll buy you a beer) and for the first few<br>
+who do so and are working in noncommutative geometry and/or<br>
+noncommutative algebra, I’ll send a copy of a <a href="http://www.lulu.com/neverendingbooks">neverending book</a>. Mind<br>
+you, this doesn’t apply to local people, I’m already subscribed to their<br>
+brain on a daily basis…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/gamap-and-new-antwerp-blog/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/get-your-brain-subscribed-to/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-28 post type-post status-publish format-standard hentry category-stories tag-geometry tag-latex tag-lulu tag-noncommutative entry">
+	</div><div class="post-347 post type-post status-publish format-standard hentry category-featured tag-moduli tag-noncommutative tag-quivers tag-rationality tag-representations tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/shameless-self-promotion/">Shameless Self-Promotion</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-3/">noncommutative topology (3)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 18, 2007 by lieven	</p>
+		Published February 3, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It looks like I’m off the hook and can relax (after a few months of rewriting/correcting/learning LaTeX-quirks). To all of you <strong>NeverEndingBooks</strong> readers : the bookproject has ended and will appear sometime this fall. It will be around 600 pages thick and cost just under 100$. This is about 4 times the amount NeverEndingBook-ers paid over at Lulu.com. To all (?!) those who did : treasure the two volumes, they will become (extremely rare) collectors’ items, one fine day. Here is the final cover-design :</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/coverbook.jpg" width="500" align="center/"></p>
-<p>Compare it to the covers produced two years ago by the NeverEndingBooks-design department (thanks again Jan and the rest of the crew).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/covernag1.jpg" width="500" align="center/"></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/covernag2.jpg" width="500" align="center/"></p>
-<p>The final fight was over the promotional material. The copywriters did include the captivating sentence “A Novel Approach to Difficult Cases in Mathematics and Physics”… Here’s my reply</p>
+			<p>For<br>
+finite dimensional hereditary algebras, one can describe its<br>
+noncommutative topology (as developed in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=346">part 2</a>)<br>
+explicitly, using results of <a href="http://www.math.uni-muenster.de/reine/u/reinekem/">Markus<br>
+Reineke</a> in <a href="http://arxiv.org/abs/math.RA/0105121">The monoid<br>
+of families of quiver representations</a>. Consider a concrete example,<br>
+say</p>
+<p>   $A = \begin{bmatrix} \mathbb{C} &amp; V \\ 0 &amp; \mathbb{C}<br>
+\end{bmatrix}$  where $V$ is an n-dimensional complex vectorspace, or<br>
+equivalently, A is the path algebra of the two point, n arrow quiver<br>
+$\xymatrix{\vtx{} \ar@/^/[r] \ar[r] \ar@/_/[r] &amp; \vtx{}} $<br>
+Then, A has just 2 simple representations S and T (the vertex reps) of<br>
+dimension vectors s=(1,0) and t=(0,1). If w is a word in S and T we can<br>
+consider the set $\mathbf{r}_w$ of all A-representations having a<br>
+Jordan-Holder series with factors the terms in w (read from left to<br>
+right) so $\mathbf{r}_w \subset \mathbf{rep}_{(a,b)}~A$ when there are a<br>
+S-terms and b T-terms in w. Clearly all these subsets can be given the<br>
+structure of a monoid induced by concatenation of words, that is<br>
+$\mathbf{r}_w \star \mathbf{r}_{w’} = \mathbf{r}_{ww’}$  which is<br>
+Reineke’s *composition monoid*. In this case it is generated by<br>
+$\mathbf{r}_s$ and $\mathbf{r}_t$ and in the composition monoid the<br>
+following relations hold among these two generators<br>
+$\mathbf{r}_t^{\star n+1} \star \mathbf{r}_s = \mathbf{r}_t^{\star n}<br>
+\star \mathbf{r}_s \star \mathbf{r}_t \quad \text{and} \quad<br>
+\mathbf{r}_t \star \mathbf{r}_s^{\star n+1} = \mathbf{r}_s \star<br>
+\mathbf{r}_t \star \mathbf{r}_s^{\star n}$  With these notations we can<br>
+now see that the left basic open set in the noncommutative topology<br>
+(associated to a noncommutative word w in S and T) is of the form<br>
+$\mathcal{O}^l_w = \bigcup_{w’} \mathbf{r}_{w’}$  where the union is<br>
+taken over all words w’ in S and T such that in the composition monoid<br>
+the relation holds $\mathbf{r}_{w’} = \mathbf{r}_w \star \mathbf{r}_{u}$<br>
+for another word u. Hence, each op these basic opens hits a large number<br>
+of $~\mathbf{rep}_{\alpha}$, in fact far too many for our purposes….<br>
+So, what do we want? We want to define a noncommutative notion of<br>
+birationality and clearly we want that if two algebras A and B are<br>
+birational that this is the same as saying that some open subsets of<br>
+their resp. $\mathbf{rep}$’s are homeomorphic. But, what do we<br>
+understand by *noncommutative birationality*?  Clearly, if A and B are<br>
+prime Noethrian, this is clear. Both have a ring of fractions and we<br>
+demand them to be isomorphic (as in the commutative case). For this<br>
+special subclass the above noncommutative topology based on the Zariski<br>
+topology on the simples may be fine.  </p>
+<p>However, most qurves don’t have<br>
+a canonical ‘ring of fractions’. Usually they will have infinitely<br>
+many simple Artinian algebras which should be thought of as being<br>
+_a_ ring of fractions. For example, in the finite dimensional<br>
+example A above, if follows from <a href="http://www.maths.bris.ac.uk/~maahs/">Aidan Schofield</a>‘s work <a href="http://www.amazon.com/gp/product/0521278538/102-5714622-6578538?v=glance&amp;n=283155">Representations of rings over skew fields</a> that<br>
+there is one such for every (a,b) with gcd(a,b)=1 and (a,b) satisfying<br>
+$a^2+b^2-n a b &lt; 1$ (an indivisible Shur root for A).</p>
+<p>And<br>
+what is the _noncommutative birationality result_ we are aiming<br>
+for in each of these cases? Well, the inspiration for this comes from<br>
+another result by Aidan (although it is not stated as such in the<br>
+paper…) <a href="http://www.arxiv.org/abs/math.AG/9911014">Birational<br>
+classification of moduli spaces of representations of quivers</a>. In<br>
+this paper Aidan proves that if you take one of these indivisible Schur<br>
+roots (a,b) above, and if you look at $\alpha_n = n(a,b)$ that then the<br>
+moduli space of semi-stable quiver representations for this multiplied<br>
+dimension vector is birational to the quotient variety of<br>
+$1-(a^2+b^2-nab)$-tuples of $ n \times n $-matrices under simultaneous<br>
+conjugation.</p>
+<p>   So, *morally speaking* this should be stated as the<br>
+fact that A is (along the ray determined by (a,b)) noncommutative<br>
+birational to the free algebra in $1-(a^2+b^2-nab)$ variables. And we<br>
+want a noncommutative topology on $\mathbf{rep}~A$ to encode all these<br>
+facts… As mentioned before, this can be done by replacing simples with<br>
+bricks (or if you want Schur representations) but that will have to wait<br>
+until next week. </p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-3/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-346 post type-post status-publish format-standard hentry category-featured tag-geometry tag-grothendieck tag-noncommutative tag-quivers tag-representations tag-simples tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-noncommutative-topology-2/">a noncommutative topology 2</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 1, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A *qurve*<br>
+is an affine algebra such that $~\Omega^1~A$ is a projective<br>
+$~A~$-bimodule. Alternatively, it is an affine algebra allowing lifts of<br>
+algebra morphisms through nilpotent ideals and as such it is the ‘right’<br>
+noncommutative generalization of Grothendieck’s smoothness criterium.<br>
+Examples of qurves include : semi-simple algebras, coordinate rings of<br>
+affine smooth curves, hereditary orders over curves, group algebras of<br>
+virtually free groups, path algebras of quivers etc.   </p>
+<p>Hence, qurves<br>
+behave a lot like curves and as such one might hope to obtain one day a<br>
+‘birational’ classification of them, if we only knew what we mean<br>
+by this. Whereas the etale classification of them is understood (see for<br>
+example <a href="http://www.arxiv.org/abs/math.RA/0304196">One quiver to<br>
+rule them all</a> or <a href="http://www.arxiv.org/abs/math.RA/0406618">Qurves and quivers</a> )<br>
+we don’t know what the Zariski topology of a qurve might be.</p>
+<p>Usually, one assigns to a qurve $~A~$ the Abelian category of all its<br>
+finite dimensional representations $\mathbf{rep}~A$ and we would like to<br>
+equip this set with a topology of sorts. Because $~A~$ is a qurve, its<br>
+scheme of n-dimensional representations $\mathbf{rep}_n~A$ is a smooth<br>
+affine variety for each n, so clearly $\mathbf{rep}~A$ being the disjoint<br>
+union of these acquires a trivial but nice commutative topology.<br>
+However, we would like open sets to hit several of the components<br>
+$\mathbf{rep}_n~A$ thereby ‘connecting’ them to form a noncommutative<br>
+topological space associated to $~A~$.</p>
+<p>In <a href="http://arxiv.org/abs/math.RA/0307138">a noncommutative topology on<br>
+rep A</a> I proposed a way to do this and though the main idea remains a<br>
+good one, I’ll ammend the construction next time. Whereas we don’t know<br>
+of a topology on the whole of $\mathbf{rep}~A$, there is an obvious<br>
+ordinary topology on the subset $\mathbf{simp}~A$ of all simple finite<br>
+dimensional representations, namely the induced topology of the Zariski<br>
+topology on $~\mathbf{spec}~A$, the prime spectrum of twosided prime ideals<br>
+of $~A~$. As in commutative algebraic geometry the closed subsets of the<br>
+prime spectrum consist of all prime ideals containing a given twosided<br>
+ideal. A typical open subset of the induced topology on $\mathbf{simp}~A$<br>
+hits many of the components $\mathbf{rep}_n~A$, but how can we extend it to<br>
+a topology on the whole of the category $\mathbf{rep}~A$ ?</p>
+<p>  Every<br>
+finite dimensional representation has (usually several) Jordan-Holder<br>
+filtrations with simple successive quotients, so a natural idea is to<br>
+use these filtrations to extend the topology on the simples to all<br>
+representations by restricting the top (or bottom) of the Jordan-Holder<br>
+sequence.  Let W be the set of all words w such as $U_1U_2 \ldots U_k$<br>
+where each $U_i$ is an open subset of $\mathbf{simp}~A$. We can now define<br>
+the *left basic open set* $\mathcal{O}_w^l$ consisting of all finite<br>
+dimensional representations M having a Jordan-Holder sequence such that<br>
+the i-th simple factor (counted from the bottom) belongs to $U_i$.<br>
+(Similarly, we can define a *right basic open set* by counting from the<br>
+top or a *symmetric basic open set* by merely requiring that the simples<br>
+appear in order in the sequence).  One final technical (but important)<br>
+detail is that we should really consider equivalence classes of left<br>
+basic opens. If w and w’ are two words we will denote by $\mathbf{rep}(w<br>
+\cup w’)$ the set of all finite dimensional representations having a<br>
+Jordan-Holder filtration with enough simple factors to have one for each<br>
+letter in w and w’. We then define $\mathcal{O}^l_w \equiv<br>
+\mathcal{O}^l_{w’}$ iff $\mathcal{O}^l_w \cap \mathbf{rep}(w \cup w’) =<br>
+\mathcal{O}^l_{w’} \cap \mathbf{rep}(w \cup w’)$.  Equivalence classes of<br>
+these left basic opens form a partially ordered set (induced by<br>
+set-theoretic inclusion) with a unique minimal element 0 (the empty set<br>
+corresponding to the empty word) and a uunique maximal element 1 (the<br>
+set $\mathbf{rep}~A$ corresponding to the letter $w=\mathbf{simp}~A$).<br>
+Set-theoretic union induces an operation $\vee$ and the operation<br>
+$~\wedge$ is induced by concatenation of words, that is,<br>
+$\mathcal{O}^l_w \wedge \mathcal{O}^l_{w’} \equiv \mathcal{O}^l_{ww’}$.<br>
+This then defines a **left noncommutative topology** on $\mathbf{rep}~A$ in<br>
+the sense of Van Oystaeyen (see [part<br>
+1](https://lievenlebruyn.github.io/neverendingbooks/index.php/noncommutative-topology-1 $<br>
+). To be precise, it satisfies the axioms in the left and middle column<br>
+of the following picture  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/notopaxioms.jpg">  and<br>
+similarly, the right basic opens give a right noncommutative topology<br>
+(satisfying the axioms of the middle and right columns) whereas the<br>
+symmetric opens satisfy all axioms giving the basis of a noncommutative<br>
+topology. Even for very simple finite dimensional qurves such as<br>
+$\begin{bmatrix} \mathbb{C} &amp; \mathbb{C} \\ 0 &amp; \mathbb{C}<br>
+\end{bmatrix}$  this defines a properly noncommutative topology on the<br>
+Abelian category of all finite dimensional representations which<br>
+obviously respect isomorphisms so is really a noncommutative topology on<br>
+the orbits.  Still, while this may give a satisfactory local definition,<br>
+in gluing qurves together one would like to relax simple representations<br>
+to *Schurian* representations. This can be done but one has to replace<br>
+the topology coming from the Zariski topology on the prime spectrum by<br>
+the partial ordering on the *bricks* of the qurve, but that will have to<br>
+wait until next time…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-noncommutative-topology-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-67 post type-post status-publish format-standard hentry category-featured tag-connes tag-cuntz tag-geometry tag-grothendieck tag-kontsevich tag-marcolli tag-non-commutative tag-noncommutative tag-quillen tag-rationality tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-1/">noncommutative topology (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 29, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A couple of days ago <a href="http://www.arsmathematica.net/">Ars Mathematica</a> had a post <a href="http://www.arsmathematica.net/archives/2006/01/26/noncommutative-geometry/">Cuntz on noncommutative topology</a> pointing to a (new, for me) <a href="http://www.ams.org/notices/200108/fea-cuntz.pdf">paper</a> by <a href="http://wwwmath.uni-muenster.de/u/cuntz/cuntz.html">Joachim Cuntz</a> </p>
 <blockquote><p>
-I realize Im a difficult (some say hopeless) case, but there is little point advertising this. Here a few alternatives that may require spicing-up</p>
-<p>“A gentle introduction to one of mathematics’ (and even physics’) hottest topics”<br>
-“A novel approach to noncommutative geometry”<br>
-“Get rid of singularities by going noncommutative!”<br>
-“The first readable text on an over-hyped topic…”<br>
-etc. etc.</p>
-<p>I can do better if I have to, so please tell me and I’ll open up a bottle of wine.<br>
-Whatever you do, please remove the difficult cases-sentence from all material.</p>
-<p>atb+apologies :: lieven.
+A couple of years ago, the Notices of the AMS featured an article on noncommutative geometry a la Connes: Quantum Spaces and Their Noncommutative Topology by Joachim Cuntz. The hallmark of this approach is the heavy reliance on K theory. The first few pages of the article are fairly elementary (and full of intriguing pictures), before the K theory takes over.
 </p></blockquote>
-<p><strong>UPDATE (august 1st)</strong> : if you want to order the book for your university-library, have a look at the <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/flyer.pdf">promo flyer</a>. All my suggestions (apart from the last one) are included…</p>
-<p>One final comment about all of this. The project started as a bookproject with the AMS in 1999 and was abandoned (for a variety of reasons, all of them only relevant to myself) sometime early 2002.</p>
-<p>Here’s the one thing that will hurt for some time to come. I wanted to dedicate the book to “the women in my life : my mother, Ann, Gitte&amp;Bente”. Unfortunately, my mother will never see the book. The current dedication is :</p>
-<p>This book is dedicated to the women in my life<br>
-Simonne Stevens (1926-2004), Ann, Gitte&amp;Bente</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/shameless-self-promotion/">Continue reading<span class="screen-reader-text">Shameless Self-Promotion</span></a></div>
+<p>A few comments are in order. To begin, the paper is **not** really about noncommutative geometry a la Connes, but rather about noncommutative geometry a la Cuntz&amp;Quillen (based on quasi-free algebras) or, equivalently, a la Kontsevich (formally smooth algebras) or if I may be so bold a la moi (qurves).</p>
+<p>About the **intruiging pictures** : it seems to be a recent trend in noncommutative geometry research papers to include meaningless pictures to lure the attention of the reader. But, unlike aberrations such as the recent <a href="http://en.wikipedia.org/wiki/Pastiche">pastiche</a> by Alain Connes and Mathilde Marcolli <a href="http://arxiv.org/abs/math.QA/0601054">A Walk in the Noncommutative Garden</a>, Cuntz is honest about their true meaning</p>
+<blockquote><p>
+I am indebted to my sons, Nicolas and Michael,<br>
+for the illustrations to the examples above. Since<br>
+these pictures have no technical meaning, they<br>
+are only meant to provide a kind of suggestive<br>
+visualization of the corresponding quantum spaces.
+</p></blockquote>
+<p>As one of these pictures made it to the cover of the **Notices** an explanation was included by the cover-editor</p>
+<blockquote><p>
+About the Cover : </p>
+<p>The image on this month’s cover arose from<br>
+Joachim Cuntz’s effort to render into visible art<br>
+his own internal vision of a noncommutative<br>
+torus, an object otherwise quite abstract. His<br>
+original idea was then implemented by his son<br>
+Michael in a program written in Pascal.  More<br>
+explicitly, he says that the construction started<br>
+out with a triangle in a square, then translated<br>
+the triangle by integers times a unit along a line<br>
+with irrational slope; plotted the images thus<br>
+obtained in a periodic manner;  and stopped<br>
+just before the figure started to seem cluttered. <br>
+Many mathematicians carry around inside<br>
+their heads mental images of the abstractions<br>
+they work with, and manipulate these objects<br>
+somehow in conformity with their mental imagery. They probably also make aesthetic judgements of the value of their work according to<br>
+the visual qualities of the images. These presumably common phenomena remain a rarely<br>
+explored domain in either art or psychology. </p>
+<p>—Bill Casselman(covers@ams.org)
+</p></blockquote>
+<p>There can be no technical meaning to the pictures as in the Connes and Cuntz&amp;Quillen approach there is only a noncommutative algebra and _not_ an underlying geometric space, so there is no topology, let alone a noncommutative topology. Of course, I do understand why Cuntz&amp;others name it as such. They view the noncommutative algebra as the ring of functions on some virtual noncommutative space and they compute topological invariants (such as K-groups) of the algebras and interprete them as information about the noncommutative topology of these virtual and unspecified spaces.</p>
+<p>Still, it is perfectly possible to associate to a qurve (aka quasi-free algebra or formally smooth algebra) a genuine noncommutative topological space. In this series of posts I’ll explain the little I know of the history of this topic, the thing I posted about it a couple of years ago, why I abandoned the project and the changes I made to it since and the applications I have in mind, both to new problems (such as the birational_classification of qurves) as well as classical problems (such as rationality problems for $PGL_n $ quotient spaces).</p>
+<p>Although others have tried to define noncommutative topologies before, I learned about them from <a href="http://www.math.ua.ac.be/algebra/member.php?who=freddy.van.oystaeyen">Fred Van Oystaeyen</a>. Fred spend the better part of his career constructing structure sheaves associated to noncommutative algebras, mainly to prime Noetherian algebras (the algebras of preference for the majority of non-commutative algebraists). So, suppose you have an ordinary (meaning, the usual commutative definition) topological space X associated to this algebra R, he wants to define an algebra of sections on every open subset $X(\sigma) $ by taking a suitable localization of the algebra $Q_{\sigma}(R) $. This localization is taken with respect to a suitable filter of left ideals $\mathcal{L}(\sigma) $ of R and is defined to be the subalgebra of the classiocal quotient ring $Q(R) $ (which exists because $R$ is prime Noetherian in which case it is a simple Artinian algebra)</p>
+<p>$Q_{\sigma}(R) = { q \in Q(R)~|~\exists L \in \mathcal{L}(\sigma)~:~L q \subset R } $</p>
+<p>(so these localizations are generalizations of the usual Ore-type rings of fractions). But now we come to an essential point : if we want to glue this rings of sections together on an intersection $X(\sigma) \cap X(\tau) $ we want to do this by ‘localizing further’. However, there are two ways to do this, either considering $~Q_{\sigma}(Q_{\tau}(R)) $ or considering $Q_{\tau}(Q_{\sigma}(R)) $ and these two algebras are only the same if we impose fairly heavy restrictions on the filters (or on the algebra) such as being compatible.</p>
+<p>As this gluing property is essential to get a sheaf of noncommutative algebras we seem to get stuck in the general (non compatible) case. Fred’s way out was to make a distinction between the intersection $X_{\sigma} \cap X_{\tau} $ (on which he put the former ring as its ring of sections) and the intersection $X_{\tau} \cap X_{\sigma} $ (on which he puts the latter one). So, the crucial new ingredient in a noncommutative topology is that the order of intersections of opens matter !!!</p>
+<p>Of course, this is just the germ of an idea. He then went on to properly define what a noncommutative topology (and even more generally a noncommutative Grothendieck topology) should be by using this localization-example as guidance. I will not state the precise definition here (as I will have to change it slightly later on) but early version of it can be found in the Antwerp Ph.D. thesis by Luc Willaert (1995) and in Fred’s book <a href="http://www.amazon.com/gp/product/082470424X/102-5714622-6578538?v=glance&amp;n=283155">Algebraic geometry for associative algebras</a>.</p>
+<p>Although _qurves_ are decidedly non-Noetherian (apart from trivial cases), one can use Fred’s idea to associate a noncommutative topological space to a qurve as I will explain next time. The quick and impatient may already sneak at my old note <a href="http://www.arxiv.org/abs/math.RA/0307138">a non-commutative topology on rep A</a> but please bear in mind that I changed my mind since on several issues…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/shameless-self-promotion/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-topology-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -253,7 +584,7 @@ Simonne Stevens (1926-2004), Ann, Gitte&amp;Bente</p>
 <span aria-current="page" class="page-numbers current">18</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/noncommutative/page/19/">19</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/noncommutative/page/39/">39</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/noncommutative/page/24/">24</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/noncommutative/page/19/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -269,7 +600,7 @@ Simonne Stevens (1926-2004), Ann, Gitte&amp;Bente</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">28</span>
+        <span class="ssp-id" style="display:none">67</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

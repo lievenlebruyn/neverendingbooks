@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,167 +147,515 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>LaTeX</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-1154 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-latex tag-mac tag-osx tag-php tag-wordpress entry">
+	<div class="post-207 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-connes tag-geometry tag-latex tag-latexrender tag-leopard tag-mac tag-noncommutative tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/math20-setup-mysql-and-php/">math2.0-setup : mysql and php+</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/">mathML versus LaTeXRender</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 12, 2009 by lieven	</p>
+		Published March 21, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/yet-another-math20-proposal.html">Last time</a> I wondered whether a set-up like <a href="http://wordpress.com/">WordPress.com</a> meets <a href="http://www.facebook.com/">FaceBook</a> with add-ons (such as wiki- and latex-support) might be a usable environment for people working in a specific arXiv-topic.</p>
-<p>I’ve used <a href="http://mu.wordpress.org/">WordPressMU</a> and <a href="http://buddypress.org/">BuddyPress</a> to create such an embryonal environment. At first I thought I’d extend it a bit before going online but I fail to have the energy right now so I might as well make the <a href="https://lievenlebruyn.github.io/neverendingbooks/mu/">link available</a>. If you are into math.QA and/or math.RA you are invited to join the experiment. But, please use this site gently as I’ll have to drop it otherwise.</p>
-<p>I’ve no desire to maintain this site indefinitely but would welcome others to set up something similar. For this reason I’ll write a couple of posts explaining how you can build it yourself when you’d have a free afternoon and a spare Mac around. Each post should not take you longer than 1 hour. Today, we’ll provide the boring but essential basics : we must get a MySQL-server and a WebServer  running. Next time, I’ll take you through the WordPressMU (MU for multi-users) and BuddyPress installation. After that, we’ll add extra functionality.</p>
-<p>We will start from a vanilla 10.5.6 installation. We will often need to edit files, so we’d better grab a good, free  texteditor : <a href="http://www.barebones.com/products/TextWrangler/download.html">TextWrangler</a>, drag it to Applications and place it in the Dock. We’ll also type in commands so we want the TerminalApp (to be found in Applcations/Utilities) in the Dock. SystemPreferences and Safari are already in the Dock and as we will need these tools a lot we might rearrange the Dock to look like</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/Dock.jpg"><br>
-</center>
-<p>From left to right : the Finder, Terminal, Safari, TextWrangler and System Preferences. From now on we will mean by ‘Open …’ that you click on the ‘…’ icon.  In the end we want our computer to become a web-server, so we don’t want it to go to sleep. Open SystemPreferences and look for the ‘Energy Saver’-icon, click on the ‘Show details’ button and set the ‘Put the computer to sleep when it is inactive for:’ to Never and unmark the ‘Put the hard disk(s) to sleep when possible’ at the bottom.</p>
-<p>We will need to start or stop the WebServer so here’s how that’s done : open SystemPreferences and look for the ‘Sharing’-icon. Marking the ‘Web Sharing’ option is equivalent to starting your webserver (you can verify this by opening Safari and pointing it to http://localhost/ and you should see the default Apache-screen), unmarking it stops the webserver (check this by repeating the previous, now you should get a ‘Safari can’t connect to the server’ message).</p>
-<p>All of this was probably trivial to you so let’s do something a bit more advanced : setting up a database-server. OSX doesn’t come with MySql, so we need to download and install it.</p>
-<p><strong>MySQL : </strong></p>
-<p>Get the <a href="http://dev.mysql.com/downloads/mysql/5.0.html#macosx-dmg">latest version</a> : choose the Mac OS X 10.5 (x86)-package and download it (they ask you to register but you can bypass this by clicking on the ‘No thanks, just take me to the downloads’-link). It is a 55.3 Mb file so this may take a couple of minutes. If all goes well this window should pop-up</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/mysql1.jpg"><br>
-</center>
-<p>Click on the mysql-5.0.67-osx10.5-x86.pkg icon and follow the instruction (defaults suffice, you’ll be asked to give your sudo password and in all it will take less than a minute). Repeat this procedure with MySQLStartupItem.pkg. Done!</p>
-<p>To verify it, Open Terminal and type this to the prompt</p>
-<p>sudo /Library/StartupItems/MySQLCOM/MySQLCOM start</p>
-<p>You’ll get a scary warning message but type in your sudo-password and the Mysql-server will start. You can access it by typing</p>
-<p>/usr/local/mysql/bin/mysql</p>
-<p>and type exit to the mysql-prompt to leave.<br>
-In all, your interaction with the terminal should look something like this</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/mysql2.jpg"><br>
-</center>
-<p>Clearly, you do not want to type all of this every time, so we will add the mysql-location to our ‘PATH’. To do this, open TextWrangler and add this line to the blank document</p>
-<p>export PATH=$PATH:/usr/local/mysql/bin</p>
-<p>and save the file as .profile in your home-directory (the one with the ‘House’-icon, usually given your name). You will get a warning that .-files are reserved but go ahead anyway by clicking the use . – button). Now, open Terminal and type this</p>
-<p>source ~./profile <br>
-echo $PATH</p>
-<p>if all went well you should now see the mysql-location at the end of your path. From now on you’ll only have to type</p>
-<p>mysql</p>
-<p>to the terminal-prompt to open MySql. At the moment the root-user of your mysql has no password which isnt safe so we’d better set one. Open terminal and type</p>
-<p>mysqladmin -u root password NEWPASSWORD</p>
-<p>where, of course, you replace NEWPASSWORD with your choice (use only letters and numbers). From now on you can access your mysql-server by opening Terminal and typing</p>
-<p>mysql -u root -p</p>
-<p>and giving your password. Okay, so we’ve established our first goal, we have a working Mysql. Take a break if you need one.</p>
-<p><strong>better PHP</strong></p>
-<p>Mac 10.5 comes equipped with php5 but unfortunately it isn’t quite up to what we need. So, we need to install a better one and tell the mysql-server and the webserver to use the new one instead of the standard one.</p>
-<p>Open Safari and grab the better php-version by going to</p>
-<p>http://www2.entropy.ch/download/php5-5.2.5-6-beta.tar.gz</p>
-<p>It is a 85.2 Mb file, so have a bit of patience. The file gets unzipped automatically and downloaded in the Downloads-directory. Open Finder and go there. At the moment your Downloads-directory will look like</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/php1.jpg"><br>
-</center>
-<p>Doubleclick on the php5-5.2.5-6-beta.tar file and a new directory will be created called php5. We will now move this directory and lay some symbolic links. Open a new Terminal window and type the following commands (and provide your sudo-password when asked)</p>
-<p>cd Downloads <br>
-sudo mv php5 /usr/local              <br>
-sudo ln -sf /usr/local/php5/entropy-php.conf /etc/apache2/other/+entropy-php.conf <br>
-sudo mkdir /var/mysql <br>
-sudo ln -s /tmp/mysql.sock /var/mysql/mysql.sock</p>
-<p>Next, we have to tell the webserver to use this new php-version instead of the old one. This information is contained in the apache-configuration file : httpd.conf. Open TextWrangler and under ‘File’ choose the option ‘Open File by Name’. Type /etc/apache2/httpd.conf in the field that appears. The file will now appear in the main window. Under ‘Search’ choose the ‘Go to Line’ option and fill in 114 and hit the Go To button. The follwing line should now be highlighted</p>
-<p>#LoadModule php5_module        libexec/apache2/libphp5.so</p>
-<p>immediately under it add the following line (TextWrangler will tell you that the file is owned by root and ask you whether you want to open it, click yes and make the changes)</p>
-<p>LoadModule php5_module        local/php5/libphp5.so</p>
-<p>(observe that line 114 is commented out, that is, starts with a #, whereas your added line is not).<br>
-Save the file (Textwrangler will ask you to provide the sudo-password).</p>
-<p>Next, we will have to tell php to communicate with the mysql-server. Again, open TextWrangler, under ‘File’ choose ‘Open File by Name’ and type in /usr/local/php5/lib/php.ini-recommended. When the file appears, under ‘Search’ choose ‘Go to Line’ and type in 810.  It will read</p>
-<p>mysql.default_socket =</p>
-<p>Change it as follows (that is, add to it)</p>
-<p>mysql.default_socket = /var/mysql/mysql.sock</p>
-<p>and now choose under ‘File’ the ‘Save as…’ option. In the window change php.ini-recommended to php.ini and click Save. Done!</p>
-<p><strong>Testing…</strong></p>
-<p>Restart your webserver. Recall that this means: open SystemPreferences, choose ‘Sharing’, unmark ‘Web Server’, wait 5 seconds and then mark it again.</p>
-<p>Open TextWranger, make a new Text document containing just one line (remove the white space between the ?-signs and the brackets) :</p>
-<p>&lt; ?php phpinfo() ? &gt;</p>
-<p>Choose ‘File’ and ‘Save as…’ and in the window that appears navigate to YourHardDisk/Library/WebServer/Documents, name the file ‘test.php’ and click the ‘Save’ button</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/testphp.jpg"><br>
-</center>
-<p>Finally, open Safari and point it to http://localhost/test.php. Cross your fingers and if you get a screen like the one below treat yourself to something nice!</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/testphp2.jpg"><br>
-</center>
+			<dl>
+<dt>No math</dt>
+<dt>today. If you’re interested in the latest on noncommutative geometry,</dt>
+<dt>head over to the NCG-blog where Alain Connes has a post on</dt>
+<dt><a href="http://noncommutativegeometry.blogspot.com/2007/03/time.html">Time</a>.</dt>
+<dt>Still, Alain’s post is a good illustration of what Ill be rambling about</dt>
+<dd>TeX and how to use it in a blog.</dd>
+</dl>
+<p>If you’re running a math-blog,<br>
+sooner or later you want to say something more than new-age speak like<br>
+‘points talking to each other’ and get to the essence of it. In short,<br>
+you want to talk math and it’s a regrettable fact that math doesnt go<br>
+well with ASCII. In everyday life we found a way around this : we all<br>
+use TeX to write papers and even email-wise (among mathematicians) we<br>
+write plain TeX-commands as this language is more common to us than<br>
+English. But, plain TeX and the blogosphere don’t mix well. If you’re<br>
+expecting only professional mathematicians to read what you write, you<br>
+might as well arXiv your thoughts. Im convinced the majority of people<br>
+coming here (for whatever reason) dont speak plain-TeX.  Fortunately,<br>
+there is technology to display TeX-symbols on a blog. Personally, I was<br>
+an early adapter to<br>
+<a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXRender</a> and even today a<br>
+fair share of page-views relates to the few<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/?s=latexrender">posts</a> I did on<br>
+how to get latexrender working on a mac. Some time ago I<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/?p=204">switched</a> to mathML and now I’m<br>
+regretting I ever did…</p>
+<p>Mind you, I’m convinced that mathML is the<br>
+‘proper’ way to get TeX to the internet but there are at the moment some<br>
+serious drawbacks. For starters, it is highly user-unfriendly. You<br>
+simply cannot expect people to switch browsers (as well as installing<br>
+extra fonts) just because they come to your site (or you have to be a<br>
+pretty arrogant git). Speaking for myself, Im still having (against my<br>
+better judgment) Safari as my default browser, so when I come to a site<br>
+like the <a href="http://golem.ph.utexas.edu/category/">n-category cafe</a> I just<br>
+skim the plain-text in between and if (and only if) the topic interests<br>
+me tremendously I’ll allow myself to switch to Flock or Firefox to read<br>
+the post in detail. I’m convinced most of you have a similar<br>
+surfing-attitude.  MathML also has serious consequences on the<br>
+server-side. If you want to serve mathML you have to emit headers which<br>
+expect everything to follow to be purified XHTML. If I ever forget a<br>
+closing tag in a post, this is enough to break down NeverEndingBooks to<br>
+all Firefox-users. I’ve been writing HTML since the times when the best<br>
+browser around was something called <a href="http://en.wikipedia.org/wiki/Mosaic_(web_browser%5C%5C)">NCSA Mosaic</a> so Ive a<br>
+pretty lax attitude to end-tags (especially in IMG-tags) and Im just<br>
+getting too old to change these bad habbits now…  It seems I’m not the<br>
+only one. Many developers of WordPress-plugins write bad XHTML-code, so<br>
+the last couple of weeks I’ve been spending more time fixing up code<br>
+than writing posts. If you want to run a mathML-wordpress site you might<br>
+find the following hints helpfull.   If you get a ‘yellow screen of<br>
+death’ when viewing your site with Firefox, chances are that one of your<br>
+plugin-authors missed a closing tag in the HTML-rendering of his/her<br>
+plugin. As a rule of thumb : go for the IMG-tags first!   I’m sorry to<br>
+say, but <a href="http://www.sixthform.info/steve/wordpress/">Latexrender-Steve</a><br>
+is among the XHTML-offenders. (On a marginal note, LaTeXrender also has<br>
+its drawbacks : to mathematicians this may seem incredible but what<br>
+Latexrender does to get one expression displayed is to TeX an entire<br>
+file, get the image from the ps-file turn it into a gif and display it,<br>
+so one gets a GIF-folder of enrmous proportions. Hence, use Latexrender<br>
+only if you have your own server and dont have to care about memory<br>
+constraints. Another disadvantedge was that the GIFs were displayed with<br>
+a vertical offset, but this has been solved recently (use the ‘offset<br>
+beta’ files in the distribution)). Wrt. to that offset-beta version, use<br>
+this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/latex.php.txt">latex.php file</a> instead (I<br>
+changed the IMG-line).  Some plugins may not serve the correct headers<br>
+to display mathML. So, if you want to allow readers to have a<br>
+printer-friendly version of your mathML-post, get the <a href="http://www.lesterchan.net/wordpress/readme/wp-print.html">WP-print plugin</a> BUT<br>
+change to this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/wp-print.php.txt">wp-print.php file</a> in order to<br>
+send the proper headers.  Sometimes there are just forgotten lines/tags<br>
+in the code, such as in the [future calendar plugin](http://anthologyoi.com/wordpress/plugins/future-posts-calendar-<br>
+plugin.html). So, please use <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/future_calendar.php.txt">this version</a><br>
+of the future.calendar.php file.   And so on, and so on. The joys of<br>
+trying to maintain a mathML-based blog… So, no surprise I’m seriously<br>
+considering to ditch mathML and change to normal headers soon. One of<br>
+the things I like about LaTeXRender is that it can be extended, meaning<br>
+that you can get your own definitions and packages loaded whereas with<br>
+mathML you’re bound to write iTeX, which Ill never manage.  But, again,<br>
+mathML will be the correct technology once all major browsers are mathML<br>
+capable and the font-problem is resolved. Does anyone know whether<br>
+Safari 3 (in Leopard, that is Mac OS 10.5 to the rest of you) will be<br>
+mathML-able?</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/math20-setup-mysql-and-php/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-1081 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-latex tag-mac tag-noncommutative tag-osx tag-wordpress entry">
+	</div><div class="post-201 post type-post status-publish format-standard hentry category-stories tag-conway tag-games tag-geometry tag-latex tag-manin tag-marcolli tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/yet-another-math20-proposal/">yet another math2.0 proposal</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-father-of-all-beamer-talks/">the father of all beamer talks</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 11, 2009 by lieven	</p>
+		Published March 2, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>At present, some interesting experiments are going on exploring the potential of web 2.0 for mathematical research, that is, setting up a usable math 2.0 – environment.</p>
-<p>The starting point is that math 2.0 should be something like blogs+extras. Most mathematicians are not that interested in the latest ICT-tools, but at least they are slowly getting used to reading blogs, so we should stick to this medium and try to enhance it for online-research.</p>
-<p>Michael Nielsen has written a couple of posts on this : an <a href="http://michaelnielsen.org/blog/?p=545">after-dinner talk about doing science online</a> aiming at a mathematics audience, building on an <a href="http://michaelnielsen.org/blog/?p=448">essay on the future of science</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/GowersP.jpg" style="float:right;margin-left:10px;"> Both posts were influential to <a href="http://en.wikipedia.org/wiki/Timothy_Gowers">Tim Gowers</a>‘ dream of <a href="http://gowers.wordpress.com/2009/01/27/is-massively-collaborative-mathematics-possible/">massively collaborative mathematics</a>. He took an <a href="http://gowers.wordpress.com/2009/02/01/a-combinatorial-approach-to-density-hales-jewett/">interesting problem</a>, laid down a set of 12 rules-of-conduct and invited everyone to contribute. The project is still gaining momentum and Terry Tao is also posting about it on his blog.</p>
-<p>Michael Nielsen <a href="http://michaelnielsen.org/blog/?p=550">compared</a> Gowers’ approach to long established practice in the open-source software community.</p>
-<p>Another interesting experiment is <a href="http://ncatlab.org/nlab/show/HomePage">nLab</a>, a knowledge-wiki set up by the reader-community of the <a href="http://golem.ph.utexas.edu/category/">n-category cafe</a>. They describe it as : “In other words: this place is like the library, or alchemist’s laboratory, in the back room of the n-Category Café. You come here to work and go there to chat.<br>
-We are hoping to create here a space for presentation and archival storage of collaborative work of encyclopedic, didactic, expositional, but also original nature. This will include, but not be limited to, the subjects being discussed every day in the n-Café.”</p>
-<p>Both experiments are working great, aided by the authority-status of the blogger, resp. the popularity of the blog, within the research topic. But, what about topics failing to have a blogger or blog of similar status? Should we all drop our current research-interest and convert to either combinatorics or higher-categories?</p>
-<p>History taught us in case of failing authority we’d better settle for ‘manageable anarchy’. So, here’s my math2.0-anarchy-allowed-proposal :</p>
-<ul>
-<li>per research-topic (say, an arXiv-topic) we’ll set up a seperate online-reasearch-environment   </li>
-<li>anyone interested in that topic is allowed to register and fill-out a profile linking to her list of publications, describe his research interests, her ongoing projects and other trivia  </li>
-<li>some may want to start a blog within the environment or join an already existing one, and should be allowed to do so  </li>
-<li>some may opt just to read blog posts and occasionally comment, and again, should be allowed to do so  </li>
-<li>some may want to set up a research-group to solve a specific problem. they may choose to do this in the open, or as a covert-operation, taking on new members only by invitation  </li>
-<li>some may use the environment mainly for networking or chatting-up with their friends  </li>
-<li>some research-groups may want to start a group-blog or knowledge-wiki to archive their finds  </li>
-<li>surely we’ll be not discussing math in ASCII but in latex   </li>
-<li>anyone will be able to follow specific sub-projects via RSS-feeds  </li>
-<li>anyone can see site-wide activity online, see who’s currently there and chat if they feel the need  </li>
-<li>anyone can do whatever sensible web2.0-thing there is I forgot by age and hence by ignorance  </li>
-</ul>
-<p>If this seems like a tall order to satisfy, a bit of research will show that we live at the fortunate moment in time when all the basic ingredient are there, freely available, to do just that!</p>
-<p>Over the last weeks I’ve wasted too many hours googling for help, reading-up different fora to get it all working, but … somehow succeeded. Here’s a screen-shot of my very-own NSN (for : noncommutative-social-network) :</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/nsn.jpg"><br>
-</center>
-<p>Please allow me a few more days to tidy things up and then I’ll make the link available so that anyone interested can experiment with it.</p>
-<p>But then, I’ve no desire to spend my days web-mastering such a site. Perhaps some of you would like to take this on, provided you’d get it on a silver plate? (that is, without having to spend too much time setting it up).</p>
-<p>So. I’ll run a series of posts explaining how to <strong>“set-up your own math2.0 environment”</strong>. I’m not aiming at the internet-savvy ones (they’ll probably do it a lot more efficiently), but at people like myself, who are interested to investigate web-based possibilities, but need to be told where to find the very basics, such as the location of their httpd.conf file or their php.ini and such.</p>
-<p>I’ve zeroed my MacBookPro, re-installed OSX 10.5 from scratch, upgraded it to current 10.5.6 but no extras (say, vanilla 10.5.6). And I’ll guide you from there, in all gory details, with plenty of screen-shots as I would have liked to find them when I tried to set this up.</p>
+			<p><strong>Who was the first mathematician to give a slide show talk?</strong>  I don’t have the<br>
+definite answer to this question, but would like to offer a strong<br>
+candidate :   <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/MinkowskiH.jpg" style="float:left;margin-right:10px;">  <a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Minkowski.html">Hermann Minkowski</a> gave the talk “Zur Geometrie der Zahlen” (On the<br>
+geometry of numbers) before the third ICM in 1904 in Heidelberg and even<br>
+the title page of his paper in the proceedings indicates that he did<br>
+present his talk using slides (Mit Projektionsbildern auf einer<br>
+Doppeltafel)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/minkowskiintro.jpg"></p>
+<p>Seven<br>
+of these eight slides would be hard to improve using LaTeX</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mink4.jpg">  What concerns<br>
+us today is the worst of all slides, the seventh, where Minkowski tries<br>
+to depict his famous questionmark function $?(x) $, sometimes also called<br>
+the _devil’s staircase_</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mink7.jpg"></p>
+<p>The devil’s<br>
+staircase is a fractal curve and can be viewed as a mirror (taking a<br>
+point on the horizontal axis to the point on the vertical axis through<br>
+the function value) having magical simplifying properties :  – it takes<br>
+rational numbers to _dyadic numbers_, that is those of the form<br>
+$n.2^{-m}$ with $n,m \in \mathbb{Z} $.   – it takes quadratic<br>
+_irrational_ numbers to rational numbers.    So, iterating this<br>
+mirror-procedure, the devil’s staircase is a device solving the main<br>
+problem of Greek Mathematics : which lengths can be constructed using<br>
+ruler and compass? These _constructible numbers_ are precisely those<br>
+real numbers which become after a finite number of devil-mirrors a<br>
+dyadic number.  The proofs of these facts are not very difficult but<br>
+they involve a piece of long-forgotten mathematical technology :<br>
+_continued fractions_. By repeted approximations using the<br>
+floor-function (the largest natural number less than or equal to the real<br>
+number), every positive real number can be written as</p>
+<p>$a = a_0 +<br>
+\frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + \frac{1}{\dots}}}} $</p>
+<p>with all $a_i $ natural numbers. So, let us just denote from now on this<br>
+continued fraction of a by the expression</p>
+<p>$a = \langle<br>
+a_0;a_1,a_2,a_3,\dots \rangle $</p>
+<p>Clearly, a is a rational number if<br>
+(and also if but this requires a small argument using the Euclidian<br>
+algorithm) the above description has a tail of zeroes at the end and<br>
+(slightly more difficult) $a$ is a real quadratic irrational number<br>
+(that is, an element of a quadratic extension field<br>
+$\mathbb{Q}\sqrt{n} $) if and only if the continued fraction-expression<br>
+has a periodic tail.  There is a lot more to say about<br>
+continued-fraction expressions and I’ll do that in another<br>
+‘virtual-course-post’ (those prepended with a (c): sign). For the<br>
+impatient let me just say that two real numbers will lie in the same<br>
+$GL_2(\mathbb{Z}) $-orbit (under the action via Moebius-transformations)<br>
+if and only if their continued fraction expressions have the same tails<br>
+eventually (which has applications in noncommutative geometry as in the<br>
+work of Manin and Marcolli but maybe I’ll come to this in the (c):<br>
+posts).</p>
+<p>Right, now we can define the mysterious devil-stair function<br>
+$?(x) $. If a is in the real interval $[0,1] $ and if $a \in<br>
+\mathbb{Q} $ then $a = \langle 0;a_1,a_2,\dots,a_n,0,0,\dots<br>
+\rangle $ and we define  $?(a) = 2 \sum_{k=1}^{n} (-1)^k<br>
+2^{-(a_1+a_2+\dots+a_k)} $  and if a is irrational with continued<br>
+fraction expression $a = \langle 0;a_1,a_2,a_3,\dots \rangle $, then</p>
+<p>$?(a) = 2 \sum_{k=1}^{\infty} (-1)^{k+1} 2^{-(a_1+a_2+\dots+a_k)} $</p>
+<p>A<br>
+perhaps easier description is that with the above continued-fraction<br>
+expression, the _binary_ expansion of $?(a) $ has the following form</p>
+<p>$?(a) = 0,0 \dots 01 \dots 1 0 \dots 0 1 \dots 1 0 \dots 0 1 \dots<br>
+1 0 \dots $</p>
+<p>where the first batch of zeroes after the comma has length<br>
+$a_1-1 $, the first batch of ones has length $a_2 $ the next batch of<br>
+zeroes length $a_3 $ and so on.</p>
+<p>It is a pleasant exercise to verify that<br>
+this function does indeed have the properties we claimed before.  A<br>
+recent incarnation of the question mark function is in Conway’s game of<br>
+_contorted fractions_. A typical position consists of a finite number of<br>
+boxed real numbers, for example the position might be</p>
+<p>$\boxed{\pi} + \boxed{\sqrt{2}} + \boxed{1728} +<br>
+\boxed{-\frac{1}{3}} $</p>
+<p>The Rules of the game are :  (1) Both<br>
+players L and R take turns modifying just one of the numbers such that<br>
+the denominator becomes strictly smaller (irrational numbers are<br>
+supposed to have $\infty$ as their ‘denominator’). And if the boxed<br>
+number is already an integer, then its absolute value must decrease.<br>
+(2) Left must always _decrease_ the value of the boxed number, Right<br>
+must always increase it.   (3) The first player unable to move looses<br>
+the game.    To decide who wins a particular game, one needs to compute<br>
+the value of a position $\boxed{x} $ according to the rules of<br>
+combinatorial game theory (see for example the marvelous series of four<br>
+books <a href="http://www.amazon.co.uk/Winning-Ways-Your-Mathematical-Plays/dp/1568811306/">Winning Ways for your Mathematical Plays</a>. It turns out that this CG-value is no other than $?(x)$<br>
+… And, Conway has a much improved depiction of the devil-staircase in<br>
+his book <a href="http://www.amazon.co.uk/Numbers-Games-John-H-Conway/dp/1568811276/">On Numbers And Games</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/conwaydevil.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/yet-another-math20-proposal/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-father-of-all-beamer-talks/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-393 post type-post status-publish format-standard hentry category-imath tag-arty tag-blogging tag-connes tag-games tag-latex tag-latexrender tag-markdown tag-mathieu tag-wordpress entry">
+	</div><div class="post-69 post type-post status-publish format-standard hentry category-imath tag-apple tag-blogging tag-brain tag-google tag-gtd tag-latex tag-mac tag-markdown entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/writing-blogging/">Writing &amp; Blogging</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/bookmarks-tuesday-cleanup/">bookmarks tuesday cleanup</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 27, 2008 by lieven	</p>
+		Published February 20, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Terry Tao is <a href="http://terrytao.wordpress.com/2008/01/25/book-version-of-the-blog/">reworking</a> some of his better blogposts into a book, to be published by the AMS (here’s a <a href="http://terrytao.files.wordpress.com/2008/01/whatsnew.pdf">preliminary version</a> of the book “What’s New?”)</p>
-<blockquote><p>After some thought, I decided not to transcribe all of my posts from last year (there are 93 of them!), but instead to restrict attention to those articles which (a) have significant mathematical content, (b) are not announcements of material that will be published elsewhere, and (c) are not primarily based on a talk given by someone else. As it turns out, this still leaves about 33 articles from 2007, leading to a decent-sized book of a couple hundred pages in length.</p></blockquote>
-<p>If you have a blog and want to turn it into a LaTeX-book, there’s no need to transcribe or copy every single post, thanks to the <a href="http://xhtml-css.com/wptex/index.html">WPTeX tool</a>. Note that this is NOT a WP-plugin, but a (simple at that) php-program which turns all posts into a <strong>bookcontent.tex</strong> file. This file can then be edited further into a proper book.</p>
-<p>Unfortunately, the present version chokes on <a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXrender</a>-code (which is easy enough to solve doing a global ‘find-and-replace’ of the tex-tags by dollar-signs) but worse, on <a href="http://daringfireball.net/projects/markdown/">Markdown</a>-code… But then, someone fluent in php-regex will have no problems extending the <strong>libs/functions.php</strong> file (I hope…).</p>
-<p>At the moment I’m considering turning the Mathieu-games-posts into a booklet. A possible title might be <strong>Math<font color="red">i</font>e<font color="red">u</font>matical Games</strong>. Rereading them (and other posts) I regret to be such an impatient blogger. Often I’m interested in something and start writing posts about it without knowing where or when I’ll land. This makes my posts a lot harder to get through than they might have been, if I would blog only after having digested the material myself… Typical recent examples are the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/key-compression.html">tori-crypto-posts</a> and the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-bost-connes-coset-space.html">Bost-Connes algebra posts</a>.</p>
-<p>So, I still have a lot to learn from other bloggers I admire, such as <a href="http://www.jenniferouellette-writes.com/">Jennifer Ouellette</a> who maintains the <a href="http://twistedphysics.typepad.com/cocktail_party_physics/">Coctail Party Physics blog</a>. At the moment, Jennifer is resident blogger-journalist at the <a href="http://www.kitp.ucsb.edu/">Kavli Institute</a> where she is running a <a href="http://www.kitp.ucsb.edu/activities/journalist/current_talks.php">“Journal Club” workshop</a> giving ideas on how to write better about science.</p>
-<blockquote><p>But the KITP is also committed to fostering scientific communication. That’s where I come in. Each Friday through April 26th, I’ll be presiding over a “Journal Club” meeting focusing on some aspect of communicating science.
+			<p><a href="http://geekymom.blogspot.com/2007/02/why-am-i-blogging.html"><br>
+Geeky Mom : Why am I blogging?</a>. Been there before. Sooner or later<br>
+all non-pseudonomenous bloggers are faced with the same dilemmas.<br>
+There’s really no answer or advice to give except : blog when you feel<br>
+like it, if not do something different, after all its just one of those<br>
+billion of blogs around.</p>
+
+<p><a href="http://www.xm1math.net/texmaker/">Texmaker</a> : another<br>
+LaTeX-frontend, possibly having a few extras such as : a structure-pane<br>
+including labels you gave to formulas, theorems etc. (click on them<br>
+brings you to them). Intend to use it now as I’m in another rewrite of<br>
+<strong>the</strong> never-ending-book..</p>
+<p><a href="http://microformats.org/">Microformats</a> : “Designed for<br>
+humans first and machines second, microformats are a set of simple, open<br>
+data formats built upon existing and widely adopted standards.” May<br>
+have another look.</p>
+<p><a href="http://quicksilver.blacktree.com/">Quicksilver</a> : a recurring<br>
+link. At times when I feel learning key-strokes may save me a lot of<br>
+time I have (another) go at Quicksilver. Last week, Ive reinstalled this<br>
+blog more or less post by post and used keystrokes to send a line in the<br>
+SQL-file of the database dump of NEB as a clipping to Scrivener to<br>
+MultiMarkdown it further. I used the app <a href="http://www.macupdate.com/info.php/id/20192">Service Scrubber</a><br>
+to define my own key-strokes. Must have another go at Quicksilver soon.<br>
+Im sure it distinguishes ‚”power mac users” from the rest of<br>
+us.</p>
+<p><a href="http://wiki.jeffsandquist.com/default.aspx/GTD/GTDTools.html"><br>
+List of GTDTools</a> : a good list of GTD-software. I’m probably just<br>
+too chaotic for GTD to improve my workflow but somehow I cannot resist<br>
+trying some of these things out.</p>
+<p><a href="http://lifedev.net/">LifeDEV</a> : One of those sites that tells<br>
+me I should take GTD more seriously</p>
+<p><a href="http://www.jimmcgowan.net/Site/DoIt.html">DoIt</a> : One of<br>
+these GTD-tools. It is said to go well with Quicksilver, so maybe, one<br>
+day.</p>
+<p><a href="http://www.freeverse.com/think/">Think</a><br>
+: Here a little seemingly completely useless tool which works well (at<br>
+least for me). No, it does not make you think, but at least it helps you<br>
+while you are thinking (or doing anything a bit focussed). Install it<br>
+and enjoy! The principle is that it just blocks out all other open<br>
+windows (and there are keystrokes (yes, again) to get you quickly in<br>
+and out.) Besides, it looks great. It’s in my dock and this says it<br>
+all</p>
+<p><a href="http://thinkature.com/">Thinkature</a> :<br>
+a brainstorming tool. Dont know why I did bookmark this. Perhaps one<br>
+day, a few years from now</p>
+<p><a href="http://www.archive.org/details/lecture11461">Stafford Talk</a> :<br>
+a talk by Toby Stafford I came across by accident. Maybe there are other<br>
+interesting talks on the site?</p>
+<p><a href="http://scq.ubc.ca/sciencescouts/">Science Scouts</a> : a great<br>
+idea! Give yourself badges for how well you do science (or talk/write<br>
+about science). Have to collect my badges soon. I’m sure this only<br>
+works for people with a scouting-history, but who<br>
+knows?</p>
+<p><a href="http://www.macresearch.org/">MacResearch</a> : Here’s a site<br>
+that may become useful. MacResearch.org is an open and independent<br>
+community for scientists using Mac OS X and related hardware in their<br>
+research. It is the mission of this site to cultivate a knowledgeable<br>
+and vibrant community of researchers to exchange ideas and information,<br>
+and collectively escalate the prominence of Apple technologies in the<br>
+scientific research community. They have some interesting articles<br>
+and tutorials on e.g. DevonThink and BibDesk etc. Worth to<br>
+revisit.</p>
+<p><a href="http://www.nature.com/nature/journal/v445/n7129/full/445700a.html">Jennifer in love</a> : well‚ should I say something about this?<br>
+probably best not.</p>
+<p><a href="http://www.jnd.org/dn.mss/ui_breakthroughcomma.html"><br>
+Breakthrough CLI</a> : another pamphlet in favor of the Command Line! A<br>
+must read for those who perfer GUIs to CLIs.</p>
+<p>&lt;</p>
+<p>p&gt;<a href="http://blog.elinc.ca/rod/2007/02/17/dum-de-doo/">CLI – the<br>
+site</a> : Rod is working hard on CLI-20. Whenever he releases version<br>
+2.0, neverendingbooks will be among the first sites to run it. I still<br>
+love the idea.</p>
+<p><a href="http://golem.ph.utexas.edu/category/2007/02/why_do_i_bother.html%5C">Why do I bother?</a> : an n-category post I got briefly interested in,<br>
+but was somehow flooded by professional<br>
+math-philosophers</p>
+<p><a href="http://jonstraveladventures.blogspot.com/2007/02/newtonian-legacy%0A-reviewed.html">Newton Legacy Reviewed</a> : just that, a first review<br>
+on the next bookmark.</p>
+<p><a href="http://www.hep.phys.soton.ac.uk/~evans/NL/bits.html">the Newton<br>
+Legacy</a> : a free online book, a murder mystery with a physics touch.<br>
+Perhaps this is the best investment of time/energy : write a popular<br>
+science book rather than another paper. Read half way through it (sorry<br>
+but not the best prose Ive read so far), may continue but was held up<br>
+reading a (real) murder mystery Equinox featuring also Newton and<br>
+alchemy (must be in the air somehow), also not the best mystery read<br>
+so far</p>
+<p><a href="http://skepchick.org/blog/?p=390">Stalking with Googleearth</a><br>
+: no comment</p>
+<p>(to be continued)</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/bookmarks-tuesday-cleanup/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-204 post type-post status-publish format-standard hentry category-imath tag-dvonn tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-sudoku tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-and-work-ahead/">mathML and work ahead</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 8, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>It has<br>
+been a difficult design decision, but I‚Äôm going to replace the <a href="http://www.sixthform.info/steve/wordpress/">LaTeXRender WordPress<br>
+Plugin</a> for <a href="http://www.w3.org/Math/">mathML</a> as the<br>
+default TeX-interface for NeverEndingBooks. I will keep LaTeXRender on<br>
+standby as I may have to use exotic packages or commands that iTeX does<br>
+not deliver, but for most math-related posts, MathML will do the job<br>
+nicely (as <a href="http://golem.ph.utexas.edu/category/">the n-category<br>
+cafe</a> shows every day (or even more often)). Not that I stopped being<br>
+a dilettante but I’m going to do most of my writings (including<br>
+blog-posts) using <a href="http://www.literatureandlatte.com/">Scrivener</a> (more on this<br>
+another time) and Scrivener supports <a href="http://fletcher.freeshell.org/wiki/MultiMarkdown">MultiMarkdown</a> and allows exporting to LaTeX and XHTML (using MathML).</p>
+
+<p>I could never have pulled this off in such a short time without <a href="http://golem.ph.utexas.edu/~distler/blog/">Jacques Distler</a><br>
+more or less on constant stand-by (thanks Jacques!). Looking at the<br>
+times his emails were send I have no idea in which time zone he lives<br>
+(let alone sleeps…). So, here a walk-through the changes :</p>
+<p>As<br>
+I’m on WP 2.0.5 I’ll start with Frederick’ <a href="http://www.ibiblio.org/litlfred/mathBlog/projects/itextomml">post</a>. He tells me I have to install first the itex2MML binary as<br>
+explained <a href="http://golem.ph.utexas.edu/~distler/blog/archives/000367.html">by<br>
+Jacques</a> but I find that there is more recent <a href="http://golem.ph.utexas.edu/~distler/blog/itex2MMLcommands.html"><br>
+material</a> and therefore download the most recent imath2MML-package<br>
+and follow the readme. There is a Mac OSX binary but it’s not clear<br>
+for what processor (PPC/Intel/Binary) but a quick mail to Jacques learns<br>
+me that it’s PPC which is fine by me but on the spot he puts a<br>
+universal binary online, so whatever your Mac is you can just download<br>
+the binary, copy it to /usr/local/bin and make sure its chmodded<br>
+755.</p>
+<p>Back to Frederick’s <a href="http://www.ibiblio.org/litlfred/mathBlog/projects/itextomml">post</a>, download and install the plugin itexToMML.php in the usual way<br>
+(fortunately I spot just in time that I have to change one line saying<br>
+where my itex2MML binary is (in Frederick’s file it is NOT the default<br>
+location)). You can verify whether the plugin and itex2MML do what they<br>
+are supposed to do by typing a LaTeX-command in a post and save it. The<br>
+output will not produce the desired formula but have a look at the<br>
+source file and see whether there is some mathML code in it. If so,<br>
+fine! If not, go back and check everything.</p>
+<p>If this works, it is<br>
+“merely” a problem of getting your mathML served. Frederick suggests<br>
+to unpack wordpress_mathML.zip in the wp-includes directory (but you<br>
+better make sure you have made a copy of the original class.php and<br>
+functions-formatting.php files. In the end I decided against this<br>
+approach (that is, to replace only the functions-formatting.php but NOT<br>
+the class.php file). If you have two or more themes you want to<br>
+maintain, it is probably better to change the headers (because this is<br>
+what we have to do to get mathML served) only in those themes which are<br>
+XML-sound. In my case, the Command Line Interface theme most certainly is NOT!!!).</p>
+<p>Go to your<br>
+theme-files and look for the header.php (or similar) file and replace<br>
+the default header by the code in the addendum to <a href="http://golem.ph.utexas.edu/~distler/blog/archives/000367.html"><br>
+this post</a> within php-tags. If you can go to your blog-page then you<br>
+are in good shape and things should work well (apart possibly from<br>
+layout considerations, see below). Of course, in my case i was greeted<br>
+by ” XML “yellow screen of death” (as Jacques calls<br>
+it) and I was convinced I did something wrong, so I tried out several<br>
+useless things for a couple of hours before it dawned on me that the<br>
+reason might just be that my blog-files were not valid XHTML (and the<br>
+new headers are very demanding on serving only well-form XHTML). I had<br>
+to modify all changes I made to sidebars etc. as well as rewrite parts<br>
+of my first posts (I used to take a rather liberal view on writing<br>
+blog-posts, writing a mixture between Markdown and improvised HTML and<br>
+in the process was very lax about closing IMG-tags and the likes).<br>
+But after some time and numerous corrections to the files I got the<br>
+main-page up and running (and even had the mathML served as a readable<br>
+formula) apart from the fact that I barely recognized my own site.</p>
+<p>I printed out source files of the page with and without changed<br>
+headers and couldn‚Äôt find a difference. So, it had to do with the<br>
+CSS-style files, but why on earth would the new headers be picky about<br>
+CSS? But as a last resort, after narrowing the search down to one<br>
+CSS-line, I asked Jacques whether he had an idea what went on. His reply<br>
+will be remembered for quite some time :</p>
+<blockquote><p>A fascinating<br>
+question.  The answer is that it *is* following the CSS directive, but<br>
+in XHTML, ‘body’ is not what you think it is.  ‘body’ is just big enough<br>
+to contain its content. It does not fill the viewport. ‘html’ fills the<br>
+viewport.  The solution (a solution) is described in<br>
+http://golem.ph.utexas.edu/~distler/blog/archives/000203.html
 </p></blockquote>
-<p>Her most recent talk was entitled <a href="http://online.itp.ucsb.edu/online/resident/ouellette2/">To Blog or Not to Blog? That is the Question</a> and you can find  the slides as well as a QuickTime movie of her talk. They even plan to set up a blog for the participants of the workshop. I will surely follow the rest of her course with keen interest!</p>
+<p>Many hours later, I still haven‚Äôt got a clue what<br>
+this is all about, but I blindly followed the hint and surely all<br>
+problems vanished. In short, another day wasted in front of a<br>
+computer-screen.</p>
+<p>At the moment I’m back to old headers and<br>
+will not be writing mathML for some time as I have the vast job ahead to<br>
+validate all my previous posts to XHTML-standards (if not you would see<br>
+more yellows screens of death than anything else. So, here‚Äôs the<br>
+strategy I’ll be taking in the weeks ahead (I’ll sleep on it tonight<br>
+so if any of you think there is a better way, reply quickly)</p>
+<ul>
+<li>rewrite each and every post in proper MultiMarkdown using iTeX for<br>
+the most common math and only resorting to LaTeXRender for exotic things<br>
+(such as Sudoku, Chess, Dvonn) and run these posts through Markdown<br>
+(to get basic HTML and all links in place).</li>
+<li>download these<br>
+files to the WP-database (so that in the CLI-interface you will be able<br>
+to follow all links, but will read all iTeX as TeX-commands (as the<br>
+command line intended after all).</li>
+<li>in the process change all<br>
+broken links to the default permalink-structure (with index.php?p=231 or<br>
+so).</li>
+</ul>
+<p>Clearly, this is a work that will take a couple of<br>
+weeks but it may be fun to reread these old posts and possibly add new<br>
+information about the subjects. When I‚Äôm making these changes, I‚Äôll<br>
+use the new headers so if you are using a smart browser look out for the<br>
+yellow screens. When they happen, either use a dumb browser (such as<br>
+Safari) or go into CLI-interface mode where everything should still<br>
+work. I plan to start with the oldest posts as this seems more fun to<br>
+me.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/writing-blogging/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-and-work-ahead/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-228 post type-post status-publish format-standard hentry category-imath tag-google tag-latex tag-latexrender tag-mac tag-markdown tag-osx tag-ppc tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/">command line interface</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 7, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Way<br>
+back in 1999 I read Neal Stephenson’s pamphlet <a href="http://www.amazon.co.uk/Beginning-Was-Command-Line-Neal-Stephenson/dp/0380815931/sr=8-11/qid=1170864554/ref=pd_ka_11/203-3776750-7074362?ie=UTF8&amp;s=books">In the Beginning ! Was the Command Line</a> and<br>
+decided I should and would have Linux running on my clamshell iBook.<br>
+Needless to say this was (a) a foolish idea and (b) not entirely trivial<br>
+in those dark OS 9-days. Still, I somehow managed with the help op <a href="http://lowendmac.com/ppclinux/index.html">PPC Linux</a> and was<br>
+proudly wearing their T-shirt (at least for a couple of weeks in early<br>
+2000). Fortunately, as a <a href="http://www.kernelthread.com/mac/osx/history.html">brief OS X<br>
+history</a> recalls, OS X was released March 24, 2001 and put an end to<br>
+my Linux-folly and I’m pretty certain even Neal Stephenson is on Mac OSX<br>
+these days.</p>
+<p>Needless to say I couldn’t resist installing the <a href="http://themes.wordpress.net/columns/1-column/1418/cli-10/"><br>
+Wordpress CLI-theme</a> the moment I spotted it! A command line<br>
+interface to your blog! awesome! If you want to have a go at the<br>
+original version, take a look at <a href="http://blog.elinc.ca/rodcli/index.php">Rod McFarland’s blog</a>.<br>
+Just type ‘ls’ to the prompt and you’ll be hooked. Or you can have a<br>
+look at the command line interface of NeverEndingBooks by going to the<br>
+left sidebar and clicking CLI under the ‘Command Line Version’ header<br>
+(don’t be afraid you can always come back by clicking on the<br>
+GUI-interface over there). My design is black on a light-gray background<br>
+and is no where near as cool as the original theme but it was the only<br>
+quick way around some limitations of the CLI-theme.</p>
+<p>The<br>
+CLI-theme operates as a front-end via a small interpreter which draws<br>
+the information directly from the WordPress-database. As a result you<br>
+loose the effect of all post-processing by plugins such as <a href="http://www.michelf.com/projects/php-markdown/">Markdown</a> and <a href="http://www.sixthform.info/steve/wordpress/">LatexRender</a> two of<br>
+the plugins I use most! I could still live with the idea that pure LaTeX<br>
+was served to a CLI-environment between tex-tags, but surely I didn’t<br>
+want to loose all my links! The quick (and extremely dirty) way around<br>
+it was to resubmit the relevant part of the HTML-source files of the<br>
+GUI-frontend posts to the WP-database. And to serve the same LaTeX-gifs<br>
+to the GUI and CLI interface I needed the backgound to be rather light<br>
+gray (taking #BDBDBD gray would have been much nicer wrt. the cool<br>
+rasterized grayed-images but then some of the more recent LaTeX-gifs<br>
+became partially unreadable). Oh, and in the process I had to update the<br>
+permalink structure, thereby wrecking allmost all internal<br>
+reference-links (but I’ll sort them out soon, I promise). </p>
+<p>So, a<br>
+lot of work for a rather meagre result. What do I like about the<br>
+CLI-interface (apart from old time nostalgia)? I really like the<br>
+searching facility. Just type ‘search yourword’ to the prompt and it<br>
+will give you all posts containing that word (much quicker than in the<br>
+GUI-interface) and if you remember at least one word from a post-title,<br>
+feeding it to the prompt will give you the entire post (or a list of<br>
+posts if the same word appears in different posts). Try out typing<br>
+‘Perelman’ to see what I mean. Besides, bots don’t seem to know what to<br>
+do with the CLI-interface so for the few days I had this theme as my<br>
+default theme I was alone on NeverEndingBooks mast of the time (which<br>
+helped a lot having to change that many posts). So, whenever I want to<br>
+have the site to myself I’ll just change the default theme from now<br>
+on.</p>
+<p>Still, I did put back the old GUI as default because the<br>
+CLI-theme still has a few drawbacks. Such as, it is impossible to write<br>
+a sizable comment (not that too many of you do this, but anyway) and<br>
+some other quirks. Still Rod McFarland is working on a version 2 (and<br>
+even set up a <a href="http://code.google.com/p/wordpress-cli/">google-group</a> for<br>
+those who want to code along, and maybe I’ll join the effort) which<br>
+promises a great improvement and I’m rather confident that by version<br>
+3.14 it will be in a state that I’ll have the CLI-interface as my<br>
+default. Until then, I’ll keep up the two front-ends and allow you to<br>
+toggle as you like (your browser will remember your preference).</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/commandline.jpg"></p>
+<p>I realize most of you are youngsters and not of my cpu2<br>
+generation so have a hard time imagining how exiting a command line<br>
+prompt is. Fortunately, Neal Stephenson has made the full text of ‚ÄúIn<br>
+the beginning ! was the command line‚Äù <a href="http://www.cryptonomicon.com/beginning.html">available</a> as a<br>
+free download. Print it out and enjoy!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/command-line-interface/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -321,7 +669,7 @@ We are hoping to create here a space for presentation and archival storage of co
 <span aria-current="page" class="page-numbers current">6</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/7/">7</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/18/">18</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/11/">11</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/7/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -337,7 +685,7 @@ We are hoping to create here a space for presentation and archival storage of co
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">393</span>
+        <span class="ssp-id" style="display:none">228</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

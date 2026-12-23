@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,133 +147,243 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Conway</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7453 post type-post status-publish format-standard hentry category-groups category-math tag-conway tag-monster tag-moonshine tag-norton entry">
+	<div class="post-431 post type-post status-publish format-standard hentry category-groups category-math tag-conway tag-groups tag-mathieu tag-monster tag-moonshine tag-simples tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24/">The defining property of 24</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities-version-20/">Arnold’s trinities version 2.0</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 2, 2018 by lieven	</p>
+		Published June 20, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>From <a href="https://en.wikipedia.org/wiki/24_(number)">Wikipedia on 24</a>:</p>
-<p>“$24$ is the only number whose divisors, namely $1, 2, 3, 4, 6, 8, 12, 24$, are exactly those numbers $n$ for which every invertible element of the commutative ring $\mathbb{Z}/n\mathbb{Z}$ is a square root of $1$. It follows that the multiplicative group $(\mathbb{Z}/24\mathbb{Z})^* = \{ \pm 1, \pm 5, \pm 7, \pm 11 \}$ is isomorphic to the additive group $(\mathbb{Z}/2\mathbb{Z})^3$. This fact plays a role in <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a>.”</p>
-<p>Where did that come from?</p>
-<p>In the original <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">“Monstrous Moonshine” paper by John Conway and Simon Norton</a>, section 3 starts with:</p>
-<p>“It is a curious fact that the divisors $h$ of $24$ are precisely those numbers $h$ for which $x.y \equiv 1~(mod~h)$ implies $x \equiv y~(mod~h)$.”</p>
-<p>and a bit further they even call this fact:</p>
-<p> “our ‘defining property of $24$'”.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/ConwayPicture.jpg"></p>
-<p>The proof is pretty straightforward.</p>
-<p>We want all $h$ such that every unit in $\mathbb{Z}/h \mathbb{Z}$ has order two.</p>
-<p>By the Chinese remainder theorem we only have to check this for prime powers dividing $h$.</p>
-<p>$5$ is a unit of order $4$ in $\mathbb{Z}/16 \mathbb{Z}$.</p>
-<p>$2$ is a unit of order $6$ in $\mathbb{Z}/ 9 \mathbb{Z}$.</p>
-<p>A generator of the cyclic group $(\mathbb{Z}/p\mathbb{Z})^*$ is a unit of order $p-1 &gt; 2$ in $\mathbb{Z}/p \mathbb{Z}$, for any prime number $p \geq 5$.</p>
-<p>This only leaves those $h$ dividing $2^3.3=24$.</p>
-<p>But, what does it have to do with monstrous moonshine?</p>
-<p>Moonshine assigns to elements of the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a> $\mathbb{M}$ a specific subgroup of $SL_2(\mathbb{Q})$ containing a cofinite congruence subgroup</p>
-<p>\[<br>
-\Gamma_0(N) = \{ \begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}~|~a,b,c,d \in \mathbb{Z}, ad-Nbc = 1 \} \]</p>
-<p>for some natural number $N = h.n$ where $n$ is the order of the monster-element, $h^2$ divides $N$ and … $h$ is a divisor of $24$.</p>
-<p>To begin to understand how the defining property of $24$ is relevant in this, take any strictly positive rational number $M$ and any pair of coprime natural numbers $g fixes $M \frac{g}{h}$ if we have that<br>
-\[<br>
-\alpha_{M\frac{g}{h}} \Gamma_0(N) \alpha_{M\frac{g}{h}}^{-1} \subset SL_2(\mathbb{Z}) \]</p>
-<p>For those in the know, $M \frac{g}{h}$ stands for the $2$-dimensional integral lattice<br>
-\[<br>
-\mathbb{Z} (M \vec{e}_1 + \frac{g}{h} \vec{e}_2) \oplus \mathbb{Z} \vec{e}_2 \]<br>
-and the condition tells that $\Gamma_0(N)$ preserves this lattice under base-change (right-multiplication).</p>
-<p>In “Understanding groups like $\Gamma_0(N)$” Conway describes the groups appearing in monstrous moonshine as preserving specific finite sets of these lattices.</p>
-<p>For this, it is crucial to determine all $M\frac{g}{h}$ fixed by $\Gamma_0(N)$.</p>
-<p>\[<br>
-\alpha_{M\frac{g}{h}}.\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} 1 &amp; M \\ 0 &amp; 1 \end{bmatrix} \]</p>
-<p>so we must have that $M$ is a natural number, or that $M\frac{g}{h}$ is a number-like lattice, in Conway-speak.</p>
-<p>\[<br>
-\alpha_{M\frac{g}{h}}.\begin{bmatrix} 1 &amp; 0 \\ N &amp; 1 \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} 1 + \frac{Ng}{Mh} &amp; – \frac{Ng^2}{Mh^2} \\ \frac{N}{M} &amp; 1 – \frac{Ng}{Mh} \end{bmatrix} \]</p>
-<p>so $M$ divides $N$, $Mh$ divides $Ng$ and $Mh^2$ divides $Ng^2$. As $g$ and $h$ are coprime it follows that $Mh^2$ must divide $N$.</p>
-<p>Now, for an arbitrary element of $\Gamma_0(N)$ we have</p>
-<p>\[<br>
-\alpha_{M\frac{g}{h}}.\begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} a + c \frac{Ng}{Mh} &amp; Mb – c \frac{Ng^2}{Mh^2} – (a-d) \frac{g}{h} \\ c \frac{N}{M} &amp; d – c \frac{Ng}{Mh} \end{bmatrix} \]<br>
-and using our divisibility requirements it follows that this matrix belongs to $SL_2(\mathbb{Z})$ if $a-d$ is divisible by $h$, that is if $a \equiv d~(mod~h)$.</p>
-<p>We know that $ad-Nbc=1$ and that $h$ divides $N$, so $a.d \equiv 1~(mod~h)$, which implies $a \equiv d~(mod~h)$ if $h$ satisfies the defining property of $24$, that is, if $h$ divides $24$.</p>
-<p>Concluding, $\Gamma_0(N)$ preserves exactly those lattices $M\frac{g}{h}$ for which<br>
-\[<br>
-1~|~M~|~\frac{N}{h^2}~\quad~\text{and}~\quad~h~|~24 \]</p>
-<p>A first step towards figuring out the <a href="https://lievenlebruyn.github.io/neverendingbooks/looking-for-the-moonshine-picture">Moonshine Picture</a>.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-5772 post type-post status-publish format-standard hentry category-math category-number-theory tag-conway tag-siegel entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/aaron-siegel-on-transfinite-number-hacking/">Aaron Siegel on transfinite number hacking</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published May 16, 2012 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>One of the coolest (pure math) facts in Conway’s book <a href="http://en.wikipedia.org/wiki/On_Numbers_and_Games">ONAG</a> is the explicit construction of the algebraic closure $\overline{\mathbb{F}_2}$ of the field with two elements as the set of all <a href="http://en.wikipedia.org/wiki/Ordinal_number">ordinal numbers</a> smaller than $(\omega^{\omega})^{\omega}$ equipped with nimber addition and multiplication.</p>
-<p>Some time ago we did run a couple of posts on this. In <a href="https://lievenlebruyn.github.io/neverendingbooks/on2-transfinite-number-hacking">transfinite number hacking</a> we recalled Cantor’s ordinal arithmetic and in <a href="https://lievenlebruyn.github.io/neverendingbooks/on2-conways-nim-arithmetics">Conway’s nim arithmetics</a> we showed that Conway’s simplicity rules for addition and multiplication turns the set of all ordinal numbers into a field of characteristic zero : $\mathbb{On}_2$ (pronounced ‘Onto’).</p>
-<p>In the post <a href="https://lievenlebruyn.github.io/neverendingbooks/on2-extending-lenstras-list">extending Lenstra’s list</a> we gave Hendrik Lenstra’s effective construction of the mystery elements $\alpha_p$ (for prime numbers $p$) needed to do actual calculations in $\mathbb{On}_2$. We used SAGE to check the values for $p \leq 41$ and solved the conjecture left in Lenstra’s paper <a href="https://openaccess.leidenuniv.nl/bitstream/handle/1887/2125/346_027.pdf?sequence=1">Nim multiplication</a>  that $(\omega^{\omega^{13}})^{43} = \omega^{\omega^7} + 1$ and determined $\alpha_p$ for $p \leq 67$.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/aaronsiegel.jpg" align="right" hspace="10"><br>
-Aaron Siegel has now dramatically extended this and calculated the $\alpha_p$ for all primes $p \leq 181$. He mails :</p>
-<p>“thinking about the problem I figured it shouldn’t be too hard to write a dedicated program for it.  So I threw together some Java code and… pushed the table up to p = 181!  You can see the results below.  Q(f(p)), excess, and alpha_p are all as defined by Lenstra.  The “t(sec)” column is the number of seconds the calculation took, on my 3.4GHz iMac.  The most difficult case, by far, was p = 167, which took about five days.</p>
-<p>I’m including results for all p  1.  (190 = 2 x 5 x 19, and alpha_19 has excess 4.)  This seems to have a significant effect on the excess of alpha_191.  I’ve tried it for every excess up to m = 274, and for all powers of 2 up to m = 2^32.  No luck.”</p>
-<p>Aaron is  writing a book on combinatorial game theory (to be published in the AMS GSM series, hopefully later this year) and will include details of these computations. For the impatient, here’s his list</p>
+			<p>Arnold has written a follow-up to the paper mentioned <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">last time</a> called <a href="http://www.pdmi.ras.ru/~arnsem/Arnold/Polymath.ps.gz">“Polymathematics : is mathematics a single science or a set of arts?”</a> (or <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/ArnoldPolymathics.pdf">here</a> for a (huge) PDF-conversion).</p>
+<p>On page 8 of that paper is a nice summary of his 25 trinities :</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/list1.jpg"><br>
-</center><br>
-<center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/list2.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/arnoldv2.jpg"><br>
 </center>
+<p>I learned of this newer paper from a comment by <a href="http://math.univ-lyon1.fr/~chapoton/">Frederic Chapoton</a> who maintains a <a href="http://math.univ-lyon1.fr/~chapoton/trinites.html">nice webpage</a> dedicated to trinities.</p>
+<p>In his list there is one trinity on sporadic groups :</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity1.jpg" align="center"></p>
+<p>where $F_{24} $ is the <a href="http://en.wikipedia.org/wiki/Fischer_group">Fischer simple group</a> of order $2^{21}.3^{16}.5^2.7^3.11.13.17.23.29 = 1255205709190661721292800 $, which is the third largest sporadic group (the two larger ones being the <a href="http://en.wikipedia.org/wiki/Baby_Monster_group">Baby Monster</a> and the <a href="http://en.wikipedia.org/wiki/Monster_group">Monster</a> itself).</p>
+<p>I don’t know what the rationale is behind this trinity. But I’d like to recall the (Baby)Monster history as a warning against the trinity-reflex. Sometimes, there is just no way to extend a <strong>would be</strong> trinity.</p>
+<p>The story comes from Mark Ronan’s book <a href="http://www.maa.org/reviews/SymmetryMonster.html">Symmetry and the Monster</a> on page 178.</p>
+<blockquote><p>Let’s remind ourselves how we got here. A few years earlier, <a href="http://en.wikipedia.org/wiki/Bernd_Fischer">Fischer</a> has created his ‘transposition’ groups Fi22, Fi23, and Fi24. He had called them M(22), M(23), and M(24), because they were related to Mathieu’s groups M22,M23, and M24, and since he used Fi22 to create his new group of mirror symmetries, he tentatively called it $M^{22} $.<br>
+It seemed to appear as a cross-section in something even bigger, and as this larger group was clearly associated with Fi24, he labeled it $M^{24} $. Was there something in between that could be called $M^{23} $? <br>
+Fischer visited Cambridge to talk on his new work, and Conway named these three potential groups the <strong>Baby Monster</strong>, the <strong>Middle Monster</strong>, and the<strong> Super Monster</strong>. When it became clear that the Middle Monster didn’t exist, Conway settled on the names Baby Monster and Monster, and this became the standard terminology.</p></blockquote>
+<p>Marcus du Sautoy’s account in <a href="http://findingmoonshine.blogspot.com/">Finding Moonshine</a> is slightly different. He tells on page 322 that the Super Monster didn’t exist. Anyone knowing the factual story?</p>
+<blockquote><p>Some mathematical trickery later revealed that the Super Monster was going to be impossible to build: there were certain features that contradicted each other. It was just a mirage, which vanished under closer scrutiny. But the other two were still looking robust. The Middle Monster was rechristened simply the Monster.</p></blockquote>
+<p>And, the inclusion diagram of the sporadic simples tells yet another story.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sporadics.jpg"><br>
+</center>
+<p>Anyhow, this inclusion diagram is helpful in seeing the three generations of the <strong>Happy Family</strong> (as well as the <strong>Pariahs</strong>) of the <a href="http://en.wikipedia.org/wiki/Sporadic_group">sporadic groups</a>, terminology invented by <a href="http://www.math.lsa.umich.edu/~rlg/">Robert Griess</a> in his 100+p Inventiones paper on the construction of the Monster (which he liked to call, for obvious reasons, the Friendly Giant denoted by FG).<br>
+The happy family appears in Table 1.1. of the introduction.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Griess.jpg"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/happyfamily.jpg" width="400"><br>
+</center>
+<p>It was this picture that made me propose the trinity on the left below in the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">previous post</a>. I now like to add another trinity on the right, and, the connection between the two is clear.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity2.jpg" width="100%"></p>
+<p>Here $Golay $ denotes the extended binary <a href="http://en.wikipedia.org/wiki/Binary_Golay_code">Golay code</a> of which the Mathieu group $M_{24} $ is the automorphism group. $Leech $ is of course the 24-dimensional <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> of which the automorphism group is a double cover of the Conway group $Co_1 $. $Griess $ is the <a href="http://en.wikipedia.org/wiki/Griess_algebra">Griess algebra</a> which is a nonassociative 196884-dimensional algebra of which the automorphism group is the Monster.</p>
+<p>I am aware of a construction of the Leech lattice involving the quaternions (the icosian construction of chapter 8, section 2.2 of <a href="http://acronyms.thefreedictionary.com/SPLAG">SPLAG</a>). Does anyone know of a construction of the Griess algebra involving octonions???</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/aaron-siegel-on-transfinite-number-hacking/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities-version-20/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-4055 post type-post status-publish format-standard hentry category-games tag-conway tag-finite-fields tag-nim tag-nimbers tag-onag tag-transfinite-numbers entry">
+	</div><div class="post-430 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-brain tag-conway tag-differential tag-galois tag-geometry tag-groups tag-hexagonal tag-hyperbolic tag-klein tag-manin tag-mathieu tag-modular tag-monster tag-symmetry tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/n-dimensional-and-transfinite-nimbers/">n-dimensional and transfinite Nimbers</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/">Arnold’s trinities</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 8, 2011 by lieven	</p>
+		Published June 17, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Today, we will expand the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/how-to-play-nimbers.html">game of Nimbers</a> to higher dimensions and do some transfinite Nimber hacking.</p>
-<p>In our identification between $\mathbb{F}_{16}^* $ and 15-th roots of unity, the number 8 corresponds to $\mu^6 $, whence $\sqrt{8}=\mu^3=14 $. So, if we add a stone at the diagonal position (14,14) to the Nimbers-position of last time</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers5.jpg"></p>
-<p>we get a position of Nim-value 0, that is, winnable for the second player. In fact, this is a universal Nimbers-truth :</p>
-<p><strong>Either the 2nd player wins a Nimbers-position, or one can add one stone to the diagonal such that it becomes a 2nd player win.</strong></p>
-<p>The proof is elementary : choose a Fermat 2-power such that all stones have coordinates smaller than $2^{2^n} $. If the Nim-value of the position isn’t zero, it corresponds to a unit $\alpha \in \mathbb{F}_{2^{2^n}}^* $. Now,the Frobenius map $x \mapsto x^2 $ is an automorphism of any finite field of characteristic two, so the square root $\sqrt{\alpha} $ also belongs to $\mathbb{F}_{2^{2^n}} $, done!</p>
-<p><strong>3-dimensional Nimbers</strong> is played in the first octant of the integral lattice $\mathbb{Z}^3 $ by placing a finite number of balls at places $~(a,b,c) \in \mathbb{N}^3 $ with $abc \geq 1 $.</p>
-<p>Moves are defined by replacing the rectangular-rule of the two-dimensional version by the cuboid-rule : take a cuboid with faces parallel to the coordinate planes whose corner of maximal distance from the origin is one of the balls in the position. Remove that ball and add new balls to the unoccupied corners and remove balls at occupied corners.</p>
-<p>Here, we allow the corner-points to have zero as some of its coordinates, but these balls are considered dead in the game. As in the two-dimensional game, this cuboid-rule encompasses several legal moves depending on the number of corners in the cuboid having zero-coordinates.</p>
-<p>Again, it follows by induction that the Nim-value of a ball placed at position $~(a,b,c) $ is equal to the Nim-multiplication $a \otimes b \otimes c $ and we can calculate the Nim-value of a 3-dimensional Nimbers-position by computing in a suitable field $\mathbb{F}_{2^{2^n}} $. (The extension to higher dimensions is now obvious)</p>
-<p>Does 3-dimensional Nimbers satisfy the ‘universal truth’, that is, can one make any position a 2nd player win by adding at most one stone to the body-diagonal?</p>
-<p>The previous argument fails. As $\mathbb{F}_4^* $ is the cyclic group of order three, the 3rd roots of unity in $\overline{\mathbb{F}_2} $ correspond to the numbers 1,2 and 3, so the map $x \mapsto x^3 $ cannot be a bijection on any of the finite fields $\mathbb{F}_{2^{2^n}} $.</p>
-<p>But then, perhaps, a third root is added by going to a larger such field $\mathbb{F}_{2^{2^N}} $? Well, not quite. Take for example 2, then $\sqrt[3]{2} \notin \mathbb{F}_{2^{2^N}} $. (2 has order 3 in $\mathbb{F}_4 $ and so its 3rd root must have order 9, but 9 does not divide any number of the form $2^{2^N}-1 $ as the Fermat-powers mod 9 can only be 4 or 7).</p>
-<p>In fact one can show that this also holds for any number not in the image of the cubing-map in some $\mathbb{F}_{2^{2^n}} $ as</p>
-<p>$\mathbb{N}={ 0,1,2,\ldots } = \cup_N \mathbb{F}_{2^{2^N}} $</p>
-<p>with Nim-addition and multiplication is the quadratic closure of $\mathbb{F}_2 $ (see for example ONAG).</p>
-<p>The situation changes if we allow ourself to play <strong>transfinite Nimbers</strong>, with the same rules as before but now we allow the stone, balls etc. to be placed at points of which the coordinates are not restricted to $\mathbb{N}_+ = \{ 1,2,3,\ldots \} $ but may vary over $[\beta]_+ $ for some ordinal $\beta $ where $[\beta]_+=\{ 1,2,\ldots,\omega,\omega+1,\ldots \} $ is the set of all ordinals smaller than $\beta $.</p>
-<p>In transfinite 3-dimensional Nimbers the ‘universal truth’ still holds, provided we play it on a cube of sizes $[\omega^{\omega}]_+ $. In particular we have that $\sqrt[3]{2}=\omega $ by the simplicity rule (see ONAG or the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/on2-conways-nim-arithmetics.html">Conway’s nim-arithmetic post</a>)</p>
-<p>In general, n-dimensional transfinite Nimbers played on an n-gid of sizes $[\omega^{\omega^{\omega}}]_+ $ satisfies the universal truth : either a position is a 2nd player win or it becomes one by adding one n-ball to a diagonal position! (this follows immediately because $[\omega^{\omega^{\omega}}] $ with Nim-addition and multiplication is isomorphic to the algebraic closure of $\mathbb{F}_2 $).</p>
-<p>2-dimensional transfinite Nimbers is still pretty playable. Below a position on a $\omega.2 $-board with stones as positions $~(2,2),(4,\omega),(\omega+2,\omega+3) $ and $~(\omega+4,\omega+1) $</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/nimbers6.jpg"></p>
-<p>Give a winning move for the first player!</p>
+			<p><img decoding="async" src="http://www.fields.utoronto.ca/programs/scientific/96-97/arnold/arnold.jpg" hspace="10" style="float:left;margin-right:10px;">Referring to the triple of exceptional Galois groups $L_2(5),L_2(7),L_2(11) $ and its connection to the Platonic solids I <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">wrote</a> : “It sure seems that surprises often come in triples…”. Briefly I considered replacing triples by trinities, but then, I didnt want to sound too mystic…</p>
+<p>David Corfield of the <a href="http://golem.ph.utexas.edu/category/2008/06/the_mathematical_sublime.html">n-category cafe</a> and <a href="http://dialinf.wordpress.com/2008/06/11/the-sublime/">a dialogue on infinity</a> (and perhaps other blogs I’m unaware of) pointed me to the paper <a href="http://www.pdmi.ras.ru/~arnsem/Arnold/arnlect2.ps.gz">Symplectization, complexification and mathematical trinities</a> by <a href="http://en.wikipedia.org/wiki/Vladimir_Arnold">Vladimir I. Arnold</a>. (Update : <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/ArnoldTrinities.pdf">here</a> is a PDF-conversion of the paper)</p>
+<p>The paper is a write-up of the second in a series of three lectures Arnold gave in june 1997 at the meeting in the <a href="http://www.fields.utoronto.ca/">Fields Institute</a> dedicated to his 60th birthday. The goal of that lecture was to explain some mathematical dreams he had.</p>
+<blockquote><p>The next dream I want to present is an even more fantastic set of theorems and conjectures. Here I also have no theory and actually the ideas form a kind of religion rather than mathematics.<br>
+The key observation is that in mathematics one encounters many trinities. I shall present a list of examples. The main dream (or conjecture) is that all these trinities are united by some rectangular “commutative diagrams”.<br>
+I mean the existence of some “functorial” constructions connecting different trinities. The knowledge of the existence of these diagrams provides some new conjectures which might turn to be true theorems.
+</p></blockquote>
+<p>Follows a list of 12 trinities, many taken from Arnold’s field of expertise being differential geometry. I’ll restrict to the more algebraically inclined ones.</p>
+<p><strong>1 :</strong> “The first trinity everyone knows is”</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity3.jpg"></p>
+<p>where $\mathbb{H} $ are the Hamiltonian <a href="http://en.wikipedia.org/wiki/Quaternion">quaternions</a>. The trinity on the left may be natural to differential geometers who see real and complex and hyper-Kaehler manifolds as distinct but related beasts, but I’m willing to bet that most algebraists would settle for the trinity on the right where $\mathbb{O} $ are the <a href="http://en.wikipedia.org/wiki/Octonion">octonions</a>.</p>
+<p><strong>2 :</strong> The next trinity is that of the exceptional Lie algebras <a href="http://en.wikipedia.org/wiki/E6_(mathematics)">E6</a>, <a href="http://en.wikipedia.org/wiki/E7_(mathematics)">E7</a> and <a href="http://en.wikipedia.org/wiki/E8_(mathematics)">E8</a>.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity4.jpg"></p>
+<p>with corresponding Dynkin-Coxeter diagrams</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/dynkins.jpg"></p>
+<p>Arnold has this to say about the apparent ubiquity of Dynkin diagrams in mathematics.</p>
+<blockquote><p>Manin told me once that the reason why we always encounter this list in many different mathematical classifications is its presence in the hardware of our brain (which is thus unable to discover a more complicated scheme). <br>
+I still hope there exists a better reason that once should be discovered.</p></blockquote>
+<p>Amen to that. I’m quite hopeful human evolution will overcome the limitations of Manin’s brain…</p>
+<p><strong>3 :</strong> Next comes the Platonic trinity of the <a href="http://en.wikipedia.org/wiki/Tetrahedron">tetrahedron</a>, <a href="http://en.wikipedia.org/wiki/Cube">cube</a> and <a href="http://en.wikipedia.org/wiki/Dodecahedron">dodecahedron</a></p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity5.jpg"></p>
+<p></p><center><br>
+<img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/240px-Tetrahedron.svg.png" width="200"> <img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/240px-Hexahedron.svg.png" width="200"><img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/6/66/POV-Ray-Dodecahedron.svg/240px-POV-Ray-Dodecahedron.svg.png" width="200"><br>
+</center>
+<p>Clearly one can argue against this trinity as follows : a tetrahedron is a bunch of triangles such that there are exactly 3 of them meeting in each vertex, a cube is a bunch of squares, again 3 meeting in every vertex, a dodecahedron is a bunch of pentagons 3 meeting in every vertex… and we can continue the pattern. What should be a bunch a hexagons such that in each vertex exactly 3 of them meet? Well, only one possibility : it must be the <a href="http://en.wikipedia.org/wiki/Hexagonal_tiling">hexagonal tiling</a> (on the left below). And in normal Euclidian space we cannot have a bunch of septagons such that three of them meet in every vertex, but in hyperbolic geometry this is still possible and leads to the <a href="http://math.ucr.edu/home/baez/klein.html">Klein quartic</a> (on the right). Check out this wonderful post by John Baez for more on this.</p>
+<p></p><center><br>
+<img decoding="async" src="http://math.ucr.edu/home/baez/KleinDualInsideOut.gif" width="300"><br>
+</center>
+<p><strong>4 :</strong> The trinity of the rotation symmetry groups of the three Platonics</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity6.jpg"></p>
+<p>where $A_n $ is the <a href="http://en.wikipedia.org/wiki/Alternating_group">alternating group</a> on n letters and $S_n $ is the <a href="http://en.wikipedia.org/wiki/Symmetric_group">symmetric group</a>.</p>
+<p>Clearly, any rotation of a Platonic solid takes vertices to vertices, edges to edges and faces to faces. For the tetrahedron we can easily see the 4 of the group $A_4 $, say the 4 vertices. But what is the 4 of $S_4 $ in the case of a cube? Well, a cube has 4 body-diagonals and they are permuted under the rotational symmetries. The most difficult case is to see the $5 $ of $A_5 $ in the dodecahedron. Well, here’s the solution to this riddle</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cubedode.jpg"><br>
+</center>
+<p>there are exactly 5 inscribed cubes in a dodecahedron and they are permuted by the rotations in the same way as $A_5 $.</p>
+<p><strong>7 :</strong> The seventh trinity involves complex polynomials in one variable</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity7.jpg"></p>
+<p>the Laurant polynomials and the <strong>modular polynomials</strong> (that is, rational functions with three poles at 0,1 and $\infty $.</p>
+<p><strong>8 :</strong> The eight one is another beauty</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity8.jpg"></p>
+<p>Here ‘numbers’ are the ordinary complex numbers $\mathbb{C} $, the ‘trigonometric numbers’ are the quantum version of those (aka q-numbers) which is a one-parameter deformation and finally, the ‘elliptic numbers’ are a two-dimensional deformation. If you ever encountered a Sklyanin algebra this will sound familiar.</p>
+<p>This trinity is based on a paper of Turaev and Frenkel and I must come back to it some time…</p>
+<p>The paper has some other nice trinities (such as those among Whitney, Chern and Pontryagin classes) but as I cannot add anything sensible to it, let us include a few more algebraic trinities. The first one attributed by Arnold to <a href="http://en.wikipedia.org/wiki/John_McKay_(mathematics)">John McKay</a></p>
+<p><strong>13 :</strong> A trinity parallel to the exceptional Lie algebra one is</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity9.jpg"></p>
+<p>between the 27 straight lines on a cubic surface, the 28 bitangents on a quartic plane curve and the 120 tritangent planes of a canonic sextic curve of genus 4.</p>
+<p><strong>14 :</strong> The exceptional Galois groups</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity10.jpg"></p>
+<p>explained <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">last time</a>.</p>
+<p><strong>15 :</strong> The associated curves with these groups as symmetry groups (as in the previous post)</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity11.jpg"></p>
+<p>where the ? refers to the mysterious genus 70 curve. I’ll check with one of the authors whether there is still an embargo on the content of this paper and if not come back to it in full detail.</p>
+<p><strong>16 :</strong> The three generations of <a href="http://en.wikipedia.org/wiki/Sporadic_group">sporadic groups</a></p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity12.jpg"></p>
+<p><strong>Do you have other trinities you’d like to worship?</strong></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/n-dimensional-and-transfinite-nimbers/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-422 post type-post status-publish format-standard hentry category-imath tag-blogging tag-conway tag-dedekind tag-manin tag-mathieu tag-monster tag-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/bloomsday-2-bistromath/">bloomsday 2 : BistroMath</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 16, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Exactly <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/bloomsday-end.html">one year ago</a> this blog was briefly renamed <strong>MoonshineMath</strong>. The concept being that it would focus on the mathematics surrounding the monster group &amp; moonshine. Well, I got as far as the Mathieu groups…</p>
+<p>After a couple of months, I changed the name back to neverendingbooks because I needed the freedom to post on any topic I wanted. I know some people preferred the name MoonshineMath, but so be it, anyone’s free to borrow that name for his/her own blog.</p>
+<p>Today it’s bloomsday again, and, as I’m a cyclical guy, I have another idea for a conceptual blog : <strong>the bistromath chronicles</strong> (or something along this line).</p>
+<p>Here’s the relevant section from the <a href="http://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy">Hitchhikers guide</a></p>
+<blockquote><p><strong>Bistromathics</strong> itself is simply a revolutionary new way of understanding the behavior of numbers. … <br>
+Numbers written on restaurant checks within the confines of restaurants do not follow the same mathematical laws as numbers written on any other pieces of paper in any other parts of the Universe.<br>
+This single statement took the scientific world by storm. It completely revolutionized it.So many mathematical conferences got hold in such good restaurants that many of the finest minds of a generation died of obesity and heart failure and the science of math was put back by years.
+</p></blockquote>
+<p>Right, so what’s the idea? Well, on <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-n-category-cafe.html">numerous occasions</a> Ive stated that any math-blog can only survive as a group-blog. I did approach a lot of people directly, but, as you have noticed, without too much success… Most of them couldnt see themselves contributing to a blog for one of these reasons : it costs too much energy and/or it’s way too inefficient. They say : career-wise there are far cleverer ways to spend my energy than to write a blog. And… there’s no way I can argue against this.</p>
+<p>Whence plan B : set up a group-blog for a fixed amount of time (say one year), expect contributors to write one or two series of about 4 posts on their chosen topic, re-edit the better series afterwards and turn them into a book.</p>
+<p>But, in order to make a coherent <a href="http://online.itp.ucsb.edu/online/resident/ouellette5/">book proposal</a> out of blog-post-series, they’d better center around a common theme, whence the <strong>BistroMath</strong> ploy. Imagine that some of these forgotten “restaurant-check-notes” are discovered, decoded and explained. Apart from the mathematics, one is free to invent new recepies or add descriptions of restaurants with some mathematical history, etc. etc.</p>
+<p>One possible scenario (but I’m sure you will have much better ideas) : part of the <a href="http://www.msri.org/publications/ln/msri/1997/ldt/conway/1/banner/04.html">knotation</a> is found on a restaurant-check of some Italian restaurant. This allow to explain Conway’s theory of rational tangles, give the perfect way to cook spaghetti to experiment with tangles and tell the history of Manin’s Italian restaurant in Bonn where (it is rumoured) the 1998 Fields medals were decided…</p>
+<p>But then, there is no limit to your imagination as long as it somewhat fits within the framework. For example, I’d love to read the transcripts of a chat-session in SecondLife between Dedekind and Conway on the construction of real numbers… I hope you get the drift.</p>
+<p>I’m not going to rename neverendingbooks again, but am willing to set up the BistroMath blog provided</p>
+<ul>
+<li>Five to ten people are interested to participate</li>
+<li>At least one book-editor shows an interest<br>
+<color>update : (16/06) contacted by first publisher</color></li>
+</ul>
+<p>You can leave a comment or, if you prefer, contact me via email (if you’re human you will have no problem getting my address…).</p>
+<p>Clearly, people already blogging are invited and are allowed to cross-post (in fact, that’s what I will do if it ever gets so far). Finally, if you are not willing to contribute blog-posts but like the idea and are willing to contribute to it in any other way, we are still auditioning for <strong>chanting monks</strong></p>
+<blockquote><p>The small group of monks who had taken up hanging around the major research institutes singing strange chants to the effect that the Universe was only a figment of its own imagination were eventually given a street theater grant and went away.
+</p></blockquote>
+<p>And, if you do not like this idea, there will be another bloomsday-idea next year…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/bloomsday-2-bistromath/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-415 post type-post status-publish format-standard hentry category-games tag-arxiv tag-conway tag-elkies tag-games entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/surreal-numbers-chess/">Surreal numbers &amp; chess</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 8, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Most chess programs are able to give a numerical evaluation of a position. For example, the position below is considered to be worth +8.7 with white to move, and, -0.7 with black to move (by a certain program). But, if one applies <strong>combinatorial game theory</strong> as in John Conway’s <a href="http://www.alibris.co.uk/booksearch?qwork=4836952&amp;matches=25&amp;author=Conway%2C+John+Horton&amp;browse=1&amp;cm_sp=works*listing*title">ONAG</a> and the Berlekamp-Conway-Guy masterpiece <a href="http://www.alibris.co.uk/booksearch?qwork=7245998&amp;matches=42&amp;author=Conway%2C+John+Horton&amp;browse=1&amp;cm_sp=works*listing*title">Winning Ways for your Mathematical Plays</a> it will turn out that the position can be proved to have an <strong>infinitesimal</strong> advantage for white…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/chesssurreal1.jpg" align="center"></p>
+<p>So, what do we mean by this? First some basic rules of combinatorial game theory. To start, we evaluate a position without knowing which player has the move. A <strong>zero-game</strong> is by definition a position in which neither player has a good move, that is, any move by either player quickly leads to losing the game. Hence, a zero-game is a position in which the second player to move wins.</p>
+<p>What is the chess-equivalent of a zero-position game? A position in which neither player has a good move is called a <a href="http://en.wikipedia.org/wiki/Zugzwang">Mutual Zugzwang</a> in chess literature. An example is given by the above position, if we restrict attention only to the 4 pieces in the upper right-hand corner and forget the rest. We don’t know who has the move, but, White cannot move at all and Black cannot move the King or Bishop without losing the Bishop and allowing White to promote the pawn and win quickly. In CGT-parlance, the upper-right position has value $\{ \emptyset | \emptyset \} = 0 $ where the left options denote the White moves and the right options the Black moves.</p>
+<p>All other values are determined by recursion. For example, consider a position in which White has just one move left before the sitution is again a Mutual Zugzwang, and, Black has no good move whatsoever. After white’s move, the position will again be a zero-position and Black has no options, so the value of this position would be denoted by $\{ 0 | \emptyset \} $ and we call the value of this position to be $+1 $. Similarly, if white has no options and black has one final move to make, the position would be considered to have value $\{ \emptyset | 0 \}= -1 $.</p>
+<p>Clearly, these are just the three easiest game-values to have and the real kick comes further down the road when one can prove by recursion that some games have non-integer values (such as $\{ 0 | 1 \} = \frac{1}{2} $ for a position in which white has one move to get to a mutual zugzwang and black has a move leading to a position of value $+1 $ (defined as before)), or non-number values such as $\ast = \{ 0 | 0 \} $ where both white and black’s best move is to get to a mutal zugzwang. Game-values such as $\ast $ are called fuzzy (or confused with zero) and are defined by the property that the first player to move wins.</p>
+<p>Similarly, positive game-values are those positions where White wins, independent of who has the move and negatives are those that Black wins. There is a whole menagery of game-values and the <a href="http://www.amazon.co.uk/Winning-Ways-Your-Mathematical-Plays/dp/1568811306/">WinningWays-booklets</a> give an example based introduction to this fascinating theory.</p>
+<p>Brief as this introduction was, it will allow us to determine the <strong>exact</strong> value of the position in the above diagram. We know already that we can forget about the right-hand upper corner (as this is a zero-position) and concentrate attention to the left-hand side of the board.</p>
+<p>It is easy to see that neither Knight can move without loosing quickly, nor can the pawns on a5 and b7. That is, white has just 2 options : either <strong>c3-c4</strong> (quickly loosing after d5xc4 2. d3xc4,d4-d3 3. Nc1xd3,Na1-b3) or, and this is the only valid option <strong>c3xd4</strong> leading to the position on the left below. Black has only one valid move : <strong>d4xc3</strong> leading to the position on the right below.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/surreal2.jpg"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/surreal3.jpg"></p>
+<p>Clearly, the left-diagram has value 0 as it is a mutual Zugzwang. The position on the right takes a moment’s thought : White has one move left <strong>d3-d4</strong> leading to a 0-position, whereas black has one move <strong>d5-d4</strong> leading to a position of value -1 (as black still has one move left d6-d5, whereas white has none). That is, the CGT-value of the right-hand position is $\{ 0 | -1 \} $ and therefore, the value of the starting position is precisely equal to</p>
+<p>\[ \{ 0 | \{ 0 | -1 \} \} = +_{1} \]</p>
+<p>(called <strong>tiny-one</strong> among ONAGers)</p>
+<p>It can be shown that $+_1 $ has a positive value (that is, White wins independently of who has the first move) but smaller than any positive number-valued games!</p>
+<p><a href="http://www.math.harvard.edu/~elkies/">Noam Elkies</a> has written a beautiful paper <a href="http://arXiv.org/abs/math/9905198">On numbers and endgames: Combinatorial game theory in chess endgames</a> containing many interesting examples (the example above is an adaptation of his diagram9).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/surreal-numbers-chess/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-413 post type-post status-publish format-standard hentry category-stories tag-conway tag-modular tag-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-easter-egg-race/">Monstrous Easter Egg Race</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 23, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here’s a sweet Easter egg for you to crack : a mysterious message from none other than the discoverer of Monstrous Moonshine himself…</p>
+<blockquote>
+<pre>
+<strong>From:</strong>  mckayj@Math.Princeton.EDU
+<strong>Date:</strong>  Mon 10 Mar 2008 07:51:16 GMT+01:00
+<strong>To:</strong>    lieven.lebruyn@ua.ac.be
+
+The secret of Monstrous Moonshine and the universe.
+
+
+Let  j(q) = 1/q + 744 + sum( c[k]*q^k,k&gt;=1) be the Fourier expansion
+at oo of the elliptic modular function.
+
+Compute sum(c[k]^2,k=1..24) modulo 70
+
+Background: w_25 of page x of the preface of Conway/Sloane book SPLAG
+
+Also in Chapter 27:
+The automorphism group of the 26-dimensional Lorentzian lattice
+The Weyl vector w_25 of section 2.
+
+Jm
+</pre>
+</blockquote>
+<p>I realize that all of you will feel frustrated by the fact that most university libraries are closed today and possibly tomorrow, hence some help with the background material.</p>
+<p>SPLAG of course refers to the cult-book <a href="http://www.research.att.com/~njas/doc/splag.html">Sphere Packings, Lattices and Groups</a>.</p>
+<p>26-dimensional Lorentzian space $\mathbb{R}^{25,1} $ is 26-dimensional real space equipped with the norm-map</p>
+<p>$|| \vec{v} || = \sum_{i=1}^{25} v_i^2 – v_{26}^2 $</p>
+<p>The Weyl vector $\vec{w}_{25} $ is the norm-zero vector in $\mathbb{R}^{25,1} $</p>
+<p>$\vec{w}_{25} = (0,1,2,3,4,\ldots,22,23,24,70) $ (use the numerical fact that $1^2+2^2+3^2+\ldots+24^2=70^2 $)</p>
+<p>The relevance of this special vector is that it gives a one-line description for one of the most mysterious objects around, the 24-dimensional <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech Lattice</a> $L_{24} $. In fact</p>
+<p>$L_{24} = \vec{w}^{\perp}/\vec{w} $ with $\vec{w}^{\perp} = { \vec{x} \in \Pi_{25,1}~:~\vec{x}.\vec{w}=0 } $</p>
+<p>where $\Pi_{25,1} $ is the unique even unimodular lattice in $\mathbb{R}^{25,1} $. These facts amply demonstrate the moonshine nature of the numbers 24 and 70. Apart from this, the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-mckay-thompson-series.html">previous post</a> may also be of use.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/monstrous-easter-egg-race/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -287,7 +397,7 @@ Aaron Siegel has now dramatically extended this and calculated the $\alpha_p$ fo
 <span aria-current="page" class="page-numbers current">10</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/11/">11</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/26/">26</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/11/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -303,7 +413,7 @@ Aaron Siegel has now dramatically extended this and calculated the $\alpha_p$ fo
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">4055</span>
+        <span class="ssp-id" style="display:none">413</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

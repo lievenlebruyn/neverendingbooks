@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,164 +147,272 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>mac</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-254 post type-post status-publish format-standard hentry category-imath tag-geometry tag-latex tag-mac tag-moduli tag-noncommutative tag-osx entry">
+	<div class="post-147 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-google tag-mac entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mylife300dpi/">MyLife@300dpi</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/my-first-scraper/">my first scraper</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 20, 2006 by lieven	</p>
+		Published April 2, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Three years ago I did spend three weeks next to my Canonscan, painstakingly scanning all individual pages of every preprint I ever wrote. Next, I converted every page to PDF, resized it (in order to control the size) and bundled them into PDF-files. A typical preprint would take me roughly three quarters of an hour and the final result was mediocre. For example, here a blown-up sample from the original 1992 ‘Moduli<br>
-spaces of right ideals of the Weyl algebra’ -preprint, resulting in a 1.7Mb PDF-file</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/vroegerscan.jpg"></p>
-<p>Recentlty, the department bought a Ricoh-copier which makes scanning a lot more fun. To scan a preprint at 300dpi and convert it into a single PDF-file takes under a minute (actually, downloading the file using a web-interface takes longer…). For this particular preprint, the resulting PDF-file took up 1.2Mb and looks a lot nicer</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/nuscan.jpg"></p>
-<p>Still, 1.2Mb is a huge file but converting it to a <a href="http://www.djvuzone.org/">DjVu</a>-file (DjVu=deja vu) using the handy <a href="http://any2djvu.djvuzone.org/">Any2DjVu Service</a> gives us a mere 236Kb file which comes a lot closer to the filesize of a PDFLaTeX-file and the output is still very legible</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/djvuscan.jpg"></p>
-<p>So, I decided to rescan my entire life at 300dpi and convert it into DjVu. Next, I got the MOPP-package (MOPP = My Online Publications Page) working using the instructions from <a href="http://www.zib.de/koch/mopp/howto.html">this page</a> and some obvious MacOSX-modifications (if I can do it, so can you but perhaps I’ll write up the details in another post, just to remind myself). You can see the result at my <a href="http://www.math.ua.ac.be/~lebruyn/">homepage</a>. I’ll update the latter one regularly (there are still some preprints missing, as are all my courses etc. and cross-references) and only afterwards I’ll update my homepage again. So far there is 250Mb to download (including all versions of the noncommutative geometry@n book, including the published ones…) so this should keep you busy for a while…</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/arxivRA.jpg" style="float:left;margin-right:10px;">  As<br>
+far as I know (but I am fairly ignorant) the <a href="http://www.arxiv.org/" target="_blank" rel="noopener">arXiv</a> does not<br>
+provide <i>RSS feeds</i> for a particular section, say <a href="http://www.arxiv.org/list/math.RA/recent" target="_blank" rel="noopener">mathRA</a>. Still it would be a good idea for anyone<br>
+having a <i>news aggregator</i> to follows some weblogs and<br>
+news-channels having RSS syndication. So I decided to write one as my<br>
+first Perl-exercise and to my own surprise I have after a few hours work<br>
+a prototype-scraper for <i>math.RA</i>. It is not yet perfect, I still<br>
+have to convert the local URLs to global URLs so that they can be<br>
+clicked and at the moment I have only collected the titles, authors and<br>
+abstract-links whereas it would make more sense to include the full<br>
+abstract in the RSS feed, but give me a few more days…<br> The<br>
+basic idea is fairly simple (and based on an <a href="http://www.oreillynet.com/pub/a/javascript/excerpt/spiderhacks_chap01/index.html" target="_blank" rel="noopener">O\’Reilly hack</a>).<br>
+One uses the <a href="http://search.cpan.org/~autrijus/Template-Extract-0.36/lib/Template/Extract.pm" target="_blank" rel="noopener">Template::Extract</a> module to<br>
+extract the goodies from the arXiv\’s template HTML. Maybe I am still<br>
+not used to Perl-documentation but it was hard for me to work out how to<br>
+do this in detail either from the hack or the online<br>
+module-documentation. Fortunately there is a good <a href="http://perladvent.org/2003/5th/" target="_blank" rel="noopener">Perl Advent<br>
+Calendar</a> page giving me the details that I needed. Once one has this<br>
+info one can turn it into a proper RSS-page using the <a href="http://search.cpan.org/~kellan/XML-RSS-1.02/lib/RSS.pm" target="_blank" rel="noopener">XML::RSS</a>-module.<br> In fact, I spend far<br>
+more time trying to get <i>XML::RSS</i> installed under OS X than<br>
+writing the code. The usual method, that is via </p>
+<pre>iMacLieven:~
+lieven$ sudo /usr/bin/perl -MCPAN -e shell Terminal does not support
+AddHistory. cpan shell -- CPAN exploration and modules installation
+(v1.76) ReadLine support available (try \'install
+Bundle::CPAN\') cpan&gt; install XML::RSS </pre>
+<p>failed and even a<br>
+manual install for which the drill is : download the package from <a href="http://www.cpan.org/" target="_blank" rel="noopener">CPAN</a>, go to the<br>
+extracted directory and give the commands</p>
+<pre>sudo /usr/bin/perl
+Makefile.pl sudo make sudo make test sudo make
+install</pre>
+<p>failed. Also a Google didn\’t give immediate results until<br>
+I did find this <a href="http://developer.apple.com/internet/applescript/applescripttoperl.html" target="_blank" rel="noopener">ADC</a> page which set me on the right track.<br>
+It seems that the problem is in installing the <a href="http://search.cpan.org/~msergeant/XML-Parser-2.34/Parser.pm" target="_blank" rel="noopener">XML::Parser</a> for which one first need <i>expat</i><br>
+to be installed. Now, the generic <i>sourceforge</i> page contains a<br>
+version for Linux but fortunately it is also part of the <i>Fink<br>
+project</i> so I did a</p>
+<pre>sudo fink install expat</pre>
+<p>which worked<br>
+without problems but afterwards I still was not able to install<br>
+<i>XML::Parser</i> because Fink installs everything in the <i>/sw</i><br>
+tree. But after</p>
+<pre>sudo perl Makefile.pl EXPATLIBPATH=/sw/lib
+EXPATINCPATH=/sw/include</pre>
+<p>I finally got the manual installation<br>
+going. I will try to tidy up the script over the weekend…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mylife300dpi/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/my-first-scraper/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-253 post type-post status-publish format-standard hentry category-imath tag-games tag-mac tag-osx entry">
+	</div><div class="post-144 post type-post status-publish format-standard hentry category-imath tag-mac tag-osx entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/inform/">Inform</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/chicken-of-the-vnc/">chicken of the VNC</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 10, 2006 by lieven	</p>
+		Published March 23, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Once<br>
-upon a time, not so long before the video-games era, people needed the<br>
-command-line and knowledge of esoteric commands like _examine_,<br>
-_look_, _take_, _drop_, _go south_ etc. to<br>
-get into the mysterious worlds of <a href="http://www.wizards.com/default.asp?x=dnd/welcome">dungeons &amp;<br>
-dragons</a>. If you have nostalgia to the heroic times of text-based<br>
-adventure games (nowadays called IF for _interactive fiction_),<br>
-there is a short message : get <a href="http://www.inform-fiction.org/">Inform</a>(ed)!    Here’s a<br>
-slightly longer message for those who have a mac running OSX and want to<br>
-know the quickest way to get to a screen like    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/minster.jpg">    and start<br>
-playing  Christminster (or another of 300 IF-games) (if you’re on a<br>
-different system, things will be just as simple but you’ll have to find<br>
-it out yourself starting from the <a href="http://www.inform-fiction.org/zmachine/interpreters.html">Inform-Z<br>
-machine page</a>).    <strong>step 1 :</strong> Get a<br>
-copy of an inform installation and expand it to get an<br>
-Inform-folder and place this in your Home-folder.    <strong>step 2<br>
-:</strong> Go in the Finder to Inform/Games/MyGame1 and double click on<br>
-the _MyGame1.command_ file. A Terminal window will open and exit<br>
-and you will see that a new file appeared in the Folder :<br>
-_MyGame1.z5_. Double click it and a warning message will appear<br>
-that this is the first time you will open _Zoom_, tell it’s ok<br>
-and Zoom will launch and you can play your first (though primitive)<br>
-Inform game!    <strong>step 3 :</strong> If you want to play other<br>
-games (such as Christminster), go to the <a href="http://www.ifarchive.org/indexes/if-archiveXgamesXzcode.html">Z-<br>
-code archive</a> and pick one of the 346 games. For example, click on<br>
-the <strong>minster.z5 link</strong> and the file will download to your<br>
-Desktop. Place it in the Inform/Games folder (not necessary) double<br>
-click it and you should see the above wellcoming message. That’s it,<br>
-start playing.    <strong>step 4 :</strong> If you don’t know how to<br>
-play such games, there are excellent <a href="http://www.inform-fiction.org/links/tutorials.html">tutorials</a><br>
-available on the Inform site.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/chicken.jpg" style="float:left;margin-right:10px;">  If I<br>
+ever get our home automation system configured I’ll use my (partly<br>
+broken) old iBook as my <a href="http://www.perceptiveautomation.com/indigo/" target="_blank" rel="noopener">Indigo</a>-server (or my <a href="http://www.misterhouse.net/" target="_blank" rel="noopener">MisterHouse</a>-server when I brush up my<br>
+Perl-knowledge). It should then run quietly put away somewhere and I<br>
+don’t want to take it out every time I want to add another routine to<br>
+the program.<br> Fortunately there is a way to do this by turning<br>
+the iBook into a <i>VNC-server</i>, where <i>VNC</i> stands for<br>
+<i>Virtual Network Computer</i>. Here is how <a href="http://www.realvnc.com/" target="_blank" rel="noopener">RealVNC</a> describes<br>
+it </p>
+<blockquote><p>VNC (Virtual Network Computing) software makes it<br>
+possible to view and fully-interact with one computer from any other<br>
+computer or mobile device anywhere on the Internet. VNC software is<br>
+cross-platform, allowing remote control between different types of<br>
+computer. For ultimate simplicity, there is even a Java viewer, so that<br>
+any desktop can be controlled remotely from within a browser without<br>
+having to install software.</p></blockquote>
+<p> But can all this be done under<br>
+<i>Mac OS X</i> without too much hassle? The first step is to download<br>
+<a href="http://www.redstonesoftware.com/vnc.html" target="_blank" rel="noopener">OSXvnc</a> and install it on the iBook. Some of the<br>
+sourceforge-sites do not seem to have this package, but fortunately some<br>
+still do. Installation is no problem and when you fire <i>OSXvnc</i> up<br>
+you have to fill in a password which you need later to connect to your<br>
+OSXvnc-server (the iBook). Most other options one can leave at their<br>
+default values but in the <i>Startup-pane</i> it is useful to click on<br>
+the <i>Configure Startup Item</i> button. When all this is done, press<br>
+the <i>Start</i> button to launch the VNC-server.<br> Next step is<br>
+to go to the computer you want to use to control the VNC-server (an iMac<br>
+in my case). On it one needs to install the <a href="http://sourceforge.net/projects/cotvnc/" target="_blank" rel="noopener">Chicken of the VNC</a> software which makes the iMac<br>
+into a VNC-client. Fire it up and fill out the <i>Host</i> (the name of<br>
+your OSXvnc-server, <i>iBookLieven.local</i> in my case) and the<br>
+<i>Password</i> (the one of the OSXvnc-server program), press the<br>
+<i>Connect</i> button and the screen of your VNC-server will appear<br>
+which you can control with your mouse as if you were actually working on<br>
+the thing. Very handy as I managed to break the touch-control on my<br>
+iBook when installing a new hard-drive and I need the only USB-port to<br>
+connect to the X10-network… </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/inform/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/chicken-of-the-vnc/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-239 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-brain tag-foaf tag-mac tag-osx entry">
+	</div><div class="post-142 post type-post status-publish format-standard hentry category-imath tag-mac entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/added-to-mybrain-arxiv/">added to MyBrain : arXiv</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/playtime/">playtime</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 31, 2006 by lieven	</p>
+		Published March 20, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Clearly, someone who <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=238"><br>
-subscribed to your brain</a> shouldn’t have to check the <a href="http://www.arxiv.org/">arXiv</a> every morning only to find out<br>
-that you still haven’t posted _the_ paper s(h)e is expecting of<br>
-you, based on your recent BrainActivity… </p>
-<p>So why not<br>
-package this into your Brain subscription? It is easy enough to get all<br>
-posts by a specific author from the archive but, unfortunately, the<br>
-arXiv doesn’t provide RSS-feeds of this information (at least, not to my<br>
-knowledge). Still, it is possible to fix this with <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/arxivposts.pl">a tiny<br>
-Perl-script</a>.</p>
-<p>So copy the code and adjust it replacing MyInfo<br>
-by Yours (or sligthly safer, get the <a href="https://lievenlebruyn.github.io/neverendingbooks/SOURCES/arxivpost.pl">arxivpost.pl<br>
-</a> file as I had to add a few spaces to get it un-parsed) and safe it<br>
-somewhere on your system.</p>
-<p>So how to put this to use? Btw. I know<br>
-that all of you know this by heart and that I may have given you the<br>
-(false, i swear) illusion to be fairly knowledgeable writing a<br>
-Perl-script in half an hour, but believe me, in two months (and sooner<br>
-when it’s up to me) I will have completely eradicated all this<br>
-techie-stuff from MyBrain. Then, it will take me infinitely longer to<br>
-remember/reconstruct things than it will take me now to blog this here,<br>
-so please either bear with me or go somewhere more interesting.</p>
-<p>You’d better have Perl installed on your system, but then you have to<br>
-install extra modules from <a href="http://www.cpan.org/">CPAN</a> the<br>
-Comprehensive Perl Archive Network (this is to Perl what <a href="http://www.ctan.org/">CTAN</a> is to TeX for the mathematicians<br>
-among us). That’s pretty easy if you remember the correct commands. The<br>
-generic way to do this is by firing up your Terminal and typing things<br>
-like</p>
-<pre><code> iBookLieven:~ lieven$ sudo perl -MCPAN -e shell
-Password:  cpan shell -- CPAN exploration and modules installation
-(v1.83) ReadLine support enabled  cpan&gt; install Template::Extract
-</code></pre>
-<p>and similarly for the other modules you’ll need,<br>
-LWP::Simple and XML::RSS. You may be asked questions but just go for the<br>
-default. If something goes wrong and you get a message that the module<br>
-failed to install, you have to go for a manual override…</p>
-<p>Go to <a href="http://www.cpan.org/">CPAN</a> and do a <a href="http://search.cpan.org/">search</a> on the module’s name. You’ll<br>
-be given a list op files to download, go for the one you need and<br>
-download the souce somewhere. Then, again in Terminal do the following<br>
-routine</p>
-<ul>
-<li>cd to the downloaded and extracted directory
-</li>
-<li>perl Makefile.PL  </li>
-<li>make  </li>
-<li>make test  </li>
-<li>sudo make install  </li>
-</ul>
-<p>Even if the test fails with<br>
-certain errors, just go ahead (it will not matter for the trivial uses<br>
-we have for these modules) and the last command is Mac OSX only (I’m<br>
-pretty certain that Linux-fanatics know what to do instead and for<br>
-Windows-diehards, well….).</p>
-<p>Having all modules installed<br>
-you can execute the file with </p>
-<p><code> perl arxivpost.pl<br>
-</code></p>
-<p>(assuming you created the Directory in which the program<br>
-is supposed to safe the arxivXXX.rdf file and assuming you made it<br>
-writable). That’s it. You now have your own RSS feeds of all your papers<br>
-on the arXiv which you should make for of YourBrain subscription). </p>
-<p>Just one more thing you should do. Make this a <a href="http://www.unixgeeks.org/security/newbie/unix/cron-1.html">cron<br>
-job</a>. Check at what local time the arXiv puts online the new papers<br>
-of the day (assume it is 3am) then do a <strong>sudo crontab -e</strong><br>
-and then add a line to the file as</p>
-<p><code> 5 3 * * Mon-Fri perl<br>
-/pathtowhereitis/arxivpost.pl </code></p>
-<p>and your subscribers will<br>
-only have to wait 5 minutes to know whether you did it…(or not).<br>
-You can check it out either by subscribing to MyBrain or subscribing to<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/FOAF/arxivLLB.rdf">http://www.<br>
-neverendingbooks.org/FOAF/arxivLLB.rdf</a>.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/x10receiver.jpg" style="float:left;margin-right:10px;">  I<br>
+bought a couple of X10-building blocks : a tranceiver, an appliance- and<br>
+a lamp-module, a computer-interface and a motion detector and started<br>
+playing using the <a href="http://www.perceptiveautomation.com/indigo/help/indigoTitle.html%5C" target="_blank" rel="noopener">Indigo help-page</a>. All modules worked immediately<br>
+and getting them under <i>Indigo</i>‘s control was also no problem.<br>
+Clearly it is fun to control a living room lamp and the coffee maker<br>
+from your computer but it gets even better when you program actions.<br>
+With <i>Indigo</i> you can let your home automation system react to<br>
+incoming emails. For example, if it is a rainy workday and I want to<br>
+have a cup of coffee when I bicycle home I can just send an email with<br>
+subject “Make coffee”. <i>Indigo</i> checks at home my email every<br>
+two-minutes and when it scans this subject-title it will send a signal<br>
+to the coffee maker to turn on (assuming I filled it with water and<br>
+coffee beforehand, otherwise it may result in a fire…). One can also<br>
+program it the other direction. For example, with <i>Indigo</i> I can<br>
+program things so that when the motion detector detects movement from<br>
+opening the front door, I can ask to send an email to work (or to a<br>
+mobile but as I am not using these things this is no option) with<br>
+message “Someone just walked in…”.<br> Getting the<br>
+motion-detector (MS13 for the experts) working was so far the second<br>
+hardest thing to do. I couldnt work out how to give it a <i>home&amp;unit<br>
+code</i> but I found a readable <a href="http://www.intellihome.be/catalog/ms13setup.pdf" target="_blank" rel="noopener">manual page</a> which made everything work. I have to<br>
+remember to change the other default options of the detector.<br> The hardest thing to solve was to get the <a href="http://www.perceptiveautomation.com/indigo/web_ui_info.html" target="_blank" rel="noopener">Indigo Web Interface</a> working. Following the<br>
+instructions on this page to the letter I thought that I could control<br>
+my X10-stuff from any other computer (assuming <i>Indigo</i> is running<br>
+on my <i>iBook</i>) by accessing the<br>
+URL</p>
+<pre>http://iBookLieven.local/cgi-bin/Indigo.acgi</pre>
+<p>but all I got<br>
+was a ‘Server Error’. I figured out that the mistake was caused by the<br>
+<a href="http://www.sentman.com/acgi/" target="_blank" rel="noopener">acgi<br>
+dispatcher</a> program. The first time this is run, it asks for your<br>
+<i>admin</i> password to write some extra lines to the <i>httpd.conf</i><br>
+Apache configuration file, but for some strange reason it didn’t want<br>
+to accept my password… Changing permissions on <i>httpd.conf</i> and<br>
+even creating a genuine <i>root-account</i> didn’t help so I was stuck<br>
+for a while. But then I found the <a href="http://hacks.oreilly.com/pub/h/324" target="_blank" rel="noopener">Mac OS X<br>
+hack #91</a> which not only explains the use of the dispatcher tool but<br>
+also explains what it adds to the <i>httpd.conf</i>-file. So, I just<br>
+copied the following lines manually at the end of<br>
+<i>httpd.conf</i></p>
+<pre>#BEGIN acgi dispatcher Include
+/Library/WebServer/CGI-Executables/dispatcher.app/Contents/acgi.conf\r\
+nEND acgi dispatcher</pre>
+<p>did restart the Apache webserved by a</p>
+<pre>sudo apachectl graceful</pre>
+<p>after which the <i>acgi dispatcher</i><br>
+tool started up without problems and I got a working <i>Indigo Web<br>
+Interface</i>. I must remember to put both <i>Indigo</i> and the<br>
+<i>dispatcher</i> into my StartUp items.<br> The Web Interface is<br>
+very basic compared to other house automation programs such as <a href="http://www.misterhouse.net/" target="_blank" rel="noopener">MisterHouse</a><br>
+which makes up for its sexist name by being open source! It is entirely<br>
+written in <a href="http://www.perl.org/" target="_blank" rel="noopener">Perl</a><br>
+but as I am only halfway through the <a href="http://www.oreilly.com/catalog/lperl3/" target="_blank" rel="noopener">Learning Perl</a> book at the moment, this will have<br>
+to wait a bit longer…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/added-to-mybrain-arxiv/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/playtime/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-141 post type-post status-publish format-standard hentry category-imath tag-mac entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/home-automation-the-next-project/">home automation, the next project??</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 19, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/homeautomation.jpg" style="float:left;margin-right:10px;">  I\’ve barely managed to implement the <a href="http://www.macdevcenter.com/lpt/a/3192" target="_blank" rel="noopener">six<br>
+great tips for homemade dot mac servers</a> by <a href="http://www.oreillynet.com/pub/au/165" target="_blank" rel="noopener">Alan<br>
+Graham</a> or he is already off on a new project : <i>Home Automation<br>
+with Mac OS X</i>. I thought that home automation only could be<br>
+installed in new, highly wired, houses but I was wrong. In <a href="http://www.macdevcenter.com/lpt/a/4620" target="_blank" rel="noopener">part<br>
+1</a> Alan Graham gives an overview why you might consider home<br>
+automation, gives the set-up in his house and outlines the hardware<br>
+necessary to do it. Clearly, most of his hardware is American but even<br>
+in Belgium it is not difficult to find vendors, for example <a href="http://www.intellihome.be/" target="_blank" rel="noopener">intellihome.be</a>. One can either control the<br>
+X10-machinery by remote control or via computer. For Macintosh Alan<br>
+Graham suggests to use the <a href="http://www.perceptiveautomation.com/indigo/index.html" target="_blank" rel="noopener">indigo</a> program, of which one can download a fully<br>
+functional version for a 30 day tryout. The only piece I could not find<br>
+(yet) in Belgium was the <a href="http://www.perceptiveautomation.com/indigo/powerlinc_promo.html" target="_blank" rel="noopener">PowerLink USB device</a> but there is a serial-port<br>
+alternative available which seems to work just fine using a USB to<br>
+Serial cable (which are fairly expensive). In <a href="http://www.macdevcenter.com/lpt/a/4622" target="_blank" rel="noopener">part 2</a> Alan Graham explains the basics of X10 technology and how you can<br>
+install all the hardware. In part 3 and later he promises to explain the<br>
+software part of things (if he hasnt started a new project by<br>
+then…).</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/home-automation-the-next-project/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-138 post type-post status-publish format-standard hentry category-imath tag-mac entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/once-more-synchronizing/">once more : synchronizing</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 12, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/carboncopy.jpg" style="float:left;margin-right:10px;"><br>
+<a href="http://www.bombich.com/software/ccc.html" target="_blank" rel="noopener">Carbon Copy Cloner</a> is a tool to make a full backup<br>
+of your hard-disk on an external firewire disk or <i>iPod</i>. Here’s<br>
+how it sells itself </p>
+<blockquote><p>Have you ever wanted a simple, complete,<br>
+bootable backup of your hard  drive?  Have you ever wanted to upgrade to<br>
+a larger hard drive  with minimal hassle and without reinstalling your<br>
+OS and all of your applications?  Have you ever wanted to move your<br>
+entire Mac OS  X installation to a new computer?  Then CCC is the tool<br>
+for you!  CCC makes these tasks simple by harnessing the Unix power<br>
+built into  Mac OS X.  In addition to the features that CCC has provided<br>
+ in the past, version 2 offers synchronization of the source and  target<br>
+as well as scheduled backup tasks.</p></blockquote>
+<p> I didn’t try it out yet<br>
+but was interested in the final sentence and scrolling down the page I<br>
+discovered that the synchronisation is done using Dan Kogai’s <a href="http://www.dan.co.jp/cases/macosx/psync.html" target="_blank" rel="noopener">psync</a> program, which does not seem to work under<br>
+10.3 but has on the page a patch to this. Rather than using the<br>
+<i>psync</i>-page to install it, one can use the <a href="http://www.bombich.com/software/files/psync.dmg" target="_blank" rel="noopener">unoffical psync for Panther dmg-file</a> from the<br>
+<i>Carbon Copy Cloner</i>-page. It installs without a problem and to<br>
+learn how to use it, there is a <a href="http://search.cpan.org/dist/MacOSX-File/bin/psync" target="_blank" rel="noopener">manual page</a>. Here is what I do when I want to<br>
+synchronize my <i>Documents</i>-folder on <i>iMacLieven</i> to the<br>
+backup-machine <i>tweedledee</i> over the Airport-network </p>
+<pre>psync
+/Network/iMacLieven/lieven/Documents /Users/lieven/docsLieven</pre>
+<p>Watching the packet-flow on the <i>Activity Monitor</i> it seems to be<br>
+slightly quicker than the <i>rsync</i> tool. But most of all : it seems<br>
+to do a much better job. When I compared the end-result of the<br>
+synchronising session with <i>rsync</i> to that of <i>psync</i> I was<br>
+surprised to find a 20 Mb difference (on an original .5 Gb Folder) in<br>
+<i>psync</i>‘s favour! But even <i>psync</i> seems to have dropped 0.6<br>
+Mb in the process…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/once-more-synchronizing/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -318,7 +426,7 @@ neverendingbooks.org/FOAF/arxivLLB.rdf</a>.</p>
 <span aria-current="page" class="page-numbers current">15</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/16/">16</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/33/">33</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/20/">20</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/mac/page/16/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -334,7 +442,7 @@ neverendingbooks.org/FOAF/arxivLLB.rdf</a>.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">239</span>
+        <span class="ssp-id" style="display:none">138</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

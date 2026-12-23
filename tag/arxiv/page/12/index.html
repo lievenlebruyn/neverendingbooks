@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,105 +147,339 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>arxiv</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-57 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-itouch tag-jailbreak tag-mac entry">
+	<div class="post-238 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-blogging tag-brain tag-cuntz tag-foaf entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/wiki-on-itouch/">Wiki on iTouch</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/subscribe-to-my-brain/">subscribe to my brain</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 20, 2007 by lieven	</p>
+		Published January 30, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/itouchdock.jpg" style="float:left;margin-right:10px;"> I’ve reduced the springboard of my <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=51">jailbroken iTouch</a> to a minimalistic Dock consisting only of the iPhone <strong>Mail</strong>.app to read and write mails properly (as opposed to having to use webmail on an unbroken iTouch), an <strong>RSS-reader</strong> to watch other math-blogs and the arXiv (via Install.app under Productivity/MobileRSS), the <strong>Safari</strong> webbrowser and a <strong>Finder</strong> (via Install.app under Productivity/MobileFinder) to launch all other programs, when needed.</p>
-<p>To achieve this effect, install (as in the jailbreak-post) all these apps as well as <strong>Customize.app</strong> (under Utilities). This allows you to change the icon order on your springboard and dock as well as to toggle the visibility of these icons. Just make sure to have either Finder or Customize visible at all times or it will be difficult to get at the invisible apps (an alternative is to install something called <strong>Sunburst</strong>).</p>
-<p>While the iTouch is great to read, it is harder to type a lot of text into it. Whence the idea of running a <a href="http://en.wikipedia.org/wiki/Wiki">Wiki</a> on it (now that we have <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=51">PHP enabled Apache</a>) and use another computer to create the wiki-pages. For example think of a small database of weblinks with descriptions. Rather than bookmark them one by one in Safari, make wiki-pages for them and use the Search function to get the desired link.</p>
-<p>The first problem is that Wikis take a lot of space and you would like to have it installed under <strong>/Library/WebServer/Documents</strong> to view it with your inbuild Safari browser by typing something like <strong>http://localhost/wiki</strong>. To see the problem with this, <strong>ssh</strong> into your iTouch and issue a <strong>df</strong> command. You will get something like</p>
-<pre>
-# df
-Filesystem           1K-blocks      Used Available Use% Mounted on
-/dev/disk0s1            307200    297188      6940  98% /
-devfs                       15        15         0 100% /dev
-/dev/disk0s2          15551928    517904  15034024   4% /private/var
-</pre>
-<p>That is, you’ve used up almost all disk space of the partition on which the /Library/WebServer/Documents folder resides. So, we first need to move it to the other partition under /private/var, so why not create a Documents-folder under the root-homefolder and link to it?</p>
-<p class="code">cd /Library/WebServer <br>
-mv Documents /private/var/root/ <br>
-ln -s /private/var/root/Documents Documents </p>
-<p>Check it with <strong>http://localhost/</strong> and you should still see your default Apache-page (though it now comes from another location). The next step is to find a PHP-Wiki hat works on the iTouch and doesn’t require a Mysql-database. I’ve tried at least ten without success and then I turned to the <a href="http://c2.com/cgi/wiki?WikiEngines">Wiki Engines Page</a> and found <a href="http://c2.com/cgi/wiki?QwikiWiki">QWikiWiki</a> which does seem to work. So <a href="http://sourceforge.net/projects/qwikiwiki">download it</a>, rename the folder to something you like such as ‘qwiki’ and upload via SFTP to the /var/root/Documents folder of your iTouch and chmod it recursively to 777. If you ever need to change some of the PHP-variables, copy the php.ini from you mac over to the <strong>/opt/iphone/bin</strong> folder of the iTouch.</p>
-<p>Finally, use a browser on your other computer to access the install file of Qwiki on the iTouch. For example, if the IP of iTouch is 10.0.1.197 then type</p>
-<p class="code">http://10.0.1.197/qwiki/install.php
-</p>
-<p>and follow the online instructions. A few moments later you can type in your first wiki-page!</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/qwiki.jpg" align="center"></p>
-<p>Some things still need to be done like optimizing the CSS for iTouch while serving the normal CSS for usual computers, but that’ll have to wait…</p>
+			<p>or<br>
+rather, I’d like to subscribe to your brain! But I figure you’d allow<br>
+this (at best) only on a ‘share-alike’ basis so let me take the first<br>
+step.    Maybe you already have your newsaggregator pointed to this<br>
+weblog, but what if you could be able to follow all traces I leave on<br>
+the web (or at least those you feel like following)? It’s a great idea<br>
+which started off with a couple of posts. Like John Resig’s <a href="http://ejohn.org/blog/life-as-rss/">Life as RSS</a>   </p>
+<blockquote><p>
+A little while ago I began to realize just how much of my personal<br>
+information is digitally created every day. This is both scary and<br>
+enticing (to me). Scary, due to the fact that people can harness this<br>
+information for evil/marketing. Enticing because I should be able to<br>
+(theoretically) harness this information to provide a better user<br>
+experience for the people who care (me and my friends, I assume). So,<br>
+the other day I sat down and tried to figure out every accessible data<br>
+medium that I generate and have access to.<br> … My masterplan:<br>
+Essentially, an RSS aggregator (makes sense, nothing special) that pulls<br>
+all of my personal RSS feeds into one place and provides an overall<br>
+statistical view of the information that it contains. I may even provide<br>
+some detailed information, save for things in the ‘Personal’ category.<br>
+What I like about this is the fact that most of this information is<br>
+completely public (or is possible to make completely public) – they’re<br>
+all using common/widely available programs or tools. So, stage one: Set<br>
+up a personal life browser – stage two: Open it up for the world to play<br>
+with. </p></blockquote>
+<p>   soon to be followed upp by Lost Boy’s <a href="http://www.ldodds.com/blog/archives/000050.html">My Life in<br>
+RDF</a> and continued by Louche Cannon <a href="http://www.breakawayrepublic.com/blog/?p=40">I want to subscribe<br>
+to your brain</a>   </p>
+<blockquote><p> The other day I was talking to a former<br>
+colleague and I was trying to explain how I have gradually switched to<br>
+using an assortment of social content tools as my primary mechanism for<br>
+finding relevant and authoritative information on the web. With these<br>
+tools, I can subscribe to an assortment of RSS feeds produced by people<br>
+who I trust and think of as authorities in their respective subjects. In<br>
+short, I said, “I can subscribe to their brains”.<br>  Or at least I<br>
+can in theory! At the moment, for those of non-geekly tendencies, the<br>
+practicalities of “subscribing to somebody’s brain” are a little<br>
+daunting. If you have an RSS-aware browser or have installed one of the<br>
+useful bookmarklets provided by the likes of bloglines, then subscribing<br>
+to individual RSS feeds is relatively easy. The problem is that I might<br>
+be interested subscribing to:<br>  – What person X is blogging  <br>
+– What person X is bookmarking- on several social bookmarking sites<br>
+(e.g. del.isio.us, CiteULike, Furl)  <br> – What person X is listening<br>
+to (e.g. AudioScrobbler)  <br> – What person X is taking pictures of<br>
+(e.g. Flickr)  <br> – What person X’s travel schedule is (e.g. iCal)<br>
+<br> – What books X is reading or planning on reading (e.g. Amazon<br>
+wish lists)  <br>  The first problem is finding out what feeds person<br>
+X provides. Most of the time you have to ask them, or search through the<br>
+individual services for the person’s name. If you are dealing with a<br>
+relatively clued-in person, you might be lucky enough to find links to<br>
+their various feeds off of their home page or in the margins of their<br>
+blogs. If you are dealing with an uber-geek, then you might find this<br>
+information encoded in their FOAF file. All that seems to be missing is<br>
+the button titled “Subscribe to X’s Brain”. </p></blockquote>
+<p>   While it is<br>
+still a Work In Progress (and will continue to be for some time as I’d<br>
+like to get used to the idea and explore its possibilities) you’ll find<br>
+a button to ‘subscribe to my brain’ on the buttom left. Look out for<br>
+this :    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb1.jpg"><br>
+  Click on it and you’ll stare at a text-file. Save it to your desktop,<br>
+fire up your Newsaggregator (which I assume is something like <a href="http://ranchero.com/netnewswire/">NetNewsWire</a> ). Look under<br>
+‘File’ for ‘Import Subscriptions’ and open the saved<br>
+BrainLeBruynL.opml-file. It will make a folder with name the present<br>
+date&amp;time but you can always rename the folder to something like<br>
+‘Lieven’s brain’… Then you will look at something like<br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb2.jpg">    which<br>
+will give you a pretty good idea of what I was upto just now (posting a<br>
+few references on Cuntz and Berest to <a href="http://www.citeulike.org/">CiteULike</a> while listening to <a href="http://www.rebekkabakken.com/">Rebekka Bakken</a> via iTunes. If<br>
+you’ll open up the folder you get an even clearer picture    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stmb3.jpg">    which tells<br>
+you that since last time I’ve posted three new references to CiteULike,I<br>
+listened to at least 10 new songs (Audioscrobbler only remember the last<br>
+10 ones) and that there is one new post here! You can also check on my<br>
+recent bookmarks at del.icio.us and over the next few weeks you may also<br>
+detect activity in a few other places (and I may add an arXiv scraper<br>
+just in case you think I’m not posting there anymore).    Clearly, it is<br>
+up to you to unsubscribe to those regions of my brain you don’t care to<br>
+follow but the overall picture may give you a pretty accurate picture of<br>
+my present ‘state of mind’.    In the coming posts I’ll take you through<br>
+the process of setting up a ‘subscribe to my brain’ for yourself and<br>
+I’ll explore (for myself) some of the possible uses of this scheme. The<br>
+ultmate aim being to see buttons like    <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/brain.png">    appear on<br>
+your site as well!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/wiki-on-itouch/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/subscribe-to-my-brain/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-50 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-calabi-yau tag-cuntz tag-necklace tag-noncommutative tag-quillen tag-simples tag-superpotential entry">
+	</div><div class="post-164 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-differential tag-geometry tag-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/segals-formal-neighbourhood-result/">Segal’s formal neighbourhood result</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/citeulike/">citeUlike</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 8, 2007 by lieven	</p>
+		Published January 13, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Yesterday, Ed Segal gave a talk at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/">Arts</a>. His title “Superpotential algebras from 3-fold singularities” didnt look too promising to me. And sure enough it was all there again : stringtheory, D-branes, Calabi-Yaus, superpotentials, all the pseudo-physics babble that spreads virally among the youngest generation of algebraists and geometers.</p>
-<p>Fortunately, his talk did contain a general ringtheoretic gem. After a bit of polishing up this gem, contained in his paper <a href="http://arxiv.org/abs/math/0702539">The A-infinity Deformation Theory of a Point and the Derived Categories of Local Calabi-Yaus</a>, can be stated as follows.</p>
-<p>Let $A $ be a $\mathbb{C} $-algebra and let $M = S_1 \oplus \ldots \oplus S_k $ be a finite dimensional semi-simple representation with distinct simple components. Let $\mathfrak{m} $ be the kernel of the algebra epimorphism $A \rightarrow S $ to the semi-simple algebra $S=End(M) $. Then, the $\mathfrak{m} $-adic completion of $A $ is Morita-equivalent to the completion of a quiver-algebra with relations. The nice thing is that both the quiver and relations come in a canonical way from the $A_{\infty} $-structure on the Ext-algebra $Ext^{\bullet}_A(M,M) $. More precisely, there is an isomorphism</p>
-<p>$\hat{A}_{\mathfrak{m}} \simeq \frac{\hat{T}_S(Ext^1_A(M,M)^{\ast})}{(Im(HMC)^{\ast})} $</p>
-<p>where the homotopy Maurer-Cartan map comes from the $A_{\infty} $ structure maps</p>
-<p>$HMC = \oplus_i m_i~:~T_S(Ext_A^1(M,M)) \rightarrow Ext^2_A(M,M) $</p>
-<p>and hence the defining relations of the completion are given by the image of the dual of this map.</p>
-<p>For ages, Ive known this result in the trivial case of formally smooth algebras (where $Ext^2_A(M,M)=0 $ and hence there are no relations to divide out) and where it is a consequence of a special case of the Cuntz-Quillen “tubular neighborhood” result. Completions of formally smooth algebras at semi-simples are Morita equivalent to completions of path algebras. This fact motivated all the local-quiver technology that was developed here in Antwerp over the last decade (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=28">my book</a> if you want to know the details).</p>
-<p>Also for 3-dimensional Calabi-Yau algebras it states that the completions at semi-simples are Morita equivalent to completions of quotients of path algebras by the relations coming from a superpotential (aka a necklace) by taking partial noncommutative derivatives. Here the essential ingredient is that $Ext^2_A(M,M)^{\ast} \simeq Ext^1_A(M,M) $ in this case.</p>
+			<p>Thanks<br>
+to Andrei Sobolevskii for his comment<br>
+pointing me to a wonderful initiative : <a href="http://www.citeulike.org/">CiteULike</a>.</p>
+<blockquote><p> What is CiteULike?<br>  CiteULike is a<br>
+free service to help academics to share, store, and organise the<br>
+academic papers they are reading. When you see a paper on the web that<br>
+interests you, you can click one button and have it added to your<br>
+personal library. CiteULike automatically extracts the citation details,<br>
+so there’s no need to type them in yourself. It all works from<br>
+within your web browser. There’s no need to install any special<br>
+software.<br>  Because your library is stored on the server, you<br>
+can access it from any computer. You can share you library with others,<br>
+and find out who is reading the same papers as you. In turn, this can<br>
+help you discover literature which is relevant to your field but you may<br>
+not have known about.<br>  When it comes to writing up your<br>
+results in a paper, you can export your library to either BibTeX or<br>
+Endnote to build it in to your bibliography. CiteULike has a flexible<br>
+filing system, so you actually stand a chance of being able to find that<br>
+article that you stored a few months ago when you need<br>
+it. </p></blockquote>
+<p>   If all this seems too abstract, <a href="http://savageminds.org/2005/06/27/tutorial-how-to-use-citeulike-with-anthrosource/#more-122">here is an excellent practical<br>
+introduction</a> (also suggested by Andrei). This text focusses on<br>
+articles from AnthroSource but if you’re a mathematician, do the<br>
+same things when you are at the abstract page of a paper on the <a href="http://www.arxiv.org/">arXiv</a> or a paper description from <a href="http://www.ams.org/mathscinet">MathSciNet</a>. The really nice<br>
+thing is that you virtually have to do no typing at all (apart from the<br>
+tags you want to add to classify the paper where you want it or, if you<br>
+want, to add a note about the paper).     Another exciting feature<br>
+is that you can upload your personal copy of the paper. A typical<br>
+situation : most of us can get the PDF-file of a published paper at work<br>
+(because the university has a contract with the publisher) but not at<br>
+home, on the road or on vacation. So, while at work, download the PDF,<br>
+upload it as your personal copy to citeUlike and you can read that paper<br>
+wherever you have internet access!    But there is more : you can<br>
+export the BibTeX-data of your whole library and use it in your next<br>
+paper, every library has its separate RSS-feed so you can feed it to a<br>
+news-aggregator (or to bloglines) to find out whether someone with<br>
+similar interests added a new paper to his/her library, you can create<br>
+Groups that is collections of Libraries of people interested in the same<br>
+topic, so that others can help you finding stuff of value (and again,<br>
+such Group-libraries have there own RSS-feed so….), all libraries<br>
+have all tags used by the Library-owner in a graphical format, the<br>
+larger the tag-text the more it is used in the Library, so just by<br>
+looking at the right-sidebar you get a good idea what the person’s<br>
+interests are, etc. etc. etc.    I’m just two days into<br>
+citeUlike and there will be tons of features I still have to discover<br>
+and I’ll report on this later. At the moment I just added a few<br>
+papers to my Library but I will extend this drasticly in the weeks<br>
+ahead. If you want to check on my progress here is <a href="http://www.citeulike.org/user/lieven">lieven’s Library</a><br>
+or the citeIlike link in the header of this blog (between the<br>
+‘about me’ and the ’search’ link) and I hope<br>
+that many of you will add similar buttons on your homepages.<br>
+Finally, if you are interested in Noncommutative algebraic and/or<br>
+differential geometry, I’ve set up a Group-Library <a href="http://www.citeulike.org/group/NoncommutativeGeometry"><br>
+NoncommutativeGeometry</a>. At the moment it’s just identical to<br>
+my own Library, but please register to citeUlike, set up your own<br>
+Library and if you’re into NOG join this group!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/segals-formal-neighbourhood-result/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/citeulike/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-29 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-blackjack tag-conway tag-elkies tag-groups tag-mathieu tag-puzzle entry">
+	</div><div class="post-161 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-brain tag-connes tag-geometry tag-marcolli tag-noncommutative tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/">The M(13)-groupoid (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/alain-connes-on-everything/">Alain Connes on everything</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 30, 2007 by lieven	</p>
+		Published January 6, 2006 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m13alpha.gif" style="float:left;margin-right:10px;"> Conway’s puzzle M(13) involves the 13 points and 13 lines of $\mathbb{P}^2(\mathbb{F}_3) $. On all but one point numbered counters are placed holding the numbers 1,…,12 and a move involves interchanging one counter and the ‘hole’ (the unique point having no counter) and interchanging the counters on the two other points of the line determined by the first two points. In the picture on the left, the lines are respresented by dashes around the circle in between two counters and the points lying on this line are those that connect to the dash either via a direct line or directly via the circle. In the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=17">first part</a> we saw that the group of all reachable positions in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=13">Conway’s M(13) puzzle</a> having the hole at the top positions contains the sporadic simple Mathieu group $M_{12} $ as a subgroup. To see the reverse inclusion we have to recall the definition of the <a href="http://en.wikipedia.org/wiki/Ternary_Golay_code">ternary Golay code</a> named in honour of the Swiss engineer <a href="http://en.wikipedia.org/wiki/Marcel_J._E._Golay">Marcel Golay</a> who discovered in 1949 the <a href="http://en.wikipedia.org/wiki/Binary_Golay_code">binary Golay code</a> that we will encounter _later on_.</p>
-<p>The ternary Golay code $\mathcal{C}_{12} $ is a six-dimenional subspace in $\mathbb{F}_3^{\oplus 12} $ and is spanned by its codewords of weight six (the Hamming distance of $\mathcal{C}_{12} $ whence it is a two-error correcting code). There are $264 = 2 \times 132 $ weight six codewords and they can be obtained from the 132 <strong>hexads</strong>, we encountered before as the winning positions of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">Mathieu’s blackjack</a>, by replacing the stars by signs + or – using the following rules. By a <strong>tet</strong> (from tetracodeword) we mean a 3×4 array having 4 +-signs indicating the row-positions of a tetracodeword. For example</p>
-<p>$~\begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\   + &amp;  &amp; + &amp;  \\  &amp;   &amp;   &amp; + \\ \hline  + &amp; 0 &amp;  + &amp; – \end{array} $ is the tet corresponding to the bottom-tetracodeword. $\begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\    &amp;  + &amp;  &amp;  \\  &amp;  + &amp;   &amp;  \\ \hline   &amp;  &amp;   &amp;  \end{array} $ A <strong>col</strong> is an array having +-signs along one of the four columns. The <strong>signed hexads</strong> will now be the hexads that can be written as $\mathbb{F}_3 $ vectors as (depending on the column-distributions of the stars in the hexad indicated between brackets)</p>
-<p>$col-col~(3^20^2)\qquad \pm(col+tet)~(31^3) \qquad tet-tet~(2^30) \qquad \pm(col+col-tet)~(2^21^2) $</p>
-<p>For example, the hexad on the right has column-distribution $2^30 $ so its signed versions are of the form tet-tet. The two tetracodewords must have the same digit (-) at place four (so that they cancel and leave an empty column). It is then easy to determine these two tetracodewords giving the signed hexad (together with its negative, obtained by replacing the order of the two codewords)</p>
-<p>$\begin{array}{|c|ccc|} \hline  \ast &amp; \ast &amp;  &amp;  \\   \ast &amp;  &amp; \ast &amp;  \\  &amp;  \ast  &amp;  \ast  &amp;  \\ \hline  – &amp; + &amp;  0 &amp; – \end{array} $ signed as<br>
-$\begin{array}{|c|ccc|} \hline  + &amp;  &amp;  &amp;  \\    &amp;  &amp;  &amp;  \\  &amp;  +  &amp;  +  &amp; + \\ \hline  0 &amp; – &amp;  – &amp; – \end{array} – \begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\   + &amp;  &amp; + &amp;  \\  &amp;    &amp;    &amp; + \\ \hline  + &amp; 0 &amp;  + &amp; – \end{array} = \begin{array}{|c|ccc|} \hline  + &amp; – &amp;  &amp;  \\   – &amp;  &amp; – &amp;  \\  &amp;  +  &amp;  +  &amp;  \\ \hline  – &amp; + &amp;  0 &amp; – \end{array}  $</p>
-<p>and similarly for the other cases. As Conway&amp;Sloane remark ‘This is one of many cases when the process is easier performed than described’.</p>
-<p>We have an order two operation mapping a signed hexad to its negative and as these codewords span the Golay code, this determines an order two automorphism of $\mathcal{C}_{12} $. Further, forgetting about signs, we get the Steiner-system S(5,6,12) of hexads for which the automorphism group is $M_{12} $ hence the automorphism group op the ternary Golay code is $2.M_{12} $, the unique nonsplit central extension of $M_{12} $.</p>
-<p>Right, but what is the connection between the Golay code and Conway’s M(13)-puzzle which is played with points and lines in the projective plane $\mathbb{P}^2(\mathbb{F}_3) $? There are 13 points $\mathcal{P} $ so let us consider a 13-dimensional vectorspace $X=\mathbb{F}_3^{\oplus 13} $ with basis $x_p~:~p \in \mathcal{P} $. That is a vector in X is of the form $\vec{v}=\sum_p v_px_p $ and consider the ‘usual’ scalar product $\vec{v}.\vec{w} = \sum_p v_pw_p $ on X. Next, we bring in the lines in $\mathbb{P}^2(\mathbb{F}_3) $.</p>
-<p>For each of the 13 lines  l consider the vector $\vec{l} = \sum_{p \in l} x_p $ with support the four points lying on l and let $\mathcal{C} $ be the subspace (code) of X spanned by the thirteen vectors $\vec{l} $. Vectors $\vec{c},\vec{d} \in \mathcal{C} $ satisfy the remarkable identity $\vec{c}.\vec{d} = (\sum_p c_p)(\sum_p d_p) $. Indeed, both sides are bilinear in $\vec{c},\vec{d} $ so it suffices to check teh identity for two line-vectors $\vec{l},\vec{m} $. The right hand side is then 4.4=16=1 mod 3 which equals the left hand side as two lines either intersect in one point or are equal (and hence have 4 points in common). The identity applied to $\vec{c}=\vec{d} $ gives us (note that the squares in $\mathbb{F}_3 $ are {0,1}) information about the <strong>weight</strong> (that is, the number of non-zero digits) of codewords in $\mathcal{C} $</p>
-<p>$wt(\vec{c})~mod(3) = \sum_p c_p^2 = (\sum_p c_p)^2 \in \{ 0,1 \} $</p>
-<p>Let $\mathcal{C}’ $ be the collection of $\vec{c} \in \mathcal{C} $ of weight zero (modulo 3) then one can verify that $\mathcal{C}’ $ is the orthogonal complement of $\mathcal{C} $ with respect to the scalar product and that the dimension of $\mathcal{C} $ is seven whereas that of $\mathcal{C}’ $ is six.<br>
-Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
-<p>$\mathcal{C}_p = \{ c \in \mathcal{C}~|~c_p = – \sum_{q \in \mathcal{P}} c_q \} $</p>
-<p>to the coordinates of $\mathcal{P} – \{ p \} $, then $\mathcal{G}_p $ is clearly a six dimensional code in a 12-dimensional space. A bit more work shows that $\mathcal{G}_p $ is a self-dual code with minimal weight greater or equal to six, whence it must be the ternary Golay code! Now we are nearly done. _Next time_ we will introduce a <a href="http://en.wikipedia.org/wiki/Reversi">reversi</a>-version of M(13) and use the above facts to deduce that the basic group of the Mathieu-groupoid indeed is the sporadic simple group $M_{12} $.</p>
-<p><strong>References</strong></p>
-<p>Robert L. Griess, “<a href="http://www.amazon.co.uk/Twelve-Sporadic-Springer-Monographs-Mathematics/dp/3540627782/">Twelve sporadic groups</a>” chp. 7 ‘The ternary Golay code and $2.M_{12} $’</p>
-<p>John H. Conway and N. J.A. Sloane, “<a href="http://www.amazon.co.uk/Sphere-Packings-Lattices-Groups-Wissenschaften/dp/0387985859/">Sphere packings, lattices and groups</a>” chp 11 ‘The Golay codes and the Mathieu groups’</p>
-<p>John H. Conway, Noam D. Elkies and Jeremy L. Martin, ‘The Mathieu group $M_{12} $ and its pseudogroup extension $M_{13} $’ <a href="http://arxiv.org/abs/math.GR/0508630">arXiv:math.GR/0508630</a></p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/">Continue reading<span class="screen-reader-text">The M(13)-groupoid (2)</span></a></div>
+			<p>A few<br>
+days ago, <a href="http://www.arsmathematica.net/archives/2006/01/03/connes-on-noncommutative-geometry/">Ars Mathematica</a> wrote :  </p>
+<blockquote><p> Alain Connes and Mathilde Marcolli have posted a<br>
+new survey paper  on Arxiv  <a href="http://arxiv.org/abs/math.QA/0601054">A walk in the<br>
+noncommutative garden</a>. There are many contenders for the title of<br>
+noncommutative geometry, but Connes‚Äô flavor is the most<br>
+successful. </p></blockquote>
+<p>   Be that as it may, do<br>
+<strong>not</strong>  print this 106 page long paper! Browse through it<br>
+if you have to, be dazzled by it if you are so inclined, but I doubt it<br>
+is the eye-opener you were looking for if you gave up on reading<br>
+Connes’ book <a href="http://www.amazon.co.uk/exec/obidos/ASIN/012185860X/qid=1136569663/sr=1-2/ref=sr_1_0_2/202-3736662-9061465">Noncommutative<br>
+Geometry</a>….    Besides, there is much better<br>
+_Tehran-material_ on Connes to be found on the web : <a href="http://www.ipm.ac.ir/IPM/news/connes-interview.pdf">An interview<br>
+with Alain Connes</a>, still 45 pages long but by all means : print it<br>
+out, read it in full and enjoy! Perhaps it may contain a lesson or two<br>
+for you. To wet your appetite a few quotes   </p>
+<blockquote><p> It is<br>
+important  that different approaches be developed and that one<br>
+doesn‚Äôt try to merge  them too fast. For instance in noncommutative<br>
+geometry my approach is  not the only one, there are other approaches<br>
+and it‚Äôs quite important that  for these approaches there is no<br>
+social pressure to be the same so that they  can develop<br>
+independently. It‚Äôs too early to judge the situation for instance<br>
+ in quantum gravity. The only thing I resent in string theory is that<br>
+they put  in the mind of people that it is the only theory that can<br>
+give the answer or  they are very close to the answer. That I resent.<br>
+For people who have enough  background it is fine since they know all<br>
+the problems that block the road  like the cosmological constant, the<br>
+supersymmetry breaking, etc etc…but if  you take people who are<br>
+beginners in physics programs and brainwash them  from the very start<br>
+it is really not fair. Young physicists should be completely  free,<br>
+but it is very hard with the actual system.  </p></blockquote>
+<p>And here for some (moderate) Michael Douglas bashing :</p>
+<blockquote><p> Physicists tend to shift often and work on the<br>
+last fad. I cannot complain because at some point around 98 that fad was<br>
+NCG after my paper with  Douglas and Schwarz. But after a while when<br>
+I saw Michael Douglas and  asked him if he had thought more about<br>
+these problems the answer was no  because it was no longer the last<br>
+fad and he wanted to work on something  else. In mathematics one<br>
+sometimes works for several years on a problem but  these young<br>
+physicists have a very different type of working habit. The unit  of<br>
+time in mathematics is about 10 years. A paper in mathematics which is<br>
+ 10 years old is still a recent paper. In physics it is 3 months. So<br>
+I find it very  difficult to cope with constant<br>
+zapping. </p></blockquote>
+<p>   To the suggestion that he is the<br>
+prophet (remember, it is a Tehran-interview) of noncommutative geometry<br>
+he replies   </p>
+<blockquote><p> It is flattering but I don‚Äôt think<br>
+it is a good thing. In fact we are all human  beings and it is a<br>
+wrong idea to put a blind trust in a single person and  believe in<br>
+that person whatever happens. To give you an example I can tell  you<br>
+a story that happened to me.  I went to Chicago in 1996, and gave a<br>
+talk in the physics department.  A well known physicist was there and<br>
+he left the room before the talk was over. I didn‚Äôt meet this<br>
+physicist for two years and then, two years later, I  gave the same<br>
+talk in the Dirac Forum in Rutherford laboratory near Oxford.  This<br>
+time the same physicist was attending, looking very open and convinced<br>
+ and when he gave his talk later he mentioned my talk quite<br>
+positively. This  was quite amazing because it was the same talk and<br>
+I had not forgotten his  previous reaction. So on the way back to<br>
+Oxford, I was sitting next to him in  the bus, and asked him openly<br>
+how can it be that you attended the same talk  in Chicago and you<br>
+left before the end and now you really liked it. The guy  was not a<br>
+beginner and was in his forties, his answer was ‚ÄúWitten was seen<br>
+ reading your book in the library in Princeton‚Äù! So I don‚Äôt want<br>
+to play that  role of a prophet preventing people from thinking on<br>
+their own and ruling  the sub ject, ranking people and all that. I<br>
+care a lot for ideas and about  NCG because I love it as a branch of<br>
+mathematics but I don‚Äôt want my name  to be associated with it as a<br>
+prophet. </p></blockquote>
+<p>   and as if that was not convincing<br>
+enough, he continues   </p>
+<blockquote><p>Well, the point is that what<br>
+matters are the ideas and they belong to nobody.  To declare that<br>
+some persons are on top of the ladder and can judge and rank  the<br>
+others is just nonsense mostly produced by the sociology (in fact by the<br>
+ system of recommendation letters). I don‚Äôt want that to be true in<br>
+NCG. I  want freedom, I welcome heretics.  </p></blockquote>
+<p>But please, read it all for yourself and draw your own conclusions.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/alain-connes-on-everything/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-174 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-jacobian entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/jacobian-conjecture-remains-open/">Jacobian conjecture remains open</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 24, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Lately some<br>
+papers were posted on the <a href="http://www.arxiv.org/">arXiv</a><br>
+claiming to solve the plane Jacobian conjecture. Fortunately, <a href="http://www.math.purdue.edu/~ttm/jacobian.html">T.T. Moh</a> took<br>
+the time to crack these attempts and posted the mistakes they made also<br>
+on the arXiv : <a href="http://www.arxiv.org/abs/math.RA/0512495">Comment on a Paper by<br>
+Yucai Su On Jacobian Conjecture</a> and <a href="http://www.arxiv.org/abs/math.AG/0512533">Comment on a Paper by<br>
+Kuo, Parusinski and Paunescu On Jacobian Conjecture</a>. Both papers are<br>
+only 2 pages long but are fun reading.   </p>
+<blockquote><p> This note<br>
+was written on Oct 10, 2005 and was sent to the authors.  At once<br>
+they replied to insist that they are correct, which was natural.<br>
+ After a month we checked the <a href="http://math.univ-angers.fr/~parus/">website of Parusinski</a>,<br>
+and found that a new  sentence ‚ÄùThe proof contains some gaps in<br>
+section 7‚Äù by the authors without  mentioning any objection by<br>
+us. </p></blockquote>
+<p>   So, the plane Jacobian conjecture remains<br>
+open, at least for now..   </p>
+<blockquote><p> As for Kuo and his<br>
+collaborators, we believe that they have a good taste  of<br>
+mathematics, and wish that they will push the analytic method deeper<br>
+ to solve the Jacobian Conjecture. </p></blockquote>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/jacobian-conjecture-remains-open/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-166 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-jacobian entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/fall-again/">fall again</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 20, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>When the <a href="http://scienceforfamilies.allinfo-about.com/features/fallleaves.html">leaves start falling</a>, so does the plane Jacobian conjecture,<br>
+or so it seems. The comparison is a bit weak in this case as two of the<br>
+authors of the preprint posted today at the arXiv <a href="http://www.arxiv.org/abs/math.AG/0509431">A Proof of the Plane<br>
+Jacobian Conjecture</a> are based in Sydney, Australia…    A<br>
+first glance through the paper shows that it uses Newton-polygons and<br>
+the 1975 Abyankar-<a href="http://www.math.purdue.edu/~ttm/jacobian.html">Moh</a> result on<br>
+embeddings of the line in the plane. Techniques that have been tried<br>
+before by numerous people in their attempts to tackle the plane <a href="http://en.wikipedia.org/wiki/Jacobian_conjecture">Jacobian<br>
+conjecture</a> (the reference to Dean in this wikipedia entry is<br>
+outdated, as mentioned in an old blog<br>
+entry). Still, the paper just might be correct.    As there<br>
+are several editors chasing me for overdue referee reports I have no<br>
+time to go through the proof in detail, but if you hear more on this<br>
+paper or have the energy to go through it, please leave a comment.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/fall-again/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -259,7 +493,7 @@ Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
 <span aria-current="page" class="page-numbers current">12</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/13/">13</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/27/">27</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/arxiv/page/13/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -275,7 +509,7 @@ Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">29</span>
+        <span class="ssp-id" style="display:none">166</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
