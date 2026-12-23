@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,130 +147,230 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>moonshine</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7755 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative tag-conway tag-mionster tag-moonshine entry">
+	<div class="post-7453 post type-post status-publish format-standard hentry category-groups category-math tag-conway tag-monster tag-moonshine tag-norton entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-2/">the monstrous moonshine picture – 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24/">The defining property of 24</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 19, 2018 by lieven	</p>
+		Published January 2, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Time to wrap up my calculations on the <strong>moonshine picture</strong>, which is the subgraph of <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">Conway’s Big Picture</a> needed to describe all <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">171 moonshine groups</a>.</p>
-<p>No doubt I’ve made mistakes. All corrections are welcome. The starting point is the list of 171 moonshine groups which are in <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">the original Monstrous Moonshine paper</a>.</p>
-<p>The backbone is given by the $97$ number lattices, which are closed under taking divisors and were found by <a href="https://lievenlebruyn.github.io/neverendingbooks/chomp-and-the-moonshine-thread">looking at</a> all divisors of the numbers $N=n \times h$ for the 171 moonshine groups of the form $N+e,f,\dots$ or $(n|h)+e,f,\dots$.</p>
-<p>The Hasse-diagram of this poset (under division) is here (click on the image to get a larger version)</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/colouredthread.png"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/colouredthread.png" width="100%"></a></p>
-<p>There are seven types of coloured numbers, each corresponding to number-lattices which have the same local structure in the moonshine picture, as in <a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda">the previous post</a>.</p>
-<p>The white numbered lattices have no further edges in the picture.</p>
-<p>The yellow number lattices (2,10,14,18,22,26,32,34,40,68,80,88,90,112,126,144,180,208 = 2M) have local structure</p>
+			<p>From <a href="https://en.wikipedia.org/wiki/24_(number)">Wikipedia on 24</a>:</p>
+<p>“$24$ is the only number whose divisors, namely $1, 2, 3, 4, 6, 8, 12, 24$, are exactly those numbers $n$ for which every invertible element of the commutative ring $\mathbb{Z}/n\mathbb{Z}$ is a square root of $1$. It follows that the multiplicative group $(\mathbb{Z}/24\mathbb{Z})^* = \{ \pm 1, \pm 5, \pm 7, \pm 11 \}$ is isomorphic to the additive group $(\mathbb{Z}/2\mathbb{Z})^3$. This fact plays a role in <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a>.”</p>
+<p>Where did that come from?</p>
+<p>In the original <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">“Monstrous Moonshine” paper by John Conway and Simon Norton</a>, section 3 starts with:</p>
+<p>“It is a curious fact that the divisors $h$ of $24$ are precisely those numbers $h$ for which $x.y \equiv 1~(mod~h)$ implies $x \equiv y~(mod~h)$.”</p>
+<p>and a bit further they even call this fact:</p>
+<p> “our ‘defining property of $24$'”.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/ConwayPicture.jpg"></p>
+<p>The proof is pretty straightforward.</p>
+<p>We want all $h$ such that every unit in $\mathbb{Z}/h \mathbb{Z}$ has order two.</p>
+<p>By the Chinese remainder theorem we only have to check this for prime powers dividing $h$.</p>
+<p>$5$ is a unit of order $4$ in $\mathbb{Z}/16 \mathbb{Z}$.</p>
+<p>$2$ is a unit of order $6$ in $\mathbb{Z}/ 9 \mathbb{Z}$.</p>
+<p>A generator of the cyclic group $(\mathbb{Z}/p\mathbb{Z})^*$ is a unit of order $p-1 &gt; 2$ in $\mathbb{Z}/p \mathbb{Z}$, for any prime number $p \geq 5$.</p>
+<p>This only leaves those $h$ dividing $2^3.3=24$.</p>
+<p>But, what does it have to do with monstrous moonshine?</p>
+<p>Moonshine assigns to elements of the <a href="https://en.wikipedia.org/wiki/Monster_group">Monster group</a> $\mathbb{M}$ a specific subgroup of $SL_2(\mathbb{Q})$ containing a cofinite congruence subgroup</p>
 <p>\[<br>
-\xymatrix{&amp; \color{yellow}{2M} \ar@{-}[r] &amp; M \frac{1}{2}} \]</p>
-<p>The green number lattices (3,15,21,39,57,93,96,120 = 3M) have local structure</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{3} \ar@[red]@{-}[r] &amp; \color{green}{3M} \ar@[red]@{-}[r] &amp; M \frac{2}{3}} \]</p>
-<p>The blue number lattices (4,16,20,28,36,44,52,56,72,104 = 4M) have as local structure</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{2} \ar@{-}[d] &amp; &amp; M \frac{1}{4} \ar@{-}[d] \\<br>
-2M \ar@{-}[r] &amp; \color{blue}{4M} \ar@{-}[r] &amp; 2M \frac{1}{2} \ar@{-}[d] \\<br>
-&amp; &amp; M \frac{3}{4}} \]</p>
-<p>where the leftmost part is redundant as they are already included in the yellow-bit.</p>
-<p>The purple number lattices (6,30,42,48,60 = 6M) have local structure</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{3} \ar@[red]@{-}[d] &amp; 2M \frac{1}{3} &amp; M \frac{1}{6} \ar@[red]@{-}[d] &amp; \\<br>
-3M \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{purple}{6M} \ar@{-}[r] \ar@[red]@{-}[u] \ar@[red]@{-}[d] &amp; 3M \frac{1}{2} \ar@[red]@{-}[r] \ar@[red]@{-}[d] &amp; M \frac{5}{6} \\<br>
-M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
-<p>where again the lefmost part is redundant, and I forgot to add the central part in the previous post… (updated now).</p>
-<p>The unique brown number lattice 8 has local structure</p>
-<p>\[<br>
-\xymatrix{&amp; &amp; 1 \frac{1}{4} \ar@{-}[d] &amp; &amp; 1 \frac{1}{8} \ar@{-}[d] &amp; \\<br>
-&amp; 1 \frac{1}{2} \ar@{-}[d] &amp; 2 \frac{1}{2} \ar@{-}[r] \ar@{-}[d] &amp; 1 \frac{3}{4} &amp; 2 \frac{1}{4} \ar@{-}[r] &amp; 1 \frac{5}{8} \\<br>
-1 \ar@{-}[r] &amp; 2 \ar@{-}[r] &amp; 4 \ar@{-}[r] &amp; \color{brown}{8} \ar@{-}[r] &amp; 4 \frac{1}{2} \ar@{-}[d] \ar@{-}[u] &amp; \\<br>
-&amp; &amp; &amp; 1 \frac{7}{8} \ar@{-}[r] &amp; 2 \frac{3}{4} \ar@{-}[r] &amp; 1 \frac{3}{8}} \]</p>
-<p>The local structure in the two central red number lattices (not surprisingly 12 and 24) looks like the image in the previous post, but I have to add some ‘forgotten’ lattices.</p>
-<p>That’ll have to wait…</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-2/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-7728 post type-post status-publish format-standard hentry category-groups tag-monster tag-moonshine entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda/">Moonshine’s green anaconda</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published January 18, 2018 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>The <a href="https://en.wikipedia.org/wiki/List_of_largest_snakes">largest snake</a> in the moonshine picture determines the moonshine group $(24|12)$ and is associated to conjugacy class $24J$ of the monster.</p>
-<p>It contains $70$ lattices, about one third of the total number of lattices in the  <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-1">moonshine picture</a>.</p>
-<p>The anaconda’s backbone is the $(288|1)$ thread below (edges in the $2$-tree are black, those in the $3$-tree red and coloured numbers are symmetric with respect to the $(24|12)$-spine and have the same local snake-structure.</p>
-<p>\[<br>
-\xymatrix{9 \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{green}{18} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{yellow}{36} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{yellow}{72} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{green}{144} \ar@{-}[r] \ar@[red]@{-}[d] &amp; 288 \ar@[red]@{-}[d] \\<br>
-3 \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{blue}{6} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{red}{12} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{red}{24} \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{blue}{48} \ar@{-}[r] \ar@[red]@{-}[d] &amp; 96 \ar@[red]@{-}[d] \\<br>
-1 \ar@{-}[r] &amp; \color{green}{2} \ar@{-}[r] &amp; \color{yellow}{4} \ar@{-}[r] &amp; \color{yellow}{8} \ar@{-}[r] &amp; \color{green}{16} \ar@{-}[r] &amp; 32 } \]</p>
-<p>These are the only number-lattices in the anaconda. The remaining lattices are number-like, that is of the form $M \frac{g}{h}$ with $M$ an integer and $1 \leq g There are</p>
-<p>– $12$ with $h=2$ and $M$ a divisor of $72$.</p>
-<p>– $12$ with $h=3$ and $M$ a divisor of $32$.</p>
-<p>– $12$ with $h=4$ and $M$ a divisor of $18$.</p>
-<p>– $8$ with $h=6$ and $M$ a divisor of $8$.</p>
-<p>– $8$ with $h=12$ and $M=1,2$.</p>
-<p>The non-number lattices in the snake are locally in the coloured numbers:</p>
-<p>In $2,16,18,144=2M$</p>
-<p>\[<br>
-\xymatrix{&amp; \color{green}{2M} \ar@{-}[r] &amp; M \frac{1}{2}} \]</p>
-<p>In $4,8,36,72=4M$</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{2} \ar@{-}[d] &amp; &amp; M \frac{1}{4} \ar@{-}[d] \\<br>
-2M \ar@{-}[r] &amp; \color{yellow}{4M} \ar@{-}[r] &amp; 2M \frac{1}{2} \ar@{-}[d] \\<br>
-&amp; &amp; M \frac{3}{4}} \]</p>
-<p>In $6,48=6M$</p>
-<p>\[<br>
-\xymatrix{M \frac{1}{3} \ar@[red]@{-}[d] &amp; 2M \frac{1}{3} &amp; M \frac{1}{6} \ar@[red]@{-}[d] &amp; \\<br>
-3M \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{blue}{6M} \ar@{-}[r] \ar@[red]@{-}[u] \ar@[red]@{-}[d] &amp; 3M \frac{1}{2} \ar@[red]@{-}[r] \ar@[red]@{-}[d] &amp; M \frac{5}{6} \\<br>
-M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
-<p>In $12,24=12M$ the local structure looks like</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/anaconda.jpg"></p>
-<p>Here, we used the <a href="https://lievenlebruyn.github.io/neverendingbooks/the-big-picture-is-non-commutative">commutation relations</a> to reach all lattices at distance $log(6)$ and $log(12)$ by first walking the $2$-adic tree and postpone the last step for the $3$-tree.</p>
-<p>Perhaps this is also a good strategy to get a grip on the full <a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-1">moonshine picture</a>:</p>
-<p>First determine subsets of the <a href="https://lievenlebruyn.github.io/neverendingbooks/chomp-and-the-moonshine-thread">moonshine thread</a> with the same local structure, and then determine for each class this local structure.</p>
-			<span class="post-comments">
-	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda/#respond">Leave a Comment</a></span>		</div>
-	</article>
-	</div><div class="post-7556 post type-post status-publish format-standard hentry category-groups category-math tag-arithmetic-groups tag-conway tag-ferenbaugh tag-mckay tag-monster tag-moonshine tag-norton tag-sebbar entry">
-		<article>
-		<div class="post-header">
-						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups/">the 171 moonshine groups</a>
-			</h2>
-			
-<div class="post-meta">
-	<p>
-		Published January 6, 2018 by lieven	</p>
-</div>		</div>
-				<div class="post-content">
-			<p>Monstrous moonshine associates to every element of order $n$ of the monster group $\mathbb{M}$ an arithmetic group of the form<br>
+\Gamma_0(N) = \{ \begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}~|~a,b,c,d \in \mathbb{Z}, ad-Nbc = 1 \} \]</p>
+<p>for some natural number $N = h.n$ where $n$ is the order of the monster-element, $h^2$ divides $N$ and … $h$ is a divisor of $24$.</p>
+<p>To begin to understand how the defining property of $24$ is relevant in this, take any strictly positive rational number $M$ and any pair of coprime natural numbers $g fixes $M \frac{g}{h}$ if we have that<br>
 \[<br>
-(n|h)+e,f,\dots \]<br>
-where $h$ is a divisor of $24$ and of $n$ and where $e,f,\dots$ are divisors of $\frac{n}{h}$ coprime with its quotient.</p>
-<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">snakes, spines, and all that</a> we’ve constructed the arithmetic group<br>
+\alpha_{M\frac{g}{h}} \Gamma_0(N) \alpha_{M\frac{g}{h}}^{-1} \subset SL_2(\mathbb{Z}) \]</p>
+<p>For those in the know, $M \frac{g}{h}$ stands for the $2$-dimensional integral lattice<br>
 \[<br>
-\Gamma_0(n|h)+e,f,\dots \]<br>
-which normalizes $\Gamma_0(N)$ for $N=h.n$. If $h=1$ then this group is the moonshine group $(n|h)+e,f,\dots$, but for $h &gt; 1$ the moonshine group is a specific subgroup of index $h$ in $\Gamma_0(n|h)+e,f,\dots$.</p>
-<p>I’m sure one can describe this subgroup explicitly in each case by analysing the action of the finite group $(\Gamma_0(n|h)+e,f,\dots)/\Gamma_0(N)$ on the $(N|1)$-snake. Some examples were worked out by John Duncan in his paper <a href="https://arxiv.org/abs/0810.1465">Arithmetic groups and the affine E8 Dynkin diagram</a>.</p>
-<p>But at the moment I don’t understand the general construction given by Conway, McKay and Sebbar in <a href="http://www.ams.org/journals/proc/2004-132-08/S0002-9939-04-07421-0/S0002-9939-04-07421-0.pdf">On the discrete groups of moonshine</a>. I’m stuck at the last sentence of (2) in section 3. Nothing a copy of Charles Ferenbaugh Ph. D. thesis cannot fix.</p>
-<p>The correspondence between the conjugacy classes of the Monster and these arithmetic groups takes up 3 pages in Conway &amp; Norton’s <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">Monstrous Moonshine</a>. Here’s the beginning of it.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/moonshinegroups.png" width="100%"></p>
+\mathbb{Z} (M \vec{e}_1 + \frac{g}{h} \vec{e}_2) \oplus \mathbb{Z} \vec{e}_2 \]<br>
+and the condition tells that $\Gamma_0(N)$ preserves this lattice under base-change (right-multiplication).</p>
+<p>In “Understanding groups like $\Gamma_0(N)$” Conway describes the groups appearing in monstrous moonshine as preserving specific finite sets of these lattices.</p>
+<p>For this, it is crucial to determine all $M\frac{g}{h}$ fixed by $\Gamma_0(N)$.</p>
+<p>\[<br>
+\alpha_{M\frac{g}{h}}.\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} 1 &amp; M \\ 0 &amp; 1 \end{bmatrix} \]</p>
+<p>so we must have that $M$ is a natural number, or that $M\frac{g}{h}$ is a number-like lattice, in Conway-speak.</p>
+<p>\[<br>
+\alpha_{M\frac{g}{h}}.\begin{bmatrix} 1 &amp; 0 \\ N &amp; 1 \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} 1 + \frac{Ng}{Mh} &amp; – \frac{Ng^2}{Mh^2} \\ \frac{N}{M} &amp; 1 – \frac{Ng}{Mh} \end{bmatrix} \]</p>
+<p>so $M$ divides $N$, $Mh$ divides $Ng$ and $Mh^2$ divides $Ng^2$. As $g$ and $h$ are coprime it follows that $Mh^2$ must divide $N$.</p>
+<p>Now, for an arbitrary element of $\Gamma_0(N)$ we have</p>
+<p>\[<br>
+\alpha_{M\frac{g}{h}}.\begin{bmatrix} a &amp; b \\ cN &amp; d \end{bmatrix}.\alpha_{M\frac{g}{h}}^{-1} = \begin{bmatrix} a + c \frac{Ng}{Mh} &amp; Mb – c \frac{Ng^2}{Mh^2} – (a-d) \frac{g}{h} \\ c \frac{N}{M} &amp; d – c \frac{Ng}{Mh} \end{bmatrix} \]<br>
+and using our divisibility requirements it follows that this matrix belongs to $SL_2(\mathbb{Z})$ if $a-d$ is divisible by $h$, that is if $a \equiv d~(mod~h)$.</p>
+<p>We know that $ad-Nbc=1$ and that $h$ divides $N$, so $a.d \equiv 1~(mod~h)$, which implies $a \equiv d~(mod~h)$ if $h$ satisfies the defining property of $24$, that is, if $h$ divides $24$.</p>
+<p>Concluding, $\Gamma_0(N)$ preserves exactly those lattices $M\frac{g}{h}$ for which<br>
+\[<br>
+1~|~M~|~\frac{N}{h^2}~\quad~\text{and}~\quad~h~|~24 \]</p>
+<p>A first step towards figuring out the <a href="https://lievenlebruyn.github.io/neverendingbooks/looking-for-the-moonshine-picture">Moonshine Picture</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-defining-property-of-24/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7269 post type-post status-publish format-standard hentry category-books category-groups category-math tag-math-writing tag-moonshine entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/pariah-moonshine-and-math-writing/">Pariah moonshine and math-writing</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 20, 2017 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Getting mathematics into Nature (the journal) is next to impossible. Ask <a href="https://lievenlebruyn.github.io/neverendingbooks/can-one-explain-schemes-to-hipsters">David Mumford and John Tate</a> about it.</p>
+<p>Last month, <a href="https://sites.google.com/site/johnfrduncan/research">John Duncan</a>, <a href="">Michael Mertens</a> and <a href="http://www.mathcs.emory.edu/~ono/about-me/">Ken Ono</a> managed to do just that.</p>
+<p>Inevitably, they had to suffer through a photoshoot and give their university’s PR-people some soundbites.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan.jpg" alt="" width="1000" height="666" class="alignnone size-full wp-image-7274"></a></p>
+<p><strong>CAPTION</strong></p>
+<p>In the simplest terms, an elliptic curve is a doughnut shape with carefully placed points, explain Emory University mathematicians Ken Ono, left, and John Duncan, right. “The whole game in the math of elliptic curves is determining whether the doughnut has sprinkles and, if so, where exactly the sprinkles are placed,” Duncan says.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan2.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/OnoDuncan2.jpg" alt="" width="1000" height="667" class="alignnone size-full wp-image-7278"></a></p>
+<p><strong>CAPTION</strong></p>
+<p>“Imagine you are holding a doughnut in the dark,” Emory University mathematician Ken Ono says. “You wouldn’t even be able to decide whether it has any sprinkles. But the information in our O’Nan moonshine allows us to ‘see’ our mathematical doughnuts clearly by giving us a wealth of information about the points on elliptic curves.”</p>
+<p>(Photos by Stephen Nowland, Emory University. See <a href="https://www.eurekalert.org/multimedia/pub/151114.php?from=371299">here</a> and <a href="https://www.eurekalert.org/multimedia/pub/151115.php?from=371299">here</a>.)</p>
+<p><a href="https://plus.google.com/+DavidRoberts/posts/F77fznyVsUU">Some</a> may find this kind of sad, or a bad example of over-popularisation.</p>
+<p>I think they do a pretty good job of getting the notion of rational points on elliptic curves across.</p>
+<p>That’s what the arithmetic of elliptic curves is all about, finding structure in patterns of sprinkles on special doughnuts. And hey, you can get <a href="http://www.claymath.org/millennium-problems/birch-and-swinnerton-dyer-conjecture">rich and famous</a> if you’re good at it.</p>
+<p>Their Nature-paper <a href="https://arxiv.org/abs/1709.08867">Pariah moonshine</a> is a must-read for anyone aspiring to write a math-book aiming at a larger audience.</p>
+<p>It is an introduction to and a summary of the results they arXived last February <a href="https://arxiv.org/abs/1702.03516">O’Nan moonshine and arithmetic</a>.</p>
+<p><strong>Update (October 21st)</strong></p>
+<p>John Duncan send me this comment via email:</p>
+<p>“Strictly speaking the article was published in Nature Communications (https://www.nature.com/ncomms/). We were also rejected by Nature. But Nature forwarded our submission to Nature Communications, and we had a great experience. Specifically, the review period was very fast (compared to most math journals), and the editors offered very good advice.</p>
+<p>My understanding is that Nature Communications is interested in publishing more pure mathematics. If someone reading this has a great mathematical story to tell, I (humbly) recommend to them this option. Perhaps the work of Mumford–Tate would be more agreeably received here.</p>
+<p>By the way, our Nature Communications article is open access, available at https://www.nature.com/articles/s41467-017-00660-y.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/pariah-moonshine-and-math-writing/#comments">2 Comments</a></span>		</div>
+	</article>
+	</div><div class="post-5049 post type-post status-publish format-standard hentry category-rants category-stories tag-moduli tag-moonshine tag-quivers tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/what-have-quivers-done-to-students/">what have quivers done to students?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published May 14, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A few years ago a student entered my office asking suggestions for his master thesis.</p>
+<p>“I’m open to any topic as long as it has nothing to do with those silly quivers!”</p>
+<p>At that time not the best of opening-lines to address me and, inevitably, the most disastrous teacher-student-conversation-ever followed (also on my part, i’m sorry to say).</p>
+<p>This week, <a href="http://wmaz.math.uni-wuppertal.de/reineke/">Markus Reineke</a> had a similar, though less confrontational, experience. Markus gave a mini-course on ‘moduli spaces of representations’ in our <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/noncommutative-algebra-and-geometry-master-degree.html">advanced master class</a>. Students loved the way he introduced representation varieties and constructed the space of irreducible representations as a GIT-quotient. In fact, his course was probably the first in that program having an increasing (rather than decreasing) number of students attending throughout the week…</p>
+<p>In his third lecture he wanted to illustrate these general constructions and what better concrete example to take than representations of quivers? Result : students’ eyes staring blankly at infinity…</p>
+<p>What is it that quivers do to have this effect on students?</p>
+<p>Perhaps quiver-representations cause them an information-overload.</p>
+<p>Perhaps we should take plenty of time to explain that in going from the quiver (the directed graph) to the path algebra, vertices become idempotents and arrows the remaining generators. These idempotents split a representation space into smaller vertex-spaces, the dimensions of which we collect in a dimension-vector,  the big basechange group splits therefore into a product of small vertex-basechanges and the action of this product on an matrix corresponding to an arrow is merely usual conjugation by the big basechange-group, etc. etc.  Blatant trivialities to someone breathing quivers, but probably we too had to take plenty of time once to disentangle this information-package…</p>
+<p>But then, perhaps they consider quivers and their representations as too-concrete-old-math-stuff, when there’s so much high-profile-fancy-math still left to taste.</p>
+<p>When given the option, students prefer you to tell them monstrous-moonshine stories even though they can barely prove simplicity of $A_5$, they want you to give them a short-cut to the Langlands programme but have never had the patience nor the interest to investigate the splitting of primes in quadratic number fields, they want to be taught schemes and their structure sheaves when they still struggle with the notion of a dominant map between varieties…</p>
+<p>In short, students often like to run before they can crawl.</p>
+<p>Working through the classification of some simple quiver-settings would force their agile feet firmly on the ground. They probably experience this as a waste of time.</p>
+<p>Perhaps, it is time to promote slow math…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/what-have-quivers-done-to-students/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-4733 post type-post status-publish format-standard hentry category-imath tag-blogging tag-connes tag-games tag-geometry tag-groups tag-mathblogging tag-mathblogs tag-mathieu tag-moonshine tag-noncommutative tag-poll tag-rss-feeds tag-imath entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathblogging-and-poll-results/">mathblogging and poll-results</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 21, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="http://matrix.cmi.ua.ac.be/DATA3/mathblogging.jpg"><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/mathblogging.jpg" alt="" title="mathblogging" width="255" height="128" class="alignleft size-full wp-image-4747"></a> <a href="http://www.mathblogging.org/">Mathblogging.org</a> is a recent initiative and may well become the default starting place to check on the status of the mathematical blogosphere.</p>
+
+<p>Handy, if you want to (re)populate your RSS-aggregator with interesting mathematical blogs, is their graphical presentation of (nearly) all math-blogs <a href="http://www.mathblogging.org/bytype">ordered by type</a> : group blogs, individual researchers, teachers and educators, journalistic writers, communities, institutions and microblogging (twitter). Links to the last 7 posts are given so you can easily determine whether that particular blog is of interest to you.</p>
+<p>The three people behind the project, <a href="http://www.felixbreuer.net/">Felix Breuer</a>, <a href="http://ta.twi.tudelft.nl/wst/users/heymann/">Frederik von Heymann</a> and <a href="http://peter.krautzberger.info/">Peter Krautzberger</a>, welcome you to send them links to (micro)blogs they’ve missed. Surely, there must be a lot more mathematicians with a twitter-account than the few ones listed so far…</p>
+<p>Even more convenient is their <a href="http://www.mathblogging.org/bydate">list of latest posts</a> from their collection, ordered by date. I’ve put that page in my Bookmarks Bar the moment I discovered it! It would be nice, if they could provide an RSS-feed of this list, so that people could place it in their sidebar, replacing old-fashioned and useless blogrolls. The site does provide two feeds, but they are completely useless as they click through to empty pages…</p>
+<p>While we’re on the topic of math-blogging, the results of the ‘What should we write about next?’-poll that ran <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/changes-ahead.html">the previous two days</a> on the entry page. Of all people visiting that page, 2.6% left suggestions.</p>
+<p>The vast majority (67%) wants more posts on <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/tag/noncommutative">noncommutative geometry</a>. Most of you are craving for introductions (and motivation) accessible to undergraduates (as ‘it’s hard to find quality, updated information on this’). In particular, you want posts giving applications in mathematics (especially number theory), or explaining relationships between different approaches. One person knew exactly how I should go about to achieve the hoped-for accessibility : “As a rule, I’d take what you think would be just right for undergrads, and then trim it down a little more.”</p>
+<p>Others want rather specialized posts, such as on ‘connection and parallel transport in noncommutative geometry’ or on ‘trees (per J-L. Loday, M. Aguiar, Connes/Kreimer renormalization (aka Butcher group)), or something completely other tree-related’.</p>
+<p>Fortunately, some of you told me it was fine to write about ‘combinatorial games and cool nim stuff, finite simple groups, mathematical history, number theory, arithmetic geometry’, pushed me to go for ‘anything monstrous and moonshiney’ (as if I would know the secrets of the ‘connection between the Mathieu group M24 and the elliptic genus of K3’…) or wrote that ‘various algebraic geometry related posts are always welcome: posts like <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/mumfords-treasure-map.html">Mumford’s treasure map</a>‘.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathblogging-and-poll-results/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-3717 post type-post status-publish format-standard hentry category-stories tag-artin tag-conway tag-games tag-golay-code tag-groups tag-history tag-lattices tag-leech-lattice tag-mac tag-mathieu tag-modular tag-monster tag-moonshine tag-noether tag-symmetry tag-witt entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/so-who-did-discover-the-leech-lattice/">So, who did discover the Leech lattice?</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 20, 2010 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/noetherWitt.png"></p>
+<p>
+For the better part of the 30ties, <a href="http://en.wikipedia.org/wiki/Ernst_Witt">Ernst Witt</a> (1) did hang out with the rest of the ‘Noetherknaben’, the group of young mathematicians around <a href="http://en.wikipedia.org/wiki/Emmy_Noether">Emmy Noether</a> (3) in Gottingen.</p>
+<p>
+In 1934 Witt became <a href="http://en.wikipedia.org/wiki/Helmut_Hasse">Helmut Hasse</a>‘s assistent in Gottingen, where he qualified as a university lecturer in 1936. By 1938 he has made enough of a name for himself to be offered a lecturer position in Hamburg and soon became an associate professor, the down-graded position held by <a href="http://en.wikipedia.org/wiki/Emil_Artin">Emil Artin</a> (2) until he was forced to emigrate in 1937.</p>
+<p>
+A former fellow student of him in Gottingen, Erna Bannow (4), had gone earlier to Hamburg to work with Artin. She continued her studies with Witt and finished her Ph.D. in 1939. In 1940 Erna Bannow and Witt married.</p>
+<p>
+So, life was smiling on Ernst Witt that sunday january 28th 1940, both professionally and personally. There was just one cloud on the horizon, and a rather menacing one. He was called up by the Wehrmacht and knew he had to enter service in february. For all he knew, he was spending the last week-end with his future wife… (later in february 1940, Blaschke helped him to defer his military service by one year).</p>
+<p>
+Still, he desperately wanted to finish his paper before entering the army, so he spend most of that week-end going through the final version and submitted it on monday, as the published paper shows.</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wittpaperend.png"></p>
+<p>
+In the 70ties, Witt suddenly claimed he did discover the <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> $ {\Lambda} $ that sunday. <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/who-discovered-the-leech-lattice.html">Last time</a> we have seen that the only written evidence for Witt’s claim is one sentence in his 1941-paper Eine Identität zwischen Modulformen zweiten Grades. “Bei dem Versuch, eine Form aus einer solchen Klassen wirklich anzugeben, fand ich mehr als 10 verschiedene Klassen in $ {\Gamma_{24}} $.”</p>
+<p>
+But then, why didn’t Witt include more details of this sensational lattice in his paper?</p>
+<p>
+Ina Kersten recalls on page 328 of Witt’s collected papers : “In his colloquium talk “Gitter und Mathieu-Gruppen” in Hamburg on January 27, 1970, Witt said that in 1938, he had found nine lattices in $ {\Gamma_{24}} $ and that later on January 28, 1940, while studying the Steiner system $ {S(5,8,24)} $, he had found two additional lattices $ {M} $ and $ {\Lambda} $ in $ {\Gamma_{24}} $. He continued saying that he had then given up the tedious investigation of $ {\Gamma_{24}} $ because of the surprisingly low contribution</p>
+<p></p><p align="center">$ \displaystyle | Aut(\Lambda) |^{-1} &lt; 10^{-18} $</p>
+<p>
+to the Minkowski density and that he had consented himself with a short note on page 324 in his 1941 paper.”</p>
+<p>
+In the last sentence he refers to the fact that the sum of the inverse orders of the automorphism groups of all even unimodular lattices of a given dimension is a fixed rational number, the Minkowski-Siegel mass constant. In dimension 24 this constant is</p>
+<p></p><p align="center">$ \displaystyle \sum_{L} \frac{1}{| Aut(L) |} = \frac {1027637932586061520960267}{129477933340026851560636148613120000000} \approx 7.937 \times 10^{-15} $</p>
+<p>
+That is, Witt was disappointed by the low contribution of the Leech lattice to the total constant and concluded that there might be thousands of new even 24-dimensional unimodular lattices out there, and dropped the problem.</p>
+<p>
+If true, the story gets even better : not only claims Witt to have found the lattices $ {A_1^{24}=M} $ and $ {\Lambda} $, but also enough information on the Leech lattice in order to compute the order of its automorphism group $ {Aut(\Lambda)} $, aka the <a href="http://en.wikipedia.org/wiki/Conway_group">Conway group</a> $ {Co_0 = .0} $ the dotto-group!</p>
+<p>
+Is this possible? Well fortunately, the difficulties one encounters when trying to compute the order of the automorphism group of the Leech lattice from scratch, is one of the better documented mathematical stories around.</p>
+<p></p><p align="center"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/weekendCambridge.png"></p>
+<p>
+The books <a href="http://www.amazon.co.uk/Error-Correcting-through-Packings-Mathematical-Monographs/dp/0883850370/">From Error-Correcting Codes through Sphere Packings to Simple Groups</a> by Thomas Thompson, <a href="http://www.amazon.co.uk/Symmetry-Monster-greatest-quests-mathematics/dp/0192807234/">Symmetry and the monster</a> by Mark Ronan, and <a href="http://www.amazon.co.uk/Finding-Moonshine-Mathematicians-Journey-Symmetry/dp/0007214626/">Finding moonshine</a> by Marcus du Sautoy tell the story in minute detail.</p>
+<p>
+It took <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> 12 hours on a 1968 saturday in Cambridge to compute the order of the dotto group, using the knowledge of Leech and McKay on the properties of the Leech lattice and with considerable help offered by <a href="http://en.wikipedia.org/wiki/John_G._Thompson">John Thompson</a> via telephone.</p>
+<p>
+But then, John Conway is one of the fastest mathematicians the world has known. The prologue of his book <a href="http://www.amazon.co.uk/Numbers-Games-John-H-Conway/dp/1568811276/">On numbers and games</a> begins with : “Just over a quarter of a century ago, for seven consecutive days I sat down and typed from 8:30 am until midnight, with just an hour for lunch, and ever since have described this book as “having been written in a week”.”</p>
+<p>
+Conway may have written a book in one week, Ernst Witt did complete his entire Ph.D. in just one week! In a letter of August 1933, his sister told her parents : “He did not have a thesis topic until July 1, and the thesis was to be submitted by July 7. He did not want to have a topic assigned to him, and when he finally had the idea, he started working day and night, and eventually managed to finish in time.”</p>
+<p>
+So, if someone might have beaten John Conway in fast-computing the dottos order, it may very well have been Witt. Sadly enough, there is a lot of circumstantial evidence to make Witt’s claim highly unlikely.</p>
+<p>
+For starters, psychology. Would you spend your last week-end together with your wife to be before going to war performing an horrendous calculation?</p>
+<p>
+Secondly, mathematical breakthroughs often arise from newly found insight. At that time, Witt was also working on his paper on root lattices “Spiegelungsgrupen and Aufzähling halbeinfacher Liescher Ringe” which he eventually submitted in january 1941. Contained in that paper is what we know as Witt’s lemma which tells us that for any integral lattice the sublattice generated by vectors of norms 1 and 2 is a direct sum of root lattices.</p>
+<p>
+This leads to the trick of trying to construct unimodular lattices by starting with a direct sum of root lattices and ‘adding glue’. Although this gluing-method was introduced by Kneser as late as 1967, Witt must have been aware of it as his 16-dimensional lattice $ {D_{16}^+} $ is constructed this way.</p>
+<p>
+If Witt wanted to construct new 24-dimensional even unimodular lattices in 1940, it would be natural for him to start off with direct sums of root lattices and trying to add vectors to them until he got what he was after. Now, all of the Niemeier-lattices are constructed this way, except for the Leech lattice!</p>
+<p></p><p align="center"><img decoding="async" width="300" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GlueLattices.jpg"></p>
+<p>
+I’m far from an expert on the Niemeier lattices but I would say that Witt definitely knew of the existence of $ {D_{24}^+} $, $ {E_8^3} $ and $ {A_{24}^+} $ and that it is quite likely he also constructed $ {(D_{16}E_8)^+, (D_{12}^2)^+, (A_{12}^2)^+, (D_8^3)^+} $ and possibly $ {(A_{17}E_7)^+} $ and $ {(A_{15}D_9)^+} $. I’d rate it far more likely Witt constructed another two such lattices on sunday january 28th 1940, rather than discovering the Leech lattice.</p>
+<p>
+Finally, wouldn’t it be natural for him to include a remark, in his 1941 paper on root lattices, that not every even unimodular lattices can be obtained from sums of root lattices by adding glue, the Leech lattice being the minimal counter-example?</p>
+<p>
+If it is true he was playing around with the Steiner systems that sunday, it would still be a pretty good story he discovered the lattices $ {(A_2^{12})^+} $ and $ {(A_1^{24})^+} $, for this would mean he discovered the Golay codes in the process!</p>
+<p>
+Which brings us to our next question : who discovered the Golay code?</p>
+<p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/so-who-did-discover-the-leech-lattice/#respond">Leave a Comment</a></span>		</p></div>
 	</article>
 	</div></div>
 
@@ -283,7 +383,7 @@ which normalizes $\Gamma_0(N)$ for $N=h.n$. If $h=1$ then this group is the moon
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/moonshine/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/moonshine/page/16/">16</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/moonshine/page/10/">10</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/moonshine/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -299,7 +399,7 @@ which normalizes $\Gamma_0(N)$ for $N=h.n$. If $h=1$ then this group is the moon
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7556</span>
+        <span class="ssp-id" style="display:none">3717</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

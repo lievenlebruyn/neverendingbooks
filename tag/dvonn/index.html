@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -383,15 +383,245 @@ situation we analyzed last time, that is</p>
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/dvonn-2-overload/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-310 post type-post status-publish format-standard hentry category-imath tag-blogging tag-connes tag-dvonn tag-geometry tag-latex tag-latexrender entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/">Latexrender and dvonn boards</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 9, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In order<br>
+to blog a bit about Dvonn-strategy, I made myself a simple Dvonn<br>
+LaTeX-template which works very well on paper but which gets mutilated<br>
+by Latexrender, for example the first situation of the  looks<br>
+like</p>
+<p>$~\xymatrix@=.3cm @!C @R=.7cm{ &amp; &amp; \Black{2} \connS &amp; &amp;<br>
+\bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp;<br>
+\bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connS &amp; &amp; \SWhite \conneS &amp; &amp;  \\ &amp; \bull{b}{4} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \Black{6} \connS &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp;<br>
+&amp; \bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp;<br>
+\SWhite \connS &amp; &amp; \SWhite \conneS  &amp;  \\ \SBlack \connbeginS &amp; &amp;<br>
+\SBlack \connS &amp; &amp; \BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack<br>
+\connS &amp; &amp; \BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3}<br>
+\conn &amp; &amp; \Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS  \\ &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; \\ &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp; \Black{5}<br>
+\conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp; \bull{f}{1} \con &amp; &amp;<br>
+\bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2} &amp; &amp;} $</p>
+<p>The<br>
+reason behind this unwanted clipping is that Latexrender uses<br>
+**convert** to take the relevant part of a ps-page containing only the<br>
+TeXed formula on an empty page by performing clipping and then converts<br>
+it into a GIF-file (or any other format you desire). The obvious way<br>
+round this is to enlarge my template by adding two additional rows and<br>
+columns and putting visible nonsense there (such as dots) to enlarge the<br>
+relevant part so that no clipping is done of essential info. But then<br>
+(1) the picture generated becomes even larger than that above and (2) I<br>
+don’t want you to see the extra nonsensical dots…  The essential line<br>
+in the **class.latexrender.php** file is</p>
+<p><code>$command =<br>
+$this-&gt;_convert_path." -density ".$this-&gt;_formula_density.<br>
+    " -trim -transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
+             $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
+<p>             So<br>
+I needed to delve into the [manual pages for the convert command](http://amath.colorado.edu/computing/software/man/convert.html)<br>
+of the ImageMagick-package. To my surprise, the *-trim* option (which I<br>
+thought to adjust somewhat by adding parameters) doesn’t exist! Still, I<br>
+got around my second problem using the *crop* option and around the<br>
+first by using the very useful *geometry* option. The latter is also<br>
+useful if you find that the size of the output of Latexrender is not<br>
+compatible with the size of your regular text. Of course you can amend<br>
+this somewhat by using the *extarticle* documentclass (as suggested) but<br>
+if you want to further adjust it, use for example</p>
+<p><code> -geometry<br>
+86%</code></p>
+<p>to size the output to exactly 86% (or whatever you need).<br>
+So, whenever I want to do some Dvonn-blogging from now on I’ll change my<br>
+class.latexrender.php file as follows</p>
+<p><code>  $command =<br>
+$this-&gt;_convert_path." -crop 0x0-10% -crop 0x0+10% -density<br>
+".$this-&gt;_formula_density.                     " -geometry 80%<br>
+-transparent \"#FFFFFF\" ".$this-&gt;_tmp_filename.".ps ".<br>
+   $this-&gt;_tmp_filename.".".$this-&gt;_image_format; </code></p>
+<p>   which<br>
+produces the output</p>
+<p>$\xymatrix@=.3cm  @R=.7cm{.&amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp;<br>
+&amp; &amp; &amp; \\ &amp;  &amp; &amp; \Black{2} \connS &amp; &amp; \bull{d}{5} \conn &amp; &amp; \bull{e}{5}<br>
+\conn &amp; &amp; \bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn<br>
+&amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \conneS &amp; &amp; &amp; \\ &amp; &amp;<br>
+\bull{b}{4} \conn &amp; &amp; \SBlack \connS &amp; &amp; \Black{6} \connS &amp; &amp;<br>
+\bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp; \bull{g}{4} \conn  &amp; &amp;<br>
+\bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\conneS  &amp;  &amp; \\ &amp; \SBlack \connbeginS &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\BDvonn{7} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\BDvonn{6} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3} \conn &amp; &amp;<br>
+\Dvonn \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; . \\ &amp;  &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\connendS &amp; &amp; \\ &amp; &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
+\Black{5} \conS &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
+\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2}<br>
+&amp; &amp; &amp; \\ . &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; &amp; } $</p>
+<p>which (I hope) you will<br>
+find slightly better…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/latexrender-and-dvonn-boards/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-309 post type-post status-publish format-standard hentry category-featured tag-connes tag-dvonn tag-hexagonal entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/dvonn-1-mobility/">dvonn (1) mobility</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 7, 2006 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>[Dvonn](http://www.gipf.com/dvonn $ is<br>
+the fourth game in the [Gipf Project](http://www.gipf.com/project_gipf/index.html) and the most<br>
+mathematical of all six. It is a very fast (but subtle) game with a<br>
+simple [set of rules](http://www.gipf.com/dvonn/rules/rules.html). Here<br>
+is a short version  </p>
+<blockquote><p> DVONN is a stacking game. It is played<br>
+on an elongated hexagonal board, with 23 white, 23 black and 3 red<br>
+DVONN-pieces. In the beginning the board is empty. The players first<br>
+place the DVONN-pieces on the board and next their own pieces. Then they<br>
+start stacking pieces on top of each other. A single piece may be moved<br>
+1 space in any direction, a stack of two pieces may be moved two spaces,<br>
+etc. A stack must always be moved as a whole and a move must always end<br>
+on top of another piece or stack. If pieces or stacks lose contact with<br>
+the DVONN pieces, they must be removed from the board. The game ends<br>
+when no more moves can be made. The players put the stacks they control<br>
+on top of each other and the one with the highest stack is the winner.<br>
+That’s all!  </p></blockquote>
+<p>  All this will become clearer once we fix a<br>
+specific end-game, for example</p>
+<p>$\xymatrix@=.3cm @!C @R=.7cm{ &amp; &amp;<br>
+\Black{2} \connS &amp; &amp; \bull{d}{5} \conn &amp; &amp; \bull{e}{5} \conn &amp; &amp;<br>
+\bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn &amp; &amp;<br>
+\SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \conneS &amp; &amp;  \\ &amp;<br>
+\bull{b}{4} \conn &amp; &amp; \SBlack \connS &amp; &amp; \Black{6} \connS &amp; &amp;<br>
+\bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp; \bull{g}{4} \conn  &amp; &amp;<br>
+\bull{h}{4} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite<br>
+\conneS  &amp;  \\ \SBlack \connbeginS &amp; &amp; \SBlack \connS &amp; &amp; \BDvonn{7}<br>
+\connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \SBlack \connS &amp; &amp; \BDvonn{6} \connS &amp;<br>
+&amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3} \conn &amp; &amp; \Dvonn \connS &amp; &amp; \SWhite<br>
+\connS &amp; &amp; \SWhite \connendS  \\ &amp; \Black{5} \connbeginS &amp; &amp;<br>
+\bull{b}{2} \conn &amp; &amp; \SBlack \connS &amp; &amp; \bull{d}{2} \conn &amp; &amp;<br>
+\bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp; \bull{g}{2} \conn &amp; &amp;<br>
+\bull{h}{2} \conn &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connendS &amp; \\ &amp; &amp;<br>
+\bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp; \Black{5} \conS &amp; &amp;<br>
+\bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp; \bull{f}{1} \con &amp; &amp;<br>
+\bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp; \White{2} &amp; &amp;} $</p>
+<p>with<br>
+White to move. Some comments about notation : the left-slanted columns<br>
+are denoted by letters from a (left) to k (right) and the rows are<br>
+labeled 1 to 5 from bottom to top (surprisingly this ‘standard’<br>
+webgame-notation differs from the numbering on my Dvonn-board where the<br>
+rows are labeled from top to bottom…). So, for example, the three<br>
+spots on the upper right are k3,k4 and k5 (there are no k1 or k2 spots).<br>
+The three Dvonn pieces are colored red and in the course of the game a<br>
+stack may land on a Dvonn piece and so stacks containing a Dvonn piece<br>
+are denoted with a red halo. For example, the symbol on spot f3 stands<br>
+for for a stack of 6 pieces, one of which is a red Dvonn piece, under<br>
+the control of Black (that is, the top-piece is Black).  Further note<br>
+that a piece or stack can only move if it is not surrounded by 6 other<br>
+pieces or stacks (so the White pieces on j3 and j4 cannot (yet) move). A<br>
+piece can only move by one step in either line-direction provided there<br>
+is another piece or stack on that position. The same applies for stacks<br>
+: an height 3 stack for example can move in each lin-direction by<br>
+exactly 3 steps provided there is a piece or stack to jump onto. For<br>
+example, the height 6 stack on d4 can only move to j4 whereas the height<br>
+6 stack on f3 cannot move at all! Similarly, the two black height 5<br>
+stacks are immobile. At the moment black has all its stacks defended,<br>
+that is, if White should be able to jump onto one of them (which White<br>
+cannot at the moment), Black can use one of its neighbouring pieces to<br>
+take the stack back under its control.   So, any computer program would<br>
+‘evaluate’ the position as favourable for Black : Black has stacks of<br>
+total height 34 safely under control (there are no immediate threats to<br>
+be seen : the [horizon effect](http://www.comp.lancs.ac.uk/computing/research/aai-aied/people/paulb/old243prolog/subsection3_7_5.html) in such programs) whereas White<br>
+can only claim  potential stacks of total height 13…   Still, Black<br>
+has already lost the game. White has more pieces which are quite mobile<br>
+as opposed to the immobile black stacks, so Black will soon run out of<br>
+moves to make and his end position will have some large stacks on the<br>
+third row. All white has to do is to let Black run out of moves and then<br>
+continue (Dvonn forces each player to make a move if they still can and<br>
+to pass the move otherwise, so the most mobile player can still continue<br>
+long after the other player was forced to stop) to build a White stack<br>
+of the appropriate height on the third row to jump on the highest Black<br>
+stack with its last move!  Here is how the play continued :  1) j2-k3 ;<br>
+a3-b3   2) i1-k3 ; c5-c3   3) i2-i3  ; c2-c3   4) i3-k3 ; d4-j4   5)<br>
+j3-j4  ; e3-f3     6) i4-j4  ; c4-b3    to arrive at the position where<br>
+Black is no longer able to make any moves at all</p>
+<p>$\xymatrix@=.3cm<br>
+@!C @R=.7cm{ &amp; &amp; \bull{c}{5} \conn &amp; &amp; \bull{d}{5} \conn &amp; &amp; \bull{e}{5}<br>
+\conn &amp; &amp; \bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn  &amp; &amp; \bull{h}{5} \conn<br>
+&amp; &amp; \SWhite \connS &amp; &amp; \SWhite \connS &amp; &amp; \SWhite \conneS &amp; &amp;  \\ &amp;<br>
+\bull{b}{4} \conn &amp; &amp; \bull{c}{4} \conn &amp; &amp; \bull{d}{4} \conn &amp; &amp;<br>
+\bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp; \bull{g}{4} \conn  &amp; &amp;<br>
+\bull{h}{4} \conn &amp; &amp; \bull{i}{4} \connS &amp; &amp; \White{9} \connS &amp; &amp;<br>
+\SWhite \conneS  &amp;  \\ \bull{a}{3} \connbegin &amp; &amp; \Black{3} \connS &amp; &amp;<br>
+\BDvonn{10} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp; \bull{e}{3} \conn &amp; &amp;<br>
+\BDvonn{7} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp; \bull{h}{3} \conn &amp; &amp;<br>
+\bull{i}{3} \conn &amp; &amp; \bull{j}{3} \conn &amp; &amp; \WDvonn{6} \connendS  \\ &amp;<br>
+\Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn &amp; &amp; \bull{c}{2} \conn &amp; &amp;<br>
+\bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp; \bull{f}{2} \conn &amp; &amp;<br>
+\bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp; \bull{i}{2} \conn &amp; &amp;<br>
+\bull{j}{2} \connend &amp; \\ &amp; &amp; \bull{a}{1} \con &amp; &amp; \bull{b}{1} \con &amp; &amp;<br>
+\bull{c}{1} \con &amp; &amp; \bull{d}{1} \con &amp; &amp; \bull{e}{1} \con &amp; &amp;<br>
+\bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp; \bull{h}{1} \con &amp; &amp;<br>
+\bull{i}{1} &amp; &amp;} $</p>
+<p>Note that all pieces and stacks no longer<br>
+connected to a Dvonn piece must be removed. So, for example, after the<br>
+third move by Black, the Black height 5 stacks on c1 was removed. All<br>
+white now has to do is to built an height 8 stack on k3 and jump onto<br>
+the height 10 Black stack on c3 to win the game. The (only) way to do<br>
+this is by 7. j5-k5 and 8. k5-k3 to finish with 9. k3-c3 with final<br>
+position (note again that the White right-hand pieces and stacks are no<br>
+longer connected to a Dvonn piece and are hence removed)</p>
+<p>$\xymatrix@=.3cm @!C @R=.7cm{ &amp; &amp; \bull{c}{5} \conn &amp; &amp; \bull{d}{5}<br>
+\conn &amp; &amp; \bull{e}{5} \conn &amp; &amp; \bull{f}{5} \conn &amp; &amp; \bull{g}{5} \conn<br>
+&amp; &amp; \bull{h}{5} \conn &amp; &amp; \bull{i}{5} \conn &amp; &amp; \bull{j}{5} \conn &amp; &amp;<br>
+\bull{k}{5} \conne &amp; &amp;  \\\ &amp; \bull{b}{4} \conn &amp; &amp; \bull{c}{4} \conn &amp;<br>
+&amp; \bull{d}{4} \conn &amp; &amp; \bull{e}{4} \conn&amp; &amp; \bull{f}{4} \conn &amp; &amp;<br>
+\bull{g}{4} \conn  &amp; &amp; \bull{h}{4} \conn &amp; &amp; \bull{i}{4} \conn &amp; &amp;<br>
+\bull{j}{4} \conn &amp; &amp; \bull{k}{4} \conne  &amp;  \\\ \bull{a}{3} \connbegin<br>
+&amp; &amp; \Black{3} \connS &amp; &amp; \WDvonn{18} \connS &amp; &amp; \bull{d}{3} \conn &amp; &amp;<br>
+\bull{e}{3} \conn &amp; &amp; \BDvonn{7} \connS &amp; &amp; \bull{g}{3} \conn  &amp; &amp;<br>
+\bull{h}{3} \conn &amp; &amp; \bull{i}{3} \conn &amp; &amp; \bull{j}{3} \conn &amp; &amp;<br>
+\bull{k}{3} \connend  \\\ &amp; \Black{5} \connbeginS &amp; &amp; \bull{b}{2} \conn<br>
+&amp; &amp; \bull{c}{2} \conn &amp; &amp; \bull{d}{2} \conn &amp; &amp; \bull{e}{2} \conn &amp; &amp;<br>
+\bull{f}{2} \conn &amp; &amp; \bull{g}{2} \conn &amp; &amp; \bull{h}{2} \conn &amp; &amp;<br>
+\bull{i}{2} \conn &amp; &amp; \bull{j}{2} \connend &amp; \\\ &amp; &amp; \bull{a}{1} \con &amp;<br>
+&amp; \bull{b}{1} \con &amp; &amp; \bull{c}{1} \con &amp; &amp; \bull{d}{1} \con &amp; &amp;<br>
+\bull{e}{1} \con &amp; &amp; \bull{f}{1} \con &amp; &amp; \bull{g}{1} \con &amp; &amp;<br>
+\bull{h}{1} \con &amp; &amp; \bull{i}{1} &amp; &amp;  } $</p>
+<p>So White wins with 18 to<br>
+Black’s 15. This shows that it is important to maintain mobility and<br>
+also that it is possible to win a Dvonn-game from computers. In fact,<br>
+the above end-game was played against a computer-program (Black). The<br>
+entire game can be found<br>
+[here](http://www.littlegolem.net/jsp/game/game.jsp?gid=426457&amp;nmove=91)<br>
+.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/dvonn-1-mobility/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
-
-	<nav class="navigation pagination" aria-label="Posts pagination">
-		<h2 class="screen-reader-text">Posts pagination</h2>
-		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dvonn/page/2/">2</a>
-<a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/dvonn/page/2/">Next</a></div>
-	</nav></section><!-- .main -->
+</section><!-- .main -->
 
 <footer id="site-footer" class="site-footer" role="contentinfo">
 		<span>
@@ -405,7 +635,7 @@ situation we analyzed last time, that is</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">311</span>
+        <span class="ssp-id" style="display:none">309</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

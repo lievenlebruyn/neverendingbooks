@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,307 +147,437 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>apple</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-13 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-apple tag-arxiv tag-blackjack tag-conway tag-elkies tag-games tag-mathieu tag-puzzle tag-sudoku entry">
+	<div class="post-290 post type-post status-publish format-standard hentry category-imath tag-apple tag-latex tag-latexrender tag-mac tag-tiger tag-tracks tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/">Conway’s puzzle M(13)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/tiger-days-1/">tiger days 1</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 16, 2007 by lieven	</p>
+		Published May 8, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Recently, I’ve been playing with the idea of writing a book for the general public. Its title is still unclear to me (though an idea might be “The disposable science”, better suggestions are of course wellcome) but I’ve fixed the subtitle as “Mathematics’ puzzling fall from grace”. The book’s concept is simple : I would consider the mathematical puzzles creating an hype over the last three centuries : the <a href="http://bd.thrijswijk.nl/15puzzle/15puzzen.htm">14-15 puzzle</a> for the 19th century, <a href="http://en.wikipedia.org/wiki/Rubik's_Cube">Rubik’s cube</a> for the 20th century and, of course, <a href="http://en.wikipedia.org/wiki/Sudoku">Sudoku</a> for the present century.</p>
-<p>For each puzzle, I would describe its origin, the mathematics involved and how it can be used to solve the puzzle and, finally, what the differing quality of these puzzles tells us about mathematics’ changing standing in society over the period. Needless to say, the subtitle already gives away my point of view. The final part of the book would then be more optimistic. What kind of puzzles should we promote for mathematical thinking to have a fighting chance to survive in the near future?</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/">Continue reading<span class="screen-reader-text">Conway’s puzzle M(13)</span></a></div>
+			<p>It<br>
+should be really day 2 but yesterday evening I was a bit overoptimistic<br>
+and tried to get MySQL, Ruby, Rails &amp; Tracks installed and in the<br>
+process totally wrecked my Ruby-system (and probably a few things more).<br>
+Besides, I found out that the _Carbon Copy Cloner_ work-around<br>
+doesn\’t really work (that is, one canNOT boot from the cloned copy)<br>
+etc. etc. In short, a lot of frustration. So today, I started all over<br>
+again (using the install notes below to guide me and so I could reduce<br>
+the total time to about 2 hrs). But, as this was the easy bit (still to<br>
+come : MySQL, PHP, WordPress+LatexRender, Ruby&amp;Tracks etc.) and I<br>
+don\’t want to redo everything again when I do something horribly wrong<br>
+I changed my overall tactics. I\’ll keep identical copies on my iBook<br>
+and on my iMac and do the next batch of installs on just one machine and<br>
+check whether everything works before syncing it to the other. If<br>
+something gets messed up I resync to the state of the previous day. Just<br>
+one question left : what program to use for the backup/restore now that<br>
+CCC seems to be broken? Fortunately, there is still <a href="http://sourceforge.net/projects/psyncx/">PsyncX</a> which still<br>
+seems to work fine (at least today…). Below, for what it is worth,<br>
+yesterday\’s log of events :  </p>
+<p>Okay, I checked that I can still<br>
+TeX papers and connect to the printer on the iMac (after Archive/Install<br>
+to Tiger). Most other things have broken down, such as my <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php?p=271">mind on tracks</a><br>
+and my MySQL-database, but I\’m quite hopeful I can rebuild them all.<br>
+So, time for a drastic _Erase/Install_ on my iBook.   </p>
+<p><strong>12:04</strong> : One final safety check. Connect the external<br>
+HD, select the _Carbon Copy Cloned_ partition as StartUp Disk and<br>
+do a Restart to verify that it can be cloned back should everything go<br>
+terribly wrong. Seems to work nicely, so change again from StartUp disk,<br>
+restart and disconnect the external HD.  </p>
+<p><strong>12:16</strong><br>
+: Printed the <a href="http://www.macdevcenter.com/lpt/a/5825">macdevcenter install<br>
+tips</a> and made a fresh pot of coffee. Took the unread part of the<br>
+newspaper with me, connected Jan\’s iPod, made it the new StartUp disk<br>
+and did another Restart.  </p>
+<p><strong>12:24</strong> : Selected<br>
+\’English\’ as the main language. Selected _DiskUtility_ from the<br>
+_Utilities_ menu (before you have to select a Disk destination).<br>
+Selected the HD, clicked _Erase_ and choose _Erase Free<br>
+Space_ first, then choose the SecurityOption to \’zero out data\’.<br>
+(Both steps require a lot of extra time but what is the point of doing<br>
+an Erase if you don\’t erase properly? Btw. the macdev-article does not<br>
+agree with me on this point.) Meanwhile, had some coffee and a<br>
+read…  </p>
+<p><strong>13:23</strong> : Did quit DiskUtility<br>
+which brought me back to the Installer. Selected the HD and clicked on<br>
+_Options_ to select Erase&amp;Install and clicked Continue. Then<br>
+clicked on _Custom Install_ to choose which Packages to Install.<br>
+Did choose _all_ Printer Drivers but in _Language<br>
+Translations_ only selected : French, German and Dutch. Didn\’t<br>
+select X11! Clicked : _Install_ and had yet another cup of<br>
+coffee…  </p>
+<p><strong>13:45</strong> : Restarted! Got me into<br>
+the SetupAssistant. Didn\’t choose to transfer info from another Mac. It<br>
+selected our wireless network immediately, and asked me for my .Mac<br>
+account info. Did create my main account and finished at<br>
+<strong>13:53</strong> Only had to stop iTunes from wanting to put<br>
+PodSoftware onto the connected iPod… Checked for SoftwareUpdate<br>
+but there was none. Am connected to internet but had to add my other<br>
+mail-account. Done and received email at <strong>14:05</strong> Found<br>
+our Printer but did gray out two-sided printing (have to remember later<br>
+how I did set this up…).  </p>
+<p><strong>14:12</strong> : Time<br>
+to add the _Xcode Tools_ : opened the folder on the iPod and<br>
+clicked on _XcodeTools.mpkg_ . Followed he default installation.<br>
+Finished and deconnected the iPod at <strong>14:24</strong> Took a break<br>
+to decide how to continue. (21.97Gb available) Update today : do a<br>
+custom install using also cross-development!  </p>
+<p><strong>14:37</strong> : Okay, first things first : get myself a<br>
+working TeX-system starting from <a href="http://www.uoregon.edu/~koch/texshop/obtaining.html">this page</a><br>
+to get the latest version of TeXShop and the i-Installer and place both<br>
+in the Applications folder and in the Dock. Placed the _To Your<br>
+Library_ folder of TeXShop in my ~/Library (containing the texmf<br>
+etc. path for pdfsync). Then followed <a href="http://www.uoregon.edu/~koch/texshop/installing.html">this<br>
+page</a> and the i-Installer to install the packages in the right order<br>
+:  </p>
+<ul>
+<li>FreeType 2   </li>
+<li>libwmf   </li>
+<li>Ghostscript<br>
+8   </li>
+<li>ImageMagick   </li>
+<li>FontForge   </li>
+<li>TeX (did a<br>
+Full install with 2005 Devel.)   </li>
+</ul>
+<p>Had a brief look<br>
+through the other packages and maybe I\’ll install _Latex to RTF_<br>
+and _RTF 2 Latex_ later. Created a _DMG_ folder and put<br>
+the downloaded disk images into it. Created a_PAPERS_ folder and<br>
+transferred the last version of the paper with Stijn to check TeX but<br>
+clearly it couldn\’t find the _diagrams.sty_ file (I know I have<br>
+to quit using this, but I\’ll better get it over for backward<br>
+compatibility; put it into ~/Library/texmf/tex/latex/. Ran TeX again<br>
+without problems this time and checked the nice source-PDF syncing<br>
+(apple-click to jump). Finished : <strong>15:37</strong>  </p>
+<p><strong>15:56</strong> : As long as administration sends me<br>
+_Word_ documents and expects me to read them, I have no choice<br>
+but to install _Office X_ . The upshot was that while searching<br>
+for the OfficeCD I found also the HP LaserJet 1320 CD and installed the<br>
+driver so now I can print 2-sided (using Printer Setup Utility) . Done :<br>
+<strong>16:15</strong>  </p>
+<p><strong>16:45</strong> : Used the<br>
+_.mac System Preference_ to get syncing started with my iDisk to<br>
+get adresses, calendars and passwords etc. on my iBook. Also filled in<br>
+the Sharing Preferences. Now that I have the passwords at hand, it is<br>
+time to get the latest versions of some of the shareware I own (and copy<br>
+their disk image to the DMG folder)  </p>
+<ul>
+<li><a href="http://www.devon-technologies.com/products/devonthink/overview.php">DevonThink</a>   </li>
+<li><a href="http://www.devon-technologies.com/products/devonagent/overview.php">DenonAgent</a>   </li>
+<li>Pod2Go : the <a href="http://www.kainjow.com/pod2go/">site</a> seems to be down at the<br>
+moment but fortunately, I have a disk image of it which will have to do<br>
+for now (note to self : check later whether the site is permanently<br>
+dead…) Update today : it is up and running again…  </li>
+</ul>
+<p>and while I\’m at it I may as well get my wallet out and<br>
+purchase the full version of _Lite_ versions I like and use a lot<br>
+:  </p>
+<ul>
+<li><a href="http://flyingmeat.com/voodoopad/">VoodooPad</a>   </li>
+<li><a href="http://ranchero.com/netnewswire/">NetNewsWire</a>   </li>
+<li><a href="http://www.panic.com/transmit/index.html">Transmit</a>   </li>
+</ul>
+<p>Fortunately, there is also a lot of excellent freeware that I<br>
+want to use   </p>
+<ul>
+<li><a href="http://quicksilver.blacktree.com/">QuickSilver</a>   </li>
+<li><a href="http://www.bombich.com/software/ccc.html">Carbon Copy Cloner</a><br>
+Update today : skip and use PsyncX instead.   </li>
+<li><a href="http://cocoamysql.sourceforge.net/">CocoaMySQL</a>   </li>
+<li><a href="http://www.codingmonkeys.de/subethaedit/">SubEthaEdit</a>   </li>
+</ul>
+<p>One of the following days : MySQL, PHP and perhaps Tracks but<br>
+first I desperately need to do some maths to kick off from all this<br>
+nonsense…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/tiger-days-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-66 post type-post status-publish format-standard hentry category-featured tag-apple tag-modular entry">
+	</div><div class="post-273 post type-post status-publish format-standard hentry category-imath tag-apple tag-google tag-mac tag-tiger entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-cartographers-groups-2/">the cartographers’ groups (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/tiger-balm/">tiger balm</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 15, 2007 by lieven	</p>
+		Published May 6, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Fortunately,<br>
-there is a drastic shortcut to the general tree-argument of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=65">last time</a>, due to<br>
-<a href="http://www.math.sjsu.edu/~alperin/">Roger Alperin</a>. Recall that the Moebius<br>
-transformations corresponding to u resp. v send z resp. to</p>
-<p>$-\frac{1}{z} $ and $\frac{1}{1-z} $</p>
-<p>whence the Moebius transformation<br>
-corresponding to $v^{-1} $ send z to $1-\frac{1}{z} $.</p>
-<p>Consider<br>
-the set $\mathcal{P} $ of all <strong>positive irrational real numbers</strong> and the<br>
-set $\mathcal{N} $ of all <strong>negative irrational real numbers</strong> and observe<br>
-that</p>
-<p>$u(\mathcal{P}) \subset \mathcal{N} $ and<br>
-$v^{\pm}(\mathcal{N}) \subset \mathcal{P} $</p>
-<p>We have to show<br>
-that no alternating word $w=(u)v^{\pm}uv^{\pm}u \dots v^{\pm}(u) $ in<br>
-u and $v^{\pm} $ can be the identity in $PSL_2(\mathbb{Z}) $.</p>
-<p>If the<br>
-length of w is odd then either    $w(\mathcal{P}) \subset<br>
-\mathcal{N} $ or $w(\mathcal{N}) \subset<br>
-\mathcal{P} $    depending on whether w starts with a u or with<br>
-a $v^{\pm} $ term. Either way, this proves that no odd-length word can<br>
-be the identity element in $PSL_2(\mathbb{Z}) $.</p>
-<p>If the length of<br>
-the word w is even we can assume that $w = v^{\pm}uv^{\pm}u \dots<br>
-v^{\pm}u $ (if necessary, after conjugating with u we get to this form).</p>
-<p>There are two subcases, either    $w=v^{-1}uv^{\pm}u \dots<br>
-v^{\pm}u $ in which case $w(\mathcal{P}) \subset v^{-1}(\mathcal{N}) $<br>
-and this latter set is contained in the set of all positive irrational<br>
-real numbers which are <strong>strictly larger than one</strong> .</p>
-<p>Or,    $w=vuv^{\pm}u \dots v^{\pm}u $ in which case<br>
-$w(\mathcal{P}) \subset v(\mathcal{N}) $ and this set is contained in<br>
-the set of all positive irrational real numbers <strong>strictly smaller than<br>
-one</strong> .</p>
-<p>Either way, this shows that w cannot be the identity<br>
-morphism on $\mathcal{P} $ so cannot be the identity element in<br>
-$PSL_2(\mathbb{Z}) $.<br>
-Hence we have proved that</p>
-<p>$PSL_2(\mathbb{Z}) = C_2 \ast C_3 = \langle u,v : u^2=1=v^3 \rangle $</p>
-<p>A<br>
-description of $SL_2(\mathbb{Z}) $ in terms of generators and relations<br>
-follows</p>
-<p>$SL_2(\mathbb{Z}) = \langle U,V : U^4=1=V^6, U^2=V^3 \rangle $</p>
-<p>It is <strong>not</strong> true that $SL_2(\mathbb{Z}) $ is the free<br>
-product $C_4 \ast C_6 $ as there is the extra relation $U^2=V^3 $.</p>
-<p>This relation says that the cyclic groups $C_4 = \langle U \rangle $<br>
-and $C_6 = \langle V \rangle $ share a common subgroup $C_2 = \langle<br>
-U^2=V^3 \rangle $ and this extra condition is expressed by saying that<br>
-$SL_2(\mathbb{Z}) $ is the <strong>amalgamated free product</strong> of $C_4 $ with<br>
-$C_6 $, amalgamated over the common subgroup $C_2 $ and denoted<br>
-as</p>
-<p>$SL_2(\mathbb{Z}) = C_4 \ast_{C_2} C_6 $</p>
-<p>More<br>
-generally, if G and H are finite groups, then the <strong>free product</strong> $G<br>
-\ast H $ consists of all words of the form    $~(g_1)h_1g_2h_2g_3<br>
-\dots g_nh_n(g_{n-1}) $    (so alternating between non-identity<br>
-elements of G and H) and the group-law is induced by concatenation<br>
-of words (and group-laws in either G or H when end terms are<br>
-elements in the same group).</p>
-<p>For example, take the dihedral groups $D_4<br>
-= \langle U,R : U^4=1=R^2,(RU)^2=1 \rangle $ and $D_6 = \langle V,S :<br>
-V^6=1=S^2,(SV)^2=1 \rangle $ then the free product can be expressed<br>
-as</p>
-<p>$D_4 \ast D_6 = \langle U,V,R,S :<br>
-U^4=1=V^6=R^2=S^2=(RV)^2=(RU)^2 \rangle $</p>
-<p>This <strong>almost</strong> fits in with<br>
-our obtained description of<br>
-$GL_2(\mathbb{Z}) $</p>
-<p>$GL_2(\mathbb{Z}) = \langle U,V,R :<br>
-U^4=1=V^6=R^2=(RU)^2=(RV)^2, U^2=V^3 \rangle $</p>
-<p>except for the<br>
-<strong>extra</strong> relations $R=S $ and $U^2=V^3 $ which express the fact that we<br>
-demand that $D_4 $ and $D_6 $ have the same subgroup</p>
-<p>$D_2 = \langle U^2=V^3,S=R \rangle $</p>
-<p>So, again we can express these relations by<br>
-saying that  $GL_2(\mathbb{Z}) $ is the <strong>amalgamated free product</strong> of<br>
-the subgroups $D_4 = \langle U,R \rangle $ and $D_6 = \langle V,R<br>
-\rangle $, amalgamated over the common subgroup $D_2 = C_2 \times C_2 =<br>
-\langle U^2=V^3,R \rangle $. We write</p>
-<p>$GL_2(\mathbb{Z}) = D_4<br>
-\ast_{D_2} D_6 $</p>
-<p>Similarly (but a bit easier) for<br>
-$PGL_2(\mathbb{Z}) $ we have</p>
-<dl>
-<dt>$PGL_2(\mathbb{Z}) = \langle u,v,R</dt>
-<dd>u^2=v^3=1=R^2 = (Ru)^2 = (Rv)^2 \rangle $</dd>
-</dl>
-<p>which can be seen as<br>
-the amalgamated free product of $D_2 = \langle u,R \rangle $ with $D_3<br>
-= \langle v,R \rangle $, amalgamated over the common subgroup $C_2 =<br>
-\langle R \rangle $ and therefore</p>
-<p>$PGL_2(\mathbb{Z}) = D_2<br>
-\ast_{C_2} D_3 $</p>
-<p>Now let us turn to <a href="http://en.wikipedia.org/wiki/Modular_group_Gamma">congruence subgroups of<br>
-the modular group</a>.<br>
-With $\Gamma(n) $ one denotes the kernel of the natural<br>
-surjection</p>
-<p>$PSL_2(\mathbb{Z}) \rightarrow<br>
-PSL_2(\mathbb{Z}/n\mathbb{Z}) $</p>
-<p>that is all elements  represented by a matrix</p>
-<p>$\begin{bmatrix} a<br>
-&amp; b \\ c &amp; d \end{bmatrix} $</p>
-<p>such that a=d=1 (mod n) and b=c=0<br>
-(mod n).     On the other hand $\Gamma_0(n) $ consists of elements<br>
-represented by matrices such that only c=0 (mod n). Both are finite<br>
-index subgroups of $PSL_2(\mathbb{Z}) $.</p>
-<p>As we have seen that<br>
-$PSL_2(\mathbb{Z}) = C_2 \ast C_3 $ it follows from general facts<br>
-on free products that any finite index subgroup is of the<br>
-form</p>
-<p>$C_2 \ast C_2 \ast \dots \ast C_2 \ast<br>
-C_3 \ast C_3 \ast \dots \ast C_3 \ast C_{\infty}<br>
-\ast C_{\infty} \dots \ast C_{\infty} $</p>
-<p>that is the<br>
-free product of k copies of $C_2 $, l copies of $C_3 $ and m copies<br>
-of $C_{\infty} $ where it should be noted that k,l and m are allowed<br>
-to be zero. There is an elegant way to calculate explicit generators of<br>
-these factors for congruence subgroups, due to Ravi S. Kulkarni (An<br>
-Arithmetic-Geometric Method in the Study of the Subgroups of the Modular<br>
-  Group , American Journal of Mathematics, Vol. 113, No. 6. (Dec.,<br>
-1991), pp. 1053-1133) which deserves another (non-course) post.</p>
-<p>Using this method one finds that $\Gamma_0(2) $ is generated by<br>
-the Moebius transformations corresponding to the<br>
-matrices</p>
-<p>$X=\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} $ and<br>
-$Y=\begin{bmatrix} 1 &amp; -1 \\ 2 &amp; -1 \end{bmatrix} $</p>
-<p>and that<br>
-generators for $\Gamma(2) $ are given by the<br>
-matrices</p>
-<p>$A=\begin{bmatrix} 1 &amp; 0 \\ -2 &amp; 1 \end{bmatrix} $<br>
-and $B=\begin{bmatrix} 1 &amp; -2 \\ 2 &amp; -3 \end{bmatrix} $</p>
-<p>Next,<br>
-one has to write these generators in terms of the generating matrices<br>
-u and v of $PSL_2(\mathbb{Z}) $ and as we know all relations between<br>
-u and v the relations of these congruence subgroups will follow.</p>
-<p>We<br>
-will give the details for $\Gamma_0(2) $ and leave you to figure out<br>
-that $\Gamma(2) = C_{\infty} \ast C_{\infty} $ (that is that<br>
-there are no relations between the matrices A and<br>
-B).</p>
-<p>Calculate that $X=v^2u $ and that $Y=vuv^2 $. Because the<br>
-only relations between u and v are $v^3=1=u^2 $ we see that Y is an<br>
-element of order two as $Y^2 = vuv^3uv^2= v^3 = 1 $ and that no power of<br>
-X can be the identity transformation.</p>
-<p>But then also none of the<br>
-elements $~(Y)X^{i_1}YX^{i_2}Y \dots YX^{i_n}(Y) $ can be the identity<br>
-(write it out as a word in u and v) whence,<br>
-indeed</p>
-<p>$\Gamma_0(2) = C_{\infty} \ast C_2 $</p>
-<p>In fact,<br>
-the group $\Gamma_0(2) $ is staring you in the face whenever you come to<br>
-this site. I fear I’ve never added proper acknowledgements for the<br>
-beautiful header-picture</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/headerpicture.jpg"></p>
-<p>so I’d better do it now. The picture is due to <a href="http://www.math.lsu.edu/~verrill/">Helena<br>
-Verrill</a> and she has a<br>
-<a href="http://www.math.lsu.edu/~verrill/fundomain/magmaFD.html">page</a> with<br>
-more pictures. The header-picture depicts a way to get a fundamental<br>
-domain for the action of $\Gamma_0(2) $ on the upper half plane. Such a<br>
-fundamental domain consists of any choice of 6 tiles with different<br>
-colours (note that there are two shades of blue and green). Helena also<br>
-has a<br>
-<a href="http://www.math.lsu.edu/~verrill/fundomain/index2.html">Java-applet</a><br>
-to draw fundamental domains of more congruence subgroups.</p>
+			<p>I still<br>
+havent received my Tiger-package but got a bit panicky because it is<br>
+released as a DVD and at least one of our recent iMacs (the older ones<br>
+do not even have build in firewire, let alone enough RAM) cannot read<br>
+DVDs. That’s not a major problem as one can always send the DVD back and<br>
+ask for CDs instead (and wait even longer) or you can follow <a href="http://www.oreillynet.com/pub/wlg/6976">this trick</a> (using<br>
+Firewire target disk mode). <a href="http://www.math.ua.ac.be/~adri/">Jan</a> suggested another<br>
+approach : make the DVD into a _dmg image_, connect an iPod,<br>
+erase with DiskUtility its hard disk and use the _Restore_ option<br>
+of DiskUtility to copy the dmg onto it. Then choose the iPod as StartUp<br>
+Disk and restart and everything works nicely.  </p>
+<p>As he went through the<br>
+trouble of setting up his iPod, I merely borrowed it and did an<br>
+Archive/Install of Tiger on the redundant iMac.All went well and<br>
+afterwards you can hardly see the difference with Panther except in the<br>
+top right corner where there is the _SpotLight_ icon (a feature I<br>
+do like and will use often) and in the lower left corner the<br>
+_Dashboard_ icon (a feature which still has to convince me).</p>
+<p>Anyway, I wanted to check out as quickly as possible a comment (also<br>
+from jan)<br>
+that there is a new _Tiger only_ version of <a href="http://www.uoregon.edu/~koch/texshop/texshop.html">TexShop</a> out<br>
+which syncs nicely between the PDF-file and the source. As it requires<br>
+some extra packages using <a href="http://www.rna.nl/ii.html">i-Installer</a> I took the opportunity<br>
+to update my TeX-system. </p>
+<p>As they predict bad weather for the<br>
+rest of the weekend I thought “well, why not just begin the<br>
+Panther/Tiger switch on my _iBook_ using the iPod trick as well”.<br>
+But first I wanted to backup the latest Tiger+TeX version using<br>
+_Carbon Copy Cloner_. Over the last year this has become such a<br>
+routine operation (backing up to a slick _Porsche_ designed 250Gb<br>
+HD) that I was quite surprised that the computer halted after typing in<br>
+the super-user password. Forcing CCC to quit and restarting didn’t solve<br>
+the problem so it was time to do a Google on “Carbon Copy Cloner Tiger”<br>
+to find out that other (quicker) people had already experienced the<br>
+same.</p>
+<p>As making a bootable backup is crucial for me I had to<br>
+find a way round this and fortunately found the <a href="http://forums.bombich.com/viewtopic.php?t=5264">Tiger balm</a><br>
+post. Here’s the hack :</p>
+<p>– go to the Applications folder<br> –<br>
+open Terminal and type   <strong>sudo open</strong><br> – drag CCC to<br>
+the Terminal-window<br> – type return and provide superuser<br>
+password<br> – open CCC and fill in Source and Target disks as<br>
+usual<br> – it works!  </p>
+<p><a href="http://www.bombich.com/software/ccc.html">Rumours</a> are that<br>
+Mike Bombich will rewrite CCC shortly to fix this problem. Let’s just<br>
+hope that I don’t find too many other applications behaving unexpectedly<br>
+(in the 2 hours I’m onto Tiger I also found _Remote Desktop_ not<br>
+to work at all but then it’s an old 1.2 version so maybe Apple took this<br>
+chance to force people to upgrade (and pay heavily) as they seem to do<br>
+with hardware (someone should come up with a way to get the first<br>
+generation iMacs onto Tiger!)</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-cartographers-groups-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/tiger-balm/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-69 post type-post status-publish format-standard hentry category-imath tag-apple tag-blogging tag-brain tag-google tag-gtd tag-latex tag-mac tag-markdown entry">
+	</div><div class="post-272 post type-post status-publish format-standard hentry category-stories tag-apple tag-arxiv tag-connes tag-differential tag-geometry tag-mac tag-non-commutative tag-tiger entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/bookmarks-tuesday-cleanup/">bookmarks tuesday cleanup</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nostalgia/">nostalgia</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 20, 2007 by lieven	</p>
+		Published May 4, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="http://geekymom.blogspot.com/2007/02/why-am-i-blogging.html"><br>
-Geeky Mom : Why am I blogging?</a>. Been there before. Sooner or later<br>
-all non-pseudonomenous bloggers are faced with the same dilemmas.<br>
-There’s really no answer or advice to give except : blog when you feel<br>
-like it, if not do something different, after all its just one of those<br>
-billion of blogs around.</p>
-
-<p><a href="http://www.xm1math.net/texmaker/">Texmaker</a> : another<br>
-LaTeX-frontend, possibly having a few extras such as : a structure-pane<br>
-including labels you gave to formulas, theorems etc. (click on them<br>
-brings you to them). Intend to use it now as I’m in another rewrite of<br>
-<strong>the</strong> never-ending-book..</p>
-<p><a href="http://microformats.org/">Microformats</a> : “Designed for<br>
-humans first and machines second, microformats are a set of simple, open<br>
-data formats built upon existing and widely adopted standards.” May<br>
-have another look.</p>
-<p><a href="http://quicksilver.blacktree.com/">Quicksilver</a> : a recurring<br>
-link. At times when I feel learning key-strokes may save me a lot of<br>
-time I have (another) go at Quicksilver. Last week, Ive reinstalled this<br>
-blog more or less post by post and used keystrokes to send a line in the<br>
-SQL-file of the database dump of NEB as a clipping to Scrivener to<br>
-MultiMarkdown it further. I used the app <a href="http://www.macupdate.com/info.php/id/20192">Service Scrubber</a><br>
-to define my own key-strokes. Must have another go at Quicksilver soon.<br>
-Im sure it distinguishes ‚”power mac users” from the rest of<br>
-us.</p>
-<p><a href="http://wiki.jeffsandquist.com/default.aspx/GTD/GTDTools.html"><br>
-List of GTDTools</a> : a good list of GTD-software. I’m probably just<br>
-too chaotic for GTD to improve my workflow but somehow I cannot resist<br>
-trying some of these things out.</p>
-<p><a href="http://lifedev.net/">LifeDEV</a> : One of those sites that tells<br>
-me I should take GTD more seriously</p>
-<p><a href="http://www.jimmcgowan.net/Site/DoIt.html">DoIt</a> : One of<br>
-these GTD-tools. It is said to go well with Quicksilver, so maybe, one<br>
-day.</p>
-<p><a href="http://www.freeverse.com/think/">Think</a><br>
-: Here a little seemingly completely useless tool which works well (at<br>
-least for me). No, it does not make you think, but at least it helps you<br>
-while you are thinking (or doing anything a bit focussed). Install it<br>
-and enjoy! The principle is that it just blocks out all other open<br>
-windows (and there are keystrokes (yes, again) to get you quickly in<br>
-and out.) Besides, it looks great. It’s in my dock and this says it<br>
-all</p>
-<p><a href="http://thinkature.com/">Thinkature</a> :<br>
-a brainstorming tool. Dont know why I did bookmark this. Perhaps one<br>
-day, a few years from now</p>
-<p><a href="http://www.archive.org/details/lecture11461">Stafford Talk</a> :<br>
-a talk by Toby Stafford I came across by accident. Maybe there are other<br>
-interesting talks on the site?</p>
-<p><a href="http://scq.ubc.ca/sciencescouts/">Science Scouts</a> : a great<br>
-idea! Give yourself badges for how well you do science (or talk/write<br>
-about science). Have to collect my badges soon. I’m sure this only<br>
-works for people with a scouting-history, but who<br>
-knows?</p>
-<p><a href="http://www.macresearch.org/">MacResearch</a> : Here’s a site<br>
-that may become useful. MacResearch.org is an open and independent<br>
-community for scientists using Mac OS X and related hardware in their<br>
-research. It is the mission of this site to cultivate a knowledgeable<br>
-and vibrant community of researchers to exchange ideas and information,<br>
-and collectively escalate the prominence of Apple technologies in the<br>
-scientific research community. They have some interesting articles<br>
-and tutorials on e.g. DevonThink and BibDesk etc. Worth to<br>
-revisit.</p>
-<p><a href="http://www.nature.com/nature/journal/v445/n7129/full/445700a.html">Jennifer in love</a> : well‚ should I say something about this?<br>
-probably best not.</p>
-<p><a href="http://www.jnd.org/dn.mss/ui_breakthroughcomma.html"><br>
-Breakthrough CLI</a> : another pamphlet in favor of the Command Line! A<br>
-must read for those who perfer GUIs to CLIs.</p>
-<p>&lt;</p>
-<p>p&gt;<a href="http://blog.elinc.ca/rod/2007/02/17/dum-de-doo/">CLI – the<br>
-site</a> : Rod is working hard on CLI-20. Whenever he releases version<br>
-2.0, neverendingbooks will be among the first sites to run it. I still<br>
-love the idea.</p>
-<p><a href="http://golem.ph.utexas.edu/category/2007/02/why_do_i_bother.html%5C">Why do I bother?</a> : an n-category post I got briefly interested in,<br>
-but was somehow flooded by professional<br>
-math-philosophers</p>
-<p><a href="http://jonstraveladventures.blogspot.com/2007/02/newtonian-legacy%0A-reviewed.html">Newton Legacy Reviewed</a> : just that, a first review<br>
-on the next bookmark.</p>
-<p><a href="http://www.hep.phys.soton.ac.uk/~evans/NL/bits.html">the Newton<br>
-Legacy</a> : a free online book, a murder mystery with a physics touch.<br>
-Perhaps this is the best investment of time/energy : write a popular<br>
-science book rather than another paper. Read half way through it (sorry<br>
-but not the best prose Ive read so far), may continue but was held up<br>
-reading a (real) murder mystery Equinox featuring also Newton and<br>
-alchemy (must be in the air somehow), also not the best mystery read<br>
-so far</p>
-<p><a href="http://skepchick.org/blog/?p=390">Stalking with Googleearth</a><br>
-: no comment</p>
-<p>(to be continued)</p>
+			<p>Unlike the<br>
+<a href="http://www.rousette.org.uk/blog/archives/2005/05/04/shiny-tiger-things/">cooler people</a> out there, I haven’t received my<br>
+_pre-ordered_ copy (via AppleStore) of <a href="http://www.apple.com/macosx/">Tiger</a> yet. Partly my own fault<br>
+because I couldn’t resist the temptation to bundle up with a<br>
+personalized <a href="http://www.apple.com/ipodphoto/">iPod Photo</a>!<br>
+The good news is that it buys me more time to follow the <a href="http://www.macdevcenter.com/pub/a/mac/2005/04/26/tiger.html"><br>
+housecleaning tips</a>. First, my idea was to make a <a href="http://www.bombich.com/software/ccc.html">CarbonCopyClooner</a>–<br>
+image of my iBook and put it on the _iMac_ upstairs which I<br>
+rarely use these days, do a <a href="http://www.macdevcenter.com/pub/a/mac/2005/04/29/tiger.html">clean<br>
+Tiger install</a> on the iBook and gradually copy over the essential<br>
+programs and files I need (and only those!). But reading the<br>
+macdev-article, I think it is better to keep my iBook running Panther<br>
+and experiment with Tiger on the redundant iMac. (Btw. unless you want<br>
+to have a copy of my Mac-installation there will be hardly a point<br>
+checking this blog the next couple of weeks as I intend to write down<br>
+all details of the Panther/Tiger switch here.)  </p>
+<p>Last week-end I<br>
+started a _Paper-rescue_ operation, that is, to find among the<br>
+multiple copies of books/papers/courses, the ones that contain all the<br>
+required material to re-TeX them and unfortunately my _archive_<br>
+is in a bad state. There is hardly a source-file left of a paper prior<br>
+to 1999 when I started putting all my papers on the <a href="http://www.arxiv.org/">arXiv</a>. </p>
+<p>On the other hand, I do<br>
+have saved most of my undergraduate courses. Most of them were still<br>
+using postscript-crap like _epsfig_ etc. so I had to convert all<br>
+the graphics to PDFs (merely using <a href="http://www.apple.com/macosx/features/pdf/">Preview</a> ) and<br>
+modify the epsfig-command to _includegraphics_. So far, I<br>
+converted all my undergraduate _differential geometry_ courses<br>
+from 1998 to this year and made them available in a uniform<br>
+screen-friendly viewing format at <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdfdir.php?dir=%2FTheLibrary%2Fundergraduate%2F">TheLibrary/undergraduate</a>.</p>
+<p>There are two<br>
+ways to read the changes in these courses over the years. (1) as a shift<br>
+from _differential_ geometry to more _algebraic_ geometry<br>
+and (2) as a shift towards realism wrt.the level of our undegraduate<br>
+students. In <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff1998.pdf">1998</a> I was still thinking<br>
+that I could teach them an easy way into Connes non-commutative standard<br>
+model but didn’t go further than the Lie group sections (maybe one day<br>
+I’ll rewrite this course as a graduate course when I ever get<br>
+reinterested in the Connes’ approach). In <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff1999.pdf">1999</a> I had the illusion that<br>
+it might be a good idea to introduce manifolds-by-examples coming from<br>
+operads! In <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2000.pdf">2000</a> I gave in to the fact<br>
+that most of the students which had to follow this course were applied<br>
+mathematicians so perhaps it was a good idea to introduce them to<br>
+dynamical systems (quod non!). The <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2001.pdf">2001</a> course is probably the<br>
+most realistic one while still doing standard differential geometry. In<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2002.pdf">2002</a> I used the conifold<br>
+singularity and conifold transitions (deformations and blow-ups) as<br>
+motivation but it was clear that the students did have difficulties with<br>
+the blow-up part as they didn’t have enough experience in<br>
+_algebraic_ geometry. So the <a href="https://lievenlebruyn.github.io/neverendingbooks/toolkit/pdffile.php?pdf=%2FTheLibrary%2Fundergraduate%2Fdiff2004.pdf">last two years</a> I’m giving an<br>
+introduction to algebraic geometry culminating in blow-ups and some<br>
+non-commutative geometry.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/bookmarks-tuesday-cleanup/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nostalgia/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-266 post type-post status-publish format-standard hentry category-imath tag-apple tag-arxiv tag-geometry tag-gmd tag-gtd tag-mac tag-non-commutative tag-tiger entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/gmd/">GMD</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 14, 2005 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>I’m always<br>
+extremely slow to pick up a trend (let alone a hype), in mathematics as<br>
+well as in real life. It took me over a year to know of the existence of<br>
+_blogs_ and to realize that they were a much easier way to<br>
+maintain a webpage than manually modifying HTML-pages. But, eventually I<br>
+sometimes get there, usually with the help of the <a href="http://www.macdevcenter.com/">mac-dev-center</a>. So, once again,<br>
+I read their <a href="http://www.macdevcenter.com/pub/a/mac/2005/03/08/productivity.html">gettings things done with your mac</a> article long after it was<br>
+posted and completely unaware of the <a href="http://www.amazon.com/exec/obidos/ASIN/0142000280/104-3738293-1714365">Getting Things Done</a> (or GTD) hype.  </p>
+<p>At first, it just<br>
+sounds as one of those boring managament-nonsense-peptalk things (and<br>
+probably that is precisely what it generically is). Or what do you think<br>
+about the following resume from <a href="http://www.43folders.com/2004/09/getting_started.html">Getting<br>
+started with ‘Getting things done’</a> :</p>
+<ol>
+<li>identify all the<br>
+stuff in your life that isn√ït in the right place (close all open<br>
+loops)</li>
+<li>get rid of the stuff that isn√ït yours or you don√ït<br>
+need right now</li>
+<li>create a right place that you trust and that<br>
+supports your working style and values</li>
+<li>put your stuff in the<br>
+right place, consistently</li>
+<li>do your stuff in a way that honors<br>
+your time, your energy, and the context of any given moment</li>
+<li>iterate and refactor mercilessly</li>
+</ol>
+<p>But in fact there is<br>
+also some interesting material around at the <a href="http://www.43folders.com/">43 folders</a> website which bring this<br>
+management-talk closer to home such as the <a href="http://www.43folders.com/2004/09/how_does_a_nerd.html">How does a<br>
+nerd hack GTD?</a> post.</p>
+<p>Also of interest are his findings after<br>
+a year working with the GTD setup. These are contained in three posts :<br>
+<a href="http://www.43folders.com/2004/12/a_year_of_getti.html">A Year<br>
+of Getting Things Done: Part 1, The Good Stuff</a>, followed by <a href="http://www.43folders.com/2004/12/a_year_of_getti_1.html">A Year of<br>
+Getting Things Done: Part 2, The Stuff I Wish I Were Better At</a> to<br>
+end with <a href="http://www.43folders.com/2004/12/a_year_of_getti_2.html">A Year of<br>
+Getting Things Done: Part 3, The Future of GTD?</a>. If these three<br>
+postings don’t get you intrigued, nothing else will.</p>
+<p>So, is<br>
+there something like _GMD : Getting Mathematics Done_? Clearly, I<br>
+don’t mean getting theorems proved, that’s a thing of a few seconds of<br>
+inspiration and months to fill in the gaps. But, perhaps all this GTD<br>
+and the software mentioned can be of some help to manage the<br>
+everyday-workflow of mathematicians, such as checking the arXiv and the<br>
+web, maintaining an email-, pdf- and BiBTeX-database, drafting papers,<br>
+books and courses etc. </p>
+<p>In the next few weeks I’ll try out some<br>
+of the tricks. Probably another way to state this is the question “which<br>
+Apps will survive Tiger?” Now that it is official that <a href="http://www.apple.com/macosx/overview/">Tiger</a> (that is, Mac<br>
+10.4 to non-apple eaters) will be released by the end of the month it is<br>
+time to rethink which of the tools I really like to keep and which is<br>
+just useless garbage I picked up along the road. For example, around<br>
+this time last year I had a <a href="http://www.perl.com/">Perl<br>
+phase</a> and bought half a meter or so of O’Reilly Perl-books. And yes<br>
+I did write a few simple scripts, some useful such as my own <a href="https://lievenlebruyn.github.io/neverendingbooks/arxiv.shtml">arXiv RSS-feeds</a>,<br>
+some not so useful as a web-spider I wrote to check on changes in the<br>
+list of hamepages of people working in non-commutative algebra and<br>
+geometry. A year later I realize I’ll never become a <a href="http://www.perlmonks.org/">Perl Monk</a>. So from now on I want to<br>
+make my computer-life as useful and easy as possible, relying on wizards<br>
+to provide me with cool software to use and help me enjoy mathematics<br>
+even more. I’ll keep you posted how my GMD-adventure goes.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/gmd/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-195 post type-post status-publish format-standard hentry category-imath tag-apple tag-mac tag-tracks entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/home-jukebox/">home jukebox</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 4, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/tracknames.jpg" alt="" style="float:left;margin-right:10px;"><br>
+I am trying to put all our music onto one old iMac to make a<br>
+HomeJukeBox but ran into an annoying problem. I discovered a pile of 70<br>
+Audio-CDs which PD1 ripped away <br> from home (and more importantly,<br>
+away <br> from internet-access) so if you feed them to iTunes they<br>
+only display Track01, Track02 etc. that is, _no_ songtitles,<br>
+_no_ artist name, _no_ album information etc. making them<br>
+pretty useless for my purposes. Fortunately PD1 wrote on each CD the<br>
+Artist and Album names giving me at least a fighting chance to get all<br>
+information. Here is how I managed to do this without too much typing<br>
+(probably there are other and better methods around but as I am still<br>
+waiting for my copy of <a href="http://www.oreilly.com/catalog/ipodtuneshks/index.html">iPod and<br>
+iTunes Hacks</a> to arrive and as I am not the world most adventurous<br>
+person I prefer to stick with the first method I tried that<br>
+worked).\\r\\nI had a look at the huge collection of <a href="http://www.malcolmadams.com/itunes/index.php">Doug&apos;s<br>
+AppleScripts for iTunes</a> and found on his &apos;internet-section&apos;<br>
+the script <a href="http://www.malcolmadams.com/itunes/scripts/scripts11.php?page=1#cddbsafarikit">CDDB Safari Kit v2.2.1</a> which he describes as<br>
+\\r\\n</p>
+<blockquote>
+<p>These two AppleScripts, “CDDB<br>
+Safari” and “CDDB Tracks to iTunes via Safari”, assist<br>
+in finding and retrieving Album track names, Album, Artist, and Year<br>
+from Gracenote&apos;s CDDB website using Apple&apos;s Safari browser.</p>
+</blockquote>
+<p>\\r\\nAs this is pretty much what I want, I downloaded<br>
+these 2 AppleScripts and put them into my<br>
+<strong>~Library/iTunes/Scripts</strong> folder (you probably will have<br>
+to create the Scripts folder) making them available from the Script-menu<br>
+in iTunes. \\r\\nNow, insert a CD and double-click on its icon in iTunes<br>
+so that its Track 01 Track 02 etc. appear in a separate window. Single<br>
+click on a Track to get it marked and then open the <strong>CDDB<br>
+Safari</strong> script from the iTunes-script-menu. A pop-up menu<br>
+appears asking you what info you like to find. Click on Album or Artist<br>
+to mark them and then click on the highlighted <strong>Search<br>
+CDDB</strong> button and Safari will take you to the <a href="http://www.gracenote.com/music/">Gracenote: Search CDDB</a> site.<br>
+Fill in either Artist name or Album name and hit Search. If you are<br>
+lucky a list of all song-titles will appear or (in case their are<br>
+several options) a list of all relevant Artist/Album combinations from<br>
+which you have to click the relevant one and you will get the<br>
+songtitle-list. Go back to iTunes and open the <strong>CDDB Tracks to<br>
+iTunes via Safari</strong> script again from the iTunes-script-menu. You<br>
+will be guided through the process : it will collect the song-titles and<br>
+ask you to use them or not and afterwards it will also ask you to add<br>
+Artist-Album-Year info as well, single click on all info you want to<br>
+include and press Yes and thank the Script for all its work. Close the<br>
+iTunes window and drag the CD icon (which now has the appropriate name)<br>
+to the desired playlist and all lost information is regained! There are<br>
+a few caveats : check whether the number of songtitles on the<br>
+Gracenote-page matches that on your CD and pray that PD1 has not made<br>
+her personal sublist of tracks… further some extremely alternative<br>
+CDs are not in the database (out of the 50 I tried so far only one<br>
+failed) and finally there seems to be a problem with French accents.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/home-jukebox/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -461,7 +591,7 @@ so far</p>
 <span aria-current="page" class="page-numbers current">4</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/apple/page/5/">5</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/apple/page/11/">11</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/apple/page/7/">7</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/apple/page/5/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -477,7 +607,7 @@ so far</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">69</span>
+        <span class="ssp-id" style="display:none">195</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
