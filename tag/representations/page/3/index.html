@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,196 +147,247 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>representations</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-459 post type-post status-publish format-standard hentry category-geometry category-noncommutative tag-arxiv tag-coalgebras tag-connes tag-dedekind tag-geometry tag-google tag-grothendieck tag-kontsevich tag-modular tag-noncommutative tag-permutation-representation tag-representations entry">
+	<div class="post-428 post type-post status-publish format-standard hentry category-groups tag-galois tag-geometry tag-klein tag-permutation-representation tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-2/">noncommutative F_un geometry (2)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/galois-last-letter/">Galois’ last letter</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 17, 2008 by lieven	</p>
+		Published June 12, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/towards-noncommutative-f_un-geometry.html">Last time</a> we tried to generalize the <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">Connes-Consani</a> approach to commutative algebraic geometry over the field with one element $\mathbb{F}_1 $ to the noncommutative world by considering covariant functors</p>
-<p>$N~:~\mathbf{groups} \rightarrow \mathbf{sets} $</p>
-<p>which over $\mathbb{C} $ resp. $\mathbb{Z} $ become visible by a complex (resp. integral) algebra having suitable universal properties.</p>
-<p>However, we didn’t specify what we meant by a complex noncommutative variety (resp. an integral noncommutative scheme). In particular, we claimed that the $\mathbb{F}_1 $-‘points’ associated to the functor</p>
-<p>$D~:~\mathbf{groups} \rightarrow \mathbf{sets} \qquad G \mapsto G_2 \times G_3 $ (here $G_n $ denotes all elements of order $n $ of $G $)</p>
-<p>were precisely the modular dessins d’enfants of Grothendieck, but didn’t give details. We’ll try to do this now.</p>
-<p>For algebras over a field we follow the definition, due to <a href="http://arxiv.org/abs/math/0606241">Kontsevich and Soibelman</a>, of so called “noncommutative <strong>thin</strong> schemes”. Actually, the <strong>thinness</strong>-condition is implicit in both Soule’s-approach as that of Connes and Consani : we do not consider R-points in general, but only those of rings R which are finite and flat over our basering (or field).</p>
-<p>So, what is a <strong>noncommutative thin scheme</strong> anyway? Well, its a covariant functor (commuting with finite projective limits)</p>
-<p>$\mathbb{X}~:~\mathbf{Alg}^{fd}_k \rightarrow \mathbf{sets} $</p>
-<p>from finite-dimensional (possibly noncommutative) $k $-algebras to sets. Now, the usual dual-space operator gives an anti-equivalence of categories</p>
-<p>$\mathbf{Alg}^{fd}_k \leftrightarrow \mathbf{Coalg}^{fd}_k \qquad A=C^* \leftrightarrow C=A^* $</p>
-<p>so a thin scheme can also be viewed as a contra-variant functor (commuting with finite direct limits)</p>
-<p>$\mathbb{X}~:~\mathbf{Coalg}^{fd}_k \rightarrow \mathbf{Sets} $</p>
-<p>In particular, we are interested to associated to any {tex]k $-algebra $A $ its <strong>representation functor</strong> :</p>
-<p>$\mathbf{rep}(A)~:~\mathbf{Coalg}^{fd}_k \rightarrow \mathbf{Sets} \qquad C \mapsto Alg_k(A,C^*) $</p>
-<p>This may look strange at first sight, but $C^* $ is a finite dimensional algebra and any $n $-dimensional representation of $A $ is an algebra map $A \rightarrow M_n(k) $ and we take $C $ to be the dual coalgebra of this image.</p>
-<p>Kontsevich and Soibelman proved that every noncommutative thin scheme $\mathbb{X} $ is representable by a $k $-coalgebra. That is, there exists a unique coalgebra $C_{\mathbb{X}} $ (which they call the coalgebra of ‘distributions’ of $\mathbb{X} $) such that for every finite dimensional $k $-algebra $B $ we have</p>
-<p>$\mathbb{X}(B) = Coalg_k(B^*,C_{\mathbb{X}}) $</p>
-<p>In the case of interest to us, that is for the functor $\mathbf{rep}(A) $ the coalgebra of distributions is <strong>Kostant’s dual coalgebra</strong> $A^o $. This is the not the full linear dual of $A $ but contains only those linear functionals on $A $ which factor through a finite dimensional quotient.</p>
-<p>So? You’ve exchanged an algebra $A $ for some coalgebra $A^o $, but where’s the geometry in all this? Well, let’s look at the commutative case. Suppose $A= \mathbb{C}[X] $ is the coordinate ring of a smooth affine variety $X $, then its dual coalgebra looks like</p>
-<p>$\mathbb{C}[X]^o = \oplus_{x \in X} U(T_x(X)) $</p>
-<p>the direct sum of all universal (co)algebras of tangent spaces at points $x \in X $. But how do we get the variety out of this? Well, any coalgebra has a <strong>coradical</strong> (being the sun of all simple subcoalgebras) and in the case just mentioned we have</p>
-<p>$corad(\mathbb{C}[X]^o) = \oplus_{x \in X} \mathbb{C} e_x $</p>
-<p>so every point corresponds to a unique simple component of the coradical. In the general case, the coradical of the dual coalgebra $A^o $ is the direct sum of all simple finite dimensional representations of $A $. That is, the direct summands of the coalgebra give us a noncommutative variety whose points are the simple representations, and the remainder of the coalgebra of distributions accounts for infinitesimal information on these points (as do the tangent spaces in the commutative case).</p>
-<p>In fact, it was a surprise to me that one can describe the dual coalgebra quite explicitly, and that $A_{\infty} $-structures make their appearance quite naturally. See <a href="http://arxiv.org/abs/0805.2377">this paper</a> if you’re in for the details on this.</p>
-<p>That settles the problem of what we mean by the noncommutative variety associated to a complex algebra. But what about the integral case? In the above, we used extensively the theory of Kostant-duality which works only for algebras over fields…</p>
-<p>Well, not quite. In the case of $\mathbb{Z} $ (or more general, of Dedekind domains) one can repeat Kostant’s proof word for word provided one takes as the definition of the dual $\mathbb{Z} $-coalgebra<br>
-of an algebra (which is $\mathbb{Z} $-torsion free)</p>
-<p>$A^o = { f~:~A \rightarrow \mathbb{Z}~:~A/Ker(f)~\text{is finitely generated and torsion free}~} $</p>
-<p>(over general rings there may be also variants of this duality, as in <a href="http://books.google.com/books?hl=en&amp;id=u0slIpdBjYUC&amp;dq=Joyal+Street+Quantum+groups+current+algebra&amp;printsec=frontcover&amp;source=web&amp;ots=YnWkAV4k9k&amp;sig=p9DpIEr7Ya4ssfjXlWWFDI3GndE&amp;sa=X&amp;oi=book_result&amp;resnum=4&amp;ct=result">Street’s book an Quantum groups</a>). Probably lots of people have come up with this, but the only explicit reference I have is to the <a href="http://www.math.ua.ac.be/~lebruyn/LeBruyn1981a.pdf">first paper I’ve ever written</a>. So, also for algebras over $\mathbb{Z} $ we can define a suitable noncommutative integral scheme (the coradical approach accounts only for the maximal ideals rather than all primes, but somehow this is implicit in all approaches as we consider only <strong>thin</strong> schemes).</p>
-<p>Fine! So, we can make sense of the noncommutative geometrical objects corresponding to the group-algebras $\mathbb{C} \Gamma $ and $\mathbb{Z} \Gamma $ where $\Gamma = PSL_2(\mathbb{Z}) $ is the modular group (the algebras corresponding to the $G \mapsto G_2 \times G_3 $-functor). But, what might be the points of the noncommutative scheme corresponding to $\mathbb{F}_1 \Gamma $???</p>
-<p>Well, let’s continue the path cut out before. “Points” should correspond to finite dimensional “simple representations”. Hence, what are the finite dimensional simple $\mathbb{F}_1 $-representations of $\Gamma $? (Or, for that matter, of any group $G $)</p>
-<p>Here we come back to <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/f_un-and-group-representations.html">Javier’s post on this</a> : a finite dimensional $\mathbb{F}_1 $-vectorspace is a finite set. A $\Gamma $-representation on this set (of n-elements) is a group-morphism</p>
-<p>$\Gamma \rightarrow GL_n(\mathbb{F}_1) = S_n $</p>
-<p>hence it gives a permutation representation of $\Gamma $ on this set. But then, if finite dimensional $\mathbb{F}_1 $-representations of $\Gamma $ are the finite permutation representations, then the <strong>simple</strong> ones are the <strong>transitive</strong> permutation representations. That is, the points of the noncommutative scheme corresponding to $\mathbb{F}_1 \Gamma $ are the conjugacy classes of subgroups $H \subset \Gamma $ such that $\Gamma/H $ is finite. But these are exactly the modular dessins d’enfants introduced by Grothendieck as I explained a while back elsewhere (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/modular-quilts-and-cuboid-tree-diagrams.html">this post</a> and others in the same series).</p>
+			<blockquote><p>“Ne pleure pas, Alfred ! J’ai besoin de tout mon courage pour mourir à vingt ans!”
+</p></blockquote>
+<p>We all remember the last words of <a href="http://en.wikipedia.org/wiki/%C3%89variste_Galois">Evariste Galois</a> to his brother Alfred. Lesser known are the mathematical results contained in his last letter, written to his friend Auguste Chevalier, on the eve of his fatal duel. Here the final sentences :</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galoislast.jpg"><br>
+</center>
+<blockquote><p>Tu prieras publiquement Jacobi ou Gauss de donner leur avis non sur la verite, mais sur l’importance des theoremes. <br>
+Apres cela il se trouvera, j’espere, des gens qui trouvent leur profis a dechiffrer tout ce gachis.<br>
+Je t’embrasse avec effusion.<br>
+E. Galois, le 29 Mai 1832</p></blockquote>
+<p>A major result contained in this letter concerns the groups $L_2(p)=PSL_2(\mathbb{F}_p) $, that is the group of $2 \times 2 $ matrices with determinant equal to one over the finite field $\mathbb{F}_p $ modulo its center. $L_2(p) $ is known to be simple whenever $p \geq 5 $. Galois writes that $L_2(p) $ cannot have a non-trivial permutation representation on fewer than $p+1 $ symbols whenever $p &gt; 11 $ and indicates the transitive permutation representation on exactly $p $ symbols in the three ‘exceptional’ cases $p=5,7,11 $.</p>
+<p>Let $\alpha = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} $ and consider for $p=5,7,11 $ the involutions on $\mathbb{P}^1_{\mathbb{F}_p} = \mathbb{F}_p \cup { \infty } $ (on which $L_2(p) $ acts via <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-cartographers-groups.html">Moebius transformations</a>)</p>
+<p>$\pi_5 = (0,\infty)(1,4)(2,3) \quad \pi_7=(0,\infty)(1,3)(2,6)(4,5) \quad \pi_{11}=(0,\infty)(1,6)(3,7)(9,10)(5,8)(4,2) $</p>
+<p>(in fact, Galois uses the involution $~(0,\infty)(1,2)(3,6)(4,8)(5,10)(9,7) $ for $p=11 $), then $L_2(p) $ leaves invariant the set consisting of the $p $ involutions $\Pi = { \alpha^{-i} \pi_p \alpha^i~:~1 \leq i \leq p } $. After mentioning these involutions Galois merely writes :</p>
+<blockquote><p>Ainsi pour le cas de $p=5,7,11 $, l’equation modulaire s’abaisse au degre p.<br>
+En toute rigueur, cette reduction n’est pas possible dans les cas plus eleves.
+</p></blockquote>
+<p>Alternatively, one can deduce these permutation representation representations from group isomorphisms. As $L_2(5) \simeq A_5 $, the alternating group on 5 symbols, $L_2(5) $ clearly acts transitively on 5 symbols.</p>
+<p><img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Fano_plane.svg/250px-Fano_plane.svg.png" style="float:left;margin-right:10px;"> Similarly, for $p=7 $ we have $L_2(7) \simeq L_3(2) $ and so the group acts as automorphisms on the projective plane over the field on two elements $\mathbb{P}^2_{\mathbb{F}_2} $ aka the <a href="http://en.wikipedia.org/wiki/Fano_plane">Fano plane</a>, as depicted on the left.</p>
+<p>This finite projective plane has 7 points and 7 lines and $L_3(2) $ acts transitively on them.</p>
+<p>For $p=11 $ the geometrical object is a bit more involved. The set of non-squares in $\mathbb{F}_{11} $ is</p>
+<p>${ 1,3,4,5,9 } $</p>
+<p>and if we translate this set using the additive structure in $\mathbb{F}_{11} $ one obtains the following 11 five-element sets</p>
+<p>${ 1,3,4,5,9 }, { 2,4,5,6,10 }, { 3,5,6,7,11 }, { 1,4,6,7,8 }, { 2,5,7,8,9 }, { 3,6,8,9,10 }, $</p>
+<p>$ { 4,7,9,10,11 }, { 1,5,8,10,11 }, { 1,2,6,9,11 }, { 1,2,3,7,10 }, { 2,3,4,8,11 } $</p>
+<p>and if we regard these sets as ‘lines’ we see that two distinct lines intersect in exactly 2 points and that any two distinct points lie on exactly two ‘lines’. That is, intersection sets up a bijection between the 55-element set of all pairs of distinct points and the 55-element set of all pairs of distinct ‘lines’. This is called the <strong>biplane geometry</strong>.</p>
+<p>The subgroup of $S_{11} $ (acting on the eleven elements of $\mathbb{F}_{11} $) stabilizing this set of 11 5-element sets is precisely the group $L_2(11) $ giving the permutation representation on 11 objects.</p>
+<p>An alternative statement of Galois’ result is that for $p &gt; 11 $ there is no subgroup of $L_2(p) $ <strong>complementary</strong> to the cyclic subgroup</p>
+<p>$C_p = { \begin{bmatrix} 1 &amp; x \\ 0 &amp; 1 \end{bmatrix}~:~x \in \mathbb{F}_p } $</p>
+<p>That is, there is no subgroup such that set-theoretically $L_2(p) = F \times C_p $ (note this is of courese <strong>not</strong> a group-product, all it says is that any element can be written as $g=f.c $ with $f \in F, c \in C_p $.</p>
+<p>However, in the three exceptional cases we do have complementary subgroups. In fact, set-theoretically we have</p>
+<p>$L_2(5) = A_4 \times C_5 \qquad L_2(7) = S_4 \times C_7 \qquad L_2(11) = A_5 \times C_{11} $</p>
+<p>and it is a truly amazing fact that the three groups appearing are precisely the three Platonic groups!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/neolithic.jpg" hspace="10" style="float:right;margin-left:10px;"> Recall that here are 5 Platonic (or <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/scottish-solids.html">Scottish</a>) solids coming in three sorts when it comes to rotation-automorphism groups : the tetrahedron (group $A_4 $), the cube and octahedron (group $S_4 $) and the dodecahedron and icosahedron (group $A_5 $). The “4” in the cube are the four body diagonals and the “5” in the dodecahedron are the five inscribed cubes.</p>
+<p>That is, our three ‘exceptional’ Galois-groups correspond to the three Platonic groups, which in turn correspond to the three exceptional Lie algebras $E_6,E_7,E_8 $ via <a href="http://www.valdostamuseum.org/hamsmith/McKay.html">McKay correspondence</a> (wrt. their 2-fold covers). Maybe I’ll detail this latter connection another time. It sure seems that surprises often come in triples…</p>
+<p>Finally, it is well known that $L_2(5) \simeq A_5 $ is the automorphism group of the icosahedron (or dodecahedron) and that $L_2(7) $ is the automorphism group of the <a href="http://math.ucr.edu/home/baez/klein.html">Klein quartic</a>.</p>
+<p>So, one might ask : is there also a nice curve connected with the third group $L_2(11) $? Rumour has it that this is indeed the case and that the curve in question has genus 70… (to be continued).</p>
+<p><strong>Reference</strong></p>
+<p>Bertram Kostant, <a href="http://www.ams.org/notices/199509/kostant.pdf">“The graph of the truncated icosahedron and the last letter of Galois”</a></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/galois-last-letter/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-458 post type-post status-publish format-standard hentry category-absolute category-geometry category-noncommutative tag-connes tag-galois tag-geometry tag-grothendieck tag-modular tag-noncommutative tag-profinite tag-representations tag-riemann entry">
+	</div><div class="post-412 post type-post status-publish format-standard hentry category-featured tag-borcherds tag-conway tag-modular tag-monster tag-moonshine tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-1/">noncommutative F_un geometry (1)</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mckay-thompson-series/">the McKay-Thompson series</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 13, 2008 by lieven	</p>
+		Published March 22, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It is perhaps surprising that Alain Connes and Katia Consani, two icons of noncommutative geometry, restrict themselves to define <strong>commutative</strong> algebraic geometry over $\mathbb{F}_1 $, the field with one element.</p>
-<p>My guess of why they stop there is as good as anyone’s. Perhaps they felt that there is already enough noncommutativity in Soule’s gadget-approach (the algebra $\mathcal{A}_X $ as in <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/gadgets-a-la-soule.html">this post</a> may very well be noncommutative). Perhaps they were only interested in the Bost-Connes system which can be entirely encoded in their commutative $\mathbb{F}_1 $-geometry. Perhaps they felt unsure as to what the noncommutative scheme of an affine noncommutative algebra might be. Perhaps …</p>
-<p>Remains the fact that their approach screams for a noncommutative extension. Their basic object is a covariant functor</p>
-<p>$N~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
-<p>from finite abelian groups to sets, together with additional data to the effect that there is a unique minimal integral scheme associated to $N $. In a series of posts on the Connes-Consani paper (starting <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">here</a>) I took some care of getting rid of all scheme-lingo and rephrasing everything entirely into algebras. But then, this set-up can be extended verbatim to noncommuative $\mathbb{F}_1 $-geometry, which should start from a covariant functor</p>
-<p>$N~:~\mathbf{groups} \rightarrow \mathbf{sets} $</p>
-<p>from all finite groups to sets. Let’s recall quickly what the additional info should be making this functor a noncommutative (affine) F_un scheme :</p>
-<p>There should be a finitely generated $\mathbb{C} $-algebra $R $ together with a natural transformation (the ‘evaluation’)</p>
-<p>$e~:~N \rightarrow \mathbf{maxi}(R) \qquad N(G) \mapsto Hom_{\mathbb{C}-alg}(R, \mathbb{C} G) $</p>
-<p>(both $R $ and the group-algebra $\mathbb{C} G $ may be noncommutative). The pair $(N, \mathbf{maxi}(R)) $ is then called a gadget and there is an obvious notion of ‘morphism’ between gadgets.</p>
-<p>The crucial extra ingredient is an affine $\mathbb{Z} $-algebra (possibly noncommutative) $S $<br>
-such that $N $ is a subfunctor of $\mathbf{mini}(S)~:~G \mapsto Hom_{\mathbb{Z}-alg}(S,\mathbb{Z} G) $ together with the following universal property :</p>
-<p>any affine $\mathbb{Z} $-algebra $T $ having a gadget-morphism $~(N,\mathbf{maxi}(R)) \rightarrow (\mathbf{mini}(T),\mathbf{maxi}(T \otimes_{\mathbb{Z}} \mathbb{C})) $ comes from a $\mathbb{Z} $-algebra morphism $T \rightarrow S $. (If this sounds too cryptic for you, please read the series on C-C mentioned before).</p>
-<p>So, there is no problem in defining noncommutative affine F_un-schemes. However, as with any generalization, this only makes sense provided (a) we get something new and (b) we have interesting examples, not covered by the restricted theory.</p>
-<p>At first sight we do not get something new as in the only example we did in the C-C-series (the forgetful functor) it is easy to prove (using the same proof as given in <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-3.html">this post</a>) that the forgetful-functor $\mathbf{groups} \rightarrow \mathbf{sets} $ still has as its integral form the integral torus $\mathbb{Z}[x,x^{-1}] $. However, both theories quickly diverge beyond this example.</p>
-<p>For example, consider the functor</p>
-<p>$\mathbf{groups} \rightarrow \mathbf{sets} \qquad G \mapsto G \times G $</p>
-<p>Then, if we restrict to abelian finite groups $\mathbf{abelian} $ it is easy to see (again by a similar argument) that the two-dimensional integer torus $\mathbb{Z}[x,y,x^{-1},y^{-1}] $ is the correct integral form. However, this algebra cannot be the correct form for the functor on the category of all finite groups as any $\mathbb{Z} $-algebra map $\phi~:~\mathbb{Z}[x,y,x^{-1},y^{-1}] \rightarrow \mathbb{Z} G $ determines (and is determined by) a pair of <strong>commuting</strong> units in $\mathbb{Z} G $, so the above functor can not be a subfunctor if we allow non-Abelian groups.</p>
-<p>But then, perhaps there isn’t a minimal integral $\mathbb{Z} $-form for this functor? Well, yes there is. Take the <strong>free group</strong> in two letters (that is, all words in noncommuting $x,y,x^{-1} $ and $y^{-1} $ satisfying only the trivial cancellation laws between a letter and its inverse), then the corresponding integral group-algebra $\mathbb{Z} \mathcal{F}_2 $ does the trick.</p>
-<p>Again, the proof-strategy is the same. Given a gadget-morphism we have an algebra map $f~:~T \mapsto \mathbb{C} \mathcal{F}_2 $ and we have to show, using the universal property that the image of $T $ is contained in the integral group-algebra $\mathbb{Z} \mathcal{F}_2 $. Take a generator<br>
-$z $ of $T $ then the degree of the image $f(z) $ is bounded say by $d $ and we can always find a subgroup $H \subset \mathcal{F}_2 $ such that $\mathcal{F}_2/H $ is a fnite group and the quotient map $\mathbb{C} \mathcal{F}_2 \rightarrow \mathbb{C} \mathcal{F}_2/H $ is injective on the subspace spanned by all words of degree strictly less than $d+1 $. Then, the usual diagram-chase finishes the proof.</p>
-<p>What makes this work is that the free group $\mathcal{F}_2 $ has ‘enough’ subgroups of finite index, a property it shares with many interesting discrete groups. Whence the blurb-message :</p>
-<p><strong>if the integers $\mathbb{Z} $ see a discrete group $\Gamma $, then the field $\mathbb{F}_1 $ sees its profinite completion $\hat{\Gamma} = \underset{\leftarrow}{lim}~\Gamma/ H $</strong></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/grothendieckserre.jpg" style="float:left;margin-right:10px;"> So, yes, we get something new by extending the Connes-Consani approach to the noncommutative world, but do we have interesting examples? As “interesting” is a subjective qualification, we’d better invoke the authority-argument.</p>
-<p><a href="http://en.wikipedia.org/wiki/Alexander_Grothendieck">Alexander Grothendieck</a> (sitting on the right, manifestly <strong>not</strong> disputing a vacant chair with Jean-Pierre Serre, drinking on the left (a marvelous picture taken by F. Hirzebruch in 1958)) was pushing the idea that profinite completions of arithmetical groups were useful in the study of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $, via his theory of <a href="http://en.wikipedia.org/wiki/Dessin_d'enfant">dessins d’enfants</a> (children;s drawings).</p>
-<p>In a previous life, I’ve written a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-best-rejected-proposal-ever.html">series of posts</a> on dessins d’enfants, so I’ll restrict here to the basics. A smooth projective $\overline{\mathbb{Q}} $-curve $X $ has a Belyi-map $X \rightarrow \mathbb{P}^1_{\overline{\mathbb{Q}}} $ ramified only in three points ${ 0,1,\infty } $. The “drawing” corresponding to $X $ is a bipartite graph, drawn on the Riemann surface $X_{\mathbb{C}} $ obtained by lifting the unit interval $[0,1] $ to $X $. As the absolute Galois group acts on all such curves (and hence on their corresponding drawings), the action of it on these dessins d’enfants may give us a way into the multiple mysteries of the absolute Galois group.</p>
-<p>In his <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseFr.pdf">“Esquisse d’un programme”</a> (<a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseEng.pdf">Sketch of a program</a> if you prefer to read it in English) he writes :</p>
-<p>“C’est ainsi que mon attention s’est portée vers ce que j’ai appelé depuis la <strong>“géométrie algêbrique anabélienne”</strong>, dont le point de départ est justement une étude (pour le moment limitée à la caractéristique zéro) de l’action de groupe de Galois “absolus” (notamment les groupes $Gal(\overline{K}/K) $, ou $K $ est une extension de type fini du corps premier) sur des groupes fondamentaux géométriques (profinis) de variétés algébriques (définies sur $K $), et plus particulièrement (rompant avec une tradition bien enracinée) des groupes fondamentaux qui sont trés éloignés des groupes abéliens (et que pour cette raison je nomme “anabéliens”). Parmi ces groupes, et trés proche du groupe $\hat{\pi}_{0,3} $, il y a le compactifié profini du groupe modulaire $SL_2(\mathbb{Z}) $, dont le quotient par le centre $\pm 1 $ contient le précédent comme sous-groupe de congruence mod 2, et peut s’interpréter d’ailleurs comme groupe “cartographique” orienté, savoir celui qui classifie les cartes orientées triangulées (i.e. celles dont les faces des triangles ou des monogones).”</p>
-<p>and a bit further, he writes :</p>
-<p>“L’élément de structure de $SL_2(\mathbb{Z}) $ qui me fascine avant tout, est bien sur l’action extérieure du groupe de Galois $Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ sur le compactifié profini. Par le théorème de Bielyi, prenant les compactifiés profinis de sous-groupes d’indice fini de $SL_2(\mathbb{Z}) $, et l’action extérieure induite (quitte à passer également à un sous-groupe overt de $Gal(\overline{\mathbb{Q}},\mathbb{Q}) $),  on trouve essentiellement les groupes fondamentaux de toutes les courbes algébriques définis sur des corps de nombres $K $, et l’action extérieure de $Gal(\overline{K}/K) $ dessus.”</p>
-<p>So, is there a noncommutative affine variety over $\mathbb{F}_1 $ of which the unique minimal integral model is the integral group algebra of the modular group $\mathbb{Z} \Gamma $ (with $\Gamma = PSL_2(\mathbb{Z}) $? Yes, here it is</p>
-<p>$N_{\Gamma}~:~\mathbf{groups} \rightarrow \mathbf{sets} \qquad G \mapsto G_2 \times G_3 $</p>
-<p>where $G_n $ is the set of all elements of order $n $ in $G $. The reason behind this is that the modular group is the free group product $C_2 \ast C_3 $.</p>
-<p>Fine, you may say, but all this is just algebra. Where is the noncommutative complex variety or the noncommutative integral scheme in all this? Well, we can introduce them too but as this post is already 1300 words long, I’ll better leave this for <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/noncommutative-f_un-geometry-2.html">another time</a>. In case you cannot stop thinking about it, here’s the short answer.</p>
-<p>The complex noncommutative variety has as its ‘points’ all finite dimensional simple complex representations of the modular group, and the ‘points’ of the noncommutative $\mathbb{F}_1 $-scheme are exactly the (modular) dessins d’enfants…</p>
+			<p><a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">Monstrous moonshine</a> was born (sometime in 1978) the moment <a href="http://en.wikipedia.org/wiki/John_McKay_%28mathematics%29">John McKay</a> realized that the linear term in the j-function</p>
+<p>$j(q) = \frac{1}{q} + 744 + 196884 q + 21493760 q^2 + 864229970 q^3 + \ldots  $</p>
+<p>is surprisingly close to the dimension of the smallest non-trivial irreducible representation of the <a href="http://en.wikipedia.org/wiki/Monster_group">monster group</a>, which is 196883. Note that at that time, the Monster hasn’t been constructed yet, and, the only traces of its possible existence were kept as semi-secret information in a huge ledger (costing 80 pounds…) kept in the Atlas-office at Cambridge. Included were 8 huge pages describing the character table of the monster, the top left fragment, describing the lower dimensional irreducibles and their characters at small order elements, reproduced below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/monstertabledetail.jpg" align="center"></p>
+<p>If you look at the dimensions of the smallest irreducible representations (the first column) : 196883, 21296876, 842609326, … you will see that the first, second and third of them are extremely close to the linear, quadratic and cubic coefficient of the j-function. In fact, more is true : one can obtain these actual j-coefficients as simple linear combination of the dimensions of the irrducibles :</p>
+<p>$\begin{cases} 196884 &amp;= 1 + 196883 \\<br>
+21493760 &amp;= 1 + 196883 + 21296876 \\<br>
+864229970 &amp;= 2 \times 1 + 2 \times 196883 + 21296876 + 842609326<br>
+\end{cases} $</p>
+<p>Often, only the first relation is attributed to McKay, whereas the second and third were supposedly discovered by <a href="http://en.wikipedia.org/wiki/John_G._Thompson">John Thompson</a> after MKay showed him the first. Marcus du Sautoy tells a somewhat different sory in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/finding-moonshine.html">Finding Moonshine</a> :</p>
+<blockquote><p>McKay has also gone on to find these extra equations, but is was Thompson who first published them. McKay admits that “I was a bit peeved really, I don’t think Thompson quite knew how much I knew.”</p></blockquote>
+<p>By the work of <a href="http://en.wikipedia.org/wiki/Richard_Borcherds">Richard Borcherds</a> we now know the (partial according to some) explanation behind these numerical facts : there is a graded representation $V = \oplus_i V_i $ of the Monster-group (actually, it has a lot of extra structure such as being a <a href="http://en.wikipedia.org/wiki/Vertex_algebra">vertex algebra</a>) such that the dimension of the i-th factor $V_i $ equals the coefficient f $q^i $ in the j-function. The homogeneous components $V_i $ being finite dimensional representations of the monster, they decompose into the 194 irreducibles $X_j $. For the first three components we have the decompositions</p>
+<p>$\begin{cases} V_1 &amp;= X_1 \oplus X_2 \\<br>
+V_2 &amp;= X_1 \oplus X_2 \oplus X_3 \\<br>
+V_3 &amp;= X_1^{\oplus 2 } \oplus X_2^{\oplus 2} \oplus X_3 \oplus X_4<br>
+\end{cases} $</p>
+<p>Calculating the dimensions on both sides give the above equations. However, being isomorphisms of monster-representations we are not restricted to just computing the dimensions. We might as well compute the character of any monster-element on both sides (observe that the dimension is just the character of the identity element). Characters are the traces of the matrices describing the action of a monster-element on the representation and these numbers fill the different columns of the character-table above.</p>
+<p>Hence, the same integral combinations of the character values of any monster-element give another q-series and these are called the <a href="http://en.wikipedia.org/wiki/Thompson-McKay_series">McKay-Thompson series</a>. <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> discovered them to be classical modular functions known as <a href="http://en.wikipedia.org/wiki/Hauptmodul">Hauptmoduln</a>.</p>
+<p>In most papers and online material on this only the first few coefficients of these series are documented, which may be just too little information to make new discoveries!</p>
+<p>Fortunately, <a href="http://www.madore.org/~david/">David Madore</a> has compiled the <a href="http://mathforum.org/kb/thread.jspa?forumID=253&amp;threadID=1602206&amp;messageID=5836094#5836094">first 3200 coefficients of all the 172 monster-series</a> which are available in a <a href="ftp://quatramaran.ens.fr/pub/madore/moonshine/moonshine.dat.gz">huge 8Mb file</a>. And, if you really need to have more coefficients, you can always use and modify his <a href="ftp://quatramaran.ens.fr/pub/madore/moonshine/moonshine.py">moonshine python program</a>.</p>
+<p>In order to reduce bandwidth, here a list containing the first 100 coefficients of the j-function</p>
+<pre>
+jfunct=[196884, 21493760, 864299970, 20245856256, 333202640600, 4252023300096, 44656994071935, 401490886656000, 3176440229784420, 22567393309593600, 146211911499519294, 874313719685775360, 4872010111798142520, 25497827389410525184, 126142916465781843075, 593121772421445058560, 2662842413150775245160, 11459912788444786513920, 47438786801234168813250, 189449976248893390028800, 731811377318137519245696, 2740630712513624654929920, 9971041659937182693533820, 35307453186561427099877376, 121883284330422510433351500, 410789960190307909157638144, 1353563541518646878675077500, 4365689224858876634610401280, 13798375834642999925542288376, 42780782244213262567058227200, 130233693825770295128044873221, 389608006170995911894300098560, 1146329398900810637779611090240, 3319627709139267167263679606784, 9468166135702260431646263438600, 26614365825753796268872151875584, 73773169969725069760801792854360, 201768789947228738648580043776000, 544763881751616630123165410477688, 1452689254439362169794355429376000, 3827767751739363485065598331130120, 9970416600217443268739409968824320, 25683334706395406994774011866319670, 65452367731499268312170283695144960, 165078821568186174782496283155142200, 412189630805216773489544457234333696, 1019253515891576791938652011091437835, 2496774105950716692603315123199672320, 6060574415413720999542378222812650932, 14581598453215019997540391326153984000, 34782974253512490652111111930326416268, 82282309236048637946346570669250805760, 193075525467822574167329529658775261720, 449497224123337477155078537760754122752, 1038483010587949794068925153685932435825, 2381407585309922413499951812839633584128, 5421449889876564723000378957979772088000, 12255365475040820661535516233050165760000, 27513411092859486460692553086168714659374, 61354289505303613617069338272284858777600, 135925092428365503809701809166616289474168, 299210983800076883665074958854523331870720, 654553043491650303064385476041569995365270, 1423197635972716062310802114654243653681152, 3076095473477196763039615540128479523917200, 6610091773782871627445909215080641586954240, 14123583372861184908287080245891873213544410, 30010041497911129625894110839466234009518080, 63419842535335416307760114920603619461313664, 133312625293210235328551896736236879235481600, 278775024890624328476718493296348769305198947, 579989466306862709777897124287027028934656000, 1200647685924154079965706763561795395948173320, 2473342981183106509136265613239678864092991488, 5070711930898997080570078906280842196519646750, 10346906640850426356226316839259822574115946496, 21015945810275143250691058902482079910086459520, 42493520024686459968969327541404178941239869440, 85539981818424975894053769448098796349808643878, 171444843023856632323050507966626554304633241600, 342155525555189176731983869123583942011978493364, 679986843667214052171954098018582522609944965120, 1345823847068981684952596216882155845897900827370, 2652886321384703560252232129659440092172381585408, 5208621342520253933693153488396012720448385783600, 10186635497140956830216811207229975611480797601792, 19845946857715387241695878080425504863628738882125, 38518943830283497365369391336243138882250145792000, 74484518929289017811719989832768142076931259410120, 143507172467283453885515222342782991192353207603200, 275501042616789153749080617893836796951133929783496, 527036058053281764188089220041629201191975505756160, 1004730453440939042843898965365412981690307145827840, 1908864098321310302488604739098618405938938477379584, 3614432179304462681879676809120464684975130836205250, 6821306832689380776546629825653465084003418476904448, 12831568450930566237049157191017104861217433634289960, 24060143444937604997591586090380473418086401696839680, 44972195698011806740150818275177754986409472910549646, 83798831110707476912751950384757452703801918339072000]
+</pre>
+<p>This information will come in handy when we will organize our <strong>Monstrous Easter Egg Race</strong>, starting tomorrow at 6 am (GMT)…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mckay-thompson-series/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-440 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-brauer tag-cuntz tag-geometry tag-hyperbolic tag-klein tag-kontsevich tag-modular tag-monster tag-noncommutative tag-permutation-representation tag-quillen tag-quivers tag-representations tag-riemann entry">
+	</div><div class="post-411 post type-post status-publish format-standard hentry category-featured tag-brauer tag-conway tag-dedekind tag-mathieu tag-modular tag-permutation-representation tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/what-does-the-monster-see/">what does the monster see?</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-symbols-of-sporadic-groups/">Farey symbols of sporadic groups</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 16, 2008 by lieven	</p>
+		Published March 20, 2008 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The <a href="http://en.wikipedia.org/wiki/Monster_group">Monster</a> is the largest of the 26 sporadic simple groups and has order</p>
-<p>808 017 424 794 512 875 886 459 904 961 710 757 005 754 368 000 000 000</p>
-<p>= 2^46 3^20 5^9 7^6 11^2 13^3 17 19 23 29 31 41 47 59 71.</p>
-<p>It is not so much the size of its order that makes it hard to do actual calculations in the monster, but rather the dimensions of its smallest non-trivial irreducible representations (196 883 for the smallest, 21 296 876 for the next one, and so on).</p>
-<p>In characteristic two there is an irreducible representation of one dimension less (196 882) which appears to be of great use to obtain information. For example, Robert Wilson used it to prove that <a href="http://web.mat.bham.ac.uk/R.A.Wilson/pubs/MHurwitz.ps">The Monster is a Hurwitz group</a>. This means that the Monster is generated by two elements g and h satisfying the relations</p>
-<p>$g^2 = h^3 = (gh)^7 = 1 $</p>
-<p>Geometrically, this implies that the Monster is the automorphism group of a Riemann surface of genus g satisfying the Hurwitz bound 84(g-1)=#Monster. That is,</p>
-<p>g=9619255057077534236743570297163223297687552000000001=42151199 * 293998543 * 776222682603828537142813968452830193</p>
-<p>Or, in analogy with the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-buckyball-curve.html">Klein quartic</a> which can be constructed from 24 heptagons in the tiling of the hyperbolic plane, there is a finite region of the hyperbolic plane, tiled with heptagons, from which we can construct this monster curve by gluing the boundary is a specific way so that we get a Riemann surface with exactly 9619255057077534236743570297163223297687552000000001 holes. This finite part of the hyperbolic tiling (consisting of #Monster/7 heptagons) we’ll call the <strong>empire of the monster</strong> and we’d love to describe it in more detail.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/whatdoesmonstersee.jpg"><br>
-</center>
-<p>Look at the half-edges of all the heptagons in the empire (the picture above learns that every edge in cut in two by a blue geodesic). They are exactly #Monster such half-edges and they form a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-best-rejected-proposal-ever.html">dessin d’enfant</a> for the monster-curve.</p>
-<p>If we label these half-edges by the elements of the Monster, then multiplication by g in the monster interchanges the two half-edges making up a heptagonal edge in the empire and multiplication by h in the monster takes a half-edge to the one encountered first by going counter-clockwise in the vertex of the heptagonal tiling. Because g and h generated the Monster, the dessin of the empire is just a concrete realization of the monster.</p>
-<p>Because g is of order two and h is of order three, the two permutations they determine on the dessin, gives a group epimorphism $C_2 \ast C_3 = PSL_2(\mathbb{Z}) \rightarrow \mathbb{M} $ from the <a href="http://en.wikipedia.org/wiki/Modular_group">modular group</a> $PSL_2(\mathbb{Z}) $ onto the Monster-group.</p>
-<p>In noncommutative geometry, the group-algebra of the modular group $\mathbb{C} PSL_2 $ can be interpreted as the coordinate ring of a noncommutative manifold (because it is formally smooth in the sense of <a href="http://arxiv.org/abs/math/9812158">Kontsevich-Rosenberg</a> or Cuntz-Quillen) and the group-algebra of the Monster $\mathbb{C} \mathbb{M} $ itself corresponds in this picture to a finite collection of ‘points’ on the manifold. Using this geometric viewpoint we can now ask the question  <strong>What does the Monster see of the modular group?</strong></p>
-<p>To make sense of this question, let us first consider the commutative equivalent : what does a point P see of a commutative variety X?</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/neighborhoods.jpg"><br>
-</center>
-<p>Evaluation of polynomial functions in P gives us an algebra epimorphism $\mathbb{C}[X] \rightarrow \mathbb{C} $ from the coordinate ring of the variety $\mathbb{C}[X] $ onto $\mathbb{C} $ and the kernel of this map is the maximal ideal $\mathfrak{m}_P $ of<br>
- $\mathbb{C}[X] $ consisting of all functions vanishing in P.</p>
-<p>Equivalently, we can view the point $P= \mathbf{spec}~\mathbb{C}[X]/\mathfrak{m}_P $ as the scheme corresponding to the quotient $\mathbb{C}[X]/\mathfrak{m}_P $. Call this the 0-th formal neighborhood of the point P.</p>
-<p>This sounds pretty useless, but let us now consider higher-order formal neighborhoods. Call the affine scheme $\mathbf{spec}~\mathbb{C}[X]/\mathfrak{m}_P^{n+1} $ the n-th forml neighborhood of P, then the first neighborhood, that is with coordinate ring $\mathbb{C}[X]/\mathfrak{m}_P^2 $ gives us tangent-information. Alternatively, it gives the best linear approximation of functions near P.<br>
-The second neighborhood $\mathbb{C}[X]/\mathfrak{m}_P^3 $ gives us the best quadratic approximation of function near P, etc. etc.</p>
-<p>These successive quotients by powers of the maximal ideal $\mathfrak{m}_P $ form a system of algebra epimorphisms</p>
-<p>$\ldots \frac{\mathbb{C}[X]}{\mathfrak{m}_P^{n+1}} \rightarrow \frac{\mathbb{C}[X]}{\mathfrak{m}_P^{n}} \rightarrow \ldots \ldots \rightarrow \frac{\mathbb{C}[X]}{\mathfrak{m}_P^{2}} \rightarrow \frac{\mathbb{C}[X]}{\mathfrak{m}_P} = \mathbb{C} $</p>
-<p>and its inverse limit $\underset{\leftarrow}{lim}~\frac{\mathbb{C}[X]}{\mathfrak{m}_P^{n}} = \hat{\mathcal{O}}_{X,P} $ is the completion of the local ring in P and contains all the infinitesimal information (to any order) of the variety X in a neighborhood of P. That is, this completion $\hat{\mathcal{O}}_{X,P} $ contains <strong>all information that P can see of the variety X</strong>.</p>
-<p>In case P is a smooth point of X, then X is a manifold in a neighborhood of P and then this completion<br>
-$\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $\mathbb{C}[[ x_1,x_2,\ldots,x_d ]] $ where the $x_i $ form a local system of coordinates for the manifold X near P.</p>
-<p>Right, after this lengthy recollection, back to our question <strong>what does the monster see of the modular group?</strong> Well, we have an algebra epimorphism</p>
-<p>$\pi~:~\mathbb{C} PSL_2(\mathbb{Z}) \rightarrow \mathbb{C} \mathbb{M} $</p>
-<p>and in analogy with the commutative case, all information the Monster can gain from the modular group is contained in the $\mathfrak{m} $-adic completion</p>
-<p>$\widehat{\mathbb{C} PSL_2(\mathbb{Z})}_{\mathfrak{m}} = \underset{\leftarrow}{lim}~\frac{\mathbb{C} PSL_2(\mathbb{Z})}{\mathfrak{m}^n} $</p>
-<p>where $\mathfrak{m} $ is the kernel of the epimorphism $\pi $ sending the two free generators of the modular group $PSL_2(\mathbb{Z}) = C_2 \ast C_3 $ to the permutations g and h determined by the dessin of the pentagonal tiling of the Monster’s empire.</p>
-<p>As it is a hopeless task to determine the Monster-empire explicitly, it seems even more hopeless to determine the kernel $\mathfrak{m} $ let alone the completed algebra… But, (surprise) we can compute $\widehat{\mathbb{C} PSL_2(\mathbb{Z})}_{\mathfrak{m}} $ as explicitly as in the commutative case we have $\hat{\mathcal{O}}_{X,P} \simeq \mathbb{C}[[ x_1,x_2,\ldots,x_d ]] $ for a point P on a manifold X.</p>
-<p>Here the details : the quotient $\mathfrak{m}/\mathfrak{m}^2 $ has a natural structure of $\mathbb{C} \mathbb{M} $-bimodule. The group-algebra of the monster is a semi-simple algebra, that is, a direct sum of full matrix-algebras of sizes corresponding to the dimensions of the irreducible monster-representations. That is,</p>
-<p>$\mathbb{C} \mathbb{M} \simeq \mathbb{C} \oplus M_{196883}(\mathbb{C}) \oplus M_{21296876}(\mathbb{C}) \oplus \ldots \ldots \oplus M_{258823477531055064045234375}(\mathbb{C}) $</p>
-<p>with exactly 194 components (the number of irreducible Monster-representations). For any $\mathbb{C} \mathbb{M} $-bimodule $M $ one can form the tensor-algebra</p>
-<p>$T_{\mathbb{C} \mathbb{M}}(M) = \mathbb{C} \mathbb{M} \oplus M \oplus (M \otimes_{\mathbb{C} \mathbb{M}} M) \oplus (M \otimes_{\mathbb{C} \mathbb{M}} M \otimes_{\mathbb{C} \mathbb{M}} M) \oplus \ldots \ldots $</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cuntz.jpg"><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Quillen.jpg"><br>
-</center>
-<p>and applying the formal neighborhood theorem for formally smooth algebras (such as $\mathbb{C} PSL_2(\mathbb{Z}) $) due to <a href="http://wwwmath.uni-muenster.de/u/cuntz/cuntz.html">Joachim Cuntz</a> (left) and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Quillen.html">Daniel Quillen</a> (right) we have an isomorphism of algebras</p>
-<p>$\widehat{\mathbb{C} PSL_2(\mathbb{Z})}_{\mathfrak{m}} \simeq \widehat{T_{\mathbb{C} \mathbb{M}}(\mathfrak{m}/\mathfrak{m}^2)} $</p>
-<p>where the right-hand side is the completion of the tensor-algebra (at the unique graded maximal ideal) of the $\mathbb{C} \mathbb{M} $-bimodule $\mathfrak{m}/\mathfrak{m}^2 $, so we’d better describe this bimodule explicitly.</p>
-<p>Okay, so what’s a bimodule over a semisimple algebra of the form $S=M_{n_1}(\mathbb{C}) \oplus \ldots \oplus M_{n_k}(\mathbb{C}) $? Well,  a <strong>simple</strong> S-bimodule must be either (1) a factor $M_{n_i}(\mathbb{C}) $ with all other factors acting trivially or (2) the full space of rectangular matrices $M_{n_i \times n_j}(\mathbb{C}) $ with the factor $M_{n_i}(\mathbb{C}) $ acting on the left, $M_{n_j}(\mathbb{C}) $ acting on the right and all other factors acting trivially.</p>
-<p>That is, any S-bimodule can be represented by a quiver (that is a directed graph) on k vertices (the number of matrix components) with a loop in vertex i corresponding to each simple factor of type (1) and a directed arrow from i to j corresponding to every simple factor of type (2).</p>
-<p>That is, for the Monster, the bimodule $\mathfrak{m}/\mathfrak{m}^2 $ is represented by a quiver on 194 vertices and now we only have to determine how many loops and arrows there are at or between vertices.</p>
-<p>Using Morita equivalences and standard representation theory of quivers it isn’t exactly rocket science to determine that the number of arrows between the vertices corresponding to the irreducible Monster-representations $S_i $ and $S_j $ is equal to</p>
-<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C} PSL_2(\mathbb{Z})}(S_i,S_j)-\delta_{ij} $</p>
-<p>Now, I’ve been wasting a lot of time already here explaining what representations of the modular group have to do with quivers (see for example <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/why-nag-2.html">here</a> or some other posts in the same series) and for quiver-representations we all know how to compute Ext-dimensions in terms of the Euler-form applied to the dimension vectors.</p>
-<p>Right, so for every Monster-irreducible $S_i $ we have to determine the corresponding dimension-vector $~(a_1,a_2;b_1,b_2,b_3) $ for the quiver</p>
-<p>$\xymatrix{ &amp; &amp; &amp; &amp;<br>
-\vtx{b_1} \\ \vtx{a_1} \ar[rrrru]^(.3){B_{11}} \ar[rrrrd]^(.3){B_{21}}<br>
-\ar[rrrrddd]_(.2){B_{31}} &amp; &amp; &amp; &amp; \\ &amp; &amp; &amp; &amp; \vtx{b_2} \\ \vtx{a_2}<br>
-\ar[rrrruuu]_(.7){B_{12}} \ar[rrrru]_(.7){B_{22}}<br>
-\ar[rrrrd]_(.7){B_{23}} &amp; &amp; &amp; &amp; \\ &amp; &amp; &amp; &amp; \vtx{b_3}} $</p>
-<p>Now the dimensions $a_i $ are the dimensions of the +/-1 eigenspaces for the order 2 element g in the representation and the $b_i $ are the dimensions of the eigenspaces for the order 3 element h. So, we have to determine to which conjugacy classes g and h belong, and from Wilson’s paper mentioned above these are classes 2B and 3B in standard <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/M/">Atlas notation</a>.</p>
-<p>So, for each of the 194 irreducible Monster-representations we look up the character values at 2B and 3B (see below for the first batch of those) and these together with the dimensions determine the dimension vector $~(a_1,a_2;b_1,b_2,b_3) $.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/seemonsterchars.jpg"></p>
-<p>For example take the 196883-dimensional irreducible. Its 2B-character is 275 and the 3B-character is 53. So we are looking for a dimension vector such that $a_1+a_2=196883, a_1-275=a_2 $ and $b_1+b_2+b_3=196883, b_1-53=b_2=b_3 $ giving us for that representation the dimension vector of the quiver above $~(98579,98304,65663,65610,65610) $.</p>
-<p>Okay, so for each of the 194 irreducibles $S_i $ we have determined a dimension vector $~(a_1(i),a_2(i);b_1(i),b_2(i),b_3(i)) $, then standard quiver-representation theory asserts that the number of loops in the vertex corresponding to $S_i $ is equal to</p>
-<p>$dim(S_i)^2 + 1 – a_1(i)^2-a_2(i)^2-b_1(i)^2-b_2(i)^2-b_3(i)^2 $</p>
-<p>and that the number of arrows from vertex $S_i $ to vertex $S_j $ is equal to</p>
-<p>$dim(S_i)dim(S_j) – a_1(i)a_1(j)-a_2(i)a_2(j)-b_1(i)b_1(j)-b_2(i)b_2(j)-b_3(i)b_3(j) $</p>
-<p>This data then determines completely the $\mathbb{C} \mathbb{M} $-bimodule $\mathfrak{m}/\mathfrak{m}^2 $ and hence the structure of the completion $\widehat{\mathbb{C} PSL_2}_{\mathfrak{m}} $ containing all information the Monster can gain from the modular group.</p>
-<p>But then, one doesn’t have to go for the full regular representation of the Monster. Any faithful permutation representation will do, so we might as well go for the one of minimal dimension.</p>
-<p>That one is known to correspond to the largest maximal subgroup of the Monster which is known to be a two-fold extension $2.\mathbb{B} $ of the <a href="http://en.wikipedia.org/wiki/Baby_Monster_group">Baby-Monster</a>. The corresponding permutation representation is of dimension 97239461142009186000 and decomposes into Monster-irreducibles</p>
-<p>$S_1 \oplus S_2 \oplus S_4 \oplus S_5 \oplus S_9 \oplus S_{14} \oplus S_{21} \oplus S_{34} \oplus S_{35} $</p>
-<p>(in standard Atlas-ordering) and hence repeating the arguments above we get a quiver on just 9 vertices! The actual numbers of loops and arrows (I forgot to mention this, but the quivers obtained are actually symmetric) obtained were found after laborious computations mentioned in <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/monstrous-frustrations.html">this post</a> and the details I’ll make avalable <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/monsterquiver2.html">here</a>.</p>
-<p>Anyone who can spot a relation between the numbers obtained and any other part of mathematics will obtain quantities of genuine (ie. non-Inbev) Belgian beer…</p>
+			<p>John Conway once wrote :</p>
+<blockquote><p>There are almost as many different constructions of $M_{24} $ as there have been mathematicians interested in that most remarkable of all finite groups.</p></blockquote>
+<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-inguanodon-dissected.html">the inguanodon post</a> Ive added yet another construction of the Mathieu groups $M_{12} $ and $M_{24} $ starting from (half of) the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequences</a> and the associated cuboid tree diagram obtained by demanding that all edges are odd. In this way the Mathieu groups turned out to be part of a (conjecturally) infinite sequence of simple groups, starting <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/more-iguanodons-via-kfareysage.html">as follows</a> :</p>
+<p>$L_2(7),M_{12},A_{16},M_{24},A_{28},A_{40},A_{48},A_{60},A_{68},A_{88},A_{96},A_{120},A_{132},A_{148},A_{164},A_{196},\ldots $</p>
+<p>It is quite easy to show that none of the other sporadics will appear in this sequence via their known permutation representations. Still, several of the sporadic simple groups are generated by an element of order two and one of order three, so they are determined by a finite dimensional permutation representation of the modular group $PSL_2(\mathbb{Z}) $ and hence are hiding in a special polygonal region of the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-dedekind-tessellation.html">Dedekind’s tessellation</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif" align="center"></p>
+<p>Let us try to figure out where the sporadic with the next simplest permutation representation is hiding : the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/J2/">second Janko group</a> $J_2 $, via its <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/permrep/J2G1-p100B0">100-dimensional permutation representation</a>. The Atlas tells us that the order two and three generators act as</p>
+<pre>
+e:= (1,84)(2,20)(3,48)(4,56)(5,82)(6,67)(7,55)(8,41)(9,35)(10,40)(11,78)(12, 100)(13,49)(14,37)(15,94)(16,76)(17,19)(18,44)(21,34)(22,85)(23,92)(24, 57)(25,75)(26,28)(27,64)(29,90)(30,97)(31,38)(32,68)(33,69)(36,53)(39,61) (42,73)(43,91)(45,86)(46,81)(47,89)(50,93)(51,96)(52,72)(54,74)(58,99) (59,95)(60,63)(62,83)(65,70)(66,88)(71,87)(77,98)(79,80);
+
+v:= (1,80,22)(2,9,11)(3,53,87)(4,23,78)(5,51,18)(6,37,24)(8,27,60)(10,62,47) (12,65,31)(13,64,19)(14,61,52)(15,98,25)(16,73,32)(17,39,33)(20,97,58) (21,96,67)(26,93,99)(28,57,35)(29,71,55)(30,69,45)(34,86,82)(38,59,94) (40,43,91)(42,68,44)(46,85,89)(48,76,90)(49,92,77)(50,66,88)(54,95,56) (63,74,72)(70,81,75)(79,100,83);
+</pre>
+<p>But as the <a href="http://www.public.iastate.edu/~kurthc/research/kfarey011408.zip">kfarey.sage package</a> written by <a href="http://www.public.iastate.edu/~kurthc/index.html">Chris Kurth</a> calculates the Farey symbol using the L-R generators, we use GAP to find those</p>
+<pre>
+L = e*v^-1  and  R=e*v^-2 so
+
+L=(1,84,22,46,70,12,79)(2,58,93,88,50,26,35)(3,90,55,7,71,53,36)(4,95,38,65,75,98,92)(5,86,69,39,14,6,96)(8,41,60,72,61,17, 64)(9,57,37,52,74,56,78)(10,91,40,47,85,80,83)(11,23,49,19,33,30,20)(13,77,15,59,54,63,27)(16,48,87,29,76,32,42)(18,68, 73,44,51,21,82)(24,28,99,97,45,34,67)(25,81,89,62,100,31,94)
+
+R=(1,84,80,100,65,81,85)(2,97,69,17,13,92,78)(3,76,73,68,16,90,71)(4,54,72,14,24,35,11)(5,34,96,18,42,32,44)(6,21,86,30,58, 26,57)(7,29,48,53,36,87,55)(8,41,27,19,39,52,63)(9,28,93,66,50,99,20)(10,43,40,62,79,22,89)(12,83,47,46,75,15,38)(23,77, 25,70,31,59,56)(33,45,82,51,67,37,61)(49,64,60,74,95,94,98)
+</pre>
+<p>Defining these permutations in sage and using kfarey, this gives us the Farey-symbol of the associated permutation representation</p>
+<pre>
+L=SymmetricGroup(Integer(100))("(1,84,22,46,70,12,79)(2,58,93,88,50,26,35)(3,90,55,7,71,53,36)(4,95,38,65,75,98,92)(5,86,69,39,14,6,96)(8,41,60,72,61,17, 64)(9,57,37,52,74,56,78)(10,91,40,47,85,80,83)(11,23,49,19,33,30,20)(13,77,15,59,54,63,27)(16,48,87,29,76,32,42)(18,68, 73,44,51,21,82)(24,28,99,97,45,34,67)(25,81,89,62,100,31,94)")
+
+R=SymmetricGroup(Integer(100))("(1,84,80,100,65,81,85)(2,97,69,17,13,92,78)(3,76,73,68,16,90,71)(4,54,72,14,24,35,11)(5,34,96,18,42,32,44)(6,21,86,30,58, 26,57)(7,29,48,53,36,87,55)(8,41,27,19,39,52,63)(9,28,93,66,50,99,20)(10,43,40,62,79,22,89)(12,83,47,46,75,15,38)(23,77, 25,70,31,59,56)(33,45,82,51,67,37,61)(49,64,60,74,95,94,98)")
+
+sage: FareySymbol("Perm",[L,R])
+
+[[0, 1, 4, 3, 2, 5, 18, 13, 21, 71, 121, 413, 292, 463, 171, 50, 29, 8, 27, 46, 65, 19, 30, 11, 3, 10, 37, 64, 27, 17, 7, 4, 5], [1, 1, 3, 2, 1, 2, 7, 5, 8, 27, 46, 157, 111, 176, 65, 19, 11, 3, 10, 17, 24, 7, 11, 4, 1, 3, 11, 19, 8, 5, 2, 1, 1], [-3, 1, 4, 4, 2, 3, 6, -3, 7, 13, 14, 15, -3, -3, 15, 14, 11, 8, 8, 10, 12, 12, 10, 9, 5, 5, 9, 11, 13, 7, 6, 3, 2, 1]]
+</pre>
+<p>Here, the first string gives the numerators of the cusps, the second the denominators and the third gives the pairing information (where [tex[-2 $ denotes an even edge and $-3 $ an odd edge. Fortunately, kfarey also allows us to draw the special polygonal region determined by a Farey-symbol. So, here it is (without the pairing data) :</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/janko2.jpg" align="center"></p>
+<p>the hiding place of $J_2 $…</p>
+<p>It would be nice to have (a) other Farey-symbols associated to the second Janko group, hopefully showing a pattern that one can extend into an infinite family as in the inguanodon series and (b) to determine Farey-symbols of more sporadic groups.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/what-does-the-monster-see/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-symbols-of-sporadic-groups/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-390 post type-post status-publish format-standard hentry category-featured tag-connes tag-noncommutative tag-representations tag-riemann entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/kms-gibbs-zeta-function/">KMS, Gibbs &amp; zeta function</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 21, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Time to wrap up this series on the Bost-Connes algebra. Here’s what we have learned so far : the convolution product on double cosets</p>
+<p>$\begin{bmatrix} 1 &amp; \mathbb{Z} \\ 0 &amp; 1 \end{bmatrix} \backslash \begin{bmatrix} 1 &amp; \mathbb{Q} \\ 0 &amp; \mathbb{Q}_{&gt; 0} \end{bmatrix} / \begin{bmatrix} 1 &amp; \mathbb{Z} \\ 0 &amp; 1 \end{bmatrix} $</p>
+<p>is a noncommutative algebra, the Bost-Connes Hecke algebra $\mathcal{H} $, which is a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/bc-stands-for-bi-crystalline-graded.html">bi-chrystalline graded algebra</a> (somewhat weaker than ‘strongly graded’) with part of degree one the group-algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $. Further, $\mathcal{H} $ has a natural one-parameter family of algebra automorphisms $\sigma_t $ defined by $\sigma_t(X_n) = n^{it}X_n $ and $\sigma_t(Y_{\lambda})=Y_{\lambda} $.</p>
+<p>For any algebra $A $ together with a one-parameter family of automorphisms $\sigma_t $ one is interested in <strong>KMS-states</strong> or <strong>Kubo-Martin-Schwinger states</strong> with parameter $\beta $, $KMS_{\beta} $ (this parameter is often called the ‘invers temperature’ of the system) as these are suitable equilibria states. Recall that a <strong>state</strong> is a special linear functional $\phi $ on $A $ (in particular it must have norm one) and it belongs to $KMS_{\beta} $ if the following commutation relation holds for all elements $a,b \in A $</p>
+<p>$\phi(a \sigma_{i\beta}(b)) = \phi(b a) $</p>
+<p>Let us work out the special case when $A $ is the matrix-algebra $M_n(\mathbb{C}) $. To begin, all algebra-automorphisms are inner in this case, so any one-parameter family of automorphisms is of the form</p>
+<p>$\sigma_t(a) = e^{itH} a e^{-itH} $</p>
+<p>where $e^{itH} $ is the matrix-exponential of the nxn matrix $H $. For any parameter $\beta $ we claim that the linear functional</p>
+<p>$\phi(a) = \frac{1}{tr(e^{-\beta H})} tr(a e^{-\beta H}) $</p>
+<p>is a KMS-state.Indeed, we have for all matrices $a,b \in M_n(\mathbb{C}) $ that</p>
+<p>$\phi(a \sigma_{i \beta}(b)) = \frac{1}{tr(e^{-\beta H})} tr(a e^{- \beta H} b e^{\beta H} e^{- \beta H})  $</p>
+<p>$= \frac{1}{tr(e^{-\beta H})} tr(a e^{-\beta H} b) = \frac{1}{tr(e^{-\beta H})} tr(ba e^{-\beta H}) = \phi(ba) $</p>
+<p>(the next to last equality follows from cyclic-invariance of the trace map).<br>
+These states are usually called <strong>Gibbs states</strong> and the normalization factor $\frac{1}{tr(e^{-\beta H})} $ (needed because a state must have norm one) is called the <strong>partition function</strong> of the system. Gibbs states have arisen from the study of ideal gases and the place to read up on all of this are the first two chapters of the second volume of “Operator algebras and quantum statistical mechanics” by Ola Bratelli and Derek Robinson.</p>
+<p>This gives us a method to construct KMS-states for an arbitrary algebra $A $ with one-parameter automorphisms $\sigma_t $ : take a simple n-dimensional representation $\pi~:~A \mapsto M_n(\mathbb{C}) $, find the matrix $H $ determining the image of the automorphisms $\pi(\sigma_t) $ and take the Gibbs states as defined before.</p>
+<p>Let us return now to the Bost-Connes algebra $\mathcal{H} $. We don’t know any finite dimensional simple representations of $\mathcal{H} $ but, sure enough, have plenty of <strong>graded</strong> simple representations. By the usual strongly-graded-yoga they should correspond to simple finite dimensional representations of the part of degree one $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ (all of them being one-dimensional and corresponding to characters of $\mathbb{Q}/\mathbb{Z} $).</p>
+<p>Hence, for any $u \in \mathcal{G} = \prod_p \hat{\mathbb{Z}}_p^{\ast} $ (<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/adeles-and-ideles.html">details</a>) we have a graded simple $\mathcal{H} $-representation $S_u = \oplus_{n \in \mathbb{N}_+} \mathbb{C} e_n $ with action defined by</p>
+<p>$\begin{cases} \pi_u(X_n)(e_m) = e_{nm} \\ \pi_u(Y_{\lambda})(e_m) = e^{2\pi i n u . \lambda} e_m \end{cases} $</p>
+<p>Here, $u.\lambda $ is computed using the ‘chinese-remainder-identification’ $\mathcal{A}/\mathcal{R} = \mathbb{Q}/\mathbb{Z} $ (<a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">details</a>).</p>
+<p>Even when the representations $S_u $ are not finite dimensional, we can mimic the above strategy : we should find a linear operator $H $ determining the images of the automorphisms $\pi_u(\sigma_t) $. We claim that the operator is defined by $H(e_n) = log(n) e_n $ for all $n \in \mathbb{N}_+ $. That is, we claim that for elements $a \in \mathcal{H} $ we have</p>
+<p>$\pi_u(\sigma_t(a)) = e^{itH} \pi_u(a) e^{-itH} $</p>
+<p>So let us compute the action of both sides on $e_m $ when $a=X_n $. The left hand side gives $\pi_u(n^{it}X_n)(e_m) = n^{it} e_{mn} $ whereas the right-hand side becomes</p>
+<p>$e^{itH}\pi_u(X_n) e^{-itH}(e_m) = e^{itH} \pi_u(X_n) m^{-it} e_m =  $</p>
+<p>$e^{itH} m^{-it} e_{mn} = (mn)^{it} m^{-it} e_{mn} = n^{it} e_{mn} $</p>
+<p>proving the claim. For any parameter $\beta $ this then gives us a KMS-state for the Bost-Connes algebra by</p>
+<p>$\phi_u(a) = \frac{1}{Tr(e^{-\beta H})} Tr(\pi_u(a) e^{-\beta H}) $</p>
+<p>Finally, let us calculate the normalization factor (or partition function) $\frac{1}{Tr(e^{-\beta H})} $. Because $e^{-\beta H}(e_n) = n^{-\beta} e_n $ we have for that the trace</p>
+<p>$Tr(e^{-\beta H}) = \sum_{n \in \mathbb{N}_+} \frac{1}{n^{\beta}} = \zeta(\beta) $</p>
+<p>is equal to the Riemann zeta-value $\zeta(\beta) $ (at least when $\beta &gt; 1  $).</p>
+<p>Summarizing, we started with the definition of the Bost-Connes algebra $\mathcal{H} $, found a canonical one-parameter subgroup of algebra automorphisms $\sigma_t $ and computed that the natural equilibria states with respect to this ‘time evolution’ have as their partition function the Riemann zeta-function. Voila!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/kms-gibbs-zeta-function/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-382 post type-post status-publish format-standard hentry category-featured tag-connes tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/abc-on-adelic-bost-connes/">abc on adelic Bost-Connes</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 2, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The adelic interpretation of the Bost-Connes Hecke algebra $\mathcal{H} $ is based on three facts we’ve learned so far :</p>
+<ol>
+<li>
+<p>The diagonal embedding of the rational numbers $\delta~:~\mathbb{Q} \rightarrow \prod_p \mathbb{Q}_p $ has its image in the adele ring $\mathcal{A} $. ( <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">details</a> )</p>
+</li>
+<li>
+<p>There is an exact sequence of semigroups $1 \rightarrow \mathcal{G} \rightarrow \mathcal{I} \cap \mathcal{R} \rightarrow \mathbb{N}^+_{\times} \rightarrow 1 $ where $\mathcal{I} $ is the idele group, that is the units of $\mathcal{A} $, where $\mathcal{R} = \prod_p \mathbb{Z}_p $ and where $\mathcal{G} $ is the group (!) $\prod_p \mathbb{Z}_p^* $. ( <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/adeles-and-ideles.html">details</a> )</p>
+</li>
+<li>
+<p>There is an isomorphism of additive groups $\mathbb{Q}/\mathbb{Z} \simeq \mathcal{A}/\mathcal{R} $. ( <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">details</a> )</p>
+</li>
+</ol>
+<p>Because $\mathcal{R} $ is a ring we have that $a\mathcal{R} \subset \mathcal{R} $ for any $a=(a_p)_p \in \mathcal{I} \cap \mathcal{R} $. Therefore, we have an induced ‘multiplication by $a $’ morphism on the additive group $\mathcal{A}/\mathcal{R} \rightarrow^{a.} \mathcal{A}/\mathcal{R} $ which is an epimorphism for all $a \in \mathcal{I} \cap \mathcal{R} $.</p>
+<p>In fact, it is easy to see that the equation $a.x = y $ for $y \in \mathcal{A}/\mathcal{R} $ has precisely $n_a = \prod_p p^{d(a)} $ solutions. In particular, for any $a \in \mathcal{G} = \prod_p \mathbb{Z}_p^* $, multiplication by $a $ is an isomorphism on $\mathcal{A}/\mathcal{R} = \mathbb{Q}/\mathbb{Z} $.</p>
+<p>But then, we can form the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/bc-stands-for-bi-crystalline-graded.html">crystalline semigroup graded</a> skew-group algebra $\mathbb{Q}(\mathbb{Q}/\mathbb{Z}) \bowtie (\mathcal{I} \cap \mathcal{R}) $. It is the graded vectorspace $\oplus_{a \in \mathcal{I} \cap \mathcal{R}} X_a \mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ with commutation relation<br>
+$Y_{\lambda}X_a = X_a Y_{a \lambda} $ for the base-vectors $Y_{\lambda} $ with $\lambda \in \mathbb{Q}/\mathbb{Z} $. Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/chinese-remainders-and-adele-classes.html">last time</a> we need to use approximation (or the Chinese remainder theorem) to determine the class of $a \lambda $ in $\mathbb{Q}/\mathbb{Z} $.</p>
+<p>We can also extend it to a bi-crystalline graded algebra because multiplication by $a \in \mathcal{I} \cap \mathcal{R} $ has a left-inverse which determines the commutation relations $Y_{\lambda} X_a^* = X_a^* (\frac{1}{n_a})(\sum_{a.\mu = \lambda} Y_{\mu}) $. Let us call this bi-crystalline graded algebra $\mathcal{H}_{big} $, then we have the following facts</p>
+<ol>
+<li>
+<p>For every $a \in \mathcal{G} $, the element $X_a $ is a unit in $\mathcal{H}_{big} $ and $X_a^{-1}=X_a^* $. Conjugation by $X_a $ induces on the subalgebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $ the map $Y_{\lambda} \rightarrow Y_{a \lambda} $.</p>
+</li>
+<li>
+<p>Using the diagonal embedding $\delta $ restricted to $\mathbb{N}^+_{\times} $ we get an embedding of algebras $\mathcal{H} \subset \mathcal{H}_{big} $ and conjugation by $X_a $ for any $a \in \mathcal{G} $ sends $\mathcal{H} $ to itself. However, as the $X_a \notin \mathcal{H} $, the induced automorphisms are now outer!</p>
+</li>
+</ol>
+<p>Summarizing : the Bost-Connes Hecke algebra $\mathcal{H} $ encodes a lot of number-theoretic information :</p>
+<ul>
+<li>the <strong>additive</strong> structure is encoded in the sub-algebra which is the group-algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $  </li>
+<li>the <strong>multiplicative</strong> structure in encoded in the epimorphisms given by multiplication with a positive natural number (the commutation relation with the $X_m $  </li>
+<li>the <strong>automorphism group</strong> of $\mathbb{Q}/\mathbb{Z} $ extends to outer automorphisms of $\mathcal{H} $  </li>
+</ul>
+<p>That is, the Bost-Connes algebra can be seen as a <strong>giant mashup</strong> of number-theory of $\mathbb{Q} $. So, if one can prove something specific about this algebra, it is bound to have interesting number-theoretic consequences.</p>
+<p>But how will we study $\mathcal{H} $? Well, the bi-crystalline structure of it tells us that $\mathcal{H} $ is a ‘good’-graded algebra with part of degree one the group-algebra $\mathbb{Q}[\mathbb{Q}/\mathbb{Z}] $. This group-algebra is a formally smooth algebra and we study such algebras by studying their finite dimensional representations.</p>
+<p>Hence, we should study ‘good’-graded formally smooth algebras (such as $\mathcal{H} $) by looking at their <strong>graded</strong> representations. This will then lead us to Connes’ “fabulous states”…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/abc-on-adelic-bost-connes/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -349,7 +400,7 @@ $\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/representations/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/representations/page/27/">27</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/representations/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/representations/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -365,7 +416,7 @@ $\hat{\mathcal{O}}_{X,P} $ is isomorphic to the algebra of formal power series $
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">440</span>
+        <span class="ssp-id" style="display:none">382</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

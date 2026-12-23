@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,151 +147,264 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>non-commutative</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-198 post type-post status-publish format-standard hentry category-imath tag-geometry tag-non-commutative entry">
+	<div class="post-153 post type-post status-publish format-standard hentry category-featured tag-geometry tag-non-commutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooksorg/">neverendingbooks.org</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/points-and-lines/">points and lines</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 20, 2004 by lieven	</p>
+		Published June 6, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/never1.jpg" alt="" style="float:left;margin-right:10px;"></p>
-<p>There is a nice, cosy 2nd hand book shop <a href="http://www.orewa-beach.co.nz/neverendingbooks/">Never Ending<br>
-Books</a> located at 308 Hibiscus Highway, Orewa Beach (New Zealand).<br>
-Further, someone registered the domain-name <a href="http://www.neverendingbooks.com/">www.neverendingbooks.com</a> and<br>
-isn&apos;t doing a thing with it at this moment. And that&apos;s about it!<br>
-<br> As this site will be a strictly non-profit set-up, it made sense<br>
-to register the domain-name <a href="https://lievenlebruyn.github.io/neverendingbooks/">neverendingbooks.local</a><br>
-instead. Partly because many of you seem to find <a href="https://lievenlebruyn.github.io/neverendingbooks/">neverendingbooks.local</a> way too<br>
-difficult to remember (judging from the number of times people end up<br>
-here Googling _lieven le bruyn_). Unfortunately, registering the<br>
-domain-name is the only of three urgent goals I set myself that actually<br>
-panned out so far (the other two, _getting a prefix_ and<br>
-_partnering up_, won&apos;t mean much to you and I&apos;ll explain<br>
-them later when (if) they work out). <br> Over the next couple of<br>
-weeks it will become gradually clear what this site is all about.<br>
-I&apos;ve worked out things (in theory) over several sleepless nights,<br>
-but making them happen will require a lot of extra work. <br> Oh, you<br>
-don&apos;t believe I did think some things through? Have a look at the<br>
-new header-picture. Recognize those eyes? If you do, you will agree that<br>
-this choice was almost forced upon me as I wanted to capture at the same<br>
-time the _non-commutative-algebra_, the _non-commutative<br>
-geometry_ as well as the _neverending_ aspect of this<br>
-site…</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/pointslines.jpg" style="float:left;margin-right:10px;"><br>
+  After yesterday’s post I had to explain today what<br>
+<i>point-modules</i> and <i>line-modules</i> are and that one can really<br>
+describe them as points in a (commutative) variety. Seemingly, the<br>
+present focus on categorical methods scares possibly interested students<br>
+away and none of them seems to know that this non-commutative projective<br>
+algebraic geometry once dealt with very concrete examples.<br> Let<br>
+us fix the setting : A will be a <i>quadratic algebra</i>, that is, A is<br>
+a positively graded algebra, part of degree zero the basefield k,<br>
+generated by its homogeneous part A_1 of degree one (which we take to be<br>
+of k-dimension n 1) and with all defining relations quadratic in these<br>
+generators. Take m k-independent linear terms (that is, elements of A_1)<br>
+: l1,…,lm and consider the graded <i>left A-module</i> </p>
+<pre>L
+= A/(Al1 + ... + Alm)</pre>
+<p> Clearly, the Hilbert series of this<br>
+module (that is, the formal power series in t with coefficient of t^a<br>
+the k-dimension of the homogeneous part of L of degree a) starts off<br>
+with </p>
+<pre>Hilb(L,t) = 1  + (n+1-m) t  + ...</pre>
+<p> and<br>
+we call L a <i>linear d-dimensional module</i> if the Hilbert series is<br>
+the power series expansion of </p>
+<pre>1/(1-t)^{d +1} = 1  + (d+1)t   +(d
++1)(d +2)/2 t^2   ... </pre>
+<p>In particular, if d=0 (that is, m=n) then L<br>
+is said to be a <b>point-module</b> and if d=1 (that is, m=n-1) then L<br>
+is said to be a <b>line-module</b>. To a d-dimensional linear module L<br>
+one can associate a d-dimensional linear subspace of ordinary (that is,<br>
+commutative) projective n-space <b>P^n</b>. To do this, identify</p>
+<pre>P^n
+= P(A 1^*)</pre>
+<p>the projective space of the n 1 dimensional space of<br>
+linear functions on the homogeneous part of degree one. Then each of the<br>
+linear elements li determines a hyperplane V(li) in <b>P^n</b> and the<br>
+intersection of the m hyperplanes V(l1),…,V(lm) is the wanted<br>
+subspace. In particular, to a point-module corresponds a <i>point</i> in<br>
+<b>P^n</b> and to a line-module a <i>line</i> in <b>P^n</b>. So, where<br>
+is the non-commutativity of A hidden? Well, if P is a point-module</p>
+<pre>P
+= P0  + P1 +  P2   +... </pre>
+<p>(with all components P_a one dimensional)<br>
+then the <i>twisted</i> module</p>
+<pre>P' = P1 +  P2  + P3  + ...</pre>
+<p>is<br>
+again a point-module and the map P–&gt;P’ defines an automorphism on the<br>
+<i>point variety</i>. In low dimensions, it is often possible to<br>
+reconstruct A from the point-variety and automorphism. In higher<br>
+dimensions, one has to consider also the higher dimensional linear<br>
+modules.<br> When I explained all this (far clumsier as it was a<br>
+long time since I worked with this) I was asked for an elementary text<br>
+on all this. ‘Why hasn’t anybody written a book on all this?’ Well,<br>
+<a href="http://www.math.washington.edu/~smith/personal.html" target="_blank" rel="noopener">Paul Smith</a> wrote such a book so have a look at his<br>
+homepage. But then, it turned out that the version one can download from<br>
+one of his <a href="http://www.math.washington.edu/~smith/Teaching/513nag/nag99.html%5C" target="_blank" rel="noopener">course pages</a> is a more recent and a lot more<br>
+categorical version. There is no more sight of a useful book on<br>
+non-commutative projective spaces and their linear modules which might<br>
+give starting students an interesting way to learn some non-commutative<br>
+algebra and the beginnings of algebraic geometry (commutative and<br>
+non-commutative). So, hopefully Paul still has the old version around<br>
+and will make it available… The only webpage on this I could find in<br>
+short time are the <a href="http://www.uta.edu/math/vancliff/R/msritalk.pdf" target="_blank" rel="noopener">slides</a> of a talk by <a href="http://www.uta.edu/math/pages/faculty/vancliff.htm" target="_blank" rel="noopener">Michaela Vancliff</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooksorg/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/points-and-lines/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-291 post type-post status-publish format-standard hentry category-imath tag-geometry tag-latex tag-non-commutative tag-wordpress entry">
+	</div><div class="post-149 post type-post status-publish format-standard hentry category-imath tag-geometry tag-non-commutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/padlock-returns/">padlock returns</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-spider-for-paul-smiths-list/">a spider for Paul Smith’s list</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published November 5, 2004 by lieven	</p>
+		Published April 16, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/padlock.jpg" alt="" style="float:left;margin-right:10px;"></p>
-<p>A couple of months ago I spend some time modifying the <a href="http://www.furbona.org/viewlevel.html">WordPress ViewLevel<br>
-plugin</a> slightly to include in this blog. At the time, the idea was<br>
-to restrict the readership of certain posts (such as info meant for<br>
-master-class students etc.). In the sidebar these posts are prepended by<br>
-a padlock sign (together with the appropriate view-level). In the main<br>
-window these posts do _not_ show up unless you are logged in and<br>
-have the fitting view-level. <br> I hope that this tool may also prove<br>
-useful to combat spam-comments. Ideally, a weblog should be configured<br>
-to accept any comments but if you have to remove a 100 or more link-spam<br>
-&apos;comments&apos; each morning to keep your blog poker-free you have to<br>
-play defensive. Unfortunately, <a href="http://wordpress.org/">WordPress</a> is not very good at it. Sure,<br>
-one can opt to put all comments on hold, awaiting moderation but (1)<br>
-this is unpleasant for genuine comments and (2) one still has to remove<br>
-all spam-comments manually from the moderation-queue. In the end, I had<br>
-to close all posts for comments to be spared from poker-online and<br>
-texas-online rubbish. <br> However, I appreciate comments and<br>
-suggestions especially at a time when this weblog is changing. So, if<br>
-you are working in either non-commutative algebra or non-commutative<br>
-geometry and want to give your suggestions, please get yourself a login.<br>
-I know, I know, it is a hassle with all those nonsense passwords but if<br>
-you are accessing this weblog from just one computer you only have to<br>
-remember it once (I forgot my own password but can still post<br>
-here…). I will then raise your ViewLevel from the default 0 value<br>
-to at least 1 so that you can read and comment the padlocked posts. If<br>
-you then want to make a comment on other posts, please use a nearby<br>
-padlocked post. <br> Today, I ask for suggestions for a good LaTeX<br>
-book-style. At the moment my favourite is the <a href="http://www.ctan.org/tex-archive/macros/latex/contrib/thesis/">CTAN<br>
-thesis-package</a> but surely there are better packages out there!</p>
-<p><strong>again</strong> : this idea came to nothing!</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/geoMetry.jpg" style="float:left;margin-right:10px;">   One<br>
+of the best collections of links to homepages of people working in<br>
+non-commutative algebra and/or geometry is maintained by <a href="http://www.math.washington.edu/~smith/Research/research.html" target="_blank" rel="noopener">Paul Smith</a>. At regular intervals I use it to check<br>
+up on some people, usually in vain as nobody seems to update their<br>
+homepage… So, today I wrote a simple spider to check for updates in<br>
+this list. The idea is simple : it tries to get the link (and when this<br>
+fails it reports that the link seems to be broken), it saves a text-copy<br>
+of the page (using <i>lynx</i>) on disc which it will check on a future<br>
+check-up for changes with <i>diff</i>. Btw. for OS X-people I got<br>
+<i>lynx</i> from the Fink Project. It then collects all data (broken<br>
+links, time of last visit and time of last change and recent updates) in<br>
+RSS-feeds for which an HTML-version is maintained at the <a href="https://lievenlebruyn.github.io/neverendingbooks/homepages.shtml" target="_blank" rel="noopener">geo<font color="red">M</font>etry</a>-site, again<br>
+using server side includes. If you see a 1970-date this means that I<br>
+have never  detected a change since I let this spider loose (today).<br>
+Also, the list of pages is not alphabetic, even to me it is a surprise<br>
+how the next list will look. As I check for changes with <i>diff</i> the<br>
+claimed number of changed lines is by far accurate (the total of lines<br>
+from the first change made to the end of the file might be a better<br>
+approximation of reality… I will change this soon).<br> Clearly,<br>
+all of this is still experimental so please give me feedback if you<br>
+notice something wrong with these lists. Also I plan to extend this list<br>
+substantially over the next weeks (for example, Paul Smith himself is<br>
+not present in his own list…). So, if you want your pages to be<br>
+included, let me know at <a href="mailto:lieven.lebruyn@ua.ac.be">lieven.lebruyn@ua.ac.be</a>.<br> For those on Paul\’s list, if you looked at your log-files today<br>
+you may have noticed a lot of traffic from <i>neverendingbooks.local</i> as<br>
+I was testing the script. I\’ll keep my further visits down to once a<br>
+day, at most…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/padlock-returns/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-spider-for-paul-smiths-list/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-275 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-connes tag-galois tag-geometry tag-grothendieck tag-kontsevich tag-marcolli tag-non-commutative tag-symmetry entry">
+	</div><div class="post-146 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-geometry tag-non-commutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/a-cosmic-galois-group/">a cosmic Galois group</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/robotstxt/">robots.txt</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 6, 2004 by lieven	</p>
+		Published March 31, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Are<br>
-there hidden relations between mathematical and physical constants such<br>
-as  </p>
-<p>$\frac{e^2}{4 \pi \epsilon_0 h c} \sim \frac{1}{137} $  </p>
-<p>or are these numerical relations mere accidents? A couple of years<br>
-ago, Pierre Cartier proposed in his paper <a href="http://www.ams.org/bull/2001-38-04/S0273-0979-01-00913-2/S0273-0979-01-00913-2.pdf">A mad day’s work : from Grothendieck to Connes and<br>
-Kontsevich : the evolution of concepts of space and symmetry</a> that<br>
-there are many reasons to believe in a cosmic Galois group acting on the<br>
-fundamental constants of physical theories and responsible for relations<br>
-such as the one above.  </p>
-<p>The Euler-Zagier numbers are infinite<br>
-sums over $n_1 &gt; n_2 &gt; ! &gt; n_r \geq 1 $ of the form  </p>
-<p>$\zeta(k_1,\dots,k_r) = \sum n_1^{-k_1} \dots n_r^{-k_r} $  </p>
-<p>and there are polynomial relations with rational coefficients between<br>
-these such as the product relation  </p>
-<p>$\zeta(a)\zeta(b)=\zeta(a+b)+\zeta(a,b)+\zeta(b,a) $  </p>
-<p>It is<br>
-conjectured that all polynomial relations among Euler-Zagier numbers are<br>
-consequences of these product relations and similar explicitly known<br>
-formulas. A consequence of this conjecture would be that<br>
-$\zeta(3),\zeta(5),\dots $ are all trancendental!  </p>
-<p>Drinfeld<br>
-introduced the Grothendieck-Teichmuller group-scheme over $\mathbb{Q} $<br>
-whose Lie algebra $\mathfrak{grt}_1 $ is conjectured to be the free Lie<br>
-algebra on infinitely many generators which correspond in a natural way<br>
-to the numbers $\zeta(3),\zeta(5),\dots $. The Grothendieck-Teichmuller<br>
-group itself plays the role of the Galois group for the Euler-Zagier<br>
-numbers as it is conjectured to act by automorphisms on the graded<br>
-$\mathbb{Q} $-algebra whose degree $d $-term are the linear combinations<br>
-of the numbers $\zeta(k_1,\dots,k_r) $ with rational coefficients and<br>
-such that $k_1+\dots+k_r=d $.  </p>
-<p>The Grothendieck-Teichmuller<br>
-group also appears mysteriously in non-commutative geometry. For<br>
-example, the set of all Kontsevich deformation quantizations has a<br>
-symmetry group which Kontsevich conjectures to be isomorphic to the<br>
-Grothendieck-Teichmuller group. See section 4 of his paper <a href="http://www.arxiv.org/abs/math.QA/9904055">Operads and motives in<br>
-deformation quantzation</a> for more details.  </p>
-<p>It also appears<br>
-in the renormalization results of Alain Connes and Dirk Kreimer. A very<br>
-readable introduction to this is given by Alain Connes himself in <a href="http://www.arxiv.org/abs/math.QA/0211199">Symmetries Galoisiennes<br>
-et renormalisation</a>. Perhaps the latest news on Cartier’s dream of a<br>
-cosmic Galois group is the paper by <a href="http://www.alainconnes.fr/">Alain Connes</a> and <a href="http://www.math.fsu.edu/marcolli/">Matilde Marcolli</a> posted<br>
-last month on the arXiv : <a href="http://www.arxiv.org/abs/math.NT/0409306">Renormalization and<br>
-motivic Galois theory</a>. A good web-page on all of this, including<br>
-references, can be found <a href="http://jdc.math.uwo.ca/homotopy/lectures?lId=10">here</a>.</p>
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/robots.jpg" style="float:left;margin-right:10px;">   I<br>
+just finished the formal lecture-part of the course <i>Projects in<br>
+non-commutative geometry</i> (btw. I am completely exhausted after this<br>
+afternoon\’s session but hopeful that some students actually may do<br>
+something with my crazy ideas), springtime seems to have arrived and<br>
+next week the easter-vacation starts so it may be time to have some fun<br>
+like making a new webpage (yes, <i>again</i>…). At the moment the main<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/" target="_blank" rel="noopener">neverendingbooks.local</a> page is not really up to standards<br>
+and Raf and Hans will be using it soon for the information about the<br>
+<i>Liegrits</i>-project (at the moment they just have a beautiful <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/liegrits.gif" target="_blank" rel="noopener">logo</a>). My aim is to make the main page to be the<br>
+starting page of the <b>geo<font color="red">M</font>etry</b> site<br>
+(guess what <font color="red">M</font> stands for ?) on which I want<br>
+to collect as much information as possible on non-commutative geometry.<br>
+To get at that info I plan to set some <i>spiders</i> or <i>bots</i> or<br>
+<i>scrapers</i> loose on the web (this is just an excuse to force myself<br>
+to learn Perl). But it seems one has to follow strict ethical guidelines<br>
+in doing so. One of the first sites I want to spider is clearly the <a href="http://www.arxiv.org/" target="_blank" rel="noopener">arXiv</a> but they have<br>
+a scary <a href="http://www.arxiv.org/RobotsBeware.html" target="_blank" rel="noopener">Robots Beware</a> page! I don\’t know whether their<br>
+<a href="http://www.arxiv.org/robots.txt" target="_blank" rel="noopener">robots.txt</a> file will allow me to get at any of<br>
+their goodies. In a <i>robots.txt</i> file the webmaster can put the<br>
+directories on his/her site which are off limits to robots and as I<br>
+don\’t want to do anything that may cause that the arXiv is no longer<br>
+available to me (or even worse, to the whole department) I better follow<br>
+these guidelines. First site on my list to study tomorrow will be <a href="http://www.robotstxt.org/wc/robots.html" target="_blank" rel="noopener">The<br>
+Web Robots Pages</a> …</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/a-cosmic-galois-group/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/robotstxt/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-145 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-borcherds tag-kontsevich tag-modular tag-monster tag-moonshine tag-non-commutative tag-noncommutative tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/borcherds-monster-papers/">Borcherds’ monster papers</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 27, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/borcherds.jpg" style="float:left;margin-right:10px;"><br>
+Yesterday morning I thought that I could use some discussions I had a<br>
+week before with <a href="http://wmaz1.math.uni-wuppertal.de/reineke/" target="_blank" rel="noopener">Markus Reineke</a> to begin to make sense of one<br>
+sentence in Kontsevich’ Arbeitstagung talk Non-commutative smooth<br>
+spaces : </p>
+<blockquote><p>It seems plausible that Borcherds’ infinite rank<br>
+algebras with Monstrous symmetry can be realized inside Hall-Ringel<br>
+algebras for some small smooth noncommutative<br>
+spaces</p></blockquote>
+<p>However, as I’m running on a 68K RAM-memory, I<br>
+didn’t recall the fine details of all connections between the monster,<br>
+moonshine, vertex algebras and the like. Fortunately, there is the vast<br>
+amount of knowledge buried in the <a href="http://www.arxiv.org/" target="_blank" rel="noopener">arXiv</a> and a quick search on Borcherds gave me a<br>
+list of <a href="http://arXiv.org/find/math/1/au:Borcherds/0/1/0/past,all/0/1" target="_blank" rel="noopener">17 papers</a>. Among<br>
+these there are some delightful short (3 to 8 pages) expository papers<br>
+that gave me a quick recap on things I once must have read but forgot.<br>
+Moreover, Richard Borcherds has the gift of writing at the same time<br>
+readable and informative papers. If you want to get to the essence of<br>
+things in 15 minutes I can recommend <a href="http://www.arxiv.org/abs/q-alg/9709033" target="_blank" rel="noopener">What<br>
+is a vertex algebra?</a> (“The answer to the question in the title is<br>
+that a vertex algebra is really a sort of commutative ring.”), <a href="http://www.arxiv.org/abs/math.QA/9809110" target="_blank" rel="noopener">What<br>
+is moonshine?</a> (“At the time he discovered these relations, several<br>
+people thought it so unlikely that there could be a relation between the<br>
+monster and the elliptic modular function that they politely told McKay<br>
+that he was talking nonsense.”) and <a href="http://www.arxiv.org/abs/math.GR/0209328" target="_blank" rel="noopener">What<br>
+is the monster?</a> (“3. It is the automorphism group of the monster<br>
+vertex algebra. (This is probably the best answer.)”). Borcherds<br>
+maintains also his <a href="http://math.berkeley.edu/~reb/" target="_blank" rel="noopener">homepage</a> on which I found a few more (longer)<br>
+expository papers : <a href="http://math.berkeley.edu/~reb/papers/iccm/iccm.pdf" target="_blank" rel="noopener">Problems in moonshine</a> and <a href="http://math.berkeley.edu/~reb/papers/cdm/cdm.pdf" target="_blank" rel="noopener">Automorphic forms and Lie algebras</a>. After these<br>
+preliminaries it was time for the real goodies such as <a href="http://www.arxiv.org/abs/math.QA/9805123" target="_blank" rel="noopener">The<br>
+fake monster formal group</a>, <a href="http://www.arxiv.org/abs/math.QA/9903038" target="_blank" rel="noopener">Quantum vertex algebras</a> and the like.<br> After a day of enjoyable reading I think I’m again ‘a point’<br>
+wrt. vertex algebras. Unfortunately, I completely forgot what all this<br>
+could have to do with Kontsevich’ remark…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/borcherds-monster-papers/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-143 post type-post status-publish format-standard hentry category-featured tag-galois tag-geometry tag-modular tag-non-commutative tag-noncommutative tag-quivers tag-representations entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/projects-in-noncommutative-geometry/">projects in noncommutative geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published March 22, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/nog.jpg">   Tomorrow<br>
+I’ll start with the course <i>Projects in non-commutative geometry</i><br>
+in our masterclass. The idea of this course (and its companion<br>
+<i>Projects in non-commutative algebra</i> run by Fred Van Oystaeyen) is<br>
+that students should make a small (original if possible) work, that may<br>
+eventually lead to a publication.<br> At this moment the students<br>
+have seen the following : definition and examples of quasi-free algebras<br>
+(aka formally smooth algebras, non-commutative curves), their<br>
+representation varieties, their connected component semigroup and the<br>
+Euler-form on it. Last week, <a href="http://wmaz1.math.uni-wuppertal.de/reineke/" target="_blank" rel="noopener">Markus Reineke</a> used all this in his mini-course<br>
+<a href="https://lievenlebruyn.github.io/neverendingbooks/master/coursenotes/notesReineke.pdf" target="_blank" rel="noopener">Rational points of varieties associated to quasi-free<br>
+algebras</a>. In it, Markus gave a method to compute (at least in<br>
+principle) the number of points of the <i>non-commutative Hilbert<br>
+scheme</i> and the varieties of <i>simple representations</i> over a<br>
+finite field. Here, in principle means that Markus demands a lot of<br>
+knowledge in advance : the number of points of all connected components<br>
+of all representation schemes of the algebra as well as of its scalar<br>
+extensions over finite field extensions, together with the action of the<br>
+Galois group on them … Sadly, I do not know too many examples were all<br>
+this information is known (apart from path algebras of quivers).<br> Therefore, it seems like a good idea to run through Markus’<br>
+calculations in some specific examples were I think one can get all this<br>
+: <i>free products of semi-simple algebras</i>. The motivating examples<br>
+being the groupalgebra of the (projective) <i>modular group</i><br>
+<b>PSL(2,Z) = Z(2) * Z(3)</b> and the free matrix-products $M(n,F_q) *<br>
+M(m,F_q)$. I will explain how one begins to compute things in these<br>
+examples and will also explain how to get the <a href="http://arxiv.org/abs/math.RA/0304196" target="_blank" rel="noopener">One<br>
+quiver to rule them all</a> in these cases. It would be interesting to<br>
+compare the calculations we will find with those corresponding to the<br>
+path algebra of this <i>one quiver</i>.<br> As Markus set the good<br>
+example of writing out his notes and posting them, I will try to do the<br>
+same for my previous two sessions on quasi-free algebras over the next<br>
+couple of weeks.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/projects-in-noncommutative-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -304,8 +417,7 @@ references, can be found <a href="http://jdc.math.uwo.ca/homotopy/lectures?lId=1
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/10/">10</a>
 <span aria-current="page" class="page-numbers current">11</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/12/">12</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/22/">22</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/13/">13</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/non-commutative/page/12/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -321,7 +433,7 @@ references, can be found <a href="http://jdc.math.uwo.ca/homotopy/lectures?lId=1
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">275</span>
+        <span class="ssp-id" style="display:none">143</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

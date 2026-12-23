@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,218 +147,230 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>groups</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-435 post type-post status-publish format-standard hentry category-geometry category-groups tag-galois tag-groups tag-klein tag-modular tag-puzzle tag-riemann tag-symmetry entry">
+	<div class="post-53 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-braid-group tag-galois tag-geometry tag-grothendieck tag-groups tag-modular tag-noncommutative tag-permutation-representation tag-profinite tag-representations tag-simples tag-topology entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-buckyball-symmetries/">the buckyball symmetries</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-vs-noncommutative-geometry/">Anabelian vs. Noncommutative Geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 27, 2008 by lieven	</p>
+		Published December 12, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The <a href="http://en.wikipedia.org/wiki/Truncated_icosahedron">buckyball</a> is without doubt the <a href="http://www.euro2008.uefa.com/">hottest mahematical object</a> at the moment (at least in Europe). Recall that the buckyball (middle) is a mixed form of two Platonic solids</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/bucky1.jpg"><br>
-</center>
-<p>the <a href="http://en.wikipedia.org/wiki/Icosahedron">Icosahedron</a> on the left and the <a href="http://en.wikipedia.org/wiki/Dodecahedron">Dodecahedron</a> on the right.</p>
-<p>For those of you who don’t know anything about football, it is that other ball-game, best described via a quote from the English player <a href="http://en.wikipedia.org/wiki/Gary_Lineker">Gary Lineker</a></p>
-<blockquote><p>“Football is a game for 22 people that run around, play the ball, and one referee who makes a slew of mistakes, and in the end Germany always wins.”</p></blockquote>
-<p>We still have a few days left hoping for a better ending… Let’s do some bucky-maths : what is the rotation symmetry group of the buckyball?</p>
-<p>For starters, dodeca- and icosahedron are <strong>dual solids</strong>, meaning that if you take the center of every face of a dodecahedron and connect these points by edges when the corresponding faces share an edge, you’ll end up with the icosahedron (and conversely). Therefore, both solids (as well as their mixture, the buckyball) will have the same group of rotational symmetries. Can we at least determine the number of these symmetries?</p>
-<p>Take the dodecahedron and fix a face. It is easy to find a rotation taking this face to anyone of its five adjacent faces. In group-slang : the rotation automorphism group acts <strong>transitively</strong> on the 12 faces of the dodecohedron. Now, how many of them fix a given face? These can only be rotations with axis through the center of the face and there are exactly 5 of them preserving the pentagonal face. So, in all we have $12 \times 5 = 60 $ rotations preserving any of the three solids above. By composing two of its elements, we get another rotational symmetry, so they form a <strong>group</strong> and we would like to determine what that group is.</p>
-<p>There is one group that springs to mind $A_5 $, the subgroup of all <strong>even</strong> permutations on 5 elements. In general, the <a href="http://en.wikipedia.org/wiki/Alternating_group">alternating group</a> has half as many elements as the full permutation group $S_n $, that is $\frac{1}{2} n! $ (for multiplying with the involution (1,2) gives a bijection between even and odd permutations). So, for $A_5 $ we get 60 elements and we can list them :</p>
-<ul>
-<li>the trivial permutation$~() $, being the identity.  </li>
-<li>permutations of order two with cycle-decompostion $~(i_1,i_2)(i_3,i_4) $, and there are exactly 15 of them around when all numbers are between 1 and 5.  </li>
-<li>permutations of order three with cycle-form $~(i_1,i_2,i_3) $ of which there are exactly 20.  </li>
-<li>permutations of order 5 which have to form one full cycle $~(i_1,i_2,i_3,i_4,i_5) $. There are 24 of those.  </li>
-</ul>
-<p>Can we at least view these sets of elements as rotations of the buckyball? Well, a dodecahedron has 12 pentagobal faces. So there are 4 nontrivial rotations of order 5 for every 2 opposite faces and hence the dodecaheder (and therefore also the buckyball) has indeed 6×4=24 order 5 rotational symmetries.</p>
-<p>The icosahedron has twenty triangles as faces, so any of the 10 pairs of opposite faces is responsible for two non-trivial rotations of order three, giving us 10×2=20 order 3 rotational symmetries of the buckyball.</p>
-<p>The order two elements are slightly harder to see. The icosahedron has 30 edges and there is a plane going through each of the 15 pairs of opposite edges splitting the icosahedron in two. Hence rotating to interchange these two edges gives one rotational symmetry of order 2 for each of the 15 pairs.</p>
-<p>And as 24+20+15+1(identity) = 60 we have found all the rotational symmetries and we see that they pair up nicely with the elements of $A_5 $. But do they form isomorphic groups? In other words, can the buckyball see the <strong>5</strong> in the group $A_5 $.</p>
-<p>In a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">previous post</a> I’ve shown that one way to see this 5 is as the number of inscribed cubes in the dodecahedron. But, there is another way to see the five based on the order 2 elements described before.</p>
-<p>If you look at pairs of opposite edges of the icosahedron you will find that they really come in triples such that the planes determined by each pair are mutually orthogonal (it is best to feel this on ac actual icosahedron). Hence there are 15/3 = 5 such triples of mutually orthogonal symmetry planes of the icosahedron and of course any rotation permutes these triples. It takes a bit of more work to really check that this action is indeed the natural permutation action of $A_5 $ on 5 elements.</p>
-<p>Having convinced ourselves that the group of rotations of the buckyball is indeed the alternating group $A_5 $, we can reverse the problem : can the alternating group $A_5 $ <strong>see</strong> the buckyball???</p>
-<p>Well, for starters, it can ‘see’ the icosahedron in a truly amazing way. Look at the conjugacy classes of $A_5 $. We all know that in the full symmetric group $S_n $ elements belong to the same conjugacy class if and only if they have the same cycle decomposition and this is proved using the fact that the conjugation f a cycle $~(i_1,i_2,\ldots,i_k) $ under a permutation $\sigma \in S_n $ is equal to the cycle $~(\sigma(i_1),\sigma(i_2),\ldots,\sigma(i_k)) $ (and this gives us also the candidate needed to conjugate two partitions into each other).</p>
-<p>Using this trick it is easy to see that all the 15 order 2 elements of $A_5 $ form one conjugacy class, as do the 20 order 3 elements. However, the 24 order 5 elements split up in two conjugacy classes of 12 elements as the permutation needed to conjugate $~(1,2,3,4,5) $ to $~(1,2,3,5,4) $ is $~(4,5) $ but this is <strong>not</strong> an element of $A_5 $.</p>
-<p>Okay, now take one of these two conjugacy classes of order 5 elements, say that of $~(1,2,3,4,5) $. It consists of 12 elements, 12 being also the number of <strong>vertices</strong> of the icosahedron. So, is there a way to identify the elements in the conjugacy class to the vertices in such a way that we can describe the edges also in terms of group-computations in $A_5 $?</p>
-<p>Surprisingly, this is indeed the case as is demonstrated in a marvelous paper by Kostant <a href="http://www.ams.org/notices/199509/kostant.pdf">“The graph of the truncated icosahedron and the last letter of Galois”</a>.</p>
-<blockquote><p>Two elements $a,b $ in the conjugacy class C share an edge if and only if their product $a.b \in A_5 $ still belongs to the conjugacy class C!
+			<blockquote><p>This is how my attention was drawn to what I have since termed<br>
+<strong>anabelian algebraic geometry</strong>&#157;, whose starting point was exactly a study<br>
+(limited for the moment to characteristic zero) of the action of absolute<br>
+Galois groups (particularly the groups $Gal(\overline{K}/K) $, where K is an extension of fi&#129;nite type of the prime fi&#129;eld) on (profi&#129;nite) geometric fundamental<br>
+groups of algebraic varieties (defined over K), and more particularly (breaking with a well-established tradition) fundamental groups which are very far<br>
+from abelian groups (and which for this reason I call <strong>anabelian&#157;</strong>). Among<br>
+these groups, and very close to the group $\hat{\pi}_{0,3} $ , there is the profi&#129;nite compactifi&#129;cation of the modular group $SL_2(\mathbb{Z}) $, whose quotient by its centre<br>
+$\{ \pm 1 \} $ contains the former as congruence subgroup mod 2, and can also be<br>
+interpreted as an oriented cartographic&#157; group, namely the one classifying triangulated oriented maps (i.e. those whose faces are all triangles or<br>
+monogons).
 </p></blockquote>
-<p>So, for example $~(1,2,3,4,5).(2,1,4,3,5) = (2,5,4) $ so there is no edge between these elements, but on the other hand $~(1,2,3,4,5).(5,3,4,1,2)=(1,5,2,4,3) $ so there is an edge between these! It is no coincidence that $~(5,3,4,1,2)=(2,1,4,3,5)^{-1} $ as inverse elements correspond in the bijection to opposite vertices and for any pair of non-opposite vertices of an icosahedron it is true that either they are neighbors or any one of them is the neighbor of the opposite vertex of the other element.</p>
-<p>If we take $u=(1,2,3,4,5) $ and $v=(5,3,4,1,2) $ (or any two elements of the conjugacy class such that u.v is again in the conjugacy class), then one can describe all the vertices of the icosahedron group-theoretically as follows</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/conjA5.jpg"><br>
-</center>
-<p>Isn’t that nice? Well yes, you may say, but that is just the icosahedron. Can the group $A_5 $ also see the buckyball?</p>
-<p>Well, let’s try a similar strategy : the buckyball has 60 vertices, exactly as many as there are elements in the group $A_5 $. Is there a way to connect certain elements in a group according to fixed rules? Yes, there is such a way and it is called the <a href="http://en.wikipedia.org/wiki/Cayley_graph">Cayley Graph</a> of a group. It goes like this : take a set of generators ${ g_1,\ldots,g_k } $ of a group G, then connect two group element $a,b \in G $ with an edge if and only if $a = g_i.b $ or $b = g_i.a $ for some of the generators.</p>
-<p>Back to the alternating group $A_5 $. There are several sets of generators, one of them being the elements ${ (1,2,3,4,5),(2,3)(4,5) } $. In the paper mentioned before, Kostant gives an impressive group-theoretic proof of the fact that the Cayley-graph of $A_5 $ with respect to these two generators is indeed the buckyball!</p>
-<p>Let us allow to be lazy for once and let <a href="http://modular.math.washington.edu/sage/">SAGE</a> do the hard work for us,  and let us just watch the outcome. Here’s how that’s done</p>
-<blockquote><p>A=PermutationGroup([‘(1,2,3,4,5)’,'(2,3)(4,5)’]) <br>
-B=A.cayley_graph() <br>
-B.show3d()</p></blockquote>
-<p>The outcone is a nice 3-dimensional picture of the buckyball. Below you can see a still, and, if you click on it you will get a 3-dimensional model of it (first click the ‘here’ link in the new window and then you’d better control-click and set the zoom to 200% before you rotate it)</p>
-<p></p><center><br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/jmoldata/bucky2.html" target="_blank" rel="noopener"><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/bucky2.jpg"><br>
-</a><br>
-</center>
-<p>Hence, viewing this Cayley graph from different points we have convinced ourselves that it is indeed the buckyball. In fact, most (truncated) Platonic solids appear as Cayley graphs of groups with respect to specific sets of generators. For later use here is a (partial) survey (taken from <a href="http://www.geocities.com/jaapsch/puzzles/cayley.htm">Jaap’s puzzle page</a>)</p>
-<p></p><center><br>
-<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/jaap1.jpg"><br>
-</center>
-<p><strong>Tetrahedron :</strong> $C_2 \times C_2,[(12)(34),(13)(24),(14)(23)] $ <br>
-<strong>Cube :</strong> $D_4,[(1234),(13)] $<br>
-<strong>Octahedron :</strong> $S_3,[(123),(12),(23)] $<br>
-<strong>Dodecahedron :</strong>  <strong>IMPOSSIBLE</strong><br>
-<strong>Icosahedron :</strong> $A_4,[(123),(234),(13)(24)] $</p>
-<p></p><center><br>
-<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/jaap2.jpg"><br>
-</center>
-<p><strong>Truncated tetrahedron :</strong> $A_4,[(123),(12)(34)] $<br>
-<strong>Cuboctahedron :</strong> $A_4,[(123),(234)] $<br>
-<strong>Truncated cube :</strong> $S_4,[(123),(34)] $<br>
-<strong>Truncated octahedron :</strong> $S_4,[(1234),(12)] $<br>
-<strong>Rhombicubotahedron :</strong> $S_4,[(1234),(123)] $<br>
-<strong>Rhombitruncated cuboctahedron :</strong> <strong>IMPOSSIBLE</strong><br>
-<strong>Snub cuboctahedron :</strong> $S_4,[(1234),(123),(34)] $</p>
-<p></p><center><br>
-<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/jaap3.jpg"><br>
-</center>
-<p><strong>Icosidodecahedron :</strong> <strong>IMPOSSIBLE</strong><br>
-<strong>Truncated dodecahedron :</strong> $A_5,[(124),(23)(45)] $<br>
-<strong>Truncated icosahedron :</strong> $A_5,[(12345),(23)(45)] $<br>
-<strong>Rhombicosidodecahedron :</strong> $A_5,[(12345),(124)] $<br>
-<strong>Rhombitruncated icosidodecahedron :</strong> <strong>IMPOSSIBLE</strong><br>
-<strong>Snub Icosidodecahedron :</strong> $A_5,[(12345),(124),(23)(45)] $</p>
-<p>Again, all these statements can be easily verified using SAGE via the method described before. Next time we will go further into the Kostant’s group-theoretic proof that the buckyball is the Cayley graph of $A_5 $ with respect to (2,5)-generators as this calculation will be crucial in the description of the <strong>buckyball curve</strong>, the genus 70 Riemann surface discovered by <a href="http://www.personal.soton.ac.uk/ds1/">David Singerman</a> and<br>
-Pablo Martin which completes the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">trinity</a> corresponding to the Galois trinity</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/buckybb1.jpg" width="100%"></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/agzen.jpg" style="float:left;margin-right:10px;"> The above text is taken from <a href="http://en.wikipedia.org/wiki/Alexander_Grothendieck">Alexander Grothendieck</a>‘s visionary text <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseEng.pdf">Sketch of a Programme</a>. He was interested in the permutation representations of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ as they correspond via Belyi-maps and his own notion of <a href="http://en.wikipedia.org/wiki/Dessin_d'enfant">dessins d’enfants</a> to smooth projective curves defined over $\overline{\mathbb{Q}} $. One can now study the action of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ on these curves and their associated dessins. Because every permutation representation of $\Gamma $ factors over a finite quotient this gives an action of the absolute Galois group as automorphisms on the profinite compactification</p>
+<p>$\hat{\Gamma} = \underset{\leftarrow}{lim}~\Gamma/N $</p>
+<p>where the limit is taken over all finite index normal subgroups $N \triangleleft PSL_2(\mathbb{Z}) $. In this way one realizes the absolute Galois group as a subgroup of the outer automorphism group of the profinite group $\hat{\Gamma} $. As a profinite group is a compact topological group one should study its <strong>continuous</strong> finite dimensional representations which are precisely those factoring through a finite quotient. In the case of $\hat{\Gamma} $ the <strong>simple continuous representations</strong> $\mathbf{simp}_c~\hat{\Gamma} $ are precisely the components of the permutation representations of the modular group. So in a sense, anabelian geometry is the study of these continuous simples together wirth the action of the absolute Galois group on it.</p>
+<p>In <strong>noncommutative geometry</strong> we are interested in a related representation theoretic problem. We would love to know the simple finite dimensional representations $\mathbf{simp}~\Gamma $ of the modular group as this would give us all simples of the three string braid group $B_3 $. So a natural question presents itself : how are these two ‘geometrical’ objects $\mathbf{simp}_c~\hat{\Gamma} $ (anabelian) and $\mathbf{simp}~\Gamma $ (noncommutative) related and can we use one to get information about the other?</p>
+<p>This is all rather vague  so far, so let us work out a trivial case to get some intuition. Consider the profinite completion of the infinite Abelian group</p>
+<p>$\hat{\mathbb{Z}} = \underset{\leftarrow}{lim}~\mathbb{Z}/n\mathbb{Z} = \prod_p \hat{\mathbb{Z}}_p $</p>
+<p>As all simple representations of an Abelian group are one-dimensional and because all continuous ones factor through a finite quotient $\mathbb{Z}/n\mathbb{Z} $ we see that in this case</p>
+<p>$\mathbf{simp}_c~\hat{\mathbb{Z}} = \mu_{\infty} $</p>
+<p>is the set of all roots of unity. On the other hand, the simple representations of $\mathbb{Z} $ are also one-dimensional and are determined by the image of the generator so</p>
+<p>$\mathbf{simp}~\mathbb{Z} = \mathbb{C} – { 0 } = \mathbb{C}^* $</p>
+<p>Clearly we have an embedding $\mu_{\infty} \subset \mathbb{C}^* $ and the roots of unity are even <strong>dense</strong> in the Zariski topology. This might look a bit strange at first because clearly all roots of unity lie on the unit circle which ‘should be’ their closure in the complex plane, but that’s because we have a real-analytic intuition. Remember that the Zariski topology of $\mathbb{C}^*$ is just the cofinite topology, so any closed set containing the infinitely many roots of unity should be the whole space!</p>
+<p>Let me give a pedantic alternative proof of this (but one which makes it almost trivial that a similar result should be true for most profinite completions…). If $c $ is the generator of $\mathbb{Z} $ then the different conjugacy classes are precisely the singletons $c^n $. Now suppose that there is a polynomial $a_0+a_1x+\ldots+a_mx^m $ vanishing on all the continuous simples of $\hat{\mathbb{Z}} $ then this means that the dimensions of the character-spaces of all finite quotients $\mathbb{Z}/n\mathbb{Z} $ should be bounded by $m $ (for consider $x $ as the character of $c $), which is clearly absurd.</p>
+<p>Hence, whenever we have a finitely generated group $G $ for which there is no bound on the number of irreducibles for finite quotients, then <strong>morally</strong> the continuous simple space for the profinite completion</p>
+<p>$\mathbf{simp}_c~\hat{G} \subset \mathbf{simp}~G $</p>
+<p>should be dense in the Zariski topology on the noncommutative space of simple finite dimensional representations of $G $. In particular, this should be the case for the modular group $PSL_2(\mathbb{Z}) $.</p>
+<p>There is just one tiny problem : unlike the case of $\mathbb{Z} $ for which this space is an ordinary (ie. commutative) affine variety $\mathbb{C}^* $, what do we mean by the “Zariski topology” on the noncommutative space $\mathbf{simp}~PSL_2(\mathbb{Z}) $ ? Next time we will clarify what this might be and show that indeed in this case the subset</p>
+<p>$\mathbf{simp}_c~\hat{\Gamma} \subset \mathbf{simp}~\Gamma $</p>
+<p>will be a Zariski closed subset!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-buckyball-symmetries/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-vs-noncommutative-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-431 post type-post status-publish format-standard hentry category-groups category-math tag-conway tag-groups tag-mathieu tag-monster tag-moonshine tag-simples tag-symmetry entry">
+	</div><div class="post-52 post type-post status-publish format-standard hentry category-featured tag-groups tag-modular entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities-version-20/">Arnold’s trinities version 2.0</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/more-iguanodons-via-kfareysage/">more iguanodons via kfarey.sage</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 20, 2008 by lieven	</p>
+		Published December 11, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Arnold has written a follow-up to the paper mentioned <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">last time</a> called <a href="http://www.pdmi.ras.ru/~arnsem/Arnold/Polymath.ps.gz">“Polymathematics : is mathematics a single science or a set of arts?”</a> (or <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/ArnoldPolymathics.pdf">here</a> for a (huge) PDF-conversion).</p>
-<p>On page 8 of that paper is a nice summary of his 25 trinities :</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/arnoldv2.jpg"><br>
-</center>
-<p>I learned of this newer paper from a comment by <a href="http://math.univ-lyon1.fr/~chapoton/">Frederic Chapoton</a> who maintains a <a href="http://math.univ-lyon1.fr/~chapoton/trinites.html">nice webpage</a> dedicated to trinities.</p>
-<p>In his list there is one trinity on sporadic groups :</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity1.jpg" align="center"></p>
-<p>where $F_{24} $ is the <a href="http://en.wikipedia.org/wiki/Fischer_group">Fischer simple group</a> of order $2^{21}.3^{16}.5^2.7^3.11.13.17.23.29 = 1255205709190661721292800 $, which is the third largest sporadic group (the two larger ones being the <a href="http://en.wikipedia.org/wiki/Baby_Monster_group">Baby Monster</a> and the <a href="http://en.wikipedia.org/wiki/Monster_group">Monster</a> itself).</p>
-<p>I don’t know what the rationale is behind this trinity. But I’d like to recall the (Baby)Monster history as a warning against the trinity-reflex. Sometimes, there is just no way to extend a <strong>would be</strong> trinity.</p>
-<p>The story comes from Mark Ronan’s book <a href="http://www.maa.org/reviews/SymmetryMonster.html">Symmetry and the Monster</a> on page 178.</p>
-<blockquote><p>Let’s remind ourselves how we got here. A few years earlier, <a href="http://en.wikipedia.org/wiki/Bernd_Fischer">Fischer</a> has created his ‘transposition’ groups Fi22, Fi23, and Fi24. He had called them M(22), M(23), and M(24), because they were related to Mathieu’s groups M22,M23, and M24, and since he used Fi22 to create his new group of mirror symmetries, he tentatively called it $M^{22} $.<br>
-It seemed to appear as a cross-section in something even bigger, and as this larger group was clearly associated with Fi24, he labeled it $M^{24} $. Was there something in between that could be called $M^{23} $? <br>
-Fischer visited Cambridge to talk on his new work, and Conway named these three potential groups the <strong>Baby Monster</strong>, the <strong>Middle Monster</strong>, and the<strong> Super Monster</strong>. When it became clear that the Middle Monster didn’t exist, Conway settled on the names Baby Monster and Monster, and this became the standard terminology.</p></blockquote>
-<p>Marcus du Sautoy’s account in <a href="http://findingmoonshine.blogspot.com/">Finding Moonshine</a> is slightly different. He tells on page 322 that the Super Monster didn’t exist. Anyone knowing the factual story?</p>
-<blockquote><p>Some mathematical trickery later revealed that the Super Monster was going to be impossible to build: there were certain features that contradicted each other. It was just a mirage, which vanished under closer scrutiny. But the other two were still looking robust. The Middle Monster was rechristened simply the Monster.</p></blockquote>
-<p>And, the inclusion diagram of the sporadic simples tells yet another story.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sporadics.jpg"><br>
-</center>
-<p>Anyhow, this inclusion diagram is helpful in seeing the three generations of the <strong>Happy Family</strong> (as well as the <strong>Pariahs</strong>) of the <a href="http://en.wikipedia.org/wiki/Sporadic_group">sporadic groups</a>, terminology invented by <a href="http://www.math.lsa.umich.edu/~rlg/">Robert Griess</a> in his 100+p Inventiones paper on the construction of the Monster (which he liked to call, for obvious reasons, the Friendly Giant denoted by FG).<br>
-The happy family appears in Table 1.1. of the introduction.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Griess.jpg"><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/happyfamily.jpg" width="400"><br>
-</center>
-<p>It was this picture that made me propose the trinity on the left below in the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/arnolds-trinities.html">previous post</a>. I now like to add another trinity on the right, and, the connection between the two is clear.</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity2.jpg" width="100%"></p>
-<p>Here $Golay $ denotes the extended binary <a href="http://en.wikipedia.org/wiki/Binary_Golay_code">Golay code</a> of which the Mathieu group $M_{24} $ is the automorphism group. $Leech $ is of course the 24-dimensional <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> of which the automorphism group is a double cover of the Conway group $Co_1 $. $Griess $ is the <a href="http://en.wikipedia.org/wiki/Griess_algebra">Griess algebra</a> which is a nonassociative 196884-dimensional algebra of which the automorphism group is the Monster.</p>
-<p>I am aware of a construction of the Leech lattice involving the quaternions (the icosian construction of chapter 8, section 2.2 of <a href="http://acronyms.thefreedictionary.com/SPLAG">SPLAG</a>). Does anyone know of a construction of the Griess algebra involving octonions???</p>
+			<p>For what it is worth, Ive computed some more terms in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=42">iguanodon series</a>. Here they are</p>
+<p>$L_2(7),M_{12},A_{16},M_{24},A_{28},A_{40},A_{48},A_{60},A_{68},A_{88},A_{96},A_{120},A_{132},A_{148},A_{164},A_{196},\ldots $</p>
+<p>By construction, the n-th iguanodon group $Ig_n $ (corresponding to the n-th Farey sequence) is a subgroup of the alternating group on its (half)legs. Hence to prove that all remaining iguanodons are alternating groups boils down to proving that they are sufficiently transitive, for example, by showing that there are permutations of certain cycle-types in the group. Im sure any grouptheorist can crack this problem over lunch, so if you did please drop a comment.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo2.gif" style="float:left;margin-right:10px;"> Clearly, I didnt do the calculations in the archaic way of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=42">previous post</a> (as depicted on the left) which consisted in adding a pair of new legs at the proper place in the spine for every new Farey number, write down the two generating permutations, giving them to GAP and check simplicity and the isomorphism type.</p>
+<p>Instead I used a nice <a href="http://www.sagemath.org/">SAGE</a>-package to compute with Farey-symbols written by Chris Kurth and available from <a href="http://www.public.iastate.edu/~kurthc/research/index.html">his website</a>. As this package is a good tool to experiment hunting for other dinosaur-series of simple groups coming from series of Farey-symbols, Ill include the details for $Ig_3 $ (the example used to outline the construction of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=42">Iguanodon-series</a> ).</p>
+<p>First we need to have the n-th Farey-sequence $F(n) $. There are several short Python programs around to do this, for example <a href="http://aspn.activestate.com/ASPN/Cookbook/Python/Recipe/496821">this one</a> from the Python-Cookbook. Save it to your sage-directory and name it <strong>fareyseq.py</strong> and load it into sage via <strong>load fareyseq.py</strong>. Then typing <strong>farey(3)</strong> to the sage-prompt spits back</p>
+<p class="code">sage: farey(3)<br>
+[(1, 3), (1, 2), (2, 3)]
+</p>
+<p>That is, 0 and 1 are not included and Farey-numbers are represented by numerator-denominator couples. The iguanodon-series uses the Fareys upto 1/2, identifies the edges connecting 0 and 1 to $\infty $ and makes all other intervals odd. That is, the corresponding Farey symbol for F(3) is</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p>(to add to the confusion, I denote odd intervals by a black-bullet whereas in Kulkarni’s paper they are white…) Anyway, get <a href="http://www.public.iastate.edu/~kurthc/research/kfarey051707.zip">Kurth’s kfarey-package</a> and save the folder as <strong>kfarey</strong> in your sage-folder. Kurth uses the following notation for Farey-symbols</p>
+<pre>
+The Farey Symbol is a list [a,b,p] where
+a is a list of numerators, b a list of denominators, and p the pairing
+information. If x[i]=a[i]/b[i]:
+inf x0 x1 x2 ... xn inf
+  p0 p1 p2 ... pn pn+1
+So p[i] is the pairing of the side between x[i-1] and x[i]. The p[i]’s can be
+positive integers, indicating pairing between sides, or -2 or -3, meaning
+an even or odd pairing respectively.
+</pre>
+<p>The above Farey-symbol is therefore represented as<br>
+[[0,1,1,1],[1,3,2,1],[1,-3,-3,-3,1]]. The kfarey-function <strong>LRCosetRep(F)</strong> returns two permutations L and R giving the permutation action of the two generators of the modular group $PSL_2(\mathbb{Z}) $</p>
+<p>$~~~L = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}~\qquad \text{and} \qquad~R = \begin{bmatrix} 1 &amp; 0 \\ 1 &amp; 1 \end{bmatrix} $</p>
+<p>on the half-legs of the inguanodon (the dessin corresponding to the Farey-symbol). Here’s the sage transcript</p>
+<p class="code">sage: load kfarey/farey.sage<br>
+sage: load kfarey/conggroups.sage<br>
+sage: load kfarey/LR.sage<br>
+sage: ig3=[[0,1,1,1],[1,3,2,1],[1,-3,-3,-3,1]]<br>
+sage: LRCosetRep(ig3)<br>
+[(1,2,3,9,10,11,6,7,8,4,5)(12), (1,8,4,2,11,6,3,12,10,7,5)(9)]</p>
+<p>Giving these two generators to GAP one verifies that they indeed generate $M_{12} $</p>
+<p class="code">gap&gt; ig3:=Group((1,2,3,9,10,11,6,7,8,4,5)(12), (1,8,4,2,11,6,3,12,10,7,5)(9));<br>
+Group([ (1,2,3,9,10,11,6,7,8,4,5), (1,8,4,2,11,6,3,12,10,7,5) ])<br>
+gap&gt; IsSimpleGroup(ig3);<br>
+true<br>
+gap&gt; IsomorphismTypeInfoFiniteSimpleGroup(ig3);<br>
+rec( series := “Spor”, name := “M(12)” )</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ig3.gif" style="float:right;margin-left:10px;"></p>
+<p><strong>kfarey</strong> has plenty of other useful functions. One can even create an .eps file of the fundamental domain specified by the subgroup of the modular group encoded by the Farey symbol using <strong>MakeEpsFile(F)</strong>. For the above example it returns the picture on the right. Not quite as nice as the one on the left, but surely a lot easier to create.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities-version-20/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/more-iguanodons-via-kfareysage/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-430 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-brain tag-conway tag-differential tag-galois tag-geometry tag-groups tag-hexagonal tag-hyperbolic tag-klein tag-manin tag-mathieu tag-modular tag-monster tag-symmetry tag-wordpress entry">
+	</div><div class="post-42 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/">Arnold’s trinities</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/">the iguanodon dissected</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 17, 2008 by lieven	</p>
+		Published November 9, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="http://www.fields.utoronto.ca/programs/scientific/96-97/arnold/arnold.jpg" hspace="10" style="float:left;margin-right:10px;">Referring to the triple of exceptional Galois groups $L_2(5),L_2(7),L_2(11) $ and its connection to the Platonic solids I <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">wrote</a> : “It sure seems that surprises often come in triples…”. Briefly I considered replacing triples by trinities, but then, I didnt want to sound too mystic…</p>
-<p>David Corfield of the <a href="http://golem.ph.utexas.edu/category/2008/06/the_mathematical_sublime.html">n-category cafe</a> and <a href="http://dialinf.wordpress.com/2008/06/11/the-sublime/">a dialogue on infinity</a> (and perhaps other blogs I’m unaware of) pointed me to the paper <a href="http://www.pdmi.ras.ru/~arnsem/Arnold/arnlect2.ps.gz">Symplectization, complexification and mathematical trinities</a> by <a href="http://en.wikipedia.org/wiki/Vladimir_Arnold">Vladimir I. Arnold</a>. (Update : <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/ArnoldTrinities.pdf">here</a> is a PDF-conversion of the paper)</p>
-<p>The paper is a write-up of the second in a series of three lectures Arnold gave in june 1997 at the meeting in the <a href="http://www.fields.utoronto.ca/">Fields Institute</a> dedicated to his 60th birthday. The goal of that lecture was to explain some mathematical dreams he had.</p>
-<blockquote><p>The next dream I want to present is an even more fantastic set of theorems and conjectures. Here I also have no theory and actually the ideas form a kind of religion rather than mathematics.<br>
-The key observation is that in mathematics one encounters many trinities. I shall present a list of examples. The main dream (or conjecture) is that all these trinities are united by some rectangular “commutative diagrams”.<br>
-I mean the existence of some “functorial” constructions connecting different trinities. The knowledge of the existence of these diagrams provides some new conjectures which might turn to be true theorems.
-</p></blockquote>
-<p>Follows a list of 12 trinities, many taken from Arnold’s field of expertise being differential geometry. I’ll restrict to the more algebraically inclined ones.</p>
-<p><strong>1 :</strong> “The first trinity everyone knows is”</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity3.jpg"></p>
-<p>where $\mathbb{H} $ are the Hamiltonian <a href="http://en.wikipedia.org/wiki/Quaternion">quaternions</a>. The trinity on the left may be natural to differential geometers who see real and complex and hyper-Kaehler manifolds as distinct but related beasts, but I’m willing to bet that most algebraists would settle for the trinity on the right where $\mathbb{O} $ are the <a href="http://en.wikipedia.org/wiki/Octonion">octonions</a>.</p>
-<p><strong>2 :</strong> The next trinity is that of the exceptional Lie algebras <a href="http://en.wikipedia.org/wiki/E6_(mathematics)">E6</a>, <a href="http://en.wikipedia.org/wiki/E7_(mathematics)">E7</a> and <a href="http://en.wikipedia.org/wiki/E8_(mathematics)">E8</a>.</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity4.jpg"></p>
-<p>with corresponding Dynkin-Coxeter diagrams</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/dynkins.jpg"></p>
-<p>Arnold has this to say about the apparent ubiquity of Dynkin diagrams in mathematics.</p>
-<blockquote><p>Manin told me once that the reason why we always encounter this list in many different mathematical classifications is its presence in the hardware of our brain (which is thus unable to discover a more complicated scheme). <br>
-I still hope there exists a better reason that once should be discovered.</p></blockquote>
-<p>Amen to that. I’m quite hopeful human evolution will overcome the limitations of Manin’s brain…</p>
-<p><strong>3 :</strong> Next comes the Platonic trinity of the <a href="http://en.wikipedia.org/wiki/Tetrahedron">tetrahedron</a>, <a href="http://en.wikipedia.org/wiki/Cube">cube</a> and <a href="http://en.wikipedia.org/wiki/Dodecahedron">dodecahedron</a></p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity5.jpg"></p>
-<p></p><center><br>
-<img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Tetrahedron.svg/240px-Tetrahedron.svg.png" width="200"> <img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Hexahedron.svg/240px-Hexahedron.svg.png" width="200"><img decoding="async" src="http://upload.wikimedia.org/wikipedia/commons/thumb/6/66/POV-Ray-Dodecahedron.svg/240px-POV-Ray-Dodecahedron.svg.png" width="200"><br>
-</center>
-<p>Clearly one can argue against this trinity as follows : a tetrahedron is a bunch of triangles such that there are exactly 3 of them meeting in each vertex, a cube is a bunch of squares, again 3 meeting in every vertex, a dodecahedron is a bunch of pentagons 3 meeting in every vertex… and we can continue the pattern. What should be a bunch a hexagons such that in each vertex exactly 3 of them meet? Well, only one possibility : it must be the <a href="http://en.wikipedia.org/wiki/Hexagonal_tiling">hexagonal tiling</a> (on the left below). And in normal Euclidian space we cannot have a bunch of septagons such that three of them meet in every vertex, but in hyperbolic geometry this is still possible and leads to the <a href="http://math.ucr.edu/home/baez/klein.html">Klein quartic</a> (on the right). Check out this wonderful post by John Baez for more on this.</p>
-<p></p><center><br>
-<img decoding="async" src="http://math.ucr.edu/home/baez/KleinDualInsideOut.gif" width="300"><br>
-</center>
-<p><strong>4 :</strong> The trinity of the rotation symmetry groups of the three Platonics</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity6.jpg"></p>
-<p>where $A_n $ is the <a href="http://en.wikipedia.org/wiki/Alternating_group">alternating group</a> on n letters and $S_n $ is the <a href="http://en.wikipedia.org/wiki/Symmetric_group">symmetric group</a>.</p>
-<p>Clearly, any rotation of a Platonic solid takes vertices to vertices, edges to edges and faces to faces. For the tetrahedron we can easily see the 4 of the group $A_4 $, say the 4 vertices. But what is the 4 of $S_4 $ in the case of a cube? Well, a cube has 4 body-diagonals and they are permuted under the rotational symmetries. The most difficult case is to see the $5 $ of $A_5 $ in the dodecahedron. Well, here’s the solution to this riddle</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/cubedode.jpg"><br>
-</center>
-<p>there are exactly 5 inscribed cubes in a dodecahedron and they are permuted by the rotations in the same way as $A_5 $.</p>
-<p><strong>7 :</strong> The seventh trinity involves complex polynomials in one variable</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity7.jpg"></p>
-<p>the Laurant polynomials and the <strong>modular polynomials</strong> (that is, rational functions with three poles at 0,1 and $\infty $.</p>
-<p><strong>8 :</strong> The eight one is another beauty</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity8.jpg"></p>
-<p>Here ‘numbers’ are the ordinary complex numbers $\mathbb{C} $, the ‘trigonometric numbers’ are the quantum version of those (aka q-numbers) which is a one-parameter deformation and finally, the ‘elliptic numbers’ are a two-dimensional deformation. If you ever encountered a Sklyanin algebra this will sound familiar.</p>
-<p>This trinity is based on a paper of Turaev and Frenkel and I must come back to it some time…</p>
-<p>The paper has some other nice trinities (such as those among Whitney, Chern and Pontryagin classes) but as I cannot add anything sensible to it, let us include a few more algebraic trinities. The first one attributed by Arnold to <a href="http://en.wikipedia.org/wiki/John_McKay_(mathematics)">John McKay</a></p>
-<p><strong>13 :</strong> A trinity parallel to the exceptional Lie algebra one is</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity9.jpg"></p>
-<p>between the 27 straight lines on a cubic surface, the 28 bitangents on a quartic plane curve and the 120 tritangent planes of a canonic sextic curve of genus 4.</p>
-<p><strong>14 :</strong> The exceptional Galois groups</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity10.jpg"></p>
-<p>explained <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/galois-last-letter.html">last time</a>.</p>
-<p><strong>15 :</strong> The associated curves with these groups as symmetry groups (as in the previous post)</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity11.jpg"></p>
-<p>where the ? refers to the mysterious genus 70 curve. I’ll check with one of the authors whether there is still an embargo on the content of this paper and if not come back to it in full detail.</p>
-<p><strong>16 :</strong> The three generations of <a href="http://en.wikipedia.org/wiki/Sporadic_group">sporadic groups</a></p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/trinity12.jpg"></p>
-<p><strong>Do you have other trinities you’d like to worship?</strong></p>
+			<p>Here the details of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=41">iguanodon series</a>. Start with the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequence</a> $F(n) $of order n which is the sequence of completely reduced fractions between 0 and 1 which, when in lowest terms, have denominators less than or equal to n, arranged in order of increasing size. Here are the first eight Fareys</p>
+<p>F(1) = {0⁄1, 1⁄1} <br>
+F(2) = {0⁄1, 1⁄2, 1⁄1} <br>
+F(3) = {0⁄1, 1⁄3, 1⁄2, 2⁄3, 1⁄1} <br>
+F(4) = {0⁄1, 1⁄4, 1⁄3, 1⁄2, 2⁄3, 3⁄4, 1⁄1}<br>
+F(5) = {0⁄1, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 1⁄1}<br>
+F(6) = {0⁄1, 1⁄6, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 5⁄6, 1⁄1}<br>
+F(7) = {0⁄1, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 1⁄1}<br>
+F(8) = {0⁄1, 1⁄8, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 3⁄8, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 5⁄8, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 7⁄8, 1⁄1}</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/landau.jpg" style="float:left;margin-right:10px;"> Farey sequences have plenty of mysterious properties. For example, in 1924 J. Franel and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Landau.html">Edmund Landau</a> proved that an asymptotic density result about Farey sequences is equivalent to the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis</a>.<br>
+More precisely, let a(n) be the number of terms in the Farey sequence F(n) (that is, a(1)=2,a(2)=3,…,a(8)=23 etc. This is sequence <a href="http://www.research.att.com/~njas/sequences/A005728">A005728</a> in the online integer sequences catalog).<br>
+Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equivalent to the Riemann hypothesis</p>
+<p>For every $\epsilon &gt; 0 $ there is a constant C depending on $\epsilon $ such that</p>
+<p>$\sum_{j=1}^{a(n)} | F(n)_j – \frac{j}{a(n)} | &lt; C n^{\frac{1}{2}+\epsilon} $</p>
+<p>when n goes to infinity. Anyway, let us continue our construction. Farey sequences are clearly symmetric around 1/2 so let us just take half of them, so we jump to 1 when we have reached 1/2. Let us extend this halved Farey on both sides with $\infty $ and call it the <strong>modified Farey sequence</strong> f(n). For example,</p>
+<p>$f(3) = {~\infty,0,\frac{1}{3},\frac{1}{2},1,\infty } $</p>
+<p>Now consider the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> in which we identify the two sides connected to $\infty $ and mark two consecutive Farey numbers as</p>
+<p>[tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex]</p>
+<p>That is, the Farey code associated to the modified sequence f(3) is</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">earlier</a> that to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics for the sequence f(3)).</p>
+<p>Next, we can associate to this special polygon a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">cuboid tree diagram</a> by considering all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the left picture below. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. The obtained cuboid tree diagram is depicted on the right below.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif"></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuquilt.gif" style="float:left;margin-right:10px;"> Finally, identifying the red points (as they lie on geodesics connected to $\infty $ which are identified in the Farey code), adding even points on the remaining geodesics and numbering the obtained half-lines we obtain the dessin d’enfant given on the left hand side. To such a dessin we can associate its monodromy group which is a permutation group on the half-lines generated by an order two element indicating which half-lines make up a line and an order three element indicating which half-lines one encounters by walking counter-clockwise around a three-valent vertex. For the dessin on the left the group is therefore the subgroup of $S_{12} $ generated by the elements</p>
+<p>$\alpha = (1,2)(3,4)(5,6)(7,8)(9,10)(11,12) $</p>
+<p>$\beta = (1,2,3)(4,5,7)(8,9,11) $</p>
+<p>and a verification with GAP tells us that this group is the sporadic Mathieu group $M_{12} $. This concludes the description of the second member of the Iguanodon series. If you like to check that the first 8 iguanodons are indeed the simple groups</p>
+<p>$L_2(7), M_{12}, A_{16}, M_{24}, A_{28}, A_{40}, A_{48}, A_{60}, \ldots $</p>
+<p>the following dissection of the Iguanodon may prove useful</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo2.gif"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/arnolds-trinities/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-29 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-blackjack tag-conway tag-elkies tag-groups tag-mathieu tag-puzzle entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/">The M(13)-groupoid (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 30, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m13alpha.gif" style="float:left;margin-right:10px;"> Conway’s puzzle M(13) involves the 13 points and 13 lines of $\mathbb{P}^2(\mathbb{F}_3) $. On all but one point numbered counters are placed holding the numbers 1,…,12 and a move involves interchanging one counter and the ‘hole’ (the unique point having no counter) and interchanging the counters on the two other points of the line determined by the first two points. In the picture on the left, the lines are respresented by dashes around the circle in between two counters and the points lying on this line are those that connect to the dash either via a direct line or directly via the circle. In the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=17">first part</a> we saw that the group of all reachable positions in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=13">Conway’s M(13) puzzle</a> having the hole at the top positions contains the sporadic simple Mathieu group $M_{12} $ as a subgroup. To see the reverse inclusion we have to recall the definition of the <a href="http://en.wikipedia.org/wiki/Ternary_Golay_code">ternary Golay code</a> named in honour of the Swiss engineer <a href="http://en.wikipedia.org/wiki/Marcel_J._E._Golay">Marcel Golay</a> who discovered in 1949 the <a href="http://en.wikipedia.org/wiki/Binary_Golay_code">binary Golay code</a> that we will encounter _later on_.</p>
+<p>The ternary Golay code $\mathcal{C}_{12} $ is a six-dimenional subspace in $\mathbb{F}_3^{\oplus 12} $ and is spanned by its codewords of weight six (the Hamming distance of $\mathcal{C}_{12} $ whence it is a two-error correcting code). There are $264 = 2 \times 132 $ weight six codewords and they can be obtained from the 132 <strong>hexads</strong>, we encountered before as the winning positions of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=25">Mathieu’s blackjack</a>, by replacing the stars by signs + or – using the following rules. By a <strong>tet</strong> (from tetracodeword) we mean a 3×4 array having 4 +-signs indicating the row-positions of a tetracodeword. For example</p>
+<p>$~\begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\   + &amp;  &amp; + &amp;  \\  &amp;   &amp;   &amp; + \\ \hline  + &amp; 0 &amp;  + &amp; – \end{array} $ is the tet corresponding to the bottom-tetracodeword. $\begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\    &amp;  + &amp;  &amp;  \\  &amp;  + &amp;   &amp;  \\ \hline   &amp;  &amp;   &amp;  \end{array} $ A <strong>col</strong> is an array having +-signs along one of the four columns. The <strong>signed hexads</strong> will now be the hexads that can be written as $\mathbb{F}_3 $ vectors as (depending on the column-distributions of the stars in the hexad indicated between brackets)</p>
+<p>$col-col~(3^20^2)\qquad \pm(col+tet)~(31^3) \qquad tet-tet~(2^30) \qquad \pm(col+col-tet)~(2^21^2) $</p>
+<p>For example, the hexad on the right has column-distribution $2^30 $ so its signed versions are of the form tet-tet. The two tetracodewords must have the same digit (-) at place four (so that they cancel and leave an empty column). It is then easy to determine these two tetracodewords giving the signed hexad (together with its negative, obtained by replacing the order of the two codewords)</p>
+<p>$\begin{array}{|c|ccc|} \hline  \ast &amp; \ast &amp;  &amp;  \\   \ast &amp;  &amp; \ast &amp;  \\  &amp;  \ast  &amp;  \ast  &amp;  \\ \hline  – &amp; + &amp;  0 &amp; – \end{array} $ signed as<br>
+$\begin{array}{|c|ccc|} \hline  + &amp;  &amp;  &amp;  \\    &amp;  &amp;  &amp;  \\  &amp;  +  &amp;  +  &amp; + \\ \hline  0 &amp; – &amp;  – &amp; – \end{array} – \begin{array}{|c|ccc|} \hline   &amp; + &amp;  &amp;  \\   + &amp;  &amp; + &amp;  \\  &amp;    &amp;    &amp; + \\ \hline  + &amp; 0 &amp;  + &amp; – \end{array} = \begin{array}{|c|ccc|} \hline  + &amp; – &amp;  &amp;  \\   – &amp;  &amp; – &amp;  \\  &amp;  +  &amp;  +  &amp;  \\ \hline  – &amp; + &amp;  0 &amp; – \end{array}  $</p>
+<p>and similarly for the other cases. As Conway&amp;Sloane remark ‘This is one of many cases when the process is easier performed than described’.</p>
+<p>We have an order two operation mapping a signed hexad to its negative and as these codewords span the Golay code, this determines an order two automorphism of $\mathcal{C}_{12} $. Further, forgetting about signs, we get the Steiner-system S(5,6,12) of hexads for which the automorphism group is $M_{12} $ hence the automorphism group op the ternary Golay code is $2.M_{12} $, the unique nonsplit central extension of $M_{12} $.</p>
+<p>Right, but what is the connection between the Golay code and Conway’s M(13)-puzzle which is played with points and lines in the projective plane $\mathbb{P}^2(\mathbb{F}_3) $? There are 13 points $\mathcal{P} $ so let us consider a 13-dimensional vectorspace $X=\mathbb{F}_3^{\oplus 13} $ with basis $x_p~:~p \in \mathcal{P} $. That is a vector in X is of the form $\vec{v}=\sum_p v_px_p $ and consider the ‘usual’ scalar product $\vec{v}.\vec{w} = \sum_p v_pw_p $ on X. Next, we bring in the lines in $\mathbb{P}^2(\mathbb{F}_3) $.</p>
+<p>For each of the 13 lines  l consider the vector $\vec{l} = \sum_{p \in l} x_p $ with support the four points lying on l and let $\mathcal{C} $ be the subspace (code) of X spanned by the thirteen vectors $\vec{l} $. Vectors $\vec{c},\vec{d} \in \mathcal{C} $ satisfy the remarkable identity $\vec{c}.\vec{d} = (\sum_p c_p)(\sum_p d_p) $. Indeed, both sides are bilinear in $\vec{c},\vec{d} $ so it suffices to check teh identity for two line-vectors $\vec{l},\vec{m} $. The right hand side is then 4.4=16=1 mod 3 which equals the left hand side as two lines either intersect in one point or are equal (and hence have 4 points in common). The identity applied to $\vec{c}=\vec{d} $ gives us (note that the squares in $\mathbb{F}_3 $ are {0,1}) information about the <strong>weight</strong> (that is, the number of non-zero digits) of codewords in $\mathcal{C} $</p>
+<p>$wt(\vec{c})~mod(3) = \sum_p c_p^2 = (\sum_p c_p)^2 \in \{ 0,1 \} $</p>
+<p>Let $\mathcal{C}’ $ be the collection of $\vec{c} \in \mathcal{C} $ of weight zero (modulo 3) then one can verify that $\mathcal{C}’ $ is the orthogonal complement of $\mathcal{C} $ with respect to the scalar product and that the dimension of $\mathcal{C} $ is seven whereas that of $\mathcal{C}’ $ is six.<br>
+Now, let for a point p be $\mathcal{G}_p $ the restriction of</p>
+<p>$\mathcal{C}_p = \{ c \in \mathcal{C}~|~c_p = – \sum_{q \in \mathcal{P}} c_q \} $</p>
+<p>to the coordinates of $\mathcal{P} – \{ p \} $, then $\mathcal{G}_p $ is clearly a six dimensional code in a 12-dimensional space. A bit more work shows that $\mathcal{G}_p $ is a self-dual code with minimal weight greater or equal to six, whence it must be the ternary Golay code! Now we are nearly done. _Next time_ we will introduce a <a href="http://en.wikipedia.org/wiki/Reversi">reversi</a>-version of M(13) and use the above facts to deduce that the basic group of the Mathieu-groupoid indeed is the sporadic simple group $M_{12} $.</p>
+<p><strong>References</strong></p>
+<p>Robert L. Griess, “<a href="http://www.amazon.co.uk/Twelve-Sporadic-Springer-Monographs-Mathematics/dp/3540627782/">Twelve sporadic groups</a>” chp. 7 ‘The ternary Golay code and $2.M_{12} $’</p>
+<p>John H. Conway and N. J.A. Sloane, “<a href="http://www.amazon.co.uk/Sphere-Packings-Lattices-Groups-Wissenschaften/dp/0387985859/">Sphere packings, lattices and groups</a>” chp 11 ‘The Golay codes and the Mathieu groups’</p>
+<p>John H. Conway, Noam D. Elkies and Jeremy L. Martin, ‘The Mathieu group $M_{12} $ and its pseudogroup extension $M_{13} $’ <a href="http://arxiv.org/abs/math.GR/0508630">arXiv:math.GR/0508630</a></p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/">Continue reading<span class="screen-reader-text">The M(13)-groupoid (2)</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-m13-groupoid-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-23 post type-post status-publish format-standard hentry category-featured tag-groups tag-mathieu tag-modular entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/">Generators of modular subgroups</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 12, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>In older NeverEndingBooks-<a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS/299.pdf">posts</a> (and <a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS/302.pdf">here</a>) proofs were given that the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is the group free product $C_2 \ast C_3 $, so let’s just skim over details here. First one observes that $\Gamma $ is generated by (the images of) the invertible 2×2 matrices</p>
+<p>$U= \begin{bmatrix} 0 &amp; -1 \\\ 1 &amp; 0 \end{bmatrix} $ and $V= \begin{bmatrix} 0 &amp; 1 \\\ -1 &amp; 1 \end{bmatrix} $</p>
+<p>A way to see this is to consider X=U.V and Y=V.U and notice that multiplying with powers of X adds multiples of the second row to the first (multiply on the left) or multiples of the first column to the second (multiply on the right) and the other cases are handled by taking multiples with powers of Y. Use this together with the fact that matrices in $GL_2(\mathbb{Z}) $ have their rows and columns made of coprime numbers to get any such matrix by multiplication on the left or right by powers of X and Y into the form</p>
+<p>$\begin{bmatrix} \pm 1 &amp; 0 \\\ 0 &amp; \pm 1 \end{bmatrix} $ and because $U^2=V^3=\begin{bmatrix} -1 &amp; 0 \\\ 0 &amp; -1 \end{bmatrix} $</p>
+<p>we see that $\Gamma $ is an epimorphic image of $C_2 \ast C_3 $. To prove isomorphism one can use the elegant argument due to <a href="http://www.math.sjsu.edu/~alperin/">Roger Alperin</a> considering the action of the Moebius transformations $u(z) = -\frac{1}{z} $ and $v(z) = \frac{1}{1-z} $ (with $v^{-1}(z) = 1-\frac{1}{z} $) induced by the generators U and V on the sets $\mathcal{P} $ and $\mathcal{N} $ of all positive (resp. negative) irrational real numbers. Observe that</p>
+<p>$u(\mathcal{P}) \subset \mathcal{N} $ and $v^{\pm}(\mathcal{N}) \subset \mathcal{P} $</p>
+<p>Hence, if $w $ is a word in $u $ and $v^{\pm} $ of off length we either have $w(\mathcal{P}) \subset \mathcal{N} $ or $w(\mathcal{N}) \subset \mathcal{P} $ so $w $ can never be the identity. If the length is even we can conjugate $w $ such that it starts with $v^{\pm} $. If it starts with $v $ then $w(\mathcal{P}) \subset v(\mathcal{N}) $ is a subset of positive rationals less than 1 whereas if it starts with $v^{-1} $ then $w(\mathcal{P}) \subset v^{-1}(\mathcal{N}) $ is a subset of positive rationals greater than 1, so again it cannot be the identity. Done!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Kurosh.gif" hspace="10" style="float:left;margin-right:10px;"> By a result of <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Kurosh.html">Aleksandr Kurosh</a> it follows that every modular subgroup is the group free product op copies of $C_2, C_3 $ or $C_{\infty} $ and we would like to determine the free generators explicitly for a cofinite subgroup starting from its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> associated to a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">special polygon</a> corresponding to <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">the subgroup</a>.</p>
+<p>To every even interval [tex]\xymatrix{x_i = \frac{a_i}{b_i} \ar@{-}[r]_{\circ} &amp; x_{i+1}= \frac{a_{i+1}}{b_{i+1}}}[/tex] in the Farey code one associates the generator of a $C_2 $ component</p>
+<p>$A_i = \begin{bmatrix} a_{i+1}b_{i+1}+ a_ib_i &amp; -a_i^2-a_{i+1}^2 \\\ b_i^2+b_{i+1}^2 &amp; -a_{i+1}b_{i+1}-a_ib_i \end{bmatrix} $</p>
+<p>to every odd interval [tex]\xymatrix{x_i = \frac{a_i}{b_i} \ar@{-}[r]_{\bullet} &amp; x_{i+1} = \frac{a_{i+1}}{b_{i+1}}}[/tex] in the Farey code we associate the generator of a $C_3 $ component</p>
+<p>$B_i = \begin{bmatrix} a_{i+1}b_{i+1}+a_ib_{i+1}+a_ib_i &amp; -a_i^2-a_ia_{i+1}-a_{i+1}^2 \\\ b_i^2+b_ib_{i+1} + b_{i+1}^2 &amp; -a_{i+1}b_{i+1} – a_{i+1}b_i – a_i b_i \end{bmatrix} $</p>
+<p>and finally, to every pair of free intervals [tex]\xymatrix{x_k \ar@{-}[r]_{a} &amp; x_{k+1}} \ldots \xymatrix{x_l \ar@{-}[r]_{a} &amp; x_{l+1}}[/tex] we associate the generator of a $C_{\infty} $ component</p>
+<p>$C_{k,l} = \begin{bmatrix} a_l &amp; -a_{l+1} \\\ b_l &amp; – b_{l+1} \end{bmatrix} \begin{bmatrix} a_{k+1} &amp; a_k \\\ b_{k+1} &amp; b_k \end{bmatrix}^{-1} $</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Kulkarni’s result states that these matrices are free generators of the cofiniite modular subgroup determined by the Farey code.  For example, for the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">M(12) special polygon</a> on the left (bounded by the thick black geodesics),  the Farey-code for this Mathieu polygon is</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p>Therefore, the structure of the subgroup must be $C_{\infty} \ast C_3 \ast C_3 \ast C_3 $ with the generator of the infinite factor being</p>
+<p>$\begin{bmatrix} -1 &amp; 1 \\\ -1 &amp; 0 \end{bmatrix} $ and those of the cyclic factors of order three</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fundi.gif" style="float:left;margin-right:10px;"><br>
+$\begin{bmatrix} 3 &amp; -1 \\\ 13 &amp; -4 \end{bmatrix}, \begin{bmatrix} 7 &amp; -3 \\\ 19 &amp; 8 \end{bmatrix} $ and $\begin{bmatrix} 4 &amp; -3 \\\ 7 &amp; -5 \end{bmatrix} $</p>
+<p>This approach also gives another proof of the fact that $\Gamma = C_2 \ast C_3 $ because the Farey code to the subgroup of index 1 is [tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] corresponding to the fundamental domain on the left. This finishes (for now) this thread on Kulkarni’s paper (or rather, part of it). On the <a href="https://lievenlebruyn.github.io/neverendingbooks/?page_id=4">Lost?</a> page I will try to list threads in a logical ordering when they materialize.</p>
+<p><strong>Reference</strong></p>
+<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1133</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/">Continue reading<span class="screen-reader-text">Generators of modular subgroups</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -371,8 +383,6 @@ I still hope there exists a better reason that once should be discovered.</p></b
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/groups/page/4/">4</a>
 <span aria-current="page" class="page-numbers current">5</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/groups/page/6/">6</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/groups/page/10/">10</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/groups/page/6/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -388,7 +398,7 @@ I still hope there exists a better reason that once should be discovered.</p></b
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">430</span>
+        <span class="ssp-id" style="display:none">23</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
