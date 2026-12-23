@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,191 +147,161 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>absolute</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7160 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+	<div class="post-5770 post type-post status-publish format-standard hentry category-absolute category-math category-number-theory tag-lopezpena tag-lorscheid entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/">How to dismantle scheme theory?</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-and-mathbbf_1-geometry/">Quiver Grassmannians and $\mathbb{F}_1$-geometry</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published July 24, 2017 by lieven	</p>
+		Published May 9, 2012 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In several of his <a href="http://www.kurims.kyoto-u.ac.jp/~motizuki/travel-english.html">talks</a> on <strong>#IUTeich</strong>, Mochizuki argues that usual scheme theory over $\mathbb{Z}$ is not suited to tackle problems such as the <a href="https://en.wikipedia.org/wiki/Abc_conjecture">ABC-conjecture</a>.</p>
-<p>The idea appears to be that ABC involves both the additive and multiplicative nature of integers, making rings into ‘2-dimensional objects’ (and clearly we use both ‘dimensions’ in the theory of schemes).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch1.jpg" class="alignnone size-full wp-image-7161"></p>
-<p>So, perhaps we should try to ‘dismantle’ scheme theory, and replace it with something like geometry over the <a href="https://en.wikipedia.org/wiki/Field_with_one_element">field with one element $\mathbb{F}_1$</a>.</p>
-<p>The usual $\mathbb{F}_1$ mantra being: ‘forget all about the additive structure and only retain the multiplicative monoid’.</p>
-<p>So perhaps there is yet another geometry out there, forgetting about the multiplicative structure, and retaining just the addition…</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/07/moch2.jpg" class="alignnone size-full wp-image-7163"></p>
-<p>This made me wonder.</p>
-<p>In the <a href="https://lievenlebruyn.github.io/neverendingbooks/forgetting-cant-be-that-hard-can-it">forgetting can’t be that hard, can it?</a>-post we have seen that the forgetful functor</p>
-<p>\[<br>
-F_{+,\times}~:~\mathbf{rings} \rightarrow \mathbf{sets} \]</p>
-<p>(that is, forgetting both multiplicative and additive information of the ring) is representable by the polynomial ring $\mathbb{Z}[x]$.</p>
-<p>So, what about our ‘dismantling functors’ in which we selectively forget just one of these structures:</p>
-<p>\[<br>
-F_+~:~\mathbf{rings} \rightarrow \mathbf{monoids} \quad \text{and} \quad F_{\times}~:~\mathbf{rings} \rightarrow \mathbf{abelian~groups} \]</p>
-<p>Are these functors representable too?</p>
-<p>Clearly, ring maps from $\mathbb{Z}[x]$ to our ring $R$ give us again the elements of $R$. But now, we want to encode the way two of these elements add (or multiply).</p>
-<p>This can be done by adding extra structure to the ring $\mathbb{Z}[x]$, namely a comultiplication $\Delta$ and a counit $\epsilon$</p>
-<p>\[<br>
-\Delta~:~\mathbb{Z}[x] \rightarrow \mathbb{Z}[x] \otimes \mathbb{Z}[x] \quad \text{and} \quad \epsilon~:~\mathbb{Z}[x] \rightarrow \mathbb{Z} \]</p>
-<p>The idea of the comultiplication being that if we have two elements $r,s \in R$ with corresponding ring maps $f_r~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto r$ and $f_s~:~\mathbb{Z}[x] \rightarrow R \quad x \mapsto s$, composing their tensorproduct with the comultiplication</p>
-<p>\[<br>
-f_v~:~\mathbb{Z}[x] \rightarrow^{\Delta}  \mathbb{Z}[x] \otimes \mathbb{Z}[x] \rightarrow^{f_r \otimes f_s} R<br>
- \]</p>
-<p>determines another element $v \in R$ which we can take either the product $v=r.s$ or sum $v=r+s$, depending on the comultiplication map $\Delta$.</p>
-<p>The role of the counit is merely sending $x$ to the identity element of the operation.</p>
-<p>Thus, if we want to represent the functor forgetting the addition, and retaining the multiplication we have to put on $\mathbb{Z}[x]$ the structure of a <strong>biring</strong></p>
-<p>\[<br>
-\Delta(x) = x \otimes x \quad \text{and} \quad \epsilon(x) = 1 \]</p>
-<p>(making $x$ into a ‘group-like’ element for Hopf-ists).</p>
-<p>The functor $F_{\times}$ forgetting the multiplication but retaining the addition is represented by the <strong>Hopf-ring</strong> $\mathbb{Z}[x]$, this time with</p>
-<p>\[<br>
-\Delta(x) = x \otimes 1 + 1 \otimes x \quad \text{and} \quad \epsilon(x) = 0 \]</p>
-<p>(that is, this time $x$ becomes a ‘primitive’ element).</p>
-<p>Perhaps this adds another feather of weight to the proposal in which one defines algebras over the field with one element $\mathbb{F}_1$ to be birings over $\mathbb{Z}$, with the co-ring structure playing the role of descent data from $\mathbb{Z}$ to $\mathbb{F}_1$.</p>
-<p>As, for example, in my note <a href="https://arxiv.org/abs/1509.00749">The coordinate biring of $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$.</a></p>
+			<p>Reineke’s <a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-can-be-anything">observation</a> that any projective variety can be realized as a quiver Grassmannian is bad news: we will have to look at special representations and/or dimension vectors if we want the Grassmannian to have desirable properties. Some people still see a silver lining: it can be used to define a larger class of geometric objects over the elusive <a href="http://en.wikipedia.org/wiki/Field_with_one_element">field with one element</a> $\mathbb{F}_1$.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/F1land.jpg"></p>
+<p>In a <a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-can-be-anything#comment-23446">comment to the previous post</a> Markus Reineke recalls motivating discussions with <a href="http://www.homepages.ucl.ac.uk/~ucahjlo/">Javier Lopez Pena</a> and <a href="http://w3.impa.br/~lorschei/">Oliver Lorscheid</a> (the guys responsable for the <a href="http://front.math.ucdavis.edu/0909.0069">map of $\mathbb{F}_1$-land</a> above) and asks about potential connections with $\mathbb{F}_1$-geometry. In this post I will ellaborate on <a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-can-be-anything#comment-23450">Javier’s response</a>.</p>
+<p>The Kapranov-Smirnov <a href="https://lievenlebruyn.github.io/neverendingbooks/the-f_un-folklore">$\mathbb{F}_1$-floklore</a> tells us that an $n$-dimensional vectorspace over $\mathbb{F}_1$ is a pointed set $V^{\bullet}$ consisting of $n+1$ points, the distinguished point playing the role of the zero-vector. Linear maps $V^{\bullet} \rightarrow W^{\bullet}$ between $\mathbb{F}_1$-spaces are then just maps of pointed sets (sending the distinguished element of $V^{\bullet}$ to that of $W^{\bullet}$). As an example, the base-change group $GL_n(\mathbb{F}_1)$ of an $n$-dimensional $\mathbb{F}_1$-space $V^{\bullet}$ is isomorphic to the symmetric group $S_n$.</p>
+<p>This allows us to make sense of quiver-representations over $\mathbb{F}_1$. To each vertex we associate a pointed set and to each arrow a map of pointed sets between the vertex-pointed sets. The dimension-vector $\alpha$ of quiver-representation is defined <a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-can-be-anything">as before</a> and two representations with the same dimension-vector are isomorphic is they lie in the same orbit under the action of the product of the symmetric groups determined by the components of $\alpha$. All this (and a bit more) has been worked out by <a href="http://math.bu.edu/people/szczesny/">Matt Szczesny</a>   in the paper <a href="http://arxiv.org/abs/1006.0912">Representations of quivers over $\mathbb{F}_1$</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/lorscheid.jpg" align="left" hspace="10"> Oliver Lorscheid developed his own approach to $\mathbb{F}_1$ based on the notion of <a href="http://front.math.ucdavis.edu/1103.1745">blueprints</a> (see also <a href="http://front.math.ucdavis.edu/1201.1324">part 2</a> and a <a href="http://front.math.ucdavis.edu/1203.1665">paper with Javier</a>).</p>
+<p>Roughly speaking a blueprint $B = A // \mathcal{R}$ is a commutative monoid $A$ together with an equivalence relation $\mathcal{R}$ on the monoid semiring $\mathbb{N}[A]$ compatible with addition and multiplication. Any commutative ring $R$ is a blueprint by taking $A$ the multiplicative monoid of $R$ and $\mathcal{R}(\sum_i a_i,\sum_j b_j)$ if and only if the elements $\sum_i a_i$ and $\sum_j b_j$ in $R$ are equal.</p>
+<p>One can extend the usual notions of prime ideals, Zariski topology and structure sheaf from commutative rings to blueprints and hence define a notion of “blue schemes” which are then taken to be the schemes over $\mathbb{F}_1$.</p>
+<p>What’s the connection with Reineke’s result? Well, for quiver-representations $V$ defined over $\mathbb{F}_1$ they can show that the corresponding quiver Grassmannians $Gr(V,\alpha)$ are blue projective varieties and hence are geometric objects defined over $\mathbb{F}_1$.</p>
+<p>For us, old-fashioned representation theorists, a complex quiver-representation $V$ is defined over $\mathbb{F}_1$ if and only if there is an isomorphic representation $V’$ with the property that all its arrow-matrices have at most one $1$ in every column, and zeroes elsewhere.</p>
+<p>Remember from <a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-can-be-anything">last time</a> that Reineke’s representation consisted of two parts : the Veronese-part encoding the $d$-uple embedding $\mathbb{P}^n \rightarrow \mathbb{P}^M$ and a linear part describing the subvariety $X \rightarrow \mathbb{P}^n$ as the intersection of the image of $\mathbb{P}^n$ in $\mathbb{P}^M$ with a finite number of hyper-planes in $\mathbb{P}^M$.</p>
+<p>We have seen that the Veronese-part is always defined over $\mathbb{F}_1$, compatible with the fact that all approaches to $\mathbb{F}_1$-geometry allow for projective spaces and $d$-uple embeddings. The linear part does not have to be defined over $\mathbb{F}_1$ in general, but we can look at the varieties we get when we force the linear-part matrices to be of the correct form.</p>
+<p>For example, by modifying the map $h$ of last time to $h=x_0+x_7+x_9$ we get that the quiver-representation</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/quiver2.gif"><br>
+</center>
+<p>is defined over $\mathbb{F}_1$ and hence that Reineke’s associated quiver Grassmannian, which is the smooth plane elliptic curve $\mathbb{V}(x^3+y^2z+z^3)$, is a blue variety. This in sharp contrast with other approaches to $\mathbb{F}_1$-geometry which do not allow elliptic curves!</p>
+<p>Oliver will give a talk at the <a href="http://www.6ecm.pl/">6th European Congress of Mathematics</a> in the mini-symposium <a href="http://cage.ugent.be/~kthas/Fun/index.php/absolute-arithmetic-at-the-6th-european-congress-of-mathematics">Absolute Arithmetic and $\mathbb{F}_1$-Geometry</a>. Judging from his abstract,he will also mention quiver Grassmannians. </p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/how-to-dismantle-scheme-theory/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-grassmannians-and-mathbbf_1-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-6555 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory entry">
+	</div><div class="post-5760 post type-post status-publish format-standard hentry category-absolute category-math category-noncommutative tag-manin entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/">Toposes alive and kicking at IHES</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/manins-three-space-2000/">Manin’s three-space-2000</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 8, 2016 by lieven	</p>
+		Published January 30, 2012 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p> After 50 years, vivid interest in topos theory seems to have returned to one of the most prestigious research institutes, the <a href="http://www.ihes.fr/jsp/site/Portal.jsp?page_id=218">IHES</a>. Last november, there was the meeting <a href="https://indico.math.cnrs.fr/event/747/">Topos a l’IHES</a>.</p>
-<p>At the meeting, <a href="http://fr.viadeo.com/fr/profile/c%C3%A9line.loozen">Celine Loozen</a> filmed a documentary which is supposed to have as its title “Unifying Worlds”. Its very classy trailer is now on YouTube (via <a href="https://plus.google.com/+DavidRoberts/posts/X5vDFScbA1S">+David Roberts</a>).</p>
-<p><iframe width="640" height="360" src="https://www.youtube.com/embed/pO7dQ48mshU" frameborder="0" allowfullscreen></iframe></p>
-<p>How did topos theory, a topic considered by most to be far too abstract to be useful to main stream mathematics, suddenly return in such force?</p>
-<p>It always helps when a couple of world-class mathematicians become interest in the topic, for their own particular reasons. Clearly, the topic gathers considerable momentum if these people are all permanent members of the IHES.</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/AlainConnes.jpg" width="100%"></p>
-<p>A lot of geometric information is contained in the category of all sheaves on the geometric object. Topos theory offers a way to construct ‘geometries’ out of nothing, that is, out of arbitrary categories.</p>
-<p>Take your favourite category $\mathbf{C}$, then “presheaves” on $\mathbf{C}$ are defined to be contravariant functors $\mathbf{C} \rightarrow \mathbf{Sets}$. For any <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topology</a> on $\mathbf{C}$ one can then restrict to the sub-category of “sheaves” for this topology, and that’s your typical topos.</p>
-<p>Alain Connes got interested in topos theory because he observed that even for the most trivial of categories, such as the monoid category with just one object and endomorphisms the multiplicative semigroup $\mathbb{N}_{\geq 1}^{\times}$, and taking the coarsest of all Grothendieck topologies, one gets interesting objects of baffling complexity.</p>
-<p>One of the ‘invariants’ one can associate to a topos is its collection of “points”. Together with Katia Consani, Connes computed in <a href="https://arxiv.org/abs/1502.05580">Geometry of the Arithmetic Site</a> that the collection of points of this simple presheaf topos is exactly the set of adele classes $\mathbb{Q}^{\ast}_+ \backslash \mathbb{A}^f_{\mathbb{Q}} / \hat{\mathbb{Z}}^{\ast}$.</p>
-<p>Here’s what Connes himself said about this revelation (followed by an attempted translation):</p>
-<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
-<p>——————————————————</p>
-<p>(50.36)</p>
-<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
-<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
-<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
-<p>This is really remarkable, because what does it mean?</p>
-<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
-<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
-<p><strong>But in fact, reality is completely different!</strong></p>
-<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
-<p>It relies only on the natural numbers, viewed multiplicatively.</p>
-<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
-<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
-<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
-<p>(52.27)</p>
-<p>——————————————————-</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/PierreCartier.jpg" width="100%"></p>
-<p>Pierre Cartier has a very wide interest in mathematical theories, the wilder the better: Witt rings, motifs, cosmic Galois groups, toposes…</p>
-<p>He must have been one of the first people to speak about toposes at the Bourbaki seminar. In february 1978 he gave the talk <a href="http://archive.numdam.org/ARCHIVE/SB/SB_1977-1978__20_/SB_1977-1978__20__123_0/SB_1977-1978__20__123_0.pdf">Logique, categories et faisceaux, d’apres F. Lawvere et M. Tierney</a> (and dedicated to Grothendieck’s 50th birthday).</p>
-<p>He also gave the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">opening lecture of the Topos a l’IHES conference</a>.</p>
-<p>In this fragment of an interview with Stephane Dugowson and Anatole Khelif in 2014 he plays down his own role in the development of topos theory, compared to his contributions in other fields, such as motifs.</p>
-<p><iframe width="640" height="360" src="//www.youtube.com/embed/eZ85Fyl8jrk?rel=0&amp;start=2784&amp;end=2869" frameborder="0" allowfullscreen></iframe></p>
-<p>——————————————————-</p>
-<p>(46:24)</p>
-<p>Well, I didn’t invest much time in topos theory.</p>
-<p>Except, I once gave a talk at the Bourbaki seminar on the use of topos theory in logic, such as the independence of the axiom of choice, that is, on the idea of forcing.</p>
-<p>But, it was just this talk, I didn’t do anything original in it.</p>
-<p>Then there is nonstandard analysis, where one can formulate certain things in terms of topos theory. When I got interested in nonstandard analysis, I had this possible application of topos theory in mind.</p>
-<p>At the moment when you have a nonstandard model of the integers or more generally of set theory, then one has two models of set theory, that is two different toposes, and then one obviously tries to compare them.</p>
-<p>In that sense, I was completely aware of the fact that everything I was doing could be expressed in the language of toposes,or at least in the philosophy of toposes.</p>
-<p>I haven’t made any important contributions in that theory, for me it merely remained a tool.</p>
-<p>(47:49)</p>
-<p>——————————————————-</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/LaurantLafforgue.jpg" width="100%"></p>
-<p>Laurent Lafforgue says he spend hundredths and hundredths of hours talking to Olivia Caramello about topos theory.</p>
-<p>She must have been quite convincing. The last couple of years Lafforgue is a fierce advocate of Caramello’s work.</p>
-<p>Her basic idea is that the same topos can arise from two very different mathematical settings (that is, two different categories with Grothendieck topologies can have equivalent categories of sheaves).</p>
-<p>The hope then is to translate results from one theory to the other, or as she expresses it, toposes can be used as “bridges” between different mathematical topics.</p>
-<p>At the moment though, is seems a bit far fetched for this idea to be relevant to the Langlands programme.</p>
-<p>Caramello and Lafforgue have just a paper out: <a href="http://preprints.ihes.fr/2016/M/M-16-26.pdf">Sur la dualit´e des topos et de leurs pr´esentations et ses applications : une introduction</a>.</p>
-<p>The paper is based on a lecture Lafforgue gave in April in Nantes. Here’s the video:</p>
-<p><iframe loading="lazy" width="640" height="360" src="//videos.univ-nantes.fr/player/index.php?f=http://videos.univ-nantes.fr/medias/2016/04/91b0f14c5f4c72c1872f9a57ce2af5c2.mp4&amp;w=480&amp;h=270&amp;i=&amp;extrah=0&amp;live=&amp;alt=&amp;noshare=" frameborder="0" allowfullscreen></iframe></p>
-<p>In the introduction they write:</p>
-<p>“It is our conviction that the theory of toposes and their representations, with its essential and structural ambiguity, is destined to have an impact on mathematics comparable to the impact group theory has had from the moment, some decades after its discovery by Galois, the mathematical community began to understand it.”</p>
+			<p>Almost three decades ago, <a href="http://en.wikipedia.org/wiki/Yuri_I._Manin">Yuri Manin</a> submitted the paper “New dimensions in geometry” to the 25th Arbeitstagung, Bonn 1984. It is published in its proceedings, Springer Lecture Notes in Mathematics 1111, 59-101 and there’s a review of the paper available online  in the <a href="http://www.ams.org/journals/bull/2006-43-02/S0273-0979-06-01109-8/S0273-0979-06-01109-8.pdf">Bulletin of the AMS</a> written by Daniel Burns.</p>
+<p>In the introduction Manin makes some highly speculative but inspiring conjectures. He considers the ring</p>
+<p>$$\mathbb{Z}[x_1,\ldots,x_m;\xi_1,\ldots,\xi_n]$$</p>
+<p>where $\mathbb{Z}$ are the integers, the $\xi_i$ are the “odd” variables anti-commuting among themselves and commuting with the “even” variables $x_j$. To this ring, Manin wants to associate a geometric object of dimension $1+m+n$ where $1$ refers to the “arithmetic dimension”, $m$ to the ordinary geometric dimensions $(x_1,\ldots,x_m)$ and $n$ to the new “odd dimensions” represented by the coordinates $(\xi_1,\ldots,\xi_n)$. Manin writes :</p>
+<p>“Before the advent of ringed spaces in the fifties it would have been difficult to say precisely what me mean when we speak about this geometric object. Nowadays we simply define it as an “affine superscheme”, an object of the category of topological spaces locally ringed by a sheaf of $\mathbb{Z}_2$-graded supercommutative rings.”</p>
+<p>Here’s my own image (based on <a href="https://lievenlebruyn.github.io/neverendingbooks/mumfords-treasure-map">Mumford’s depiction</a> of $\mathsf{Spec}(\mathbb{Z}[x])$) of what Manin calls the <strong>three-space-2000</strong>, whose plain $x$-axis is supplemented by the set of primes and by the “black arrow”, corresponding to the odd dimension.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/manin3space2000.jpg"></p>
+<p>Manin speculates : “The message of the picture is intended to be the following metaphysics underlying certain recent developments in geometry: <strong>all three types of geometric dimensions are on an equal footing”</strong>.</p>
+<p>Probably, by the addition “2000” Manin meant that by the year 2000 we would as easily switch between these three types of dimensions as we were able to draw arithmetic schemes in the mid-80ties. <strong>Quod non</strong>.</p>
+<p>Twelve years into the new millenium we are only able to decode fragments of this. We know that symmetric algebras and exterior algebras (that is the “even” versus the “odd” dimensions) are related by <a href="http://mathoverflow.net/questions/329/what-is-koszul-duality">Koszul duality</a>, and that the precise relationship  between the arithmetic axis and the <a href="https://lievenlebruyn.github.io/neverendingbooks/manins-geometric-axis">geometric axis</a> is the holy grail of geometry over the <a href="http://en.wikipedia.org/wiki/Field_with_one_element">field with one element</a>.</p>
+<p>For aficionados of $\mathbb{F}_1$  there’s this gem by Manin to contemplate :</p>
+<p><strong>“Does there exist a group, mixing the arithmetic dimension with the (even) geometric ones?”</strong></p>
+<p>Way back in 1984 Manin conjectured : “There is no such group naively, but a ‘category of representations of this group’ may well exist. There may exist also certain correspondence rings (or their representations) between $\mathsf{Spec}(\mathbb{Z})$ and $x$.”</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/manins-three-space-2000/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-6518 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
+	</div><div class="post-5752 post type-post status-publish format-standard hentry category-absolute category-noncommutative entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/">The group algebra of all algebraic numbers</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/prep-notes-dump/">Prep-notes dump</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published October 5, 2016 by lieven	</p>
+		Published December 21, 2011 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p> Some weeks ago, Robert Kucharczyk and Peter Scholze found a topological realisation of the ‘hopeless’ part of the absolute Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$. That is, they constructed a compact connected space $M_{cyc}$ such that etale covers of it correspond to Galois extensions of the cyclotomic field $\mathbb{Q}_{cyc}$. This gives, at least in theory, a handle on the hopeless part of the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$, see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots">the previous post in this series</a>.</p>
-<p>Here, we will get halfway into constructing $M_{cyc}$. We will try to understand the topology of the prime ideal spectrum $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ of the complex group algebra of the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all non-zero algebraic numbers.</p>
-<p>[section_title text=”Pontryagin duals”]</p>
-<p>Take an Abelian locally compact group $A$ (for example, an Abelian group equipped with the discrete topology), then its <a href="https://en.wikipedia.org/wiki/Pontryagin_duality">Pontryagin dual</a> $A^{\vee}$ is the space of all continuous group morphisms $A \rightarrow \mathbb{S}^1$ to the unit circle $\mathbb{S}^1$ endowed with the compact open topology.</p>
-<p>There are these topological properties of the locally compact group $A^{\vee}$:</p>
-<p>– $A^{\vee}$ is compact if and only if $A$ has the discrete topology,</p>
-<p>– $A^{\vee}$ is connected if and only if $A$ is a torsion free group,</p>
-<p>– $A^{\vee}$ is totally disconnected if and only if $A$ is a torsion group.</p>
-<p>If we take the additive group of rational numbers with the discrete topology, the dual space $\mathbb{Q}^{\vee}$ is the one-dimensional <a href="https://en.wikipedia.org/wiki/Solenoid_(mathematics)">solenoid</a></p>
-<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Smale-Williams_Solenoid_Large.png" width="100%"></p>
-<p>It is a compact and connected group, but is not path connected. In fact, it path connected components can be identified with the finite adele classes $\mathbb{A}_f/\mathbb{Q} = \widehat{\mathbb{Z}}/\mathbb{Z}$ where $\widehat{\mathbb{Z}}$ is the ring of profinite integers.</p>
-<p>Keith Conrad has an excellent readable paper on this fascinating object: <a href="http://www.math.uconn.edu/~kconrad/blurbs/gradnumthy/characterQ.pdf">The character group of $\mathbb{Q}$</a>. Or you might have a look at <a href="https://lievenlebruyn.github.io/neverendingbooks/mathbfextmathbbqmathbbz-and-the-solenoid-widehatmathbbq">this post</a>.</p>
-<p>[section_title text=”The multiplicative group of algebraic numbers”]</p>
-<p>A torsion element $x$ in the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all algebraic numbers must satisfy $x^N=1$ for some $N$ so is a root of unity, so we have the exact sequence of Abelian groups</p>
-<p>$0 \rightarrow \pmb{\mu}_{\infty} \rightarrow \overline{\mathbb{Q}}^{\times} \rightarrow \overline{\mathbb{Q}}^{\times}_{tf} \rightarrow 0$</p>
-<p>where the last term is the maximal torsion-free quotient of $\overline{\mathbb{Q}}^{\times}$. By Pontryagin duality this gives us an exact sequence of compact topological groups</p>
-<p>$0 \rightarrow (\overline{\mathbb{Q}}^{\times}_{tf})^{\vee} \rightarrow (\overline{\mathbb{Q}}^{\times})^{\vee} \rightarrow \pmb{\mu}^{\vee}_{\infty} \rightarrow 0$</p>
-<p>Here, the left-most space is connected and $\pmb{\mu}^{\vee}_{\infty}$ is totally disconnected. That is, the connected components of $(\overline{\mathbb{Q}}^{\times})^{\vee}$ are precisely the translates of the connected subgroup $(\overline{\mathbb{Q}}^{\times}_{tf})^{\vee}$.</p>
-<p>[section_title text=”Prime ideal spectra”]</p>
-<p>The short exact sequence of Abelian groups gives a short exact sequence of the corresponding group schemes</p>
-<p>$0 \rightarrow \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) \rightarrow  \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}] \rightarrow \mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \rightarrow 0$</p>
-<p>The torsion free abelian group $\overline{\mathbb{Q}}^{\times}_{tf}$ is the direct limit $\underset{\rightarrow}{lim}~M_i$ of finitely generated abelian groups $M_i$ and as the corresponding group algebra $\mathbb{C}[M_i] = \mathbb{C}[x_1,x_1^{-1},\cdots, x_k,x_k^{-1}]$, we have that $\mathbf{Spec}(\mathbb{C}[M_i])$ is connected. But then this also holds for</p>
-<p>$\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) = \underset{\leftarrow}{lim}~\mathbf{Spec}(\mathbb{C}[M_i])$</p>
-<p>The underlying group of $\mathbb{C}$-points of $\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}])$ is $\pmb{\mu}_{\infty}^{\vee}$ and is therefore totally disconnected. But then we have</p>
-<p>$\pi_0(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}]) \simeq \pi_0(\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \simeq \pmb{\mu}_{\infty}^{\vee}$</p>
-<p>and, more importantly, for the etale fundamental group</p>
-<p>$\pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}],x) \simeq \pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}],y)$</p>
-<p>So, we have to compute the latter one. Again, write the torsion-free quotient as a direct limit of finitely generated torsion-free Abelian groups and recall that connected etale covers of $\mathbf{Spec}(\mathbb{C}[M_i])=\mathbf{Spec}(\mathbb{C}[x_1,x_1^{-1},\cdots,x_k,x_k^{-1}])$  are all of the form $\mathbf{Spec}(\mathbb{C}[N])$, where $N$ is a subgroup of $M_i \otimes \mathbb{Q}$ that contains $M_i$ with finite index (that is, adjoining roots of the $x_i$).</p>
-<p>Again, this goes through the limit and so a connected etale cover of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}])$ would be determined by a subgroup of the $\mathbb{Q}$-vectorspace $\overline{\mathbb{Q}}^{\times}_{tf} \otimes \mathbb{Q}$ containing $\overline{\mathbb{Q}}^{\times}_{tf}$ with finite index.</p>
-<p>But, $\overline{\mathbb{Q}}^{\times}_{tf}$ is already a $\mathbb{Q}$-vectorspace as we can take arbitrary roots in it (remember we’re using the multiplicative structure). That is, $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ is simply connected!</p>
-<p>[section_title text=”Bringing in the Galois group”]</p>
-<p>Now, we’re closing in on the mysterious space $M_{cyc}$. Clearly, it cannot be the complex points of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ as this has no proper etale covers, but we still have to bring the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ into the game.</p>
-<p>The group algebra $\mathbb{C}[\overline{\mathbb{Q}}^{\times}]$ is a commutative and cocommutative Hopf algebra, and all the elements of the Galois group act on it as Hopf-automorphisms, so it is natural to consider the fixed Hopf algebra</p>
-<p>$H_{cyc}=\mathbb{C}[\overline{\mathbb{Q}}^{\times}]^{\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})}$</p>
-<p>This Hopf algebra has an interesting alternative description as a subalgebra of the <a href="https://lievenlebruyn.github.io/neverendingbooks/big-witt-vectors-for-everyone-12">Witt ring</a> $W(\mathbb{Q}_{cyc})$, bringing it into the realm of $\mathbb{F}_1$-geometry.</p>
-<p>This ring of Witt vectors has as its underlying set of elements $1 + \mathbb{Q}_{cyc}[[t]]$ of formal power series in $\mathbb{Q}_{cyc}[[t]]$. Addition on this set is defined by <em>multiplication</em> of power series. The surprising fact is that we can then put a ring structure on it by demanding that the product $\odot$ should obey the rule that for all $a,b \in \mathbb{Q}_{cyc}$ we have</p>
-<p>$(1-at) \odot (1-bt) = 1 – ab t$</p>
-<p>In this mind-boggling ring the Hopf algebra $H_{cyc}$ is the subring consisting of all power series having a rational expression of the form</p>
-<p>$\frac{1+a_1t+a_2t^2+ \cdots + a_n t^n}{1+b_1 t + b_2 t^2 + \cdots + b_m t^m}$</p>
-<p>with all $a_i,b_j \in \mathbb{Q}_{cyc}$.</p>
-<p>We can embed $\pmb{\mu}_{\infty}$ by sending a root of unity $\zeta$ to $1 – \zeta t$, and then the desired space $M_{cyc}$ will be close to</p>
-<p>$\mathbf{Spec}(H_{cyc} \otimes_{\mathbb{Z}[\pmb{\mu}_{\infty}]} \mathbb{C})$</p>
-<p>but I’ll spare the details for another time.</p>
-<p>In case you want to know more about the title-picture, quoting from John Baez’ post <a href="http://math.ucr.edu/home/baez/roots/">The Beauty of Roots</a>:</p>
-<p>“Sam Derbyshire decided to to make a high resolution plot of some roots of polynomials. After some experimentation, he decided that his favorite were polynomials whose coefficients were all 1 or -1 (not 0). He made a high-resolution plot by computing all the roots of all polynomials of this sort having degree ≤ 24. That’s $2^{24}$ polynomials, and about $24 \times 2^{24}$ roots — or about 400 million roots! It took Mathematica 4 days to generate the coordinates of the roots, producing about 5 gigabytes of data.”</p>
-<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/beautyroots.jpg"></p>
+			<p>Here are the scans of my crude prep-notes for some of the later seminar-talks. These notes still contain mistakes, most of them were corrected during the talks. So, please, read these notes with both mercy are caution!</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/october7.pdf">Hurwitz formula imples ABC</a> : The proof of Smirnov’s argument, but modified so that one doesn’t require an $\epsilon$-term. This is known to be impossible in the number-theory case, but a possible explanation might be that not all of the Smirnov-maps $q~:~\mathsf{Spec}(\mathbb{Z}) \rightarrow \mathbb{P}^1_{\mathbb{F}_1}$ are actually covers.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/october21.pdf">Frobenius lifts and representation rings</a> : Faithfully flat descent allows us to view torsion-free $\mathbb{Z}$-rings with a family of commuting Frobenius lifts (aka $\lambda$-rings) as algebras over the field with one element $\mathbb{F}_1$. We give several examples including the two structures on $\mathbb{Z}[x]$ and Adams operations as Frobenius lifts on representation rings $R(G)$ of finite groups. We give an example that this extra structure may separate groups having the same character table. In general this is not the case, the magic Google search term is ‘Brauer pairs’.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/october28.pdf">Big Witt vectors and Burnside rings</a> : Because the big Witt vectors functor $W(-)$ is adjoint to the tensor-functor $- \otimes_{\mathbb{F}_1} \mathbb{Z}$ we can view the geometrical object associated to $W(A)$ as the $\mathbb{F}_1$-scheme determined by the arithmetical scheme with coordinate ring $A$. We describe the construction of $\Lambda(A)$ and describe the relation between $W(\mathbb{Z})$ and the (completion of the) Burnside ring of the infinite cyclic group.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/november25.pdf">Density theorems and the Galois-site of $\mathbb{F}_1$</a> : We recall standard density theorems (Frobenius, Chebotarev) in number theory and use them in combination with the Kronecker-Weber theorem to prove the result due to James Borger and Bart de Smit on the etale site of $\mathsf{Spec}(\mathbb{F}_1)$.</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/december9.pdf">New geometry coming from $\mathbb{F}_1$</a> : This is a more speculative talk trying to determine what new features come up when we view an arithmetic scheme over $\mathbb{F}_1$. It touches on the geometric meaning of dual-coalgebras, the Habiro-structure sheaf and Habiro-topology associated to $\mathbb{P}^1_{\mathbb{Z}}$ and tries to extend these notions to more general settings. These scans are unintentionally made mysterious by the fact that the bottom part is blacked out (due to the fact they got really wet and dried horribly). In case you want more info, contact me.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/prep-notes-dump/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-5750 post type-post status-publish format-standard hentry category-absolute entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/on-aliens-and-reality/">On aliens and reality</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 3, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>October 21st : Dear Diary,</p>
+<p> today’s seminar was fun, though a bit unconventional. The intention was to explain <a href="http://en.wikipedia.org/wiki/Flat_topology">faithfully flat descent</a>, but at the last moment i had the crazy idea to let  students discover the main idea themselves (in the easiest of examples) by means of this thought experiment :</p>
+<p> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/alien.jpg"></p>
+<p> “I am an alien, and a very stubborn alien at that. To us, the only existing field is $\mathbb{C}$ and the only rings we accept are $\mathbb{C}$-algebras. We’ve heard rumours that you humans think there is some geometry hidden under $\mathbb{C}$, in particular we’ve heard that you consider something called real manifolds. Can you explain what an algebra  over this non-existant field under $\mathbb{C}$ is in a way we can understand?”</p>
+<p> The first hurdle was to explain the concept of complex conjugation, as the alien (me) was unwilling to decompose a number $c$ in two ‘ghost components’ $a+bi$. But, i had to concede that i knew about addition and multiplication and knew $1$ and that $-1$ had a square root which they called $i$.</p>
+<p> ‘Oh, but then you know what $\mathbb{Z}[i]$ is! You just add a number of times $1$’s and $i$’s.’</p>
+<p> ‘Why are you humans so focussed on counting? We do not count! We can’t! We have neither fingers nor toes!’</p>
+<p> Admittedly a fairly drastic intervention, but i had to keep them on the path leading to Galois descent… After a while we agreed on a map, which they called conjugation, sending sums to sums and products to products and taking a root of unity to its inverse.</p>
+<p> Next, they asked me to be a bit flexible and allow for ‘generalized’ fields such as consisting of all elements fixed under conjugation! Clearly, the alien refused : ‘We’re not going on the slippery road called generalization, we’ve seen the havock this has caused in human-mathematics.’</p>
+<p> It took them a while to realize they would never be able to sell me an $\mathbb{R}$-algebra $A$, but could perhaps try to sell me the complex algebra $B= A \otimes_{\mathbb{R}} \mathbb{C}$.</p>
+<p> Alien : ‘But, how do i recognize one of your algebras? Do they have a special property i can check?’</p>
+<p> Humans : ‘Yes, they have some map (which we know to be the map $a \otimes c \mapsto a \otimes \overline{c}$, but you cannot see it) sending sums to sums, products to products and extending conjugation on $\mathbb{C}$.’</p>
+<p> Alien : ‘But if i take a basis for any of my algebras and apply conjugation to all its coordinates, then all my algebras have this property, not?’</p>
+<p> Humans : ‘No, such maps are good for sums, but not always for products. For example, take $\mathbb{C}[x]/(x^2-c)$ for $c$ a complex-number not fixed under conjugation.’</p>
+<p> Alien : ‘Point taken. But then, your algebras are just a subclass of my algebras, right?’</p>
+<p> Humans : ‘No! An algebra can have several of such additional maps. For example, take $B = \mathbb{C} \times \mathbb{C}$ then there is one sending $(a,b)$ to $(\overline{a},\overline{b})$ and another sending it to $(\overline{b},\overline{a})$. (because we know there are two distinct real algebras $\mathbb{R} \times \mathbb{R}$ and $\mathbb{C}$ of dimension two, tensoring both to $\mathbb{C} \times \mathbb{C}$.)’</p>
+<p> By now, the alien and humans agreed on a dictionary : what to humans is the $\mathbb{R}$-algebra $A$ is to the alien the complex algebra $B=A \otimes \mathbb{C}$ <strong>together with</strong> a map $\gamma_B : B \rightarrow B$ sending sums to sums, products to products and extending conjugation on $\mathbb{C}$ (the extra structure, that is the map $\gamma_B$ is called the ‘descent data’).</p>
+<p> Likewise, a human-observed $\mathbb{R}$-algebra morphism $\phi : A \rightarrow A’$ is to the alien the the $\mathbb{C}$-algebra morphism $\Phi = \phi \otimes id_{\mathbb{C}} : B \rightarrow B’$ which commutes with the extra structures, that is, $\Phi \circ \gamma_B = \gamma_{B’} \circ \Phi$.</p>
+<p> Phrased differently (the alien didn’t want to hear any of this) : there is an equivalence of categories between the category $\mathbb{R}-\mathsf{algebras}$ of commutative $\mathbb{R}$-algebras and the category $\gamma-\mathsf{algebras}$ consisting of complex commutative algebras $B$ together with a ringmorphism $\gamma_B$ extending complex conjugation and with morphisms $\mathbb{C}$-algebra morphisms compatible with the $\gamma$-structure.</p>
+<p> Further, what to humans is the base-extension (or tensor) functor</p>
+<p> $- \otimes_{\mathbb{R}} \mathbb{C}~:~\mathbb{R}-\mathsf{algebras} \rightarrow \mathbb{C}-\mathsf{algebras}$</p>
+<p> is (modulo the above equivalence) to the alien merely the forgetful functor</p>
+<p> $\mathsf{Forget}~:~\gamma-\mathsf{algebras} \rightarrow \mathbb{C}-\mathsf{algebras}$</p>
+<p> stripping off the descent-data.</p>
+<p> After the break (yes, it took us that long to get here) we used this idea to invent rings living ‘under $\mathbb{Z}$’, or if you want, algebras over the field with one element $\mathbb{F}_1$.</p>
+<p> Alien : ‘Ha-ha-ha a field with one element? Surely, you’re joking Mr. Human’</p>
+<p> <strong>Note to self :</strong> Dare to waste more time like this in a seminar. It may very well be the only thing they will still remember next year.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/on-aliens-and-reality/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-5748 post type-post status-publish format-standard hentry category-absolute tag-hurwitz tag-smirnov entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/meanwhile-at-angs/">meanwhile, at angs+</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 18, 2011 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>We’ve had three seminar-sessions so far, and the seminar-blog <a href="http://www.noncommutative.org/" title="angst">‘angs+’</a> contains already 20 posts and counting. As blogging is not a linear activity, I will try to post here at regular intervals to report on the ground we’ve covered in the seminar, providing  links to the original angs+ posts.</p>
+<p>This year’s goal is to obtain a somewhat definite verdict on the <a href="http://en.wikipedia.org/wiki/Field_with_one_element" title="field with one element">field-with-one-element hype</a>.</p>
+<p>In short, the plan is to outline Smirnov’s approach to the ABC-conjecture using geometry over $\mathbb{F}_1$, to describe Borger’s idea for such an $\mathbb{F}_1$-geometry and to test it on elusive objects such as $\mathbb{P}^1_{\mathbb{F}_1} \times_{\mathbb{F}_1} \mathsf{Spec}(\mathbb{Z})$ (relevant in Smirnov’s paper) and $\mathsf{Spec}(\mathbb{Z}) \times_{\mathbb{F}_1} \mathsf{Spec}(\mathbb{Z})$ (relevant to the Riemann hypothesis).</p>
+<p>We did start with an historic overview, using recently surfaced material such as the <a href="http://www.noncommutative.org/index.php/the-smirnov-letters" title="Smirnov letters">Smirnov letters</a>. Next, we did recall some standard material on the geometry of <a href="http://www.noncommutative.org/index.php/0-geometry-curves" title="curves">smooth projective curves</a> over finite fields, their <a href="http://www.noncommutative.org/index.php/0-geometry-genus" title="genus">genus</a> leading up to the <a href="http://www.noncommutative.org/index.php/0-geometry-hurwitz" title="Hurwitz formula">Hurwitz formula</a> relating the genera in a cover of curves.</p>
+<p>Using this formula, a version of the classical <a href="http://www.noncommutative.org/index.php/the-abc-conjecture" title="ABC-conjecture">ABC-conjecture</a> in number theory can be proved quite easily for <a href="http://www.noncommutative.org/index.php/abc-theorem-for-curves" title="ABC for curves">curves</a>.</p>
+<p>By analogy, Smirnov tried to prove the original ABC-conjecture by viewing $\mathsf{Spec}(\mathbb{Z})$ as a ‘curve’ over $\mathbb{F}_1$. Using the connection between the geometric points of the projective line over the finite field $\mathbb{F}_p$ and roots of unity of order coprime to $p$, we identify <a href="http://www.noncommutative.org/index.php/what-is-mathbbp1-over-mathbbf_1" title="projective line over F1">$\mathbb{P}^1_{\mathbb{F}_1}$</a> with the set of all roots of unity together with $\{ [0],[\infty] \}$. Next, we describe the schematic points of the ‘curve’ <a href="http://www.noncommutative.org/index.php/what-is-the-curve-specz" title="Spec(Z)">$\mathsf{Spec}(\mathbb{Z})$</a> and explain why one should take as the degree of the ‘point’ $(p)$ (for a prime number $p$) the non-sensical value $log(p)$.</p>
+<p>To me, the fun starts with Smirnov’s proposal to associate to any rational number $q = \tfrac{a}{b} \in \mathbb{Q} – \{ \pm 1 \}$ a cover of curves</p>
+<p>$q~:~\mathsf{Spec}(\mathbb{Z}) \rightarrow \mathbb{P}^1_{\mathbb{F}_1}$</p>
+<p>by mapping primes dividing $a$ to $[0]$, primes dividing $b$ to $[\infty]$, sending the real valuation to $[0]$ or $[\infty]$ depending onw whether or not $b &gt; a$ and finally sending a prime $p$ not involved in $a$ or $b$ to $[n]$ where $n$ is the order of the unit $\overline{a}.\overline{b}^{-1}$ in the finite cyclic group $\mathbb{F}_p^*$. Somewhat surprisingly, it does follow from Zsigmondy’s theorem that this is indeed <a href="http://www.noncommutative.org/index.php/rational-numbers-and-covers" title="covers from Spec(Z) to P^1">a finite cover</a> for most values of $q$. A noteworthy exception being the map for $q=2$ (which fails to be a cover at $[6]$) and of which <a href="http://pbelmans.wordpress.com/" title="Pieter Belmans blog">Pieter Belmans</a> did draw this beautiful graph</p>
+<p><img decoding="async" src="http://www.noncommutative.org/DATA/MersenneGraph.jpg"></p>
+<p>True believers in $\mathbb{F}_1$ might <a href="http://www.noncommutative.org/index.php/the-exceptional-map-and-mersenne-primes" title="Mersenne">conclude from this graph</a> that there should only be finitely many Mersenne primes… Further, the full ABC-conjecture <a href="http://www.noncommutative.org/index.php/smirnovs-hurwitz-conjecture" title="F1 and ABC">would follow</a> from a natural version of the Hurwitz formula for such covers.</p>
+<p>(to be continued)</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/meanwhile-at-angs/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -345,7 +315,7 @@ f_v~:~\mathbb{Z}[x] \rightarrow^{\Delta}  \mathbb{Z}[x] \otimes \mathbb{Z}[x] \r
 <span aria-current="page" class="page-numbers current">4</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/5/">5</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/14/">14</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/8/">8</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/5/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -361,7 +331,7 @@ f_v~:~\mathbb{Z}[x] \rightarrow^{\Delta}  \mathbb{Z}[x] \otimes \mathbb{Z}[x] \r
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">6518</span>
+        <span class="ssp-id" style="display:none">5748</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

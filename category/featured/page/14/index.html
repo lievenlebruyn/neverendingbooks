@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,98 +147,97 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-61 post type-post status-publish format-standard hentry category-featured tag-arty tag-arxiv tag-calabi-yau tag-dedekind tag-hyperbolic tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-quivers tag-riemann tag-simples tag-superpotential entry">
+	<div class="post-14 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-conway tag-noncommutative tag-puzzle tag-symmetry entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/">Superpotentials and Calabi-Yaus</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/">The 15-puzzle groupoid (1)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 22, 2007 by lieven	</p>
+		Published June 17, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Yesterday, <a href="http://www.math.uu.nl/people/stienstra/">Jan Stienstra</a> gave a talk at <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS">theARTS</a> entitled “Quivers, superpotentials and Dimer Models”. He started off by telling that the talk was based on a paper he put on the arXiv <a href="http://arxiv.org/abs/0711.0464">Hypergeometric Systems in two Variables, Quivers, Dimers and Dessins d’Enfants</a> but that he was not going to say a thing about dessins but would rather focuss on the connection with superpotentials instead…pleasing some members of the public, while driving others to utter despair.</p>
-<p>Anyway, it gave me the opportunity to figure out for myself what dessins might have to do with <strong>dimers</strong>, whathever these beasts are. Soon enough he put on a slide containing the definition of a dimer and from that moment on I was lost in my own thoughts… realizing that a <strong>dessin d’enfant had to be a dimer for the Dedekind tessellation of its associated Riemann surface!</strong><br>
-and a few minutes later I could slap myself on the head for not having thought of this before :</p>
-<blockquote><p>There is a natural way to associate to a Farey symbol (aka a permutation representation of the modular group) a quiver and a superpotential (aka a necklace) defining (conjecturally) a Calabi-Yau algebra! Moreover, different embeddings of the cuboid tree diagrams in the hyperbolic plane may (again conjecturally) give rise to all sorts of arty-farty fanshi-wanshi dualities…</p></blockquote>
-<p>I’ll give here the details of the simplest example I worked out during the talk and will come back to general procedure later, when I’ve done a reference check. I don’t claim any originality here and probably all of this is contained in Stienstra’s paper or in some physics-paper, so if you know of a reference, please leave a comment. Okay, remember the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a> ?</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dedekind1877.gif"></p>
-<p>So, all hyperbolic triangles we will encounter below are colored black or white. Now, take a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbol</a> and consider its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> in the hyperbolic plane. If we start with the Farey symbol</p>
-<p>[tex]\xymatrix{\infty \ar@{-}_{(1)}[r] &amp; 0 \ar@{-}_{\bullet}[r] &amp; 1 \ar@{-}_{(1)}[r] &amp; \infty} [/tex]</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimer.jpg" style="float:left;margin-right:10px;"> we get the special polygonal region bounded by the thick edges, the vertical edges are identified as are the two bottom edges. Hence, this fundamental domain has 6 vertices (the 5 blue dots and the point at $i \infty $) and 8 hyperbolic triangles (4 colored black, indicated by a black dot, and 4 white ones).</p>
-<p>Right, now let us associate a <strong>quiver</strong> to this triangulation (which embeds the quiver in the corresponding Riemann surface). The vertices of the triangulation are also the vertices of the quiver (so in our case we are going for a quiver with 6 vertices). Every hyperbolic edge in the triangulation gives one arrow in the quiver between the corresponding vertices. The orientation of the arrow is determined by the color of a triangle of which it is an edge : if the triangle is black, we run around its edges counter-clockwise and if the triangle is white we run over its edges clockwise (that is, the orientation of the arrow is independent of the choice of triangles to determine it). In our example, there is one arrows directed from the vertex at $i $ to the vertex at $0 $, whether you use the black triangle on the left to determine the orientation or the white triangle on the right. If we do this for all edges in the triangulation we arrive at the quiver below</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/dimerquiver.jpg" width="500"></p>
-<p>where x,y and z are the three finite vertices on the $\frac{1}{2} $-axis from bottom to top and where I’ve used the physics-convention for double arrows, that is there are two F-arrows, two G-arrows and two H-arrows. Observe that the quiver is of <strong>Calabi-Yau type</strong> meaning that there are as much arrows coming into a vertex as there are arrows leaving the vertex.</p>
-<p>Now that we have our quiver we determine the <strong>superpotential</strong> as follows. Fix an orientation on the Riemann surface (for example counter-clockwise) and sum over all black triangles the product of the edge-arrows counterclockwise <strong>MINUS</strong> sum over all white triangles<br>
-the product of the edge arrows counterclockwise. So, in our example we have the cubic superpotential</p>
-<p>$IH’B+HAG+G’DF+FEC-BHI-H’G’A-GFD-CEF’ $</p>
-<p>From this we get the associated noncommutative algebra, which is the quotient of the path algebra of the above quiver modulo the following ‘commutativity relations’</p>
-<p>$\begin{cases} GH &amp;=G’H’ \\ IH’ &amp;= IH \\ FE &amp;= F’E \\ F’G’ &amp;= FG \\ CF &amp;= CF’ \\ EC &amp;= GD \\ G’D &amp;= EC \\ HA &amp;= DF \\ DF’ &amp;= H’A \\ AG &amp;= BI \\ BI &amp;= AG’ \end{cases} $</p>
-<p>and <strong>morally</strong> this should be a Calabi-Yau algebra (( can someone who knows more about CYs verify this? )). This concludes the walk through of the procedure. Summarizing : <strong>to every Farey-symbol one associates a Calabi-Yau quiver and superpotential, possibly giving a Calabi-Yau algebra!</strong></p>
+			<p>Before we go deeper into <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=13">Conway’s M(13) puzzle</a>, let us consider a more commonly known sliding puzzle: the <a href="http://en.wikipedia.org/wiki/Fifteen_puzzle">15-puzzle</a>. A heated discussion went on a couple of years ago at sci-physics-research, starting with <a href="http://www.lns.cornell.edu/spr/2003-09/msg0053729.html">this message</a>. <a href="http://motls.blogspot.com/">Lubos Motl</a> argued that group-theory is sufficient to analyze the problem and that there is no reason to resort to groupoids (‘The human(oids) who like groupoids…’ and other goodies, in pre-blog but vintage Motl-speak) whereas ‘Jason’ defended his viewpoint that a groupoid is the natural symmetry for this puzzle.</p>
+<p>I’m mostly with Lubos on this. All relevant calculations are done in the symmetric group $S_{16} $ and (easy) grouptheoretic results such as the distinction between even and odd permutations or the generation of the alternating groups really crack the puzzle. At the same time, if one wants to present this example in class, one has to be pretty careful to avoid confusion between permutations encoding positions and those corresponding to slide-moves. In making such a careful analysis, one is bound to come up with a structure which isn’t a group, but is precisely what some people prefer to call a groupoid (if not a 2-group…).</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/">Continue reading<span class="screen-reader-text">The 15-puzzle groupoid (1)</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/superpotentials-and-calabi-yaus/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-15-puzzle-groupoid-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-56 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-geometry tag-m-geometry tag-modular tag-noncommutative tag-permutation-representation tag-procesi tag-profinite tag-representations tag-simples tag-topology entry">
+	</div><div class="post-13 post type-post status-publish format-standard hentry category-featured tag-15-puzzle tag-apple tag-arxiv tag-blackjack tag-conway tag-elkies tag-games tag-mathieu tag-puzzle tag-sudoku entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-noncommutative-geometry-2/">Anabelian &amp; Noncommutative Geometry 2</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/">Conway’s puzzle M(13)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 19, 2007 by lieven	</p>
+		Published June 16, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=53">Last time</a> (possibly with help from the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=54">survival guide</a>) we have seen that the universal map from the modular group $\Gamma = PSL_2(\mathbb{Z}) $ to its profinite completion $\hat{\Gamma} = \underset{\leftarrow}{lim}~PSL_2(\mathbb{Z})/N $ (limit over all finite index normal subgroups $N $) gives an embedding of the sets of (continuous) simple finite dimensional representations</p>
-<p>$\mathbf{simp}_c~\hat{\Gamma} \subset \mathbf{simp}~\Gamma $</p>
-<p>and based on the example $\mu_{\infty} = \mathbf{simp}_c~\hat{\mathbb{Z}} \subset \mathbf{simp}~\mathbb{Z} = \mathbb{C}^{\ast} $ we would like the above embedding to be dense in some kind of noncommutative analogon of the <a href="http://en.wikipedia.org/wiki/Zariski_topology">Zariski topology</a> on $\mathbf{simp}~\Gamma $.</p>
-<p>We use the Zariski topology on $\mathbf{simp}~\mathbb{C} \Gamma $ as in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=38">these</a> <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=39">two</a> <strong>M-geometry</strong> posts (( already, I regret terminology, I should have just called it noncommutative geometry )). So, what’s this idea in this special case? Let $\mathfrak{g} $ be the vectorspace with basis the conjugacy classes of elements of $\Gamma $ (that is, the space of class functions). As explained <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=39">here</a> it is a consequence of the Artin-Procesi theorem that the linear functions $\mathfrak{g}^{\ast} $ separate finite dimensional (semi)simple representations of $\Gamma $. That is we have an embedding</p>
-<p>$\mathbf{simp}~\Gamma \subset \mathfrak{g}^{\ast} $</p>
-<p>and we can define <strong>closed</strong> subsets of $\mathbf{simp}~\Gamma $ as subsets of simple representations on which a set of class-functions vanish. With this definition of Zariski topology it is immediately clear that the image of $\mathbf{simp}_c~\hat{\Gamma} $ is dense. For, suppose it would be contained in a proper closed subset then there would be a class-function vanishing on all simples of $\hat{\Gamma} $ so, in particular, there should be a bound on the number of simples of finite quotients $\Gamma/N $ which clearly is not the case (just look at the quotients $PSL_2(\mathbb{F}_p) $).</p>
-<p>But then, the same holds if we replace ‘simples of $\hat{\Gamma} $’ by ‘simple components of permutation representations of $\Gamma $’. This is the importance of <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey symbols</a> to the representation problem of the modular group. They give us a manageable subset of simples which is nevertheless dense in the whole space. To utilize this a natural idea might be to ask what such a permutation representation <strong>can see</strong> of the modular group, or in geometric terms, what the <strong>tangent space</strong> is to $\mathbf{simp}~\Gamma $ in a permutation representation (( more precisely, in the ‘cluster’ of points making up the simple components of the representation representation )). We will call this the <strong>modular content</strong> of the permutation representation and to understand it we will have to compute the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=37">tangent quiver</a> $\vec{t}~\mathbb{C} \Gamma $.</p>
+			<p>Recently, I’ve been playing with the idea of writing a book for the general public. Its title is still unclear to me (though an idea might be “The disposable science”, better suggestions are of course wellcome) but I’ve fixed the subtitle as “Mathematics’ puzzling fall from grace”. The book’s concept is simple : I would consider the mathematical puzzles creating an hype over the last three centuries : the <a href="http://bd.thrijswijk.nl/15puzzle/15puzzen.htm">14-15 puzzle</a> for the 19th century, <a href="http://en.wikipedia.org/wiki/Rubik's_Cube">Rubik’s cube</a> for the 20th century and, of course, <a href="http://en.wikipedia.org/wiki/Sudoku">Sudoku</a> for the present century.</p>
+<p>For each puzzle, I would describe its origin, the mathematics involved and how it can be used to solve the puzzle and, finally, what the differing quality of these puzzles tells us about mathematics’ changing standing in society over the period. Needless to say, the subtitle already gives away my point of view. The final part of the book would then be more optimistic. What kind of puzzles should we promote for mathematical thinking to have a fighting chance to survive in the near future?</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/">Continue reading<span class="screen-reader-text">Conway’s puzzle M(13)</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/anabelian-noncommutative-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/conways-puzzle-m13/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-54 post type-post status-publish format-standard hentry category-featured tag-galois tag-grothendieck tag-groups tag-modular tag-profinite tag-representations tag-topology entry">
+	</div><div class="post-12055 post type-post status-publish format-standard hentry category-featured tag-dvonn tag-elkies tag-games tag-latex tag-latexrender tag-puzzle tag-sudoku entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/profinite-groups-survival-guide/">profinite groups survival guide</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/">NeverEndingBooks-games</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 14, 2007 by lieven	</p>
+		Published June 13, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/galois2.jpg" style="float:left;margin-right:10px;"> Even if you don’t know the formal definition of a profinte group, you know at least one example which explains the concept : the <a href="http://en.wikipedia.org/wiki/%C3%89variste_Galois">Galois</a> group of the algebraic numbers $Gal = Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ aka the absolute Galois group. By definition it is the group of all $\mathbb{Q} $-isomorphisms of the algebraic closure $\overline{\mathbb{Q}} $. Clearly, it is an object of fundamental importance for mathematics but in spite of this very little is known about it. For example, it obviously is an infinite group but, apart from the complex conjugation, try to give one (1!) other nontrivial element… On the other hand we know lots of finite <strong>quotients</strong> of $Gal $. For, take any finite Galois extension $\mathbb{Q} \subset K $, then its Galois group $G_K = Gal(K/\mathbb{Q}) $ is a finite group and there is a natural onto morphism $\pi_K~:~Gal \rightarrow G_K $ obtained by dividing out all $K $-automorphisms of $\overline{\mathbb{Q}} $. Moreover, all these projections fit together nicely. If we take a larger Galois extension $K \subset L $ then classical Galois theory tells us that there is a projection $\pi_{LK}~:~G_L \rightarrow G_K $ by dividing out the normal subgroup of all $K $-automorphisms of $L $ and these finite maps are compatible with those from the absolute Galois group, that is, for all such finite Galois extensions, the diagram below is commutative</p>
-<p>[tex]\xymatrix{Gal \ar[rr]^{\pi_L} \ar[rd]_{\pi_K} &amp; &amp; G_L \ar[ld]^{\pi_{LK}} \\<br>
-&amp; G_K &amp;}[/tex]</p>
-<p>By going to larger and larger finite Galois extensions $L $ we get closer and closer to the algebraic closure $\overline{Q} $ and hence a better and better finite approximation $G_L $ of the absolute Galois group $Gal $. Still with me? Congratulations, you just rediscovered the notion of a profinite group! Indeed, the Galois group is the projective limit</p>
-<p>$Gal = \underset{\leftarrow}{lim}~G_L $</p>
-<p>over all finite Galois extensions $L/\mathbb{Q} $. If the term ‘projective limit’ scares you off, it just means that all the projections $\pi_{KL} $ coming from finite Galois theory are compatible with those coming from the big Galois group as before. That’s it : profinite groups are just <strong>pro</strong>jective limits of <strong>finite</strong> groups.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/krull.jpg" style="float:right;margin-left:10px;"> These groups come equipped with a natural topology : the <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Krull.html">Krull</a> topology. Again, this notion is best clarified by considering the absolute Galois group. Now that we have $Gal $ we would like to extend the classical Galois correspondence between subgroups and subfields $\mathbb{Q} \subset K \subset \overline{\mathbb{Q}} $ and between normal subgroups and Galois subfields. For each finite Galois extension $K/\mathbb{Q} $ we have a normal subgroup of finite index, the kernel  $U_K=Ker(\pi_K) $ of the projection map above. Let us take the set of all $U_K $ as a fundamental system of neighborhoods of the identity element in $Gal $.  This defines a topology on $Gal $ and this is the Krull topology. As every open subgroup has finite index it is clear that this turns $Gal $ into a compact topological group. Its purpose is that we can now extend the finite Galois correspondence to <strong>Krull’s Galois theorem</strong> :</p>
-<blockquote><p>There is a bijective lattice inverting Galois correspondence between the set of all <strong>closed</strong> subgroups of $Gal $ and the set of all subfields $\mathbb{Q} \subset F \subset \overline{\mathbb{Q}} $. Finite field extensions correspond in this bijection to <strong>open</strong> subgroups and the usual normal subgroup and factor group correspondences hold!</p></blockquote>
-<p>So far we had a mysterious group such as $Gal $ and reconstructed it from all its finite quotients as a projective limit. Now we can reverse the situation : suppose we have a wellknown group such as the modular group $\Gamma = PSL_2(\mathbb{Z}) $, then we can look at the set of all its normal subgroups $U $ of finite index. For each of those we have a quotient map to a finite group $\pi_U~:~\Gamma \rightarrow G_U $ and clearly if $U \subset V $ we have a quotient map of finite groups $\pi_{UV}~:~G_U \rightarrow G_V $ compatible with the quotient maps from $\Gamma $</p>
-<p>[tex]\xymatrix{\Gamma \ar[rr]^{\pi_U} \ar[rd]_{\pi_V} &amp; &amp; G_U \ar[ld]^{\pi_{UV}} \\<br>
-&amp; G_V &amp;}[/tex]</p>
-<p>For the family of finite groups $G_U $ and groupmorphisms $\pi_{UV} $ we can ask for the ‘best’ group mapping to each of the $G_U $ compatible with the groupmaps $G_{UV} $. By ‘best’ we mean that any other group with this property will have a morphism to the best-one such that all quotient maps are compatible. This ‘best-one’ is called the projective limit</p>
-<p>$\hat{\Gamma} = \underset{\leftarrow}{lim}~G_U $</p>
-<p>and as a profinite group it has again a Krull topology making it into a compact group. Because the modular group $\Gamma $ had quotient maps to all the $G_U $ we know that there must be a groupmorphism to the best-one<br>
-$\phi~:~\Gamma \rightarrow \hat{\Gamma} $ and therefore we call $\hat{\Gamma} $ the <strong>profinite compactification</strong> (or profinite completion) of the modular group.</p>
-<p>A final remark about finite dimensional representations. Every <strong>continuous</strong> complex representation of a profinite group like the absolute Galois group $Gal \rightarrow GL_n(\mathbb{C}) $ has finite image and this is why they are of little use for people studying the Galois group as it conjecturally reduces the study of these representations to ‘just’ all representations of all finite groups. Instead they consider representations to other topological fields such as p-adic numbers $Gal \rightarrow GL_n(\mathbb{Q}_p) $ and call these <strong>Galois representations</strong>.</p>
-<p>For people interested in Grothendieck’s dessins d’enfants, however, continuous complex representations of the profinite compactification $\hat{\Gamma} $ is exactly their object of study and via the universal map $\phi~:~\Gamma \rightarrow \hat{\Gamma} $ above we have an embedding</p>
-<p>$\mathbf{rep}_c~\hat{\Gamma} \rightarrow \mathbf{rep}~\Gamma $</p>
-<p>of them in all finite dimensional representations of the modular group (<br>
-and we have a similar map restricted to simple representations). I hope this clarifies a bit obscure terms in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=53">previous post</a>. If not, drop a comment.</p>
+			<p>Here a list of pdf-files of NeverEndingBooks-posts on games, in reverse chronological order.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/">Continue reading<span class="screen-reader-text">NeverEndingBooks-games</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/profinite-groups-survival-guide/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-games/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-12052 post type-post status-publish format-standard hentry category-featured tag-azumaya tag-brauer tag-brauer-severi tag-differential tag-galois tag-geometry tag-grothendieck tag-jacobian tag-moduli tag-necklace tag-noncommutative tag-representations tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-geometry-2/">neverendingbooks-geometry (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 12, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here pdf-files of older NeverEndingBooks-posts on geometry. For more recent posts <a href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/14/index.php?p=5">go here</a>.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-geometry-2/">Continue reading<span class="screen-reader-text">neverendingbooks-geometry (2)</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-12051 post type-post status-publish format-standard hentry category-featured tag-anabelian tag-arxiv tag-coalgebras tag-connes tag-geometry tag-jacobian tag-klein tag-manin tag-marcolli tag-noncommutative tag-rationality tag-riemann tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-geometry/">neverendingbooks-geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 12, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Here a list of saved pdf-files of previous NeverEndingBooks-posts on geometry in reverse chronological order.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-geometry/">Continue reading<span class="screen-reader-text">neverendingbooks-geometry</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -252,7 +251,7 @@ and we have a similar map restricted to simple representations). I hope this cla
 <span aria-current="page" class="page-numbers current">14</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/15/">15</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/15/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -268,7 +267,7 @@ and we have a similar map restricted to simple representations). I hope this cla
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">54</span>
+        <span class="ssp-id" style="display:none">12051</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

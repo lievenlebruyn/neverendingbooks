@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,125 +147,160 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-336 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-braid-group tag-calabi-yau tag-dedekind tag-differential tag-geometry tag-ginzburg tag-groups tag-hyperbolic tag-m-geometry tag-mathieu tag-modular tag-necklace tag-noncommutative tag-permutation-representation tag-procesi tag-quivers tag-representations tag-superpotential entry">
+	<div class="post-42 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-superpotentials/">Quiver-superpotentials</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/">the iguanodon dissected</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 14, 2008 by lieven	</p>
+		Published November 9, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>It’s been a while, so let’s include a recap : a (transitive) permutation representation of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is determined by the conjugacy class of a cofinite subgroup $\Lambda \subset \Gamma $, or equivalently, to a dessin d’enfant. We have introduced a <strong>quiver</strong> (aka an oriented graph) which comes from a triangulation of the compactification of $\mathbb{H} / \Lambda $ where $\mathbb{H} $ is the hyperbolic upper half-plane. This quiver is independent of the chosen embedding of the dessin in the Dedeking tessellation. (For more on these terms and constructions, please consult the series <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-dedekind-tessellation.html">Modular subgroups</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/monsieur-mathieu.html">Dessins d’enfants</a>).</p>
-<p>Why are quivers useful? To start, any quiver $Q $ defines a noncommutative algebra, the <strong>path algebra</strong> $\mathbb{C} Q $, which has as a $\mathbb{C} $-basis all oriented paths in the quiver and multiplication is induced by concatenation of paths (when possible, or zero otherwise). Usually, it is quite hard to make actual computations in noncommutative algebras, but in the case of path algebras you can just <strong>see</strong> what happens.</p>
-<p>Moreover, we can also <strong>see</strong> the finite dimensional representations of this algebra $\mathbb{C} Q $. Up to isomorphism they are all of the following form : at each vertex $v_i $ of the quiver one places a finite dimensional vectorspace $\mathbb{C}^{d_i} $ and any arrow in the quiver<br>
-[tex]\xymatrix{\vtx{v_i} \ar[r]^a &amp; \vtx{v_j}}[/tex] determines a linear map between these vertex spaces, that is, to $a $ corresponds a matrix in $M_{d_j \times d_i}(\mathbb{C}) $. These matrices determine how the paths of length one act on the representation, longer paths act via multiplcation of matrices along the oriented path.</p>
-<p>A <strong>necklace</strong> in the quiver is a closed oriented path in the quiver <strong>up to cyclic permutation</strong> of the arrows making up the cycle. That is, we are free to choose the start (and end) point of the cycle. For example, in the one-cycle quiver</p>
-<p>[tex]\xymatrix{\vtx{} \ar[rr]^a &amp; &amp; \vtx{} \ar[ld]^b \\ &amp; \vtx{} \ar[lu]^c &amp;}[/tex]</p>
-<p>the basic necklace can be represented as $abc $ or $bca $ or $cab $. How does a necklace act on a representation? Well, the matrix-multiplication of the matrices corresponding to the arrows gives a square matrix in each of the vertices in the cycle. Though the dimensions of this matrix may vary from vertex to vertex, what does not change (and hence is a property of the necklace rather than of the particular choice of cycle) is the <strong>trace</strong> of this matrix. That is, necklaces give complex-valued functions on representations of $\mathbb{C} Q $ and by a result of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/m-geometry-3.html">Artin and Procesi</a> there are enough of them to distinguish isoclasses of (semi)simple representations! That is, linear combinations a necklaces (aka <strong>super-potentials</strong>) can be viewed, after taking traces, as complex-valued functions on all representations (similar to character-functions).</p>
-<p>In physics, one views these functions as potentials and it then interested in the points (representations) where this function is extremal (minimal) : the <strong>vacua</strong>. Clearly, this does not make much sense in the complex-case but is relevant when we look at the real-case (where we look at skew-Hermitian matrices rather than all matrices). A motivating example (the <strong>Yang-Mills potential</strong>) is given in Example 2.3.2 of Victor Ginzburg’s paper <a href="http://arxiv.org/abs/math/0612139">Calabi-Yau algebras</a>.</p>
-<p>Let $\Phi $ be a super-potential (again, a linear combination of necklaces) then our commutative intuition tells us that extrema correspond to zeroes of all partial differentials $\frac{\partial \Phi}{\partial a} $ where $a $ runs over all coordinates (in our case, the arrows of the quiver). One can make sense of differentials of necklaces (and super-potentials) as follows : the partial differential with respect to an arrow $a $ occurring in a term of $\Phi $ is defined to be the <strong>path</strong> in the quiver one obtains by removing all 1-occurrences of $a $ in the necklaces (defining $\Phi $) and rearranging terms to get a maximal broken necklace (using the cyclic property of necklaces). An example, for the cyclic quiver above let us take as super-potential $abcabc $ (2 cyclic turns), then for example</p>
-<p>$\frac{\partial \Phi}{\partial b} = cabca+cabca = 2 cabca $</p>
-<p>(the first term corresponds to the first occurrence of $b $, the second to the second). Okay, but then the vacua-representations will be the representations of the quotient-algebra (which I like to call the <strong>vacualgebra</strong>)</p>
-<p>$\mathcal{U}(Q,\Phi) = \frac{\mathbb{C} Q}{(\partial \Phi/\partial a, \forall a)} $</p>
-<p>which in ‘physical relevant settings’ (whatever that means…) turn out to be <strong>Calabi-Yau algebras</strong>.</p>
-<p>But, let us return to the case of subgroups of the modular group and their quivers. Do we have a natural <strong>super-potential</strong> in this case? Well yes, the quiver encoded a triangulation of the compactification of $\mathbb{H}/\Lambda $ and if we choose an orientation it turns out that all ‘black’ triangles (with respect to the Dedekind tessellation) have their arrow-sides defining a necklace, whereas for the ‘white’ triangles the <strong>reverse</strong> orientation makes the arrow-sides into a necklace. Hence, it makes sense to look at the <strong>cubic</strong> superpotential $\Phi $ being the sum over all triangle-sides-necklaces with a +1-coefficient for the black triangles and a -1-coefficient for the white ones. Let’s consider an index three example from a previous post</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver3.jpg" style="float:left;margin-right:10px;"><br>
-[tex]\xymatrix{&amp; &amp; \rho \ar[lld]_d \ar[ld]^f \ar[rd]^e &amp; \\<br>
-i \ar[rrd]_a &amp; i+1 \ar[rd]^b &amp; &amp; \omega \ar[ld]^c \\<br>
-&amp; &amp; 0 \ar[uu]^h \ar@/^/[uu]^g \ar@/_/[uu]_i &amp;}[/tex]</p>
-<p>In this case the super-potential coming from the triangulation is</p>
-<p>$\Phi = -aid+agd-cge+che-bhf+bif $</p>
-<p>and therefore we have a noncommutative algebra $\mathcal{U}(Q,\Phi) $ associated to this index 3 subgroup. Contrary to what I believed at the start of this series, the algebras one obtains in this way from dessins d’enfants are <strong>far from being Calabi-Yau</strong> (in whatever definition). For example, using a GAP-program written by <a href="http://www.win.ua.ac.be/~rbockl/research/">Raf Bocklandt</a> Ive checked that the growth rate of the above algebra is similar to that of $\mathbb{C}[x] $, so in this case $\mathcal{U}(Q,\Phi) $ can be viewed as a noncommutative curve (with singularities).</p>
-<p>However, this is not the case for all such algebras. For example, the vacualgebra associated to the second index three subgroup (whose fundamental domain and quiver were depicted at the end of <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-modular-group-and-superpotentials-2.html">this post</a>) has growth rate similar to that of $\mathbb{C} \langle x,y \rangle $…</p>
-<p>I have an outlandish conjecture about the growth-behavior of all algebras $\mathcal{U}(Q,\Phi) $ coming from dessins d’enfants : <strong>the algebra sees what the monodromy representation of the dessin sees of the modular group (or of the third braid group)</strong>.<br>
-I can make this more precise, but perhaps it is wiser to calculate one or two further examples…</p>
+			<p>Here the details of the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=41">iguanodon series</a>. Start with the <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequence</a> $F(n) $of order n which is the sequence of completely reduced fractions between 0 and 1 which, when in lowest terms, have denominators less than or equal to n, arranged in order of increasing size. Here are the first eight Fareys</p>
+<p>F(1) = {0⁄1, 1⁄1} <br>
+F(2) = {0⁄1, 1⁄2, 1⁄1} <br>
+F(3) = {0⁄1, 1⁄3, 1⁄2, 2⁄3, 1⁄1} <br>
+F(4) = {0⁄1, 1⁄4, 1⁄3, 1⁄2, 2⁄3, 3⁄4, 1⁄1}<br>
+F(5) = {0⁄1, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 1⁄1}<br>
+F(6) = {0⁄1, 1⁄6, 1⁄5, 1⁄4, 1⁄3, 2⁄5, 1⁄2, 3⁄5, 2⁄3, 3⁄4, 4⁄5, 5⁄6, 1⁄1}<br>
+F(7) = {0⁄1, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 1⁄1}<br>
+F(8) = {0⁄1, 1⁄8, 1⁄7, 1⁄6, 1⁄5, 1⁄4, 2⁄7, 1⁄3, 3⁄8, 2⁄5, 3⁄7, 1⁄2, 4⁄7, 3⁄5, 5⁄8, 2⁄3, 5⁄7, 3⁄4, 4⁄5, 5⁄6, 6⁄7, 7⁄8, 1⁄1}</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/landau.jpg" style="float:left;margin-right:10px;"> Farey sequences have plenty of mysterious properties. For example, in 1924 J. Franel and <a href="http://www-groups.dcs.st-and.ac.uk/~history/Mathematicians/Landau.html">Edmund Landau</a> proved that an asymptotic density result about Farey sequences is equivalent to the <a href="http://en.wikipedia.org/wiki/Riemann_hypothesis">Riemann hypothesis</a>.<br>
+More precisely, let a(n) be the number of terms in the Farey sequence F(n) (that is, a(1)=2,a(2)=3,…,a(8)=23 etc. This is sequence <a href="http://www.research.att.com/~njas/sequences/A005728">A005728</a> in the online integer sequences catalog).<br>
+Let $F(n)_j $ denote the j-th term in F(n), then the following conjecture is equivalent to the Riemann hypothesis</p>
+<p>For every $\epsilon &gt; 0 $ there is a constant C depending on $\epsilon $ such that</p>
+<p>$\sum_{j=1}^{a(n)} | F(n)_j – \frac{j}{a(n)} | &lt; C n^{\frac{1}{2}+\epsilon} $</p>
+<p>when n goes to infinity. Anyway, let us continue our construction. Farey sequences are clearly symmetric around 1/2 so let us just take half of them, so we jump to 1 when we have reached 1/2. Let us extend this halved Farey on both sides with $\infty $ and call it the <strong>modified Farey sequence</strong> f(n). For example,</p>
+<p>$f(3) = {~\infty,0,\frac{1}{3},\frac{1}{2},1,\infty } $</p>
+<p>Now consider the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> in which we identify the two sides connected to $\infty $ and mark two consecutive Farey numbers as</p>
+<p>[tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex]</p>
+<p>That is, the Farey code associated to the modified sequence f(3) is</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Recall from <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">earlier</a> that to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{f(n)_i \ar@{-}[r]_{\bullet}  &amp; f(n)_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics for the sequence f(3)).</p>
+<p>Next, we can associate to this special polygon a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">cuboid tree diagram</a> by considering all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the left picture below. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. The obtained cuboid tree diagram is depicted on the right below.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif"></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieuquilt.gif" style="float:left;margin-right:10px;"> Finally, identifying the red points (as they lie on geodesics connected to $\infty $ which are identified in the Farey code), adding even points on the remaining geodesics and numbering the obtained half-lines we obtain the dessin d’enfant given on the left hand side. To such a dessin we can associate its monodromy group which is a permutation group on the half-lines generated by an order two element indicating which half-lines make up a line and an order three element indicating which half-lines one encounters by walking counter-clockwise around a three-valent vertex. For the dessin on the left the group is therefore the subgroup of $S_{12} $ generated by the elements</p>
+<p>$\alpha = (1,2)(3,4)(5,6)(7,8)(9,10)(11,12) $</p>
+<p>$\beta = (1,2,3)(4,5,7)(8,9,11) $</p>
+<p>and a verification with GAP tells us that this group is the sporadic Mathieu group $M_{12} $. This concludes the description of the second member of the Iguanodon series. If you like to check that the first 8 iguanodons are indeed the simple groups</p>
+<p>$L_2(7), M_{12}, A_{16}, M_{24}, A_{28}, A_{40}, A_{48}, A_{60}, \ldots $</p>
+<p>the following dissection of the Iguanodon may prove useful</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo2.gif"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/quiver-superpotentials/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-inguanodon-dissected/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-337 post type-post status-publish format-standard hentry category-featured tag-cryptography tag-galois tag-rationality entry">
+	</div><div class="post-41 post type-post status-publish format-standard hentry category-featured tag-brauer tag-conway tag-klein tag-mathieu tag-permutation-representation tag-representations entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-crypto-lattice/">the crypto lattice</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/iguanodon-series-of-simple-groups/">Iguanodon series of simple groups</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 12, 2008 by lieven	</p>
+		Published November 7, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Last time we have seen that <strong>tori</strong> are dual (via their group of characters) to <strong>lattices with a Galois action</strong>. In particular, the <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/weil-descent.html">Weil descent</a> torus $R_n=R^1_{\mathbb{F}_{p^n}/\mathbb{F}_p} \mathbb{G}_m $ corresponds to the <strong>permutation</strong> lattices $R_n^* = \mathbb{Z}[x]/(x^n-1) $. The action of the generator $\sigma $ (the Frobenius) of the Galois group $Gal(\mathbb{F}_{p^n}/\mathbb{F}_p) $ acts on the lattice by multiplication with $x $.</p>
-<p>An old result of Masuda (1955), using an even older lemma by Speiser (1919), asserts than whenever the character-lattice $T^* $ of a torus $T $ is a permutation-lattice, the torus is <strong>rational</strong>, that is, the function-field<br>
-of the torus $\mathbb{F}_p(T) $ is purely trancendental</p>
-<p>$\mathbb{F}_p(y_1,\ldots,y_d) = \mathbb{F}_p(T) = (\mathbb{F}_{q^n}(T^*))^{Gal} $</p>
-<p>(recall from last time that the field on the right-hand side is the field of fractions of the $Gal $-invariants of the group-algebra of the free Abelian group $T^* = \mathbb{Z} \oplus \ldots \oplus \mathbb{Z} $ where the rank is equal to the dimension $d $ of the torus).</p>
-<p>The basic observation made by Rubin and Silverberg was that the known results on crypto-compression could be reformulated in the language of algebraic tori as : <strong>the tori $T_2 $ (LUC-system) and $T_6 $ (CEILIDH-system) are rational!</strong> So, what about the next cryptographic challenges? Are the tori $T_{30} $, $T_{210} $ etc. also rational varieties?</p>
-<p>Recall that as a group, the $\mathbb{F}_p $-points of the torus $T_n $, is the subgroup of $\mathbb{F}_{p^n}^* $ corresponding to the most crypto-challenging cyclic subgroup of order $\Phi_n(p) $ where $\Phi_n(x) $ is the n-th <a href="http://en.wikipedia.org/wiki/Root_of_unity#Cyclotomic_polynomials">cyclotomic polynomial</a>. The character-lattice of this crypto-torus $T_n $ we call the <strong>crypto-lattice</strong> and it is</p>
-<p>$T_n^* = \mathbb{Z}[x]/(\Phi_n(x)) $</p>
-<p>(again the action of the Frobenius is given by multiplication with $x $) and hence has rank $\phi(n) $, explaining that the torus $T_n $ has dimension $\phi(n) $ and hence that we can at best expect a compression from $n $-pits to $\phi(n) $-pits. Note that the lattice $T_n^* $ is no longer a permutation lattice, so we cannot use the Masuda-Speiser result to prove rationality of $T_n $.</p>
-<p>What have mathematicians proved on $T_n $ before it became a hot topic? Well, there is an old conjecture by V. E. Voskresenskii asserting that all $T_n $ should be rational! Unfortunately, he could prove this only when $n $ is a prime power. Further, he proved that for all $n $, the lattice $T_n $ is at least <strong>stably-rational</strong> meaning that it is rational <strong>upto adding free parameters</strong>, that is</p>
-<p>$\mathbb{F}_p(T_n)(z_1,\ldots,z_l) = \mathbb{F}_p(y_1,\ldots,y_{d+l}) $</p>
-<p>which, sadly, is only of cryptographic-use if $l $ is small (see below). A true rationality result on $T_n $ was proved by A.A. Klyashko : $T_n $ is rational whenever $n=p^a.q^b $ a product of two prime powers.But then, $30=2 \times 3 \times 5 $ the first unknown case…</p>
-<p>At Crypto 2004, Marten van Dijk and David Woodruff were able to use an explicit form of Voskresenskii stable rationality result to get an asymptotic optimal crypto-compression rate of $n/\phi(n) $, but their method was of little practical use in the $T_{30} $, for what their method gave was a rational map</p>
-<p>$T_{30} \times \mathbb{A}^{32}_{\mathbb{F}_p} \rightarrow \mathbb{A}^{40}_{\mathbb{F}_p} $</p>
-<p>and the number of added parameters (32) is way too big to be of use.</p>
-<p>But then, one can use century-old results on cyclotomic polynomials to get a much better bound, as was shown in the paper <a href="http://mirror.cr.yp.to/eprint.iacr.org/2004/352.pdf">Practical cryptography in high dimensional tori</a> by the collective group of all people working (openly) on tori-cryptography. The idea is that whenever q is a prime and a is an integer not divisible by q, then on the level of cyclotomic polynomials we have the identity</p>
-<p>$\Phi_{aq}(x) \Phi_a(x) = \Phi_a(x^q) $</p>
-<p>On the level of tori this equality implies (via the character-lattices) an ismorphism (with same assumptions)</p>
-<p>$T_{aq}(\mathbb{F}_p) \times T_a(\mathbb{F}_p) \simeq (R^1_{\mathbb{F}_{p^q}/\mathbb{F}_p} T_a)(\mathbb{F}_p) = T_a(\mathbb{F}_{p^q}) $</p>
-<p>whenever aq is not divisible by p. Apply this to the special case when $q=5,a=6 $ then we get</p>
-<p>$T_{30}(\mathbb{F}_p) \times T_6(\mathbb{F}_p) \simeq R^1_{\mathbb{F}_{p^5}/\mathbb{F}_p} T_6(\mathbb{F}_p) $</p>
-<p>and because we know that $T_6 $ is a 2-dimensional rational torus we get, using Weil descent, a rational map</p>
-<p>$T_{30} \times \mathbb{A}^2_{\mathbb{F}_p} \rightarrow  \mathbb{A}^{10}_{\mathbb{F}_p} $</p>
-<p>which can be used to get better crypto-compression than the CEILIDH-system!</p>
-<p>This concludes what I know of the OPEN state of affairs in tori-cryptography. I’m sure ‘people in hiding’ know a lot more at the moment and, if not, I have a couple of ideas I’d love to check out. So, when I seem to have disappeared, you know what happened…</p>
+			<p><a href="http://www.warwick.ac.uk/~masdbn/series.html">Bruce Westbury</a> has a page on recent work on series of Lie groups including exceptional groups. Moreover, he did put his <a href="http://www.mpim-bonn.mpg.de/digitalAssets/2327_westbury.pdf">slides</a> of a recent talk (probably at MPI) online.</p>
+<p>Probably, someone considered a similar problem for simple groups. Are there natural constructions leading to a series of finite simple groups including some sporadic groups as special members ? In particular, does the following sequence appear somewhere ?</p>
+<p>$L_2(7), M_{12}, A_{16}, M_{24}, A_{28}, A_{40}, A_{48}, A_{60}, \ldots $</p>
+<p>Here, $L_2(7) $ is the simple group of order 168 (the automorphism group of the Klein quartic), $M_{12} $ and $M_{24} $ are the sporadic Mathieu groups and the $A_n $ are the alternating simple groups.</p>
+<p>I’ve stumbled upon this series playing around with <a href="http://en.wikipedia.org/wiki/Farey_sequence">Farey sequences</a> and their associated ‘dessins d’enfants’ (I’ll come back to the details of the construction another time) and have dubbed this sequence the <strong>Iguanodon</strong> series because the shape of the doodle leading to its first few terms</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/inguo1.gif" align="center"></p>
+<p>reminded me of the <a href="http://en.wikipedia.org/wiki/Iguanodon">Iguanodons of Bernissart</a> (btw. this sketch outlines the construction to the experts). <strong>Conjecturally</strong>, all groups appearing in this sequence are simple and probably all of them (except for the first few) will be alternating.</p>
+<p>I did verify that none of the known low-dimensional permutation representations of other sporadic groups appear in the series. However, there are plenty of similar sequences one can construct from the Farey sequences, and it would be nice if one of them would contain the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/Co1/">Conway group</a> $Co_1 $. (to be continued)</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-crypto-lattice/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/iguanodon-series-of-simple-groups/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-332 post type-post status-publish format-standard hentry category-featured tag-cryptography tag-galois tag-simples entry">
+	</div><div class="post-39 post type-post status-publish format-standard hentry category-featured tag-azumaya tag-geometry tag-m-geometry tag-necklace tag-noncommutative tag-procesi tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/weil-descent/">Weil descent</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-3/">M-geometry (3)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 9, 2008 by lieven	</p>
+		Published September 18, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A classic <a href="http://www-history.mcs.st-andrews.ac.uk/Biographies/Weil.html">Andre Weil</a>-tale is his narrow escape from being shot as a Russian spy</p>
-<blockquote><p>The war was a disaster for Weil who was a conscientious objector and so wished to avoid military service. He fled to Finland, to visit Rolf Nevanlinna, as soon as war was declared. This was an attempt to avoid being forced into the army, but it was not a simple matter to escape from the war in Europe at this time. Weil was arrested in Finland and when letters in Russian were found in his room (they were actually from Pontryagin describing mathematical research) things looked pretty black. One day Nevanlinna was told that they were about to execute Weil as a spy, and he was able to persuade the authorities to deport Weil instead.</p></blockquote>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/weil.gif" style="float:left;margin-right:10px;"> However, <a href="http://en.wikipedia.org/wiki/Andr%C3%A9_Weil">Weil’s wikipedia entry</a> calls this a story too good to be true, and continues</p>
-<blockquote><p>In 1992, the Finnish mathematician Osmo Pekonen went to the archives to check the facts. Based on the documents, he established that Weil was not really going to be shot, even if he was under arrest, and that Nevanlinna probably didn’t do – and didn’t need to do – anything to save him. Pekonen published a paper on this with an afterword by Andre Weil himself. Nevanlinna’s motivation for concocting such a story of himself as the rescuer of a famous Jewish mathematician probably was the fact that he had been a Nazi sympathizer during the war. The story also appears in Nevanlinna’s autobiography, published in Finnish, but the dates don’t match with real events at all. It is true, however, that Nevanlinna housed Weil in the summer of 1939 at his summer residence Korkee at Lohja in Finland – and offered Hitler’s Mein Kampf as bedside reading.</p></blockquote>
-<p>This old spy-story gets a recent twist now that it turns out that Weil’s descent theory of tori has applications to cryptography. So far, I haven’t really defined what tori are, so let us start with some basics.</p>
-<p>The simplest (and archetypical) example of an <strong>algebraic torus</strong> is the <strong>multiplicative group</strong>(scheme) $\mathbb{G}_m $ over a finite field $\mathbb{F}_q $ which is the affine variety</p>
-<p>$\mathbb{V}(xy-1) \subset \mathbb{A}^2_{\mathbb{F}_q} $. that is, the $\mathbb{F}_q $ points of $\mathbb{G}_m $ are precisely the couples ${ (x,\frac{1}{x})~:~x \in \mathbb{F}_q^* } $ and so are in one-to-one correspondence with the non-zero elements of $\mathbb{F}_q $. The coordinate ring of this variety is the ring of Laurant polynomials $\mathbb{F}_q[x,x^{-1}] $ and the fact that multiplication induces a group-structure on the points of the variety can be rephrased by saying that this coordinate ring is a <strong>Hopf algebra</strong> which is just the Hopf structure on the <strong>group-algebra</strong> $\mathbb{F}_q[\mathbb{Z}] = \mathbb{F}_q[x,x^{-1}] $. This is the first indication of a connection between <strong>tori</strong> defined over $\mathbb{F}_q $ and <strong>lattices</strong> (that is free $\mathbb{Z} $-modules with an action of the Galois group $Gal(\overline{F}_q/F_q) $. In this correspondence, the multiplicative group scheme $\mathbb{G}_m $ corresponds to $\mathbb{Z} $ with the trivial action.</p>
-<p>Now take a field extension $\mathbb{F}_q \subset \mathbb{F}_{q^n} $, is there an affine variety, defined over $\mathbb{F}_q $ whose $\mathbb{F}_q $-points are precisely the invertible elements $\mathbb{F}_{q^n}^* $? Sure! Just take the multiplicative group over $\mathbb{F}_{q^n} $ and write the elements x and y as $x = x_1 + x_2 a_2 + \ldots + x_n a_n $ (and a similar expression for y with ${ 1,a_2,\ldots,a_n }$ being a basis of $\mathbb{F}_{q^n}/\mathbb{F}_q $ and write the defning equation $xy-1 $ out, also with respect to this basis and this will then give you the equations of the desired variety, which is usually denoted by $R^1_{\mathbb{F}_{q^n}/\mathbb{F}_q} \mathbb{G}_m $ and called the <strong>Weil restriction of scalars torus</strong>.</p>
-<p>A concrete example? Take $\mathbb{F}_9 = \mathbb{F}_3(\sqrt{-1}) $ and write $x=x_1+x_2 \sqrt{-1} $ and $y=y_1+y_2 \sqrt{-1} $, then the defining equation $xy-1 $ becomes</p>
-<p>$~(x_1y_1-x_2y_2) + (x_1y_2-x_2y_1) \sqrt{-1} = 1 $</p>
-<p>whence $R^1_{\mathbb{F}_9/\mathbb{F}_3} = \mathbb{V}(x_1y_1-x_2y_2-1,x_1y_2-x_2y_1) \subset \mathbb{A}^4_{\mathbb{F}_3} $, the intersection of two quadratic hypersurfaces in 4-dimensional space.</p>
-<p>Why do we call $R^1 \mathbb{G}_m $ a _torus_? Well, as with any variety defined over $\mathbb{F}_q $ we can also look at its points over a field-extension, for example over the algebraic closure $\overline{\mathbb{F}}_q $ and then it is easy to see that</p>
-<p>$R^1_{\mathbb{F}_{q^n}/\mathbb{F}_q} \mathbb{G}_m (\overline{\mathbb{F}}_q) = \overline{\mathbb{F}}_q^* \times \ldots \times \overline{\mathbb{F}}_q^* $ (n copies)</p>
-<p>and such algebraic groups are called <strong>tori</strong>. (To understand terminology, the compact group corresponding to $\mathbb{C}^* \times \mathbb{C}^* $ is $U_1 \times U_1 = S^1 \times S^1 $, so a torus).</p>
-<p>In fact, it is already the case that the $\mathbb{F}_{q^n} $ points of the restriction of scalar torus are $\mathbb{F}_{q^n}^* \times \ldots \times \mathbb{F}_{q^n}^* $ and therefore we call this field a <strong>splitting field</strong> of the torus.</p>
-<p>This is the general definition of an algebraic torus : a <strong>torus T over $\mathbb{F}_q $</strong> is an affine group scheme over $\mathbb{F}_q $ such that, if we extend scalars to the algebraic closure (and then it already holds for a finite extension) we get an isomorphism of affine group schemes</p>
-<p>$T \times_{\mathbb{F}_q} \overline{\mathbb{F}}_q = \overline{\mathbb{F}}_q^* \times \ldots \times \overline{\mathbb{F}}_q^* = (\overline{\mathbb{F}}_q^*)^{n} $</p>
-<p>in which case we call T a torus of dimension n. Clearly, the Galois group $Gal(\overline{\mathbb{F}}_q^*/\mathbb{F}_q) $ acts on the left hand side in such a way that we recover $T $ as the orbit space for this action.</p>
-<p>Hence, anther way to phrase this is to say that an algebraic torus is the <strong>Weil descent</strong> of an action of the Galois group on the algebraic group $\overline{\mathbb{F}}_q^* \times \ldots \times \overline{\mathbb{F}}_q^* $.</p>
-<p>Of course we can also rephrase this is more algebraic terms by looking at the coordinate rings. The coordinate ring of the algebraic group $~(\overline{\mathbb{F}}_q^*)^n $ is the group-algebra of the rank n lattice $\mathbb{Z}^n = \mathbb{Z} \oplus \ldots \oplus \mathbb{Z} $ (the free Abelian group of rank n), that is,<br>
-$\overline{\mathbb{F}}_q [ \mathbb{Z}^n ] $. Now the Galois group acts both on the field $\overline{\mathbb{F}}_q $ as on the lattice $\mathbb{Z}^n $ coming from the action of the Galois group on the extended torus $T \times_{\mathbb{F}_q} \overline{\mathbb{F}}_q $. In fact, it is best to denote this specific action on $\mathbb{Z}^n $ by $T^* $ and call $T^* $ the character group of $T $. Now, we recover the coordinate ring of the $\mathbb{F}_q $-torus $T $ as the ring of invariants</p>
-<p>$\mathbb{F}_q[T] = \overline{\mathbb{F}}_q [T^*]^{Gal(\overline{\mathbb{F}}_q/\mathbb{F}_q)} $</p>
-<p>Hence, the restriction of scalars torus $R^1_{\mathbb{F}_{q^n}/\mathbb{F}_q} \mathbb{G}_m $ is an n-dimensional torus over $\mathbb{F}_q $ and its corresponding character group is the free Abelian group of rank n which can be written as $\mathbb{Z}[x]/(x^n-1) = \mathbb{Z}1 \oplus \mathbb{Z}x \oplus \ldots \oplus \mathbb{Z}x^{n-1} $ and where the action of the cyclic Galois group $Gal(\mathbb{F}_{q^n}/\mathbb{F}_q) = C_n = \langle \sigma \rangle $ s such that the generator $\sigma $ as as multiplication by $x $. That is, in this case the character group is a <strong>permutation lattice</strong> meaning that the $\mathbb{Z} $-module has a basis which is permuted under the action of the Galois group. Next time we will encounter more difficult tori sich as the <strong>crypto-torus</strong> $T_n $.</p>
+			<p>For any finite dimensional A-representation S we <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=38">defined before</a> a <strong>character</strong> $\chi(S) $ which is an linear functional on the <strong>noncommutative functions</strong> $\mathfrak{g}_A = A/[A,A]_{vect} $ and defined via</p>
+<p>$\chi_a(S) = Tr(a | S) $ for all $a \in A $</p>
+<p>We would like to have enough such characters to separate simples, that is we would like to have an embedding</p>
+<p>$\mathbf{simp}~A \hookrightarrow \mathfrak{g}_A^* $</p>
+<p>from the set of all finite dimensional simple A-representations $\mathbf{simp}~A $ into the linear dual of $\mathfrak{g}_A^* $. This is a consequence of the celebrated <strong>Artin-Procesi theorem</strong>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/artin.jpg" style="float:left;margin-right:10px;" hspace="10"> <a href="http://en.wikipedia.org/wiki/Michael_Artin">Michael Artin</a> was the first person to approach representation theory via algebraic geometry and geometric invariant theory. In his 1969 classical paper “On Azumaya algebras and finite dimensional representations of rings” he introduced the affine scheme $\mathbf{rep}_n~A $ of all n-dimensional representations of A on which the group $GL_n $ acts via basechange, the orbits of which are exactly the isomorphism classes of representations. He went on to use the Hilbert criterium in invariant theory to prove that the closed orbits for this action are exactly the isomorphism classes of <strong>semi-simple</strong> -dimensional representations. Invariant theory tells us that there are enough invariant polynomials to separate closed orbits, so we would be done if the caracters would generate the ring of invariant polynmials, a statement first conjectured in this paper.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/procesi.jpg" style="float:right;margin-left:10px;" hspace="10"> <a href="http://www.mat.uniroma1.it/~procesi/">Claudio Procesi</a> was able to prove this conjecture in his 1976 paper “The invariant theory of $n \times n $ matrices” in which he reformulated the fundamental theorems on $GL_n $-invariants to show that the ring of invariant polynomials of m $n \times n $ matrices under simultaneous conjugation is generated by traces of words in the matrices (and even managed to limit the number of letters in the words required to $n^2+1 $). Using the properties of the Reynolds operator in invariant theory it then follows that the same applies to the $GL_n $-action on the representation schemes $\mathbf{rep}_n~A $.</p>
+<p>So, let us reformulate their result a bit. Assume the affine $\mathbb{C} $-algebra A is generated by the elements $a_1,\ldots,a_m $ then we define a <strong>necklace</strong> to be an equivalence class of words in the $a_i $, where two words are equivalent iff they are the same upto <strong>cyclic</strong> permutation of letters. For example $a_1a_2^2a_1a_3 $ and $a_2a_1a_3a_1a_2 $ determine the same necklace. Remark that traces of different words corresponding to the same necklace have the same value and that the noncommutative functions $\mathfrak{g}_A $ are spanned by necklaces.</p>
+<p>The <strong>Artin-Procesi theorem</strong> then asserts that if S and T are non-isomorphic simple A-representations, then $\chi(S) \not= \chi(T) $ as elements of $\mathfrak{g}_A^* $ and even that they differ on a necklace in the generators of A of length at most $n^2+1 $. Phrased differently, the array of characters of simples evaluated at necklaces is a substitute for the clasical character-table in finite group theory.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/weil-descent/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-3/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-38 post type-post status-publish format-standard hentry category-featured tag-geometry tag-m-geometry tag-monster tag-noncommutative tag-representations tag-topology entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-2/">M-geometry (2)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 17, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="https://lievenlebruyn.github.io/neverendingbooks/?p=37">Last time</a> we introduced the <strong>tangent quiver</strong> $\vec{t}~A $ of an affine algebra A to be a quiver on the isoclasses of simple finite dimensional representations. When $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety, these vertices are just the points of the variety $X $ and this set has the extra structure of being endowed with the <a href="http://en.wikipedia.org/wiki/Zariski_topology">Zariski topology</a>. For a general, possibly noncommutative algebra, we would like to equip the vertices of $\vec{t}~A $ also with a topology.</p>
+<p>In the commutative case, the Zariski topology has as its closed sets the common zeroes of a set of polynomials on $X $, so we need to generalize the notion of ‘functions’ the the noncommutative world. The NC-mantra states that we should view the algebra A as the ring of functions on a (usually virtual) noncommutative space. And, face it, for a commutative variety $X $ the algebra $A=\mathbb{C}[X] $ does indeed do the job. Still, this is a red herring.</p>
+<p>Let’s consider the easiest noncommutative case, that of the group algebra $\mathbb{C} G $ of a finite group $G $. In this case, the vertices of the tangent quiver $\vec{t}~A $ are the irreducible representations of $G $ and no sane person would consider the full group algebra to be the algebra of functions on this set. However, we do have a good alternative in this case : <a href="http://en.wikipedia.org/wiki/Character_theory">characters</a> which allow us to separate the irreducibles and are a lot more manageable than the full group algebra. For example, if $G $ is the <a href="http://en.wikipedia.org/wiki/Monster_group">monster group</a> then the group algebra has dimension approx $8 \times 10^{53} $ whereas there are just 194 characters to consider…</p>
+<p>But, can we extend characters to arbitrary noncommutative algebras? and, more important, are there enough of these to separate the simple representations? The first question is easy enough to answer, after all characters are just traces so we can define for every element $a \in A $ and any finite dimensional simple A-representation $S $ the <strong>character</strong></p>
+<p>$\chi_a(S) = Tr(a | S) $</p>
+<p>where $a | S $ is the matrix describing the action of a on S. But, you might say, characters are then just linear functionals on the algebra A so it is natural to view A as the function algebra, right? Wrong! Traces have the nice property that $Tr(ab)=Tr(ba) $ and so they vanish on all commutators $[a,b]=ab-ba $ of A, so characters only carry information of the quotient space</p>
+<p>$\mathfrak{g}_A = \frac{A}{[A,A]_{vect}} $</p>
+<p>where $[A,A]_{vect} $ is the <strong>vectorspace</strong> spanned by all commutators (and <strong>not</strong> the ideal…). If one is too focussed on commutative geometry one misses this essential simplification as clearly for $A=\mathbb{C}[X] $ being a commutative algebra,</p>
+<p>$[\mathbb{C}[X],\mathbb{C}[X]]_{vect}=0 $ and therefore in this case $\mathfrak{g}_{\mathbb{C}[X]} = \mathbb{C}[X] $</p>
+<p>Ok, but are there enough characters (that is, linear functionals on $\mathfrak{g}_A $, that is elements of the dual space $\mathfrak{g}_A^* $) to separate the simple representations? And, why do I (ab)use Lie-algebra notation $\mathfrak{g}_A $ to denote the vectorspace $A/[A,A]_{vect} $???</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-37 post type-post status-publish format-standard hentry category-featured tag-geometry tag-latex tag-m-geometry tag-noncommutative tag-quivers tag-representations tag-simples entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/">M-geometry (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published September 15, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Take an affine $\mathbb{C} $-algebra A (not necessarily commutative). We will assign to it a strange object called the <strong>tangent-quiver</strong> $\vec{t}~A $, compute it in a few examples and later show how it connects with existing theory and how it can be used. This series of posts can be seen as the promised notes of my talks at the <a href="https://lievenlebruyn.github.io/neverendingbooks/ARTS/?page_id=3">GAMAP-workshop</a> but in reverse order… If some of the LaTeX-pictures are not in the desired spots, please size and resize your browser-window and they will find their intended positions.</p>
+<p>A <strong>vertex</strong> $v $ of $\vec{t}~A $ corresponds to the isomorphism class of a finite dimensional <strong>simple</strong> A-representations $S_v $ and between any two such vertices, say $v $ and $w $, the number of directed <strong>arrows</strong> from $v $ to $w $ is given by the dimension of the Ext-space</p>
+<p>$dim_{\mathbb{C}}~Ext^1_A(S_v,S_w) $</p>
+<p>Recall that this Ext-space counts the equivalence classes of short exact sequences of A-representations</p>
+<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] &amp; V \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
+<p>where two such sequences (say with middle terms V resp. W) are equivalent if there is an A-isomorphism $V \rightarrow^{\phi} W $ making the diagram below commutative</p>
+<p>[tex]\xymatrix{0 \ar[r] &amp; S_w \ar[r] \ar[d]^{id_{S_w}} &amp; V \ar[r] \ar[d]^{\phi} &amp; S_v \ar[r] \ar[d]^{id_{S_v}} &amp; 0 \\\<br>
+0 \ar[r] &amp; S_w \ar[r] &amp; W \ar[r] &amp; S_v \ar[r] &amp; 0}[/tex]</p>
+<p>The Ext-space measures how many non-split extensions there are between the two simples and is always a finite dimensional vectorspace. So the <strong>tangent quiver</strong> $\vec{t}~A $ has the property that in all vertices there are at most finitely many loops and between any two vertices there are a finite number of directed arrows, but in principle a vertex may be the origin of arrows connecting it to infinitely many other vertices.</p>
+<p>Right, now let us at least motivate the terminology. Let $X $ be a (commutative) affine variety with coordinate ring $A = \mathbb{C}[X] $ then what is $\vec{t}~A $ in this case? To begin, as $\mathbb{C}[X] $ is commutative, all its finite dimensional simple representations are one-dimensional and there is one such for every <strong>point</strong> $x \in X $. Therefore, the vertices of $\vec{t}~A $ correspond to the points of the affine variety $X $. The simple A-representation $S_x $ corresponding to a point $x $ is just evaluating polynomials in $x $. Moreover, if $x \not= y $ then there are no non-split extensions between $S_x $ and $S_y $ (a commutative semi-local algebra splits as a direct sum of locals), therefore in $\vec{t}~A $ there can only be loops and no genuine arrows between different vertices. Finally, the number of loops in the vertex corresponding to the point $x $ can be computed using the fact that the self-extensions can be identified with the <strong>tangent space</strong> at $x $, that is</p>
+<p>$dim_{\mathbb{C}}~Ext^1_{\mathbb{C}[X]}(S_x,S_x) = dim_{\mathbb{C}}~T_x~X $</p>
+<p>That is, if $A=\mathbb{C}[X] $ is the coordinate ring of an affine variety $X $, then the quiver $\vec{t}~A $ is the set of points of $X $ having in each point $x $ as many loops as the dimension of the tangent space $T_x~X $. So, in this case, the quiver $\vec{t}~A $ contains all information about tangent spaces to the variety and that’s why we call it the <strong>tangent quiver</strong>.</p>
+<p>Let’s go into the noncommutative wilderness. A first, quite trivial, example is the <strong>group algebra</strong> $A = \mathbb{C} G $ of a finite group $G $, then the simple A-representations are just the irreducible G-representations and as the group algebra is <strong>semi-simple</strong> every short exact sequence splits so all Ext-spaces are zero. That is, in this case the tangent quiver $\vec{t}~A $ in just a finite set of vertices (as many as there are irreducible G-representations) and no arrows nor loops.</p>
+<p>Now you may ask whether there are examples of tangent quivers having arrows apart from loops. So, take another easy finite dimensional example : the <strong>path algebra</strong> $A = \mathbb{C} Q $ of a finite quiver $Q $ <strong>without oriented cycles</strong>. Recall that the path algebra is the vectorspace having as basis all vertices and all oriented paths in the quiver Q (and as there are no cycles, this basis is finite) and multiplication is induced by concatenation of paths. Here an easy example. Suppose the quiver Q looks like</p>
+<p>[tex]\xymatrix{\vtx{} \ar[r] &amp; \vtx{} \ar[r] &amp; \vtx{}}[/tex]</p>
+<p>then the path algebra is 6 dimensional as there are 3 vertices, 2 paths of length one (the arrows) and one path of length two (going from the leftmost to the rightmost vertex). The concatenation rule shows that the three vertices will give three idempotents in A and one easily verifies that the path algebra can be identified with upper-triangular $3 \times 3 $ matrices</p>
+<p>$\mathbb{C} Q \simeq \begin{bmatrix} \mathbb{C} &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; \mathbb{C} &amp; \mathbb{C} \\\ 0 &amp; 0 &amp; \mathbb{C} \end{bmatrix} $</p>
+<p>where the diagonal components correspond to the vertices, the first offdiagonal components to the two arrows and the corner component corresponds to the unique path of length two. Right, for a general finite quiver without oriented cycles is the quite easy to see that all finite dimensional simples are one-dimensional and correspond to the vertex-idempotents, that is every simple is of the form $S_v = e_v \mathbb{C} Q e_v $ where $e_v $ is the vertex idempotent. No doubt, you can guess what the <strong>tangent quiver</strong> $\vec{t}~A = \vec{t}~\mathbb{C} Q $ will be, can’t you?</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/m-geometry-1/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -279,7 +314,7 @@ $\overline{\mathbb{F}}_q [ \mathbb{Z}^n ] $. Now the Galois group acts both on t
 <span aria-current="page" class="page-numbers current">10</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/11/">11</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/11/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -295,7 +330,7 @@ $\overline{\mathbb{F}}_q [ \mathbb{Z}^n ] $. Now the Galois group acts both on t
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">332</span>
+        <span class="ssp-id" style="display:none">37</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

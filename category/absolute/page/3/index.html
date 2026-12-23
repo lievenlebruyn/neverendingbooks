@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,196 +147,295 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>absolute</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-7973 post type-post status-publish format-standard hentry category-absolute category-math category-number-theory tag-brown tag-habiro entry">
+	<div class="post-6555 post type-post status-publish format-standard hentry category-absolute category-geometry category-math category-noncommutative category-number-theory entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/from-the-da-vinci-code-to-habiro/">From the Da Vinci code to Habiro</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/">Toposes alive and kicking at IHES</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 2, 2018 by lieven	</p>
+		Published October 8, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The Fibonacci sequence reappears a bit later in Dan Brown’s book <a href="https://en.wikipedia.org/wiki/The_Da_Vinci_Code">‘The Da Vinci Code’</a> where it is used to login to the bank account of Jacques Sauniere at the fictitious Parisian branch of the Depository Bank of Zurich.</p>
-<p></p><center><br>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/x55ONOC6DS8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
-</center>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/from-the-da-vinci-code-to-galois">Last time</a> we saw that the Hankel matrix of the Fibonacci series $F=(1,1,2,3,5,\dots)$ is invertible over $\mathbb{Z}$<br>
-\[<br>
-H(F) = \begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 2 \end{bmatrix} \in SL_2(\mathbb{Z}) \]<br>
-and we can use the rule for the co-multiplication $\Delta$ on $\Re(\mathbb{Q})$, the algebra of rational linear recursive sequences, to determine $\Delta(F)$.</p>
-<p>For a general integral linear recursive sequence the corresponding Hankel matrix is invertible over $\mathbb{Q}$, but rarely over $\mathbb{Z}$. So we need another approach to compute the co-multiplication on $\Re(\mathbb{Z})$.</p>
-<p>Any integral sequence $a = (a_0,a_1,a_2,\dots)$ can be seen as defining a $\mathbb{Z}$-linear map $\lambda_a$ from the integral polynomial ring $\mathbb{Z}[x]$ to $\mathbb{Z}$ itself via the rule $\lambda_a(x^n) = a_n$.</p>
-<p>If $a \in \Re(\mathbb{Z})$, then there is a monic polynomial with integral coefficients of a certain degree $n$</p>
-<p>\[<br>
-f(x) = x^n + b_1 x^{n-1} + b_2 x^{n-2} + \dots + b_{n-1} x + b_n \]</p>
-<p>such that for every integer $m$ we have that</p>
-<p>\[<br>
-a_{m+n} + b_1 a_{m+n-1} + b_2 a_{m+n-2} + \dots + b_{n-1} a_{m+1} + a_m = 0 \]</p>
-<p>Alternatively, we can look at $a$ as defining a $\mathbb{Z}$-linear map $\lambda_a$ from the quotient ring $\mathbb{Z}[x]/(f(x))$ to $\mathbb{Z}$.</p>
-<p>The multiplicative structure on $\mathbb{Z}[x]/(f(x))$ dualizes to a co-multiplication $\Delta_f$ on the set of all such linear maps $(\mathbb{Z}[x]/(f(x)))^{\ast}$ and we can compute $\Delta_f(a)$.</p>
-<p>We see that the set of all integral linear recursive sequences can be identified with the direct limit<br>
-\[<br>
-\Re(\mathbb{Z}) = \underset{\underset{f|g}{\rightarrow}}{lim}~(\frac{\mathbb{Z}[x]}{(f(x))})^{\ast} \]<br>
-(where the directed system is ordered via division of monic integral polynomials) and so is equipped with a co-multiplication $\Delta = \underset{\rightarrow}{lim}~\Delta_f$.</p>
-<p>Btw. the ring structure on $\Re(\mathbb{Z}) \subset (\mathbb{Z}[x])^{\ast}$ comes from restricting to $\Re(\mathbb{Z})$ the dual structures of the co-ring structure on $\mathbb{Z}[x]$ given by<br>
-\[<br>
-\Delta(x) = x \otimes x \quad \text{and} \quad \epsilon(x) = 1 \]</p>
-<p>From this description it is clear that you need to know a hell of a lot number theory to describe this co-multiplication explicitly.</p>
-<p>As most of us prefer to work with rings rather than co-rings it is a good idea to begin to study this co-multiplication $\Delta$ by looking at the dual ring structure of<br>
-\[<br>
-\Re(\mathbb{Z})^{\ast} = \underset{\underset{ f | g}{\leftarrow}}{lim}~\frac{\mathbb{Z}[x]}{(f(x))} \]<br>
-This is the completion of $\mathbb{Z}[x]$ at the multiplicative set of all monic integral polynomials.</p>
-<p>This is a horrible ring and very little is known about it. Some general remarks were proved by Kazuo Habiro in his paper <a href="https://arxiv.org/abs/math/0209324">Cyclotomic completions of polynomial rings</a>.</p>
-<p>In fact, Habiro got interested is a certain subring of $\Re(\mathbb{Z})^{\ast}$ which we now know as the <strong>Habiro ring</strong> and which seems to be a red herring is all stuff about the <a href="https://en.wikipedia.org/wiki/Field_with_one_element">field with one element</a>, $\mathbb{F}_1$ (more on this another time). Habiro’s ring is</p>
-<p>\[<br>
-\widehat{\mathbb{Z}[q]} = \underset{\underset{n|m}{\leftarrow}}{lim}~\frac{\mathbb{Z}[q]}{(q^n-1)} \]</p>
-<p>and its elements are all formal power series of the form<br>
-\[<br>
-a_0 + a_1 (q-1) + a_2 (q^2-1)(q-1) + \dots + a_n (q^n-1)(q^{n-1}-1) \dots (q-1) + \dots \]<br>
-with all coefficients $a_n \in \mathbb{Z}$.</p>
-<p>Here’s a funny property of such series. If you evaluate them at $q \in \mathbb{C}$ these series are likely to diverge almost everywhere, <strong>but</strong> they do converge in all roots of unity!</p>
-<p>Some people say that these functions are ‘leaking out of the roots of unity’.</p>
-<p>If the ring $\Re(\mathbb{Z})^{\ast}$ is controlled by the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$, then Habiro’s ring is controlled by the abelianzation $Gal(\overline{\mathbb{Q}}/\mathbb{Q})^{ab} \simeq \hat{\mathbb{Z}}^{\ast}$.</p>
+			<p> After 50 years, vivid interest in topos theory seems to have returned to one of the most prestigious research institutes, the <a href="http://www.ihes.fr/jsp/site/Portal.jsp?page_id=218">IHES</a>. Last november, there was the meeting <a href="https://indico.math.cnrs.fr/event/747/">Topos a l’IHES</a>.</p>
+<p>At the meeting, <a href="http://fr.viadeo.com/fr/profile/c%C3%A9line.loozen">Celine Loozen</a> filmed a documentary which is supposed to have as its title “Unifying Worlds”. Its very classy trailer is now on YouTube (via <a href="https://plus.google.com/+DavidRoberts/posts/X5vDFScbA1S">+David Roberts</a>).</p>
+<p><iframe width="640" height="360" src="https://www.youtube.com/embed/pO7dQ48mshU" frameborder="0" allowfullscreen></iframe></p>
+<p>How did topos theory, a topic considered by most to be far too abstract to be useful to main stream mathematics, suddenly return in such force?</p>
+<p>It always helps when a couple of world-class mathematicians become interest in the topic, for their own particular reasons. Clearly, the topic gathers considerable momentum if these people are all permanent members of the IHES.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/AlainConnes.jpg" width="100%"></p>
+<p>A lot of geometric information is contained in the category of all sheaves on the geometric object. Topos theory offers a way to construct ‘geometries’ out of nothing, that is, out of arbitrary categories.</p>
+<p>Take your favourite category $\mathbf{C}$, then “presheaves” on $\mathbf{C}$ are defined to be contravariant functors $\mathbf{C} \rightarrow \mathbf{Sets}$. For any <a href="https://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topology</a> on $\mathbf{C}$ one can then restrict to the sub-category of “sheaves” for this topology, and that’s your typical topos.</p>
+<p>Alain Connes got interested in topos theory because he observed that even for the most trivial of categories, such as the monoid category with just one object and endomorphisms the multiplicative semigroup $\mathbb{N}_{\geq 1}^{\times}$, and taking the coarsest of all Grothendieck topologies, one gets interesting objects of baffling complexity.</p>
+<p>One of the ‘invariants’ one can associate to a topos is its collection of “points”. Together with Katia Consani, Connes computed in <a href="https://arxiv.org/abs/1502.05580">Geometry of the Arithmetic Site</a> that the collection of points of this simple presheaf topos is exactly the set of adele classes $\mathbb{Q}^{\ast}_+ \backslash \mathbb{A}^f_{\mathbb{Q}} / \hat{\mathbb{Z}}^{\ast}$.</p>
+<p>Here’s what Connes himself said about this revelation (followed by an attempted translation):</p>
+<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————</p>
+<p>(50.36)</p>
+<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
+<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
+<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
+<p>This is really remarkable, because what does it mean?</p>
+<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
+<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
+<p><strong>But in fact, reality is completely different!</strong></p>
+<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
+<p>It relies only on the natural numbers, viewed multiplicatively.</p>
+<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
+<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
+<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
+<p>(52.27)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/PierreCartier.jpg" width="100%"></p>
+<p>Pierre Cartier has a very wide interest in mathematical theories, the wilder the better: Witt rings, motifs, cosmic Galois groups, toposes…</p>
+<p>He must have been one of the first people to speak about toposes at the Bourbaki seminar. In february 1978 he gave the talk <a href="http://archive.numdam.org/ARCHIVE/SB/SB_1977-1978__20_/SB_1977-1978__20__123_0/SB_1977-1978__20__123_0.pdf">Logique, categories et faisceaux, d’apres F. Lawvere et M. Tierney</a> (and dedicated to Grothendieck’s 50th birthday).</p>
+<p>He also gave the <a href="https://www.youtube.com/watch?v=OeGj6JqiyHk">opening lecture of the Topos a l’IHES conference</a>.</p>
+<p>In this fragment of an interview with Stephane Dugowson and Anatole Khelif in 2014 he plays down his own role in the development of topos theory, compared to his contributions in other fields, such as motifs.</p>
+<p><iframe width="640" height="360" src="//www.youtube.com/embed/eZ85Fyl8jrk?rel=0&amp;start=2784&amp;end=2869" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————-</p>
+<p>(46:24)</p>
+<p>Well, I didn’t invest much time in topos theory.</p>
+<p>Except, I once gave a talk at the Bourbaki seminar on the use of topos theory in logic, such as the independence of the axiom of choice, that is, on the idea of forcing.</p>
+<p>But, it was just this talk, I didn’t do anything original in it.</p>
+<p>Then there is nonstandard analysis, where one can formulate certain things in terms of topos theory. When I got interested in nonstandard analysis, I had this possible application of topos theory in mind.</p>
+<p>At the moment when you have a nonstandard model of the integers or more generally of set theory, then one has two models of set theory, that is two different toposes, and then one obviously tries to compare them.</p>
+<p>In that sense, I was completely aware of the fact that everything I was doing could be expressed in the language of toposes,or at least in the philosophy of toposes.</p>
+<p>I haven’t made any important contributions in that theory, for me it merely remained a tool.</p>
+<p>(47:49)</p>
+<p>——————————————————-</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/LaurantLafforgue.jpg" width="100%"></p>
+<p>Laurent Lafforgue says he spend hundredths and hundredths of hours talking to Olivia Caramello about topos theory.</p>
+<p>She must have been quite convincing. The last couple of years Lafforgue is a fierce advocate of Caramello’s work.</p>
+<p>Her basic idea is that the same topos can arise from two very different mathematical settings (that is, two different categories with Grothendieck topologies can have equivalent categories of sheaves).</p>
+<p>The hope then is to translate results from one theory to the other, or as she expresses it, toposes can be used as “bridges” between different mathematical topics.</p>
+<p>At the moment though, is seems a bit far fetched for this idea to be relevant to the Langlands programme.</p>
+<p>Caramello and Lafforgue have just a paper out: <a href="http://preprints.ihes.fr/2016/M/M-16-26.pdf">Sur la dualit´e des topos et de leurs pr´esentations et ses applications : une introduction</a>.</p>
+<p>The paper is based on a lecture Lafforgue gave in April in Nantes. Here’s the video:</p>
+<p><iframe loading="lazy" width="640" height="360" src="//videos.univ-nantes.fr/player/index.php?f=http://videos.univ-nantes.fr/medias/2016/04/91b0f14c5f4c72c1872f9a57ce2af5c2.mp4&amp;w=480&amp;h=270&amp;i=&amp;extrah=0&amp;live=&amp;alt=&amp;noshare=" frameborder="0" allowfullscreen></iframe></p>
+<p>In the introduction they write:</p>
+<p>“It is our conviction that the theory of toposes and their representations, with its essential and structural ambiguity, is destined to have an impact on mathematics comparable to the impact group theory has had from the moment, some decades after its discovery by Galois, the mathematical community began to understand it.”</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/from-the-da-vinci-code-to-habiro/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/toposes-alive-and-kicking-at-ihes/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7868 post type-post status-publish format-standard hentry category-absolute category-math category-number-theory tag-brown tag-da-vinci tag-galois tag-hopf tag-larson tag-taft entry">
+	</div><div class="post-6518 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/from-the-da-vinci-code-to-galois/">From the Da Vinci code to Galois</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/">The group algebra of all algebraic numbers</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 27, 2018 by lieven	</p>
+		Published October 5, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In <a href="https://en.wikipedia.org/wiki/The_Da_Vinci_Code">The Da Vinci Code</a>, Dan Brown feels he need to bring in a French cryptologist, Sophie Neveu, to explain the mystery behind this series of numbers:</p>
-<p>13 – 3 – 2 – 21 – 1 – 1 – 8 – 5</p>
-<p></p><center><br>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/t33TPCi4pIQ" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
-</center>
-<p>The <a href="https://en.wikipedia.org/wiki/Fibonacci_number">Fibonacci sequence</a>, 1-1-2-3-5-8-13-21-34-55-89-144-… is such that any number in it is the sum of the two previous numbers.</p>
-<p>It is the most famous of all <strong>integral linear recursive sequences</strong>, that is, a sequence of integers</p>
-<p>\[<br>
-a = (a_0,a_1,a_2,a_3,\dots) \]</p>
-<p>such that there is a monic polynomial with integral coefficients of a certain degree $n$</p>
-<p>\[<br>
-f(x) = x^n + b_1 x^{n-1} + b_2 x^{n-2} + \dots + b_{n-1} x + b_n \]</p>
-<p>such that for every integer $m$ we have that</p>
-<p>\[<br>
-a_{m+n} + b_1 a_{m+n-1} + b_2 a_{m+n-2} + \dots + b_{n-1} a_{m+1} + a_m = 0 \]</p>
-<p>For the Fibonacci series $F=(F_0,F_1,F_2,\dots)$, this polynomial can be taken to be $x^2-x-1$  because<br>
-\[<br>
-F_{m+2} = F_{m+1}+F_m \]</p>
-<p>The set of <strong>all</strong> integral linear recursive sequences, let’s call it $\Re(\mathbb{Z})$, is a beautiful object of great complexity.</p>
-<p>For starters, it is a <strong>ring</strong>. That is, we can add and multiply such sequences. If</p>
-<p>\[<br>
-a=(a_0,a_1,a_2,\dots),~\quad \text{and}~\quad a’=(a’_0,a’_1,a’_2,\dots)~\quad \in \Re(\mathbb{Z}) \]</p>
-<p>then the sequences</p>
-<p>\[<br>
-a+a’ = (a_0+a’_0,a_1+a’_1,a_2+a’_2,\dots) \quad \text{and} \quad a \times a’ = (a_0.a’_0,a_1.a’_1,a_2.a’_2,\dots) \]</p>
-<p>are again linear recursive. The zero and unit in this ring are the constant sequences $0=(0,0,\dots)$ and $1=(1,1,\dots)$.</p>
-<p>So far, nothing terribly difficult or exciting.</p>
-<p>It follows that $\Re(\mathbb{Z})$ has a <strong>co-unit</strong>, that is, a ring morphism</p>
-<p>\[<br>
-\epsilon~:~\Re(\mathbb{Z}) \rightarrow \mathbb{Z} \]</p>
-<p>sending a sequence $a = (a_0,a_1,\dots)$ to its first entry $a_0$.</p>
-<p>It’s a bit more difficult to see that $\Re(\mathbb{Z})$ also has a <a href="https://en.wikipedia.org/wiki/Coalgebra"><strong>co-multiplication</strong></a></p>
-<p>\[<br>
-\Delta~:~\Re(\mathbb{Z}) \rightarrow \Re(\mathbb{Z}) \otimes_{\mathbb{Z}} \Re(\mathbb{Z}) \]<br>
-with properties dual to those of usual multiplication.</p>
-<p>To describe this co-multiplication in general will have to await another post. For now, we will describe it on the easier ring $\Re(\mathbb{Q})$ of all <strong>rational</strong> linear recursive sequences.</p>
-<p>For such a sequence $q = (q_0,q_1,q_2,\dots) \in \Re(\mathbb{Q})$ we consider its <a href="https://en.wikipedia.org/wiki/Hankel_matrix">Hankel matrix</a>. From the sequence $q$ we can form symmetric $k \times k$ matrices such that the opposite $i+1$-th diagonal consists of entries all equal to $q_i$<br>
-\[<br>
-H_k(q) = \begin{bmatrix} q_0 &amp; q_1 &amp; q_2 &amp; \dots  &amp; q_{k-1} \\<br>
-q_1 &amp; q_2 &amp; &amp; &amp; q_k \\<br>
-q_2 &amp; &amp; &amp; &amp; q_{k+1} \\<br>
-\vdots &amp; &amp; &amp; &amp; \vdots \\<br>
-q_{k-1} &amp; q_k &amp; q_{k+1} &amp; \dots &amp; q_{2k-2} \end{bmatrix} \]<br>
-The Hankel matrix of $q$, $H(q)$ is $H_k(q)$ where $k$ is maximal such that $det~H_k(q) \not= 0$, that is, $H_k(q) \in GL_k(\mathbb{Q})$.</p>
-<p>Let  $S(q)=(s_{ij})$ be the inverse of $H(q)$, then the co-multiplication map<br>
-\[<br>
-\Delta~:~\Re(\mathbb{Q}) \rightarrow \Re(\mathbb{Q}) \otimes \Re(\mathbb{Q}) \]<br>
-sends the sequence $q = (q_0,q_1,\dots)$ to<br>
-\[<br>
-\Delta(q) = \sum_{i,j=0}^{k-1} s_{ij} (D^i q) \otimes (D^j q) \]<br>
-where $D$ is the shift operator on sequence<br>
-\[<br>
-D(a_0,a_1,a_2,\dots) = (a_1,a_2,\dots) \]</p>
-<p>If $a \in \Re(\mathbb{Z})$ is such that $H(a) \in GL_k(\mathbb{Z})$ then the same formula gives $\Delta(a)$ in $\Re(\mathbb{Z})$.</p>
-<p>For the Fibonacci sequences $F$ the Hankel matrix is<br>
-\[<br>
-H(F) = \begin{bmatrix} 1 &amp; 1 \\ 1&amp; 2 \end{bmatrix} \in GL_2(\mathbb{Z}) \quad \text{with inverse} \quad S(F) = \begin{bmatrix} 2 &amp; -1 \\ -1 &amp; 1 \end{bmatrix} \]<br>
-and therefore<br>
-\[<br>
-\Delta(F) = 2 F \otimes ~F – DF \otimes F – F \otimes DF + DF \otimes DF \]<br>
-There’s a lot of number theoretic and Galois-information encoded into the co-multiplication on $\Re(\mathbb{Q})$.</p>
-<p>To see this we will describe the co-multiplication on $\Re(\overline{\mathbb{Q}})$ where $\overline{\mathbb{Q}}$ is the field of all algebraic numbers. One can show that</p>
-<p>\[<br>
-\Re(\overline{\mathbb{Q}}) \simeq (\overline{\mathbb{Q}}[ \overline{\mathbb{Q}}_{\times}^{\ast}] \otimes \overline{\mathbb{Q}}[d]) \oplus \sum_{i=0}^{\infty} \overline{\mathbb{Q}} S_i \]</p>
-<p>Here, $\overline{\mathbb{Q}}[ \overline{\mathbb{Q}}_{\times}^{\ast}]$ is the group-algebra of the multiplicative group of non-zero elements $x \in \overline{\mathbb{Q}}^{\ast}_{\times}$ and each $x$, which corresponds to the geometric sequence $x=(1,x,x^2,x^3,\dots)$, is a group-like element<br>
-\[<br>
-\Delta(x) = x \otimes x \quad \text{and} \quad \epsilon(x) = 1 \]</p>
-<p>$\overline{\mathbb{Q}}[d]$ is the universal Lie algebra of the $1$-dimensional Lie algebra on the primitive element $d = (0,1,2,3,\dots)$, that is<br>
-\[<br>
-\Delta(d) = d \otimes 1 + 1 \otimes d \quad \text{and} \quad \epsilon(d) = 0 \]</p>
-<p>Finally, the co-algebra maps on the elements $S_i$ are given by<br>
-\[<br>
-\Delta(S_i) = \sum_{j=0}^i S_j \otimes S_{i-j} \quad \text{and} \quad \epsilon(S_i) = \delta_{0i} \]</p>
-<p>That is, the co-multiplication on $\Re(\overline{\mathbb{Q}})$ is completely known. To deduce from it the co-multiplication on $\Re(\mathbb{Q})$ we have to consider the invariants under the action of the <a href="https://en.wikipedia.org/wiki/Absolute_Galois_group">absolute Galois group</a> $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$ as<br>
-\[<br>
-\Re(\overline{\mathbb{Q}})^{Gal(\overline{\mathbb{Q}}/\mathbb{Q})} \simeq \Re(\mathbb{Q}) \]</p>
-<p>Unlike the Fibonacci sequence, not every integral linear recursive sequence has an Hankel matrix with determinant $\pm 1$, so to determine the co-multiplication on $\Re(\mathbb{Z})$ is even a lot harder, as we will see another time.</p>
-<p><strong>Reference</strong>: Richard G. Larson, Earl J. Taft, <a href="https://link.springer.com/article/10.1007/BF02764615">‘The algebraic structure of linearly recursive sequences under Hadamard product’</a></p>
+			<p> Some weeks ago, Robert Kucharczyk and Peter Scholze found a topological realisation of the ‘hopeless’ part of the absolute Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q})$. That is, they constructed a compact connected space $M_{cyc}$ such that etale covers of it correspond to Galois extensions of the cyclotomic field $\mathbb{Q}_{cyc}$. This gives, at least in theory, a handle on the hopeless part of the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$, see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots">the previous post in this series</a>.</p>
+<p>Here, we will get halfway into constructing $M_{cyc}$. We will try to understand the topology of the prime ideal spectrum $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ of the complex group algebra of the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all non-zero algebraic numbers.</p>
+<p>[section_title text=”Pontryagin duals”]</p>
+<p>Take an Abelian locally compact group $A$ (for example, an Abelian group equipped with the discrete topology), then its <a href="https://en.wikipedia.org/wiki/Pontryagin_duality">Pontryagin dual</a> $A^{\vee}$ is the space of all continuous group morphisms $A \rightarrow \mathbb{S}^1$ to the unit circle $\mathbb{S}^1$ endowed with the compact open topology.</p>
+<p>There are these topological properties of the locally compact group $A^{\vee}$:</p>
+<p>– $A^{\vee}$ is compact if and only if $A$ has the discrete topology,</p>
+<p>– $A^{\vee}$ is connected if and only if $A$ is a torsion free group,</p>
+<p>– $A^{\vee}$ is totally disconnected if and only if $A$ is a torsion group.</p>
+<p>If we take the additive group of rational numbers with the discrete topology, the dual space $\mathbb{Q}^{\vee}$ is the one-dimensional <a href="https://en.wikipedia.org/wiki/Solenoid_(mathematics)">solenoid</a></p>
+<p><img decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Smale-Williams_Solenoid_Large.png" width="100%"></p>
+<p>It is a compact and connected group, but is not path connected. In fact, it path connected components can be identified with the finite adele classes $\mathbb{A}_f/\mathbb{Q} = \widehat{\mathbb{Z}}/\mathbb{Z}$ where $\widehat{\mathbb{Z}}$ is the ring of profinite integers.</p>
+<p>Keith Conrad has an excellent readable paper on this fascinating object: <a href="http://www.math.uconn.edu/~kconrad/blurbs/gradnumthy/characterQ.pdf">The character group of $\mathbb{Q}$</a>. Or you might have a look at <a href="https://lievenlebruyn.github.io/neverendingbooks/mathbfextmathbbqmathbbz-and-the-solenoid-widehatmathbbq">this post</a>.</p>
+<p>[section_title text=”The multiplicative group of algebraic numbers”]</p>
+<p>A torsion element $x$ in the multiplicative group $\overline{\mathbb{Q}}^{\times}$ of all algebraic numbers must satisfy $x^N=1$ for some $N$ so is a root of unity, so we have the exact sequence of Abelian groups</p>
+<p>$0 \rightarrow \pmb{\mu}_{\infty} \rightarrow \overline{\mathbb{Q}}^{\times} \rightarrow \overline{\mathbb{Q}}^{\times}_{tf} \rightarrow 0$</p>
+<p>where the last term is the maximal torsion-free quotient of $\overline{\mathbb{Q}}^{\times}$. By Pontryagin duality this gives us an exact sequence of compact topological groups</p>
+<p>$0 \rightarrow (\overline{\mathbb{Q}}^{\times}_{tf})^{\vee} \rightarrow (\overline{\mathbb{Q}}^{\times})^{\vee} \rightarrow \pmb{\mu}^{\vee}_{\infty} \rightarrow 0$</p>
+<p>Here, the left-most space is connected and $\pmb{\mu}^{\vee}_{\infty}$ is totally disconnected. That is, the connected components of $(\overline{\mathbb{Q}}^{\times})^{\vee}$ are precisely the translates of the connected subgroup $(\overline{\mathbb{Q}}^{\times}_{tf})^{\vee}$.</p>
+<p>[section_title text=”Prime ideal spectra”]</p>
+<p>The short exact sequence of Abelian groups gives a short exact sequence of the corresponding group schemes</p>
+<p>$0 \rightarrow \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) \rightarrow  \mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}] \rightarrow \mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \rightarrow 0$</p>
+<p>The torsion free abelian group $\overline{\mathbb{Q}}^{\times}_{tf}$ is the direct limit $\underset{\rightarrow}{lim}~M_i$ of finitely generated abelian groups $M_i$ and as the corresponding group algebra $\mathbb{C}[M_i] = \mathbb{C}[x_1,x_1^{-1},\cdots, x_k,x_k^{-1}]$, we have that $\mathbf{Spec}(\mathbb{C}[M_i])$ is connected. But then this also holds for</p>
+<p>$\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}]) = \underset{\leftarrow}{lim}~\mathbf{Spec}(\mathbb{C}[M_i])$</p>
+<p>The underlying group of $\mathbb{C}$-points of $\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}])$ is $\pmb{\mu}_{\infty}^{\vee}$ and is therefore totally disconnected. But then we have</p>
+<p>$\pi_0(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}]) \simeq \pi_0(\mathbf{Spec}(\mathbb{C}[\pmb{\mu}_{\infty}]) \simeq \pmb{\mu}_{\infty}^{\vee}$</p>
+<p>and, more importantly, for the etale fundamental group</p>
+<p>$\pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}],x) \simeq \pi_1^{et}(\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}],y)$</p>
+<p>So, we have to compute the latter one. Again, write the torsion-free quotient as a direct limit of finitely generated torsion-free Abelian groups and recall that connected etale covers of $\mathbf{Spec}(\mathbb{C}[M_i])=\mathbf{Spec}(\mathbb{C}[x_1,x_1^{-1},\cdots,x_k,x_k^{-1}])$  are all of the form $\mathbf{Spec}(\mathbb{C}[N])$, where $N$ is a subgroup of $M_i \otimes \mathbb{Q}$ that contains $M_i$ with finite index (that is, adjoining roots of the $x_i$).</p>
+<p>Again, this goes through the limit and so a connected etale cover of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}_{tf}])$ would be determined by a subgroup of the $\mathbb{Q}$-vectorspace $\overline{\mathbb{Q}}^{\times}_{tf} \otimes \mathbb{Q}$ containing $\overline{\mathbb{Q}}^{\times}_{tf}$ with finite index.</p>
+<p>But, $\overline{\mathbb{Q}}^{\times}_{tf}$ is already a $\mathbb{Q}$-vectorspace as we can take arbitrary roots in it (remember we’re using the multiplicative structure). That is, $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ is simply connected!</p>
+<p>[section_title text=”Bringing in the Galois group”]</p>
+<p>Now, we’re closing in on the mysterious space $M_{cyc}$. Clearly, it cannot be the complex points of $\mathbf{Spec}(\mathbb{C}[\overline{\mathbb{Q}}^{\times}])$ as this has no proper etale covers, but we still have to bring the Galois group $\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ into the game.</p>
+<p>The group algebra $\mathbb{C}[\overline{\mathbb{Q}}^{\times}]$ is a commutative and cocommutative Hopf algebra, and all the elements of the Galois group act on it as Hopf-automorphisms, so it is natural to consider the fixed Hopf algebra</p>
+<p>$H_{cyc}=\mathbb{C}[\overline{\mathbb{Q}}^{\times}]^{\mathbf{Gal}(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})}$</p>
+<p>This Hopf algebra has an interesting alternative description as a subalgebra of the <a href="https://lievenlebruyn.github.io/neverendingbooks/big-witt-vectors-for-everyone-12">Witt ring</a> $W(\mathbb{Q}_{cyc})$, bringing it into the realm of $\mathbb{F}_1$-geometry.</p>
+<p>This ring of Witt vectors has as its underlying set of elements $1 + \mathbb{Q}_{cyc}[[t]]$ of formal power series in $\mathbb{Q}_{cyc}[[t]]$. Addition on this set is defined by <em>multiplication</em> of power series. The surprising fact is that we can then put a ring structure on it by demanding that the product $\odot$ should obey the rule that for all $a,b \in \mathbb{Q}_{cyc}$ we have</p>
+<p>$(1-at) \odot (1-bt) = 1 – ab t$</p>
+<p>In this mind-boggling ring the Hopf algebra $H_{cyc}$ is the subring consisting of all power series having a rational expression of the form</p>
+<p>$\frac{1+a_1t+a_2t^2+ \cdots + a_n t^n}{1+b_1 t + b_2 t^2 + \cdots + b_m t^m}$</p>
+<p>with all $a_i,b_j \in \mathbb{Q}_{cyc}$.</p>
+<p>We can embed $\pmb{\mu}_{\infty}$ by sending a root of unity $\zeta$ to $1 – \zeta t$, and then the desired space $M_{cyc}$ will be close to</p>
+<p>$\mathbf{Spec}(H_{cyc} \otimes_{\mathbb{Z}[\pmb{\mu}_{\infty}]} \mathbb{C})$</p>
+<p>but I’ll spare the details for another time.</p>
+<p>In case you want to know more about the title-picture, quoting from John Baez’ post <a href="http://math.ucr.edu/home/baez/roots/">The Beauty of Roots</a>:</p>
+<p>“Sam Derbyshire decided to to make a high resolution plot of some roots of polynomials. After some experimentation, he decided that his favorite were polynomials whose coefficients were all 1 or -1 (not 0). He made a high-resolution plot by computing all the roots of all polynomials of this sort having degree ≤ 24. That’s $2^{24}$ polynomials, and about $24 \times 2^{24}$ roots — or about 400 million roots! It took Mathematica 4 days to generate the coordinates of the roots, producing about 5 gigabytes of data.”</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/beautyroots.jpg"></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/from-the-da-vinci-code-to-galois/#comments">4 Comments</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-group-algebra-of-all-algebraic-numbers/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7328 post type-post status-publish format-standard hentry category-absolute category-number-theory tag-abc tag-iut tag-mochizuki entry">
+	</div><div class="post-6378 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-latest-on-mochizuki/">The latest on Mochizuki</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots/">Topology and the symmetries of roots</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published November 19, 2017 by lieven	</p>
+		Published September 21, 2016 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Once in every six months there’s a flurry of online excitement about Mochizuki’s alleged proof of the abc-conjecture.</p>
-<p>It seems to be that time of the year again.</p>
-<p>The twitter-account of the ever optimistic <a href="https://twitter.com/math_jin">@math_jin</a> is probably the best source for (positive) news about IUT/ABC. He now announces the latest version of Yamashita’s ‘summary’ of Mochizuki’s proof:</p>
-<blockquote class="twitter-tweet" data-lang="en">
-<p lang="ja" dir="ltr">山下剛さんのIUTサーベイが更新されました。<br>Go Yamashita<br>A proof of the abc conjecture after Mochizuki.<br>preprint. last updated on 18/Nov/2017.<a href="https://t.co/XtnMEO3zoQ">https://t.co/XtnMEO3zoQ</a><a href="https://twitter.com/hashtag/IUTABC?src=hash&amp;ref_src=twsrc%5Etfw">#IUTABC</a></p>
-<p>— math_jin (@math_jin) <a href="https://twitter.com/math_jin/status/931802566446292992?ref_src=twsrc%5Etfw">November 18, 2017</a></p></blockquote>
-<p><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
-<p>Another informed source is <a href="http://www.edwardfrenkel.com/">Ed Frenkel</a>. He sometimes uses his twitter-account <a href="https://twitter.com/edfrenkel">@edfrenkel</a> to broadcast <a href="https://www.maths.nottingham.ac.uk/personal/ibf/">Ivan Fesenko</a>‘s enthusiasm.</p>
-<blockquote class="twitter-tweet" data-lang="en">
-<p lang="en" dir="ltr">Big news on Mochizuki&apos;s groundbreaking IUT: Over 1000 comments on his 4 papers have been addressed &amp; the final versions sent back to the journal for approval. Hopefully, will be published soon.<br>Here&apos;s Ivan Fesenko&apos;s interview about IUT on the AMS website.<a href="https://t.co/6GLk3Xh0lm">https://t.co/6GLk3Xh0lm</a></p>
-<p>— Edward Frenkel (@edfrenkel) <a href="https://twitter.com/edfrenkel/status/931631974879391744?ref_src=twsrc%5Etfw">November 17, 2017</a></p></blockquote>
-<p><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script></p>
-<p>Googling further, I stumbled upon an older (newspaper) article on the subject: <a href="http://www.sueddeutsche.de/wissen/mathematik-das-grosse-abc-1.3141614">das grosse ABC</a> by <a href="">Marlene Weiss</a>, for which she got silver at the 2017 <a href="https://sjawards.aaas.org/awards/field_award_year/2017-85">science journalism awards</a>.</p>
-<p>In case you prefer an English translation: <a href="https://mcmprodaaas.s3.amazonaws.com/s3fs-public/ABC_translation.pdf?h89CxF.OybOlwYpvLIgsaSYnnRko9KBs">The big ABC</a>.</p>
-<p>Here’s her opening paragraph:</p>
-<p>“In a children’s story written by the Swiss author Peter Bichsel, a lonely man decides to invent his own language. He calls the table “carpet”, the chair “alarm clock”, the bed “picture”. At first he is enthusiastic about his idea and always thinks of new words, his sentences sound original and funny. But after a while, he begins to forget the old words.”</p>
-<p>The article is less optimistic than other recent popular accounts of Mochizuki’s story, including:</p>
-<p><a href="https://www.nature.com/news/monumental-proof-to-torment-mathematicians-for-years-to-come-1.20342">Monumental proof to torment mathematicians for years to come</a> in Nature by Davide Castelvecchi.</p>
-<p><a href="https://www.quantamagazine.org/hope-rekindled-for-abc-proof-20151221/">Hope Rekindled for Perplexing Proof</a> in Quanta-magazine by Kevin Hartnett.</p>
-<p><a href="https://www.newscientist.com/article/2146647-baffling-abc-maths-proof-now-has-impenetrable-300-page-summary/">Baffling ABC maths proof now has impenetrable 300-page ‘summary’</a> in the New Scientist by Timothy Revell.</p>
-<p>Marlene Weiss fears a sad ending:</p>
-<p>“Table is called “carpet”, chair is called “alarm clock”, bed is called “picture”. In the story by Peter Bichsel, the lonely man ends up having so much trouble communicating with other people that he speaks only to himself. It is a very sad story.”</p>
-<p>Perhaps things will turn out for the better, and we’ll hear about it sometime.</p>
-<p>In six months, I’d say…</p>
+			<p> We know embarrassingly little about the symmetries of the roots of all polynomials with rational coefficients, or if you prefer, the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
+<p>In the title picture the roots of polynomials of degree $\leq 4$ with small coefficients are plotted and coloured by degree: blue=4, cyan=3, red=2, green=1. Sums and products of roots are again roots and by a symmetry we mean a map on all roots, sending sums to sums and products to products and leaving all the green dots (the rational numbers) fixed.</p>
+<p>John Baez has an excellent post on <a href="http://math.ucr.edu/home/baez/roots/">the beauty of roots</a>, including a picture of all polynomials of degree $\leq 5$ with integer coefficients between $-4$ and $4$ and, this time, colour-coded by: grey=2, cyan=3, red=4 and black=5.</p>
+<p><img decoding="async" width="100%" alt="beauty of roots" src="http://matrix.cmi.ua.ac.be/DATA3/roots5.jpg"></p>
+<p>In both pictures there’s a hint of the unit circle, black in the title picture and spanning the ‘white gaps’ in the picture above.</p>
+<p>If we’d only consider the sub-picture of all (sums and products of) roots including the rational numbers on the horizontal axis and the roots of unity on the unit circle we’d get the cyclotomic field $\mathbb{Q}_{cyc} = \mathbb{Q}(\mu_{\infty})$. Here we know all symmetries: they are generated by taking powers of the roots of unity. That is, we know all about the Galois group $Gal(\mathbb{Q}_{cyc}/\mathbb{Q})$.</p>
+<p>The ‘missing’ symmetries, that is the Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}_{cyc})$ remained a deep mystery, <em>until last week…</em></p>
+<p>[section_title text=”The oracle speaks”]</p>
+<p> On september 15th, Robert Kucharczyk and Peter Scholze (aka the <a href="https://www.quantamagazine.org/20160628-peter-scholze-arithmetic-geometry-profile/">“oracle of arithmetic”</a> according to Quanta-magazine) arXived their paper <a href="http://arxiv.org/abs/1609.04717">Topological realisations of absolute Galois groups</a>.</p>
+<p><img decoding="async" width="100%" alt="Peter Scholze" src="https://www.quantamagazine.org/wp-content/uploads/2016/06/Scholze_1K.jpg"></p>
+<p>They discovered a concrete compact connected Hausdorff space $M_{cyc}$ such that Galois extensions of $\mathbb{Q}_{cyc}$ correspond to connected etale covers of $M_{cyc}$.</p>
+<p><img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/2foldcover.jpg" align="left"> Let’s look at a finite field $\mathbb{F}_p$. Here, Galois extensions of $\mathbb{F}_p$ (and there is just one such extension of degree $n$, upto isomorphism) correspond to connected etale covers of the circle $S^1$.</p>
+<p>An etale map $X \rightarrow S^1$ is such that every circle point has exactly $n$ pre-images. Here again, up to homeomorphism, there is a unique such $n$-fold cover of $S^1$ (the picture on the left gives the cover for $n=2$).</p>
+<p>.</p>
+<p>If we replace $\mathbb{F}_p$ by the cyclotomic field $\mathbb{Q}_{cyc}$ then the compact space $M_{cyc}$ replaces the circle $S^1$. So, if we take a splitting polynomial of degree $n$ with coefficients in $\mathbb{Q}_{cyc}$, then there is a corresponding etale $n$-fold cover $X \rightarrow M_{cyc}$ such that for a specific point $p$ in $M_{cyc}$ its pre-images correspond to the roots of the polynomial. Nice!</p>
+<p>Sadly, there’s a catch. Even though we have a concrete description of $M_{cyc}$ it turns out to be a horrible infinite dimensional space, it is connected but not path-connected, and so on.</p>
+<p>Even Peter Scholze says it’s unclear whether new results can be proved from this result (see around 39.15 in his Next Generation Outreach Lecture).</p>
+<p>Btw. if your German is ok, this talk is a rather good introduction to classical Galois theory and etale fundamental groups, including the <a href="https://lievenlebruyn.github.io/neverendingbooks/who-dreamed-up-the-primesknots-analogy">primes=knots analogy</a>.</p>
+<p></p><center><br>
+<iframe loading="lazy" width="640" height="360" src="https://www.youtube.com/embed/3i1OCeW6i_w?rel=0" frameborder="0" allowfullscreen></iframe><br>
+</center>
+<p>[section_title text=”the imaginary field with one element”]</p>
+<p>Of course there’s no mention of it in the Kucharczyk-Scholze paper, but this result is excellent news for those trying to develop a geometry over the imaginary field with one element $\mathbb{F}_1$ and hope to apply this theory to problems in number theory.</p>
+<p>As a side remark, some of these people have just published a book with the EMS Publishing House: <a href="https://www.ems-ph.org/books/book.php?proj_nr=204">Absolute arithmetic and $\mathbb{F}_1$-geometry</a></p>
+<p></p><center><br>
+<img decoding="async" src="https://www.ems-ph.org/img/books/thas_mini_2016.jpg"><br>
+</center>
+<p>The basic idea is that the collection of all prime numbers, $\mathbf{Spec}(\mathbb{Z})$ is far too large an object to be a terminal object (as it is in schemes). One should therefore extend the setting of schemes to so called $\mathbb{F}_1$-schemes, in which $\mathbf{Spec}(\mathbb{Z})$ is some higher dimensional object.</p>
+<p>Initially, one hoped that $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$ might look like a curve, so that one could try to mimick Weil’s proof of the Riemann hypothesis for curves to prove the genuine Riemann hypothesis.</p>
+<p>But, over the last decade it became clear that $\mathbf{Spec}(\mathbb{Z})/\mathbb{F}_1$ looks like an infinite dimensional space, a bit like the space $M_{cyc}$ above.</p>
+<p>I’ll spare this to a couple of follow-up posts, but for now I’ll leave you with the punchline:</p>
+<p>The compact connected Hausdorff space $M_{cyc}$ of Kucharczyk and Scholze is nothing but the space of complex points of $\mathbf{Spec}(\mathbb{Q}_{cyc})/\mathbb{F}_1$!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-latest-on-mochizuki/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-oracle-on-the-symmetries-of-roots/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6299 post type-post status-publish format-standard hentry category-absolute category-geometry category-number-theory category-stories tag-frobenioids tag-iutt tag-mochizuki tag-twin-peaks entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-log-lady-and-the-frobenioid-of-mathbbz/">The Log Lady and the Frobenioid of $\mathbb{Z}$</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 14, 2015 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>“Sometimes ideas, like men, jump up and say ‘hello’. They introduce themselves, these ideas, with words. Are they words? These ideas speak so strangely.”</p>
+<p>“All that we see in this world is based on someone’s ideas. Some ideas are destructive, some are constructive. Some ideas can arrive in the form of a dream. I can say it again: some ideas arrive in the form of a dream.”</p>
+<p><iframe loading="lazy" width="480" height="360" src="https://www.youtube.com/embed/sBi2WSlg6ug?rel=0" frameborder="0" allowfullscreen></iframe></p>
+<p>Here’s such an idea.</p>
+<p>It all started when Norma wanted to compactify her twisted-prime-fruit pies. Norma’s pies are legendary in Twin Peaks, but if you never ate them at Double R Diner, here’s the concept.</p>
+<p>Start with a long rectangular strip of pastry and decorate it vertically with ribbons of fruit, one fruit per prime, say cherry for 2, huckleberry for 3, and so on.</p>
+<p>For elegance, I argued, the $p$-th ribbon should have width $log(p)$.</p>
+<p>“That may very well look natural to you,” she said, “but our Geometer disagrees”. It seems that geometers don’t like logs.</p>
+<p>Whatever. I won.</p>
+<p>That’s Norma’s basic pie, or the $1$-pie as we call it. Next, she performs $n$ strange twists in one direction and $m$ magical operations in another, to get one of her twisted-pies. In this case we would order it as her $\frac{m}{n}$-pie.</p>
+<p>Marketing-wise, these pies are problematic. They are infinite in length, so Norma can serve only a finite portion, limiting the number of fruits you can taste.</p>
+<p>That’s why Norma wants to compactify her pies, so that you can hold the entire pastry in your hands, and taste the infinite richness of our local fruits.</p>
+<p>“Wait!”, our Geometer warned, “You can never close them up with ordinary scheme-dough, the laws of scheme-pastry prohibit this!” He suggested to use a ribbon of marzipan, instead.</p>
+<p>“Fine, then… Margaret, before you start complaining again, how much marzipan should I use?”, Norma asked.</p>
+<p>“Well,” I replied, “ideally you’d want it to have zero width, but that wouldn’t close anything. So, I’d go for the next best thing, the log being zero. Take a marzipan-ribbon of width $1$.”</p>
+<p>The Geometer took a $1$-pie, closed it with marzipan of width $1$, looked at the pastry from every possible angle, and nodded slowly.</p>
+<p>“Yes, that’s a perfectly reasonable trivial bundle, or structure sheaf if you want. I’d sell it as $\mathcal{O}_{\overline{\mathbf{Spec}(\mathbb{Z})}}$ if I were you.”</p>
+<p>“In your dreams!  I’ll simply call this  a $1$-pastry, and an $\frac{m}{n}$-pie closed with a $1$-ribbon of marzipan can be ordered from now on as an $\frac{m}{n}$-pastry.”</p>
+<p>“I’m afraid this will not suffice,” our Geometer objected, ” you will have to allow pastries having an arbitrary marzipan-width.”</p>
+<p>“Huh? You want me to compactify an $\frac{m}{n}$-pie  with marzipan of every imaginable width $r$ and produce a whole collection of … what … $(\frac{m}{n},r)$-pastries? What on earth for??”</p>
+<p>“Well, take an $\frac{m}{n}$-pastry and try to unravel it.”</p>
+<p>Oh, here we go again, I feared.</p>
+<p>Whereas Norma’s pies all looked and tasted quite different to most of us, the Geometer claimed they were all the same, or ‘isomorphic’ as he pompously declared.</p>
+<p>“Just reverse the operations Norma performed and you’ll end up with a $1$-pie”, he argued.</p>
+<p>So Norma took an arbitrary $\frac{m}{n}$-pastry and did perform the reverse operations, which was a lot more difficult that with pies as now the marzipan-bit produced friction. The end-result was a $1$-pie held together with a marzipan-ribbon of width strictly larger or strictly smaller than $1$, but never gave back the $1$-pastry. Strange!</p>
+<p>“Besides”, the Geometer added, “if you take two of your pastries, which I prefer to call $\mathcal{L}$ and $\mathcal{M}$, rather than use your numerical system, then their product $\mathcal{L} \otimes \mathcal{M}$ is again a pastry, though with variable marzipan-width.</p>
+<p>In the promotional stage it might be nice to give the product for free to anyone ordering two pastries.”</p>
+<p>“And how should I produce such a product-pastry?”</p>
+<p>“Well, I’m too lazy to compute such things, it must follow trivially from elementary results in Picard-pastry. Surely, our log lady will work out the details in your notation. No doubt it will involve lots of logs…”</p>
+<p>And so I did the calculations in my dreams, and I wrote down all formulas in the Double R Diner log-book, for Norma to consult whenever a customer ordered a product, or power of pastries.</p>
+<p>A few years ago we had a Japanese tourist visiting Twin Peaks. He set up office in the Double R Diner, consulted my formulas, observed Norma’s pastry production and had endless conversations with our Geometer.</p>
+<p>I’m told he categorified Norma’s pastry-bizness, probably to clone the concept to the Japanese market, replacing pastries by sushi-rolls.</p>
+<p>When he left, he thanked me for working out the most trivial of examples, that of the Frobenioid of $\mathbb{Z}$…</p>
+<p><strong>Added december 2015</strong>:</p>
+<p>I wrote this little story some time ago.</p>
+<p>The last couple of days this blog gets some renewed interest in the aftermath of the <a href="http://www.claymath.org/events/iut-theory-shinichi-mochizuki" target="_blank" rel="noopener">IUTT-Mochizuki-Fest in Oxford</a> last week.</p>
+<p>I thought it might be fun to include it, if only in order to decrease the bounce rate.</p>
+<p>If you are at all interested in the maths, you may want to start with <a href="https://plus.google.com/+lievenlebruyn/posts/hK66h2artZc" target="_blank" rel="noopener">this google+ post</a>, and work your way back using the links curated by David Roberts <a href="http://mathoverflow.net/a/195553/2275" target="_blank" rel="noopener">here</a>.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-log-lady-and-the-frobenioid-of-mathbbz/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6222 post type-post status-publish format-standard hentry category-absolute category-geometry tag-connes tag-f1 tag-manin entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/two-lecture-series-on-absolute-geometry/">Two lecture series on absolute geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 18, 2015 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Absolute geometry is the attempt to develop algebraic geometry over the elusive field with one element $\mathbb{F}_1$. The idea being that the set of all prime numbers is just too large for $\mathbf{Spec}(\mathbb{Z})$ to be a terminal object (as it is in the category of schemes).</p>
+<p>So, one wants to view $\mathbf{Spec}(\mathbb{Z})$ as a geometric object over something ‘deeper’, the “absolute point” $\mathbf{Spec}(\mathbb{F}_1)$.</p>
+<p>Starting with the paper by Bertrand Toen and Michel Vaquie, <a href="http://arxiv.org/abs/math/0509684" title="Toen-Vaquie, Under Spec(Z)" target="_blank" rel="noopener">Under $\mathbf{Spec}(\mathbb{Z})$</a>, topos theory entered this topic.</p>
+<p>First there was the <a href="http://arxiv.org/abs/0906.3146" target="_blank" rel="noopener">proposal by Jim Borger</a> to view $\lambda$-rings as $\mathbb{F}_1$-algebras. More recently, Alain Connes and Katia Consani introduced <a href="http://arxiv.org/abs/1405.4527" title="Connes-Consani, the arithmetic site" target="_blank" rel="noopener">the arithmetic site</a>.</p>
+<p>Now, there are lectures series on these two approaches, one by Yuri I. Manin, the other by Alain Connes.</p>
+<p>
+.
+</p>
+<p><strong>Yuri I. Manin in Ghent</strong></p>
+<p>On Tuesday, February 3rd, Yuri I. Manin will give the inaugural lectures of the new <a href="https://thefunseminarsghent.wordpress.com/">$\mathbb{F}_1$-seminars at Ghent University</a>, organised by <a href="http://cage.ugent.be/~kthas/" title="Koen Thas" target="_blank" rel="noopener">Koen Thas</a>.</p>
+<p>Coffee will be served from 13.00 till 14.00 at the Department of Mathematics, Ghent University, Krijgslaan 281, Building S22 and from 14.00 till 16.30 there will be lectures in the Emmy Noether lecture room, Building S25:</p>
+<p>14:00 – 14:25: Introduction (by K. Thas)<br>
+14:30 – 15:20: Lecture 1 (by Yu. I. Manin)<br>
+15:30 – 16:20: Lecture 2 (by Yu. I. Manin)</p>
+<p>Recent work of Manin related to $\mathbb{F}_1$ includes:</p>
+<p>– <a href="http://arxiv.org/abs/1407.4969" title="Manin, local zeta factors" target="_blank" rel="noopener">Local zeta factors and geometries under $\mathbf{Spec}(\mathbb{Z})$</a></p>
+<p>– <a href="http://arxiv.org/abs/1312.5160" title="Manin, Numbers as functions" target="_blank" rel="noopener">Numbers as functions</a></p>
+<p><strong>Alain Connes on the Arithmetic Site</strong></p>
+<p>Until the beginning of march, Alain Connes will lecture every thursday afternoon from 14.00 till 17.30, in Salle 5 – Marcelin Berthelot at he <a href="http://www.college-de-france.fr/site/college/" title="College de France" target="_blank" rel="noopener">College de France</a> on <a href="http://www.college-de-france.fr/site/alain-connes/course-2014-2015.htm" title="Connes lectures on the arithmetic site" target="_blank" rel="noopener">The Arithmetic Site</a> (hat tip <a href="http://www-lmpa.univ-littoral.fr/~stubbe/" title="Isar Stubbe" target="_blank" rel="noopener">Isar Stubbe</a>).</p>
+<p>Here’s a two minute excerpt, from a longer interview with Connes, on the arithmetic site, together with an attempt to provide subtitles:</p>
+<p><iframe loading="lazy" width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————</p>
+<p>(50.36)</p>
+<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
+<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
+<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
+<p>This is really remarkable, because what does it mean?</p>
+<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
+<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
+<p><strong>But in fact, reality is completely different!</strong></p>
+<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
+<p>It relies only on the natural numbers, viewed multiplicatively.</p>
+<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
+<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
+<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
+<p>(52.27)</p>
+<p>——————————————————-</p>
+<p>I will try to report here on Manin’s lectures in Ghent. If someone is able to attend Connes’ lectures in Paris, I’d love to receive updates!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/two-lecture-series-on-absolute-geometry/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -349,7 +448,7 @@ There’s a lot of number theoretic and Galois-information encoded into the co-m
 <span aria-current="page" class="page-numbers current">3</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/4/">4</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/14/">14</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/8/">8</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/absolute/page/4/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -365,7 +464,7 @@ There’s a lot of number theoretic and Galois-information encoded into the co-m
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7328</span>
+        <span class="ssp-id" style="display:none">6222</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

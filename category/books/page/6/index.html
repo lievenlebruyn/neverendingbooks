@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,152 +147,265 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>books</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-10333 post type-post status-publish format-standard hentry category-books category-games category-geometry category-math entry">
+	<div class="post-8787 post type-post status-publish format-standard hentry category-books category-groups category-math tag-clausen tag-condensed-math tag-mazzola tag-music-theory tag-scholze tag-topos entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexboards-and-heytings/">Hexboards and Heytings</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/scholzes-condensed-sets-and-mazzolas-path-to-creativity/">Scholze’s condensed sets and Mazzola’s path to creativity</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 26, 2022 by lieven	</p>
+		Published February 22, 2021 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A couple of days ago, Peter Rowlett posted on The Aperiodical: <a href="https://aperiodical.com/2022/02/introducing-hexboard-a-latex-package-for-drawing-games-of-hex/">Introducing hexboard – a LaTeX package for drawing games of Hex</a>.</p>
-<p><a href="https://en.wikipedia.org/wiki/Hex_(board_game)">Hex</a> is a strategic game with two players (Red and Blue) taking turns placing a stone of their color onto any empty space. A player wins when they successfully connect their sides together through a chain of adjacent stones.</p>
-<p>Here’s a short game on a $5 \times 5$ board (normal play uses $11\times 11$ boards), won by Blue, drawn with the LaTeX-package <a href="https://www.ctan.org/pkg/hexboard">hexboard</a>.</p>
+			<p>Some months ago, <a href="https://en.wikipedia.org/wiki/Peter_Scholze">Peter Scholze </a> wrote a guest post on the <a href="https://xenaproject.wordpress.com/">Xena-blog</a>: <a href="https://xenaproject.wordpress.com/2020/12/05/liquid-tensor-experiment/">Liquid tensor experiment</a>, proposing a challenge to formalise the proof of one of his results with <a href="https://www.math.ku.dk/english/about/news/new-names/dustin-clausen-associate-professor/">Dustin Clausen</a> on <a href="http://www.math.uni-bonn.de/people/scholze/Condensed.pdf">condensed mathematics</a>.</p>
+<p>Scholze and Clausen ran a masterclass in Copenhagen on condensed mathematics, which you can binge watch on <a href="https://www.youtube.com/hashtag/condensedmathematics">YouTube</a> starting here</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/PHm4bYziyug" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+<p>Scholze also gave two courses on the material in Bonn of which the notes are available <a href="" http:>here</a> and <a href="http://www.math.uni-bonn.de/people/scholze/Analytic.pdf">here</a>.</p>
+<blockquote><p>Condensed mathematics claims that topological spaces are the wrong definition, and that one should replace them with the slightly different notion of condensed sets.</p></blockquote>
+<p>So, let’s find out what a condensed set is.</p>
+<blockquote><p>Definition: Condensed sets are sheaves (of sets) on the pro-étale site of a point.</p></blockquote>
+<p>(there’s no danger we’ll have to rewrite our undergraduate topology courses just yet…)</p>
+<p>In his blogpost, Scholze motivates this paradigm shift by observing that the category of topological Abelian groups is not Abelian (if you put a finer topology on the same group then the identity map is not an isomorphism but doesn’t have a kernel nor cokernel) whereas the category of condensed Abelian groups is.</p>
+<p>It was another Clausen-Scholze result in the blogpost that caught my eye.</p>
+<p>But first, for something completely different.</p>
+<p>In <a href="https://www.springer.com/us/book/9783642245169">“Musical creativity”</a>, <a href="https://en.wikipedia.org/wiki/Guerino_Mazzola">Guerino Mazzola</a> and co-authors introduce a seven steps path to creativity.</p>
 <p></p><center><br>
-<img decoding="async" src="https://aperiodical.com/wp-content/uploads/2022/02/Screenshot-from-2022-02-20-15-31-12.png" width="70%"><br>
+<img decoding="async" src="https://media.s-bol.com/yQyZwQmZnxR/792x1200.jpg" width="45%"><br>
 </center>
-<p>As much as I like mathematical games, I want to use the versability of the hexboard-package for something entirely different: drawing finite <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebras</a> in which it is easy to visualise the logical operations.</p>
-<p>Every full hexboard is a poset with minimal cell $0$ and maximal cell $1$ if cell-values increase if we move horizontally to the right or diagonally to the upper-right. With respect to this order, $p \vee q$ is the smallest cell bigger than both $p$ and $q$, and $p \wedge q$ is the largest cell smaller than $p$ and $q$.</p>
+<p>Here they are:</p>
+<ol>
+<li>Exhibiting the open question</li>
+<li>Identifying the semiotic context</li>
+<li>Finding the question’s critical sign</li>
+<li>Identifying the concept’s walls</li>
+<li>Opening the walls</li>
+<li>Displaying extended wall perspectives</li>
+<li>Evaluating the extended walls</li>
+</ol>
+<p>Looks like a recipe from distant flower-power pot-infused times, no?</p>
+<p>In <a href="http://repmus.ircam.fr/_media/moreno/Andreatta_Creativity_MCM2013.pdf">Towards a Categorical Theory of Creativity for Music, Discourse, and Cognition</a>, Mazzola, <a href="https://en.wikipedia.org/wiki/Andr%C3%A9e_Ehresmann">Andrée Ehresmann</a> and co-authors relate these seven steps to the <a href="https://en.wikipedia.org/wiki/Yoneda_lemma">Yoneda lemma</a>.</p>
+<ol>
+<li>Exhibiting the open question = to understand the object $A$</li>
+<li> Identifying the semiotic context = to describe the category $\mathbf{C}$ of which $A$ is an object</li>
+<li>Finding the question’s critical sign = $A$ (?!)</li>
+<li> Identifying the concept’s walls = the uncontrolled behaviour of the Yoneda functor<br>
+\[<br>
+@A~:~\mathbf{C} \rightarrow \mathbf{Sets} \qquad C \mapsto Hom_{\mathbf{C}}(C,A) \]</li>
+<li>Opening the walls = finding an objectively creative subcategory $\mathbf{A}$ of $\mathbf{C}$</li>
+<li> Displaying extended wall perspectives = calculate the colimit $C$ of a creative diagram</li>
+<li>Evaluating the extended walls = try to understand $A$ via the isomorphism $C \simeq A$.</li>
+</ol>
+<p>(Actually, I first read about these seven categorical steps in another paper which might put a smile on your face: <a href="https://www.semanticscholar.org/paper/The-Yoneda-Path-to-the-Buddhist-Monk-Blend-Schorlemmer-Confalonieri/e5058938efde91c265d04592a6066e3aeac157e2">The Yoneda path to the Buddhist monk blend</a>.)</p>
+<p>Remains to know what a ‘creative’ subcategory is.</p>
+<blockquote><p>The creative moment comes in here: could we not find a subcategory<br>
+$\mathbf{A}$ of $\mathbf{C}$ such that the functor<br>
+\[<br>
+Yon|_{\mathbf{A}}~:~\mathbf{C} \rightarrow \mathbf{PSh}(\mathbf{A}) \qquad A \mapsto  @A|_{\mathbf{A}} \]<br>
+is still fully faithful? We call such a subcategory creative, and it is a major task in category theory to find creative categories which are as small as possible.
+</p></blockquote>
+<p>All the ingredients are here, but I had to read Peter Scholze’s blogpost before the penny dropped.</p>
+<p>Let’s try to view condensed sets as the result of a creative process.</p>
+<ol>
+<li>Exhibiting the open question: you are a topologist and want to understand a particular compact Hausdorff space $X$.</li>
+<li>Identifying the semiotic context: you are familiar with working in the category $\mathbf{Tops}$ of all topological spaces with continuous maps as morphisms.</li>
+<li>Finding the question’s critical sign: you want to know what differentiates your space $X$ from all other topological spaces.</li>
+<li>Identifying the concept’s walls: you can probe your space $X$ with continuous maps from other topological spaces. That is, you can consider the contravariant functor (or presheaf on $\mathbf{Tops}$)<br>
+\[<br>
+@X~:~\mathbf{Tops} \rightarrow \mathbf{Sets} \qquad Y \mapsto Cont(Y,X) \]<br>
+and Yoneda tells you that this functor, up to equivalence, determines the space $X$ upto homeomorphism.</li>
+<li>Opening the walls: <a href-="https://en.wikipedia.org/wiki/Tychonoff%27s_theorem">Tychonoff</a> tells you that  among all compact Hausdorff spaces there’s a class of pretty weird examples: inverse limits of finite sets (or a bit pompous: the pro-etale site of a point). These limits form a subcategory $\mathbf{ProF}$ of $\mathbf{Tops}$.</li>
+<li>Displaying extended wall perspectives: for every inverse limit $F \in \mathbf{ProF}$ (for ‘pro-finite sets’) you can look at the set $\mathbf{X}(F)=Cont(F,X)$ of all continuous maps from $F$ to $X$ (that is, all probes of $X$ by $F$) and this functor<br>
+\[<br>
+\mathbf{X}=@X|_{\mathbf{ProF}}~:~\mathbf{ProF} \rightarrow \mathbf{Sets} \qquad F \mapsto \mathbf{X}(F) \]<br>
+is a sheaf on the pre-etale site of a point, that is, $\mathbf{X}$ is the condensed set associated to $X$.</li>
+<li>Evaluating the extended walls: Clausen and Scholze observe that the assignment $X \mapsto \mathbf{X}$ embeds compact Hausdorff spaces fully faithful into condensed sets, so we can recover $X$ up to homeomorphism as a colimit from the condenset set $\mathbf{X}$. Or, in Mazzola’s terminology: $\mathbf{ProF}$ is a creative subcategory of $\mathbf{(cH)Tops}$ (all compact Hausdorff spaces).</li>
+</ol>
+<p>It would be nice if someone would come up with a new notion for me to understand Mazzola’s  other opus <a href="https://www.springer.com/gp/book/9783319644332">“The topos of music”</a> (now reprinted as a four volume series).</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting1.png" width="80%"><br>
+<img decoding="async" src="https://media.s-bol.com/Bl91NG1MBxX/847x1200.jpg" width="45%"><br>
 </center>
-<p>The implication $p \Rightarrow q$ is the largest cell $r$ such that $r \wedge p \leq q$, and the negation $\neg p$ stands for $p \Rightarrow 0$. With these operations, the full hexboard becomes a Heyting algebra.</p>
-<p>Now the fun part. Every filled area of the hexboard, bordered above and below by a string of strictly increasing cells from $0$ to $1$ is also a Heyting algebra, with the induced ordering, and with the logical operations defined similarly.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting2.png" width="70%"><br>
-</center>
-<p>Note that this mustn’t be a sub-Heyting algebra as the operations may differ. Here, we have a different value for $p \Rightarrow q$, and $\neg p$ is now $0$.</p>
-<p>If you’re in for an innocent “Where is Wally?”-type puzzle: $W = (\neg \neg p \Rightarrow p)$.</p>
-<p></p><center><br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting6.png"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting5.png" width="50%"></a><br>
-</center>
-<p>Click on the image to get the solution.</p>
-<p>The downsets in these posets can be viewed as the open sets of a finite topology, so these Heyting algebra structures come from the subobject classifier of a topos.</p>
-<p>There are more interesting toposes with subobject classifier determined by such hex-Heyting algebras.</p>
-<p>For example, the <a href="https://www.researchgate.net/publication/228614514_The_Topos_of_Triads">Topos of Triads</a> of Thomas Noll in music theory has as its subobject classifier the hex-Heyting algebra (with cell-values as in the paper):</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting3.png" width="50%"><br>
-</center>
-<p>Note to self: why not write a couple of posts on this topos?</p>
-<p>Another example: the category of all directed graphs is the presheaf topos of the two object category ($V$ for vertices, and $E$ for edges) with (apart from the identities) just two morphisms $s,t : V \rightarrow E$ (for start- and end-vertex of a directed edge).</p>
-<p>The subobject classifier $\Omega$ of this topos is determined by the two Heyting algebras $\Omega(E)$ and $\Omega(V)$ below.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/hexheyting4.png" width="90%"><br>
-</center>
-<p>These ‘hex-Heyting algebras’ are exactly what <a href="http://angg.twu.net/">Eduardo Ochs</a> calls ‘planar Heyting algebras’.</p>
-<p>Eduardo has a very informative <a href="http://angg.twu.net/math-b.html">research page</a>, containing slides and handouts of talks in which he tries to explain topos theory to “children” (using these planar Heyting algebras) including:</p>
-<ul>
-<li><a href="http://angg.twu.net/LATEX/2014sfc-slides2.pdf">Sheaves for children</a></li>
-<li><a href="http://angg.twu.net/LATEX/2017planar-has-1.pdf">Planar Heyting algebras for children</a></li>
-<li><a href="http://angg.twu.net/LATEX/2018vichy-video.pdf">Logic for children</a></li>
-<li><a href="http://angg.twu.net/LATEX/2021groth-tops-children.pdf">Grothendieck topologies for children</a></li>
-</ul>
-<p>Perhaps now is a good time to revive my old <a href="http://angg.twu.net/">sga4hipsters-project</a>.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexboards-and-heytings/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/scholzes-condensed-sets-and-mazzolas-path-to-creativity/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-10229 post type-post status-publish format-standard hentry category-books category-france category-stories entry">
+	</div><div class="post-8388 post type-post status-publish format-standard hentry category-books category-france category-geometry category-stories tag-bnp tag-douroux tag-gillot tag-grothendieck entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/chevalleys-circle-of-friends/">Chevalley’s circle of friends</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-4/">Grothendieck’s gribouillis (4)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 8, 2022 by lieven	</p>
+		Published July 19, 2019 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Last week, <a href="https://www.researchgate.net/profile/Danielle-Couty">Danielle Couty</a> ArXiVed her paper <a href="https://arxiv.org/abs/2201.13054">Friendly views on Claude Chevalley</a> (in French).</p>
-<p>From the abstract: “We propose to follow the itinerary of Claude Chevalley during the last twenty years of his life, through the words of Jacques Roubaud, Denis Guedj and Alexander Grothendieck. Our perspective is that of their testimonies filled with friendship.”</p>
-<p><a href="https://en.wikipedia.org/wiki/Claude_Chevalley">Claude Chevalley</a> was one of the founding fathers of Bourbaki. Two of the four pre-WW2 Bourbaki-congresses were held in “La Massoterie”, the Chevalley family domain in Chancay (see <a href="https://lievenlebruyn.github.io/neverendingbooks/wheres-bourbakis-escorial">this post</a>, update: later I learned from Liliane Beaulieu that the original house was destroyed by fire).</p>
-<p>In 1938 he left for Princeton and stayed there during the war, making it impossible to return to a position in France for a very long time. Only in 1957 he could return to Paris where he led a <a href="http://www.numdam.org/actas/SCC/">seminar</a> which proved to be essential for the development of algebraic groups and algebraic geometry.</p>
+			<p>Fortunately, there are a few certainties left in life:</p>
+<p>In spring, you might expect the next instalment of Connes’ and Consani’s quest for <a href="https://lievenlebruyn.github.io/neverendingbooks/archangel-gabriel-will-make-you-a-topos">Gabriel’s topos</a>. Here’s the latest: <a href="https://arxiv.org/abs/1905.03310">$\overline{\mathbf{Spec}(\mathbb{Z})}$ and the Gromov norm</a>.</p>
+<p>Every half year or so, Mochizuki’s circle-of-friends tries to create some buzz announcing the next IUTeich-workshop. I’ll spare you the link, if you are still interested, follow <a href="https://twitter.com/math_jin">math_jin</a> or <a href="https://twitter.com/iutabc_bot">IUTT_bot_math_jin</a> on Twitter.</p>
+<p>And then, there’s the never-ending story of <a href="https://lievenlebruyn.github.io/neverendingbooks/?s=gribouillis">Grothendieck’s griboullis</a>, kept alive by the French journalist and author Philippe Douroux.</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothGrib1.jpg"></p>
+<p>Here are some recent links:</p>
+<p><a href="https://www.lemonde.fr/sciences/article/2019/05/06/alexandre-grothendieck-une-mathematique-en-cathedrale-gothique_5459035_1650684.html">Alexandre Grothendieck : une mathématique en cathédrale gothique</a>, an article (in French) by Philippe Douroux in Le Monde, May 6th (behind paywall).</p>
+<p><a href="https://www.franceinter.fr/emissions/l-edito-carre/l-edito-carre-15-mai-2019">L’histoire étonnante des archives du mathématicien Alexandre Grothendieck</a>, an article (in French) on France Inter by Mathieu Vidar, based on info from Philippe Douroux.</p>
+<p><a href="https://www.franceinter.fr/emissions/la-tete-au-carre/la-tete-au-carre-10-juin-2019">Les archives mystérieuses de Alexandre Grothendieck</a>, a podcast of a broadcast on France Inter on June 10th. Interesting interview (in French) with Philippe Douroux and the French mathematician <a href="http://perso.ens-lyon.fr/ghys/home/">Etienne Ghys</a> (with a guest appearance by Luc Illusie).</p>
+<p><a href="https://elpais.com/elpais/2019/05/11/album/1557598548_352132.html?id_externo_rsoc=FB_CM#foto_gal_2">El enigmático legado de un genio de las matemáticas</a>, an article (in Spanish) in El Pais, May 13th, with 8 photos of some of the Gribouillis. The two pictures in this post are taken from this article.</p>
+<p>So, what’s the latest on the 70.000+ pages left by Grothendieck?</p>
+<p>As far as i know, the Mormoiron part of the gribouillis is still at the University of Montpellier, and has been made available online at the <a href="https://grothendieck.umontpellier.fr/archives-grothendieck/">Grothendieck archives</a>.</p>
+<p>The Lasserre part of the gribouillis is still in a cellar in Paris’ Saint-Germain-des-Prés, belonging to <a href="http://www.alainbrieux.com/">Jean-Bernard Gillot</a>. The French national library cannot take possession of the notes before a financial agreement is reached with Grothendieck’s children (French law does not allow children to be disinherited).</p>
+<p>And there’s a dispute about the price to be paid. The notes were estimated at 45.000 Euros, but some prefer to believe that they may be worth several millions of dollars.</p>
+<p>It all depends on their mathematical content.</p>
+<p>Unfortunately, pictures claimed to be of the Lasserre notes (such as the one above) are in fact from the Mormoiron/Montpellier notes, which do indeed contain interesting mathematics.</p>
+<p>But, it is very unlikely that the Lasserre notes contain (math) surprises. Probably, most of them look like this one</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothGrib2.jpg"></p>
+<p>endless lists of people deported by the Nazis to extermination camps in WW2.</p>
+<p>Or, as Philippe Douroux is quoted in the El Pais piece: “I think it’s a treasure, maybe not a mathematical one, but a human one. It’s a descent into the hell of one the best organised brains in the world.”</p>
 <p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/CChevalley.png" width="60%"><br>
-Picture from <a href="https://www.ocf.berkeley.edu/~lekheng/interviews/ClaudeChevalley.pdf">N. Bourbaki, an interview with C. Chevalley</a><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/GrothFilm"><br>
 </center>
-<p>The Couty paper focusses on the post-1968 period in which Chevalley distanced himself from Bourbaki (some of its members, he thought, had become ‘mandarins’ and ‘reactionaires’), became involved with the ecological movement ‘Survivre et vivre’ and started up the maths department of a new university at Vincennes.</p>
-<p>The paper is based on the recollections of three of his friends.</p>
-<p>1. <a href="https://en.wikipedia.org/wiki/Jacques_Roubaud">Jacques Roubaud</a> is a French poet, writer and mathematician.</p>
-<p>On this blog you may have run into Roubaud as the inventor of <a href="https://lievenlebruyn.github.io/neverendingbooks/according-to-groth-iv-22">Bourbaki’s death announcement</a>, and the writer of the book <a href="https://lievenlebruyn.github.io/neverendingbooks/on-categories-go-and-the-book-in">with title $\in$</a>.</p>
-<p>He’s also a member of <a href="https://en.wikipedia.org/wiki/Oulipo">Oulipo</a>, a loose gathering of (mainly) French-speaking writers and mathematicians. Famous writers such as <a href="https://en.wikipedia.org/wiki/Georges_Perec">Georges Perec</a> and <a href="https://en.wikipedia.org/wiki/Italo_Calvino">Italo Calvino</a> were also Oulipo-members (see also <a href="https://lievenlebruyn.github.io/neverendingbooks/oulipos-use-of-the-tohoku-paper">Ouilpo’s use of the Tohoku paper</a>).</p>
-<p>Chevalley introduced Roubaud (and others) to the game of Go. From Couty’s paper this quote from Roubaud (G-translated):</p>
-<p>“. . . it turns out that he had learned to play go in Japan and then, in Paris, he could not find a player […] I played go with him […] and then at a certain moment , we thought, <a href="https://www.persee.fr/authority/41466">Pierre Lusson</a> and myself, it would still be good to create circumstances such that Chevalley could have players. And so, we had a lot of ambition, we said to ourselves: “We’re going to write a treatise on go, and then lots of people will start playing go”. »</p>
-<p>The resulting Go-book is <a href="https://wakefieldpress.com/lusson_go.html">A short treatise inviting the reader to discover the subtle art of Go</a>. Here’s Georges Perec (left) and Jacques Roubaud playing a game.</p>
-<p></p><center><br>
-<img decoding="async" src="https://textualites.files.wordpress.com/2015/11/perec_roubaud_go.jpg" width="100%"><br>
-Picture from <a href="https://textualites.wordpress.com/2015/11/25/petit-traite-invitant-a-la-decouverte-de-lart-subtil-du-go/">Petit traite invitant a la decouverte de l’art subtil du Go</a><br>
-</center>
-<p>2. <a href="https://en.wikipedia.org/wiki/Denis_Guedj">Denis Guedj</a> was a French novelist, mathematician and historian of science professor, perhaps best known for his book <a href="https://www.amazon.co.uk/Parrots-Theorem-Denis-Guedj/dp/0312280556/">The Parrot’s Theorem</a>.</p>
-<p>In May 1968, Guedj was a PhD-student of <a href="https://en.wikipedia.org/wiki/Jean-Paul_Benz%C3%A9cri">Jean-Paul Benzecri</a> (the one defining God as the Alexandroff compactification of the univers), working in the building where ‘Le Comité de Grève’ installed itself. Here he met Chevalley. A Guedj-quote from Couty’s paper (G-translated):</p>
-<p>“Claude Chevalley was one of the three professors of the Faculty of Science to commit himself totally to the adventure until the end, occupying the premises with the students on the Quai Saint-Bernard […] and sleeping there frequently . That’s where I met him.</p>
-<p>We had taken possession of this universe which until then had only been a place of study and knowledge, and which, in the mildness of this month of May, had become a place of life, of a life wonderfully exhilarating. The college was ours. At night we walked down the aisles yet? lined with tall trees, entered the empty lecture halls, slept under the stars. Needless to say that at the beginning of the school year, in the fall of 1968, it was impossible for us to find our place in these undressed spaces from which the magic had withdrawn. »</p>
-<p></p><center><br>
-<img decoding="async" src="https://www.letudiant.fr/static/uploads/mediatheque/EDU_EDU/1/2/26612-guedj-denis-credit-s-de-tarle-580x310.jpg" width="85%"><br>
-Picture from <a href="https://www.letudiant.fr/educpros/actualite/deces-de-l-ecrivain-denis-guedj.html">Décès de l’écrivain et universitaire Denis Guedj</a><br>
-</center>
-<p>In June 2008, Guedj was one of the guests at the special edition of France Culture on the occasion of Grothendieck’s 80th birthday, <a href="http://www.fabriquedesens.net/Autour-d-Alexandre-Grothendieck">Autour d’Alexandre Grothendieck</a>.</p>
-<p>3. <a href="https://en.wikipedia.org/wiki/Alexander_Grothendieck">Alexander Grothendieck</a>, mathematician and misogynist, deified by some of today’s ‘mandarins’.</p>
-<p>The paper by Danielle Couty may shed additional light on Grothendieck’s withdrawal from Bourbaki and mathematics as a whole. A G-translated Grothendieck quote from the paper:</p>
-<p>“It was Chevalley who was one of the first, with Denis Guedj whom I also met through <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-3">Survivre</a>, to draw my attention to this ideology (they called it “meritocracy” or a name like that), and what there was in her of violence, of contempt. It was because of that, Chevalley told me […] that he could no longer bear the atmosphere in Bourbaki and had stopped setting foot there. »</p>
-<p>Claude Chevalley stayed at Vincennes until his retirement in 1978, he died on June 28th 1984.</p>
+<p>The film made by Catherine Aira and Yves Le Pestipon “Alexandre Grothendieck: On the Paths of a Genius” (on the quest for G’s last hideout in the French Pyrenees) can now be watched on YouTube (with English subtitles)</p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/zJnboQ_5-8c" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/chevalleys-circle-of-friends/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-4/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-10179 post type-post status-publish format-standard hentry category-books category-france category-geometry category-math category-rants category-stories tag-bourguignon tag-connes tag-grothendieck tag-lafforgue tag-schneps tag-topos-theory tag-villani entry">
+	</div><div class="post-8250 post type-post status-publish format-standard hentry category-books category-geometry category-noncommutative category-number-theory tag-connes tag-dessin-denfant tag-grothendieck tag-moonshine tag-noncommutative-geometry tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-stuff/">Grothendieck stuff</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/rh-and-the-ishango-bone/">RH and the Ishango bone</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 30, 2022 by lieven	</p>
+		Published December 8, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>January 13th, Gallimard published Grothendieck’s text <a href="https://www.gallimard.fr/Catalogue/GALLIMARD/Tel/Recoltes-et-Semailles-I-II#">Recoltes et Semailles</a> in a fancy box containing two books.</p>
+			<p>“She simply walked into the pond in Kensington Gardens Sunday morning and drowned herself in three feet of water.”</p>
+<p>This is the opening sentence of <a href="http://kasmana.people.cofc.edu/MATHFICT/mfview.php?callnumber=mf1120">The Ishango Bone</a>, a novel by Paul Hastings Wilson. It (re)tells the story of a young mathematician at Cambridge, Amiele, who (dis)proves the Riemann Hypothesis at the age of 26, is denied the Fields medal, and commits suicide.</p>
+<p>In his <a href="http://kasmana.people.cofc.edu/MATHFICT/mfview.php?callnumber=mf1120">review of the novel on MathFiction</a>, Alex Kasman casts he story in the 1970ties, based on the admission of the first female students to Trinity.</p>
+<p>More likely, the correct time frame is in the first decade of this century. On page 121 Amiele meets Alain Connes, said to be a “past winner of the Crafoord Prize”, which Alain obtained in 2001. In fact, noncommutative geometry and its interaction with quantum physics plays a crucial role in her ‘proof’.</p>
 <p></p><center><br>
-<img decoding="async" src="https://ec56229aec51f1baff1d-185c3068e22352c56024573e929788ff.ssl.cf1.rackcdn.com/attachments/large/4/3/9/009916439.jpg" width="40%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ishangobone.jpg" width="70%"><br>
 </center>
-<p>Here’s a G-translation of Gallimard’s blurb:</p>
-<p>“Considered the mathematical genius of the second half of the 20th century, Alexandre Grothendieck is the author of Récoltes et semailles, a kind of “monster” of more than a thousand pages, according to his own words. The mythical typescript, which opens with a sharp criticism of the ethics of mathematicians, will take the reader into the intimate territories of a spiritual experience after having initiated him into radical ecology.</p>
-<p>In this literary braid, several stories intertwine, “a journey to discover a past; a meditation on existence; a picture of the mores of a milieu and an era (or the picture of the insidious and implacable shift from one era to another…); an investigation (almost police at times, and at others bordering on the swashbuckling novel in the depths of the mathematical megapolis…); a vast mathematical digression (which will sow more than one…); […] a diary ; a psychology of discovery and creation; an indictment (ruthless, as it should be…), even a settling of accounts in “the beautiful mathematical world” (and without giving gifts…)”.”</p>
-<p>All literary events, great or small, are cause for the French to fill a radio show.</p>
-<p>January 21st, <a href="https://www.franceinter.fr/emissions/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-vendredi-21-janvier-2022"> ‘Le grand entretien’ on France Inter</a> invited <a href="https://en.wikipedia.org/wiki/C%C3%A9dric_Villani">Cedric Villani</a> and <a href="https://en.wikipedia.org/wiki/Jean-Pierre_Bourguignon">Jean-Pierre Bourguignon</a> to talk about Grothendieck’s influence on mathematics (h/t <a href="http://www-lmpa.univ-littoral.fr/~stubbe/">Isar Stubbe</a>).</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/gZfkNlooqLw?start=726" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>The embedded YouTube above starts at 12:06, when Bourguignon describes Grothendieck’s main achievements.</p>
-<p>Clearly, he starts off with the notion of schemes which, he says, proved to be decisive in the further development of algebraic geometry. Five years ago, I guess he would have continued mentioning <a href="https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem">FLT</a> and other striking results, impossible to prove without scheme theory.</p>
-<p>Now, he goes on saying that Grothendieck laid the basis of topos theory (“to define it, I would need not one minute and a half but a year and a half”), which is only now showing its first applications.</p>
-<p>Grothendieck, Bourguignon goes on, was the first to envision the true potential of this theory, which we should take very seriously according to people like Lafforgue and Connes, and which will have applications in fields far from algebraic geometry.</p>
-<p>Topos20 is spreading <a href="https://lievenlebruyn.github.io/neverendingbooks/huawei-and-topos-theory">rapidly</a> among French mathematicians. We’ll have to await further results before Topos20 will become a pandemic.</p>
-<p>Another interesting fragment starts at 16:19 and concerns <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis">Grothendieck’s gribouillis</a>, the 50.000 pages of scribblings found in Lasserre after his death.</p>
-<p>Bourguignon had the opportunity to see them some time ago, and when asked to describe them he tells they are in ‘caisses’ stacked in a ‘libraire’.</p>
-<p>Here’s a picture of these crates taken by <a href="https://en.wikipedia.org/wiki/Leila_Schneps">Leila Schneps</a> in Lasserre around the time of Grothendieck’s funeral.</p>
+<p>The <a href="https://en.wikipedia.org/wiki/Ishango_bone">Ishango artefact</a> only appears in the Coda to the book. There are a number of theories on the nature and grouping of the scorings on the bone. In one column some people recognise the numbers 11, 13, 17 and 19 (the primes between 10 and 20).</p>
+<p>In the book, Amiele remarks that the total number of lines scored on the bone (168) “happened to be the exact total of all the primes between 1 and 1000” and “if she multiplied 60, the total number of lines in one side column, by 168, the grand total of lines, she’d get 10080,…,not such a far guess from 9592, the actual total of primes between 1 and 100000.” (page 139-140)</p>
+<p>The bone is believed to be more than 20000 years old, prime numbers were probably not understood until about 500 BC…</p>
 <p></p><center><br>
-<img decoding="async" src="http://matrix.cmi.ua.ac.be/DATA3/Boxes2.jpg" width="100%"><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/ishango4.gif"><br>
 </center>
-<p>If you want to know what’s in these notes, and how they ended up at that place in Paris, you might want to read <a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis-2">this</a> and <a href="https://lievenlebruyn.github.io/neverendingbooks/where-are-grothendiecks-writings-2">that</a> post.</p>
-<p>If Bourguignon had to consult these notes at the Librairie Alain Brieux, it seems that there is no progress in the negotiations with Grothendieck’s children to make them public, or at least accessible.</p>
+<p>More interesting than these speculations on the nature of the Ishango bone is the description of the tools Amiele thinks to need to tackle the Riemann Hypothesis:</p>
+<p>“These included algebraic geometry (which combines commutative algebra with the language and problems of geometry); noncommutative geometry (concerned with the geometric approach to associative algebras, in which multiplication is not commutative, that is, for which $x$ times $y$ does not always equal $y$ times $x$); quantum field theory on noncommutative spacetime, and mathematical aspects of quantum models of consciousness, to name a few.” (page 115)</p>
+<p>The breakthrough came two years later when Amiele was giving a lecture on Grothendieck’s <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">dessins d’enfant</a>.</p>
+<p>“Dessin d’enfant, or ‘child’s drawing’, which Amiele had discovered in Grothendieck’s work, is a type of graph drawing that seemed technically simple, but had a very strong impression on her, partly due to the familiar nature of the objects considered. (…) Amiele found subtle arithmetic invariants associated with these dessins, which were completely transformed, again, as soon as another stroke was added.” (page 116)</p>
+<p>Amiele’s ‘disproof’ of RH is outlined on pages 122-124 of “The Ishango Bone” and is a mixture of recognisable concepts and ill-defined terms.</p>
+<p>“Her final result proved that Riemann’s Hypothesis was false, a zero must fall to the east of Riemann’s critical line whenever the zeta function of point $q$ with momentum $p$ approached the aelotropic state-vector (this is a simplification, of course).” (page 123)</p>
+<p>More details are given in a footnote:</p>
+<p>“(…) a zero must fall to the east of Riemann’s critical line whenever:</p>
+<p>\[<br>
+\zeta(q_p) = \frac{( | \uparrow \rangle + \Psi) + \frac{1}{2}(1+cos(\Theta))\frac{\hbar}{\pi}}{\int(\Delta_p)} \]</p>
+<p>(…) The intrepid are invited to try the equation for themselves.” (page 124)</p>
+<p>Wilson’s “The Ishango Bone” was published in 2012. A fair number of topics covered (the Ishango bone, dessin d’enfant, Riemann hypothesis, quantum theory) also play a prominent role in the 2015 paper/story by Michel Planat <a href="https://arxiv.org/abs/1503.02677">“A moonshine dialogue in mathematical physics”</a>, but this time with additional story-line: <a href="https://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a>…</p>
+<p>Such a paper surely deserves a separate post.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/moonshinedialogue.gif"><br>
+</center>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendieck-stuff/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/rh-and-the-ishango-bone/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8224 post type-post status-publish format-standard hentry category-art category-books category-math tag-duchamp tag-godel tag-hilbert tag-picasso tag-princet entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mathematician-of-cubism/">the mathematician of cubism</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published December 1, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><a href="http://kasmana.people.cofc.edu/MATHFICT/mfview.php?callnumber=mf685">“Pythagorean Crimes”</a> by Tefcros Michaelides is a murder mystery set at the beginning of the 20th century. It starts with Hilbert’s address at the 1900 ICM in Paris (in which he gives his list of problems, such as the 2nd, his program for a finitistic proof of the consistency of the axioms of arithmetic) and ends in the early 1930ties (perhaps you can by now already guess which theorem will play a crucial role in the plot?).</p>
+<p>It depicts beautifully daily (or better, nightly) life in mathematical and artistic circles, especially in Paris between 1900 and 1906.</p>
+<p>Bricard, Caratheodory, Dedekind, Dehn, De la Vallee-Poussin, Frege, Godel, Hadamard, Hamel, Hatzidakis, Hermite, Hilbert, Klein, Lindemann, Minkowski, Peano, Poincare, Reynaud, Russell and Whitehead all make a brief appearance, as do Appollinaire, Casagemas, Cezanne, Degas, Derain, Max Jacob, Jacobides, Lumiere, Matisse, Melies, Pallares, Picasso, Renoir, Salmon, Toulouse-Lautrec, Utrillo, Zola.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/PythagoreanCrimes.jpg" width="70%"><br>
+</center>
+<p>Both lists contain names I had never heard of. But the biggest surprise, to me, was to discover the name of <a href="https://en.wikipedia.org/wiki/Maurice_Princet">Maurice Princet</a>,  “le mathématicien du cubisme”.</p>
+<p>Princet (1875-1973) was a mathematician who frequented the group around Pablo Picasso at the <a href="https://en.wikipedia.org/wiki/Le_Bateau-Lavoir">Bateau-Lavoir</a> in Montmartre (at least until 1907 when his wife left him for the painter Derain).</p>
+<p>Princet introduced the group to the works of Poincare and the concept of the 4-th dimension. He gave Picasso the book “Traité élémentaire de géométrie à quatre dimensions” by Jouffret, describing hyper-cubes and other polyhedra in 4 dimensions and ways to project them dowm to the 2 dimensions of the canvas.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Jouffret.gif" width="70%"><br>
+</center>
+<p>This book appears to have been influential in the genesis of Picasso’s <a href="https://en.wikipedia.org/wiki/Les_Demoiselles_d%27Avignon">Les Demoiselles d’Avignon</a> (the painting also appears, in an unfinished state, in “Pythagorean Crimes”).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/PicassoAvignon.jpg" width="70%"><br>
+</center>
+<p>Some other painters tried to capture movement with projections from the 4-th dimension. A nice example is <a href="https://en.wikipedia.org/wiki/Nude_Descending_a_Staircase,_No._2">Nude descending a staircase</a> by Marcel Duchamp (mostly known for his urinoir…).</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/DuchampNude.jpg" width="70%"><br>
+</center>
+<p>Maurice Princet loved to get the artists interested in the new views on space. Duchamp told Pierre Cabanne, “We weren’t mathematicians at all, but we really did believe in Princet”.</p>
+<p>I don’t know whether Duchamp liked Princet’s own attempts at painting. Here’s a cubistic work by Maurice Princet himself.</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/PrincetCube.jpg" width="70%"><br>
+</center>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mathematician-of-cubism/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-8129 post type-post status-publish format-standard hentry category-books category-noncommutative tag-connes tag-dixmier tag-grothendieck tag-motif tag-quantum tag-topos entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/archangel-gabriel-will-make-you-a-topos/">Archangel Gabriel will make you a topos</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published February 23, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>No kidding, this is the final sentence of <a href="https://www.odilejacob.fr/catalogue/sciences/mathematiques/spectre-d-atacama_9782738141361.php">Le spectre d’Atacama</a>, the second novel by Alain Connes (written with  Danye Chéreau (IRL Mrs. AC) and his former Ph.D. advisor <a href="https://en.wikipedia.org/wiki/Jacques_Dixmier">Jacques Dixmier</a>).<br>
+</p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/spectreConnes.jpg"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/quantiqueConnes.jpg"><br>
+</center>
+<p>The book has a promising start. Armand Lafforet (IRL AC) is summoned by his friend Rodrigo to the Chilean observatory <a href="http://www.almaobservatory.org/en/home/">Alma</a> in the <a href="https://en.wikipedia.org/wiki/Atacama_Large_Millimeter_Array">Altacama desert</a>. They have observed a mysterious spectrum, and need his advice.</p>
+<p>Armand drops everything and on the flight he lectures the lady sitting next to him on proofs by induction (breaking up chocolate bars), and recalls a recent stay at the <a href="https://en.wikipedia.org/wiki/La_Trappe_Abbey">La Trappe Abbey</a>, where he had an encounter with (the ghost of) Alexander Grothendieck, who urged him to ‘Follow the motif!’.</p>
+<p>“Comment était-il arrivé là? Il possédait surement quelques clés. Pourquoi pas celles des <a href="https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Clefsummary.pdf">songes</a>?” (How did he get<br>
+ there? Surely he owned some keys, why not those of our dreams?)</p>
+<p>A few pages further there’s this on the notion of <a href="https://en.wikipedia.org/wiki/Topos">topos</a> (my attempt to translate):</p>
+<p>“The notion of space plays a central role in mathematics. Traditionally we represent it as a set of points, together with a notion of neighborhood that we call a ‘topology’. The universe of these new spaces, ‘toposes’, unveiled by Grothendieck, is marvellous, not only for the infinite wealth of examples (it contains, apart from the ordinary topological spaces, also numerous instances of a more combinatorial nature) but because of the totally original way to perceive space: instead of appearing on the main stage from the start, it hides backstage and manifests itself as a ‘deus ex machina’, introducing a variability in the theory of sets.”</p>
+<p>So far, so good.</p>
+<p>We have a mystery, tidbits of mathematics, and allusions left there to put a smile on any Grothendieck-aficionado’s face.</p>
+<p>But then, upon arrival, the story drops dead.</p>
+<p>Rodrigo has been taken to hospital, and will remain incommunicado until well in the final quarter of the book.</p>
+<p>As the remaining astronomers show little interest in Alain’s (sorry, Armand’s) first lecture, he decides to skip the second, and departs on a hike to the ocean. There, he takes a genuine sailing ship in true <a href="https://en.wikipedia.org/wiki/Jules_Verne">Jules Verne</a> style to the <a href="https://en.wikipedia.org/wiki/The_Lighthouse_at_the_End_of_the_World">lighthouse at he end of the world</a>.</p>
+<p>All this drags on for at least half a year in time, and two thirds of the book’s length. We are left in complete suspense when it comes to the mysterious Atacama spectrum.</p>
+<p>Perhaps the three authors deliberately want to break with existing conventions of story telling?</p>
+<p>I had a similar feeling when reading their first novel <a href="https://www.odilejacob.fr/catalogue/sciences/mathematiques/theatre-quantique_9782738129833.php">Le Theatre Quantique</a>. Here they spend some effort to flesh out their heroine, Charlotte, in the first part of the book. But then, all of a sudden, their main character is replaced by a detective, and next by a computer.</p>
+<p>Anyway, when Armand finally reappears at the IHES the story picks up pace.</p>
+<p>The trio (Armand, his would-be-lover Charlotte, and Ali Ravi, Cern’s computer guru) convince <a href="https://en.wikipedia.org/wiki/CERN">CERN</a> to sell its main computer to an American billionaire with the (fake) promise of developing a quantum computer. Incidentally, they somehow manage to do this using Charlotte’s history with that computer (for this, you have to read ‘Le Theatre Quantique’).</p>
+<p>By their quantum-computing power (Shor and quantum-encryption pass the revue) they are able to decipher the Atacame spectrum (something to do with primes and zeroes of the zeta function), send coded messages using quantum entanglement, end up in the Oval Office and convince the president to send a message to the ‘Riemann sphere’ (another fun pun), and so on, and on.</p>
+<p>The book ends with a twist of the classic tale of the mathematician willing to sell his soul to the devil for a (dis)proof of the Riemann hypothesis:</p>
+<p>After spending some time in purgatory, the mathematician gets a meeting with God and asks her <strong>the</strong> question “Is the Riemann hypothesis true?”.</p>
+<p>“Of course”, God says.</p>
+<p>“But how can you know that all non-trivial zeroes of the zeta function have real part 1/2?”, Armand asks.</p>
+<p>And God replies:</p>
+<p>“Simple enough, I can see them all at once. But then, don’t forget I’m God. I can see the disappointment in your face, yes I can read in your heart that you are frustrated, that you desire an explanation…</p>
+<p>Well, we’re going to fix this. I will call archangel Gabriel, the angel of geometry, he will make you a topos!”</p>
+<p>If you feel like running to the nearest Kindle store to buy “Le spectre d’Atacama”, make sure to opt for a package deal. It is impossible to make heads or tails of the story without reading “Le theatre quantique” first.</p>
+<p>But then, there are worse ways to spend an idle week than by binge reading Connes…</p>
+<p><strong>Edit</strong> (February 28th). A short video of Alain Connes explaining ‘Le spectre d’Atacama’ (in French)</p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qPA5DywLFeI" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+</center>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/archangel-gabriel-will-make-you-a-topos/#comments">2 Comments</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -306,7 +419,7 @@ Picture from <a href="https://www.letudiant.fr/educpros/actualite/deces-de-l-ecr
 <span aria-current="page" class="page-numbers current">6</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/books/page/7/">7</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/books/page/16/">16</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/books/page/10/">10</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/books/page/7/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -322,7 +435,7 @@ Picture from <a href="https://www.letudiant.fr/educpros/actualite/deces-de-l-ecr
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">10179</span>
+        <span class="ssp-id" style="display:none">8129</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

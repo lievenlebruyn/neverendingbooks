@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,125 +147,191 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>featured</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-240 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-cryptography tag-puzzle tag-rationality entry">
+	<div class="post-24 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-simples tag-wordpress entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/tori-crypto-diffie-hellman/">tori &amp; crypto : Diffie-Hellman or GCHQ?</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/">Hexagonal Moonshine (3)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 3, 2008 by lieven	</p>
+		Published July 13, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="http://www.cs.biu.ac.il/~kunyav/">Boris Kunyavskii</a> arXived the paper <a href="http://arxiv.org/abs/0712.4061">Algebraic tori – thirty years after</a> dedicated to the 80th anniversary of V. E. Voskresenskii.  The goal is to give an overview of results of V. E. Voskresenskii on arithmetic and birational properties of algebraic tori which culminated in his monograph “Algebraic Tori” published in Russian 30 years ago. As Ive worked on this stuff a long time ago I glanced through the paper and it contains a nice summary of the work of V.E. Voskresenskii, and later of Jean-Louis Colliot-Thelene, Jean-Jacques Sansuc and David Saltman. To my surprise I also made a guest-appearance and even seem to have a conjecture (??!!). Fortunately the ‘conjecture’ turned out to be correct as was <a href="http://arxiv.org/abs/math/9907168">proved</a> by Nicole Lemire and Martin Lorenz. But a much bigger surprise (at least to me) is contained in the final section of the paper where applications of (stable) rationality of certain tori are given to primality testing and public key cryptography!</p>
-<blockquote><p>In [GPS]<br>
-the authors propose to use a similar idea of compression for using tori<br>
-in an even more recent cryptographic protocol (so-called pairing-based<br>
-cryptography). It is interesting to note that the efficiency (compression factor) of the above mentioned cryptosystems heavily depends on<br>
-rationality of tori under consideration (more precisely, on an explicit<br>
-rational parameterization of the underlying variety). As the tori used<br>
-by Rubin and Silverberg are known to be stably rational, the seemingly abstract question on rationality of a given stably rational torus<br>
-is moving to the area of applied mathematics. The fi&#129;rst challenging<br>
-problem here is to obtain an explicit rational parameterization of the<br>
-8-dimensional torus $T_{30} $ , deïfined over a fi&#129;nite fi&#129;eld k and splitting over<br>
-its cyclic extension L of degree 30. </p>
-<p>This is a particular case of a problem posed by Voskresenskii [Vo77,<br>
-Problem 5.12] 30 years ago. Let us hope that we will not have to wait<br>
-another 30 years for answering this question on a degree 30 extension.</p></blockquote>
-<p>That’s all it takes to get me seriously side-tracked… so the last couple of hours I’ve been reading up on this connection between tori and cryptography. I will spend a couple of posts on these beautiful results. The latest seems to be that, while rationality of $T_{30} $ is still unknown, one can use an explicit stable-rationality description of it to get a better bound than the XTR-system (the system corresponding to the torus $T_{6} $) which in turn is better than the LUC-system (corresponding to $T_2 $), which is turn is twice as efficient as the <a href="http://en.wikipedia.org/wiki/Diffie-Hellman">Diffie-Hellman key exchange system</a>… So let us start gently with the latter one…</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/diffiehellman.jpg" style="float:left;margin-right:10px;"> Whitfield Diffie (r.) and Martin Hellman (m.) published in 1976 their public key-exchange system. Take a large prime power $q=p^N $, make it public and consider the finite field $\mathbb{F}_q $ which is known to have a cyclic group of units $\mathbb{F}^*_q $ of order $q-1 $. Now, take $g $ to be an element in it of large order (preferable a generator but that isnt necessary) and also make this element public.</p>
-<p>Now choose a random integer $a $ (your <strong>hidden secret</strong>) and compute the element $g^a \in \mathbb{F}_q $ and publicize this element. Suppose someone else published his/her element $g^b $ constructed from his/her secret integer $b $ then both you and this other person can compute from the published data and their secret numbers the element (the <strong>shared key</strong>)</p>
-<p>$g^{ab}=(g^b)^a = (g^a)^b $</p>
-<p>(because you know $a $ and the published $g^b $ and your correspondent knows $b $ and the published $g^a $) but <strong>nobody else can compute it</strong> from the public-available data only because discrete logarithms cannot be feasibly computed in the group $\mathbb{F}_q^* $. Hellman suggests to call this system the Diffie-Hellman-Merkl key-exchange (via <a href="http://www.livinginternet.com/i/is_crypt_pkc_inv.htm">this link</a>)</p>
-<blockquote><p>The first researchers to discover and publish the concepts of PKC were Whitfield Diffie and Martin Hellman from Stanford University, and Ralph Merkle from the University of California at Berkeley. As so often happens in the scientific world, the two groups were working independently on the same problem — Diffie and Hellman on public key cryptography and Merkle on public key distribution — when they became aware of each other’s work and realized there was synergy in their approaches. In Hellman’s words: “We each had a key part of the puzzle and while it’s true one of us first said X, and another of us first said Y, and so on, it was the combination and the back and forth between us that allowed the discovery.”</p></blockquote>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/williamson.jpg" style="float:right;margin-left:10px;"> And that was the full story until 1997. In December, 1997, it was revealed that researchers at the <a href="http://www.gchq.gov.uk/">GCHQ</a> organization did some work in the early 1970’s in the field of “non-secret encryption”. The people involved are <a href="http://en.wikipedia.org/wiki/James_H._Ellis">James Ellis</a>, <a href="http://en.wikipedia.org/wiki/Clifford_Cocks">Clifford Cocks</a> and <a href="http://en.wikipedia.org/wiki/Malcolm_Williamson_%28cryptographer%29">Malcolm Williamson (r.)</a>.</p>
-<p><a href="http://www.cesg.gov.uk/site/publications/media/ellis.pdf">Here</a> is a note by Ellis on his recollection of the history of ‘Non-secret encryption” :</p>
-<blockquote><p>Cryptography is a most unusual science. Most professional scientists aim to be the first to publish their work,<br>
-because it is through dissemination that the work realises its value. In contrast, the fullest value of cryptography<br>
-is realised by minimising the information available to potential adversaries. Thus professional cryptographers<br>
-normally work in closed communities to provide sufficient professional interaction to ensure quality while<br>
-maintaining secrecy from outsiders. Revelation of these secrets is normally only sanctioned in the interests<br>
-of historical accuracy after it has been demonstrated clearly that no further benefit can be obtained from<br>
-continued secrecy. <br>
-In keeping with this tradition it is now appropriate to tell the story of the invention and development within<br>
-CESG of non-secret encryption (NSE) which was our original name for what is now called PKC. The task of writing<br>
-this paper has devolved on me because NSE was my idea and I can therefore describe these early developments from<br>
-personal experience. No techniques not already public knowledge, or specific applications of NSE will be mentioned…</p></blockquote>
-<p>The once secret notes of Williamson are also available. <a href="http://www.mirrors.wiretapped.net/security/info/reference/cesg-publications/History/secenc.pdf">NON-SECRET ENCRYPTION USING A FINITE FIELD<br>
-by M J Williamson, 21 January 1974</a> and <a href="http://www.fi.muni.cz/usr/matyas/lecture/paper3.pdf">THOUGHTS ON CHEAPER NON-SECRET ENCRYPTION<br>
-M J Williamson, 10 August 1976</a>.</p>
+			<p>Hexagons keep on popping up in the representation theory of the modular group and its close associates. We have seen <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">before</a> that singularities in 2-dimensional representation varieties of the three string braid group $B_3 $ are ‘clanned together’ in hexagons and <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=22">last time</a> Ive mentioned (in passing) that the representation theory of the modular group is controlled by the double quiver of the extended Dynkin diagram $\tilde{A_5} $, which is an hexagon…</p>
+<p>Today we’re off to find representations of the extended modular group $\tilde{\Gamma} = PGL_2(\mathbb{Z}) $, which is obtained by adding to the modular group (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=23">this post</a> for a proof of generation)</p>
+<p>$\Gamma = \langle U=\begin{bmatrix} 0 &amp; -1 \\\ 1 &amp; 0 \end{bmatrix},V=\begin{bmatrix} 0 &amp; 1 \\\ -1 &amp; 1 \end{bmatrix} \rangle $ the matrix $R=\begin{bmatrix} 0 &amp; 1 \\\ 1 &amp; 0 \end{bmatrix} $</p>
+<p>In terms of generators and relations, one easily verfifies that</p>
+<p>$\tilde{\Gamma} = \langle~U,V,R~|~U^2=R^2=V^3=(RU)^2=(RV)^2=1~\rangle $</p>
+<p>and therefore $\tilde{\Gamma} $ is the <a href="http://unapologetic.wordpress.com/2007/03/03/amalgamated-free-products/">amalgamated free product</a> of the <a href="http://en.wikipedia.org/wiki/Dihedral_group">dihedral groups</a> $D_2 $ and $D_3 $ over their common subgroup $C_2 = \langle~R~\rangle $, that is</p>
+<p>$\tilde{\Gamma} = \langle U,R | U^2=R^2=(RU)^2=1 \rangle \ast_{\langle R | R^2=1 \rangle} \langle V,R | V^3=R^2=(RV)^2=1 \rangle = D_2 \ast_{C_2} D_3 $</p>
+<p>From this description it is easy to find all n-dimensional $\tilde{\Gamma} $-representations $V $ and relate them to quiver-representations. $D_2 = C_2 \times C_2 $ and hence has 4 1-dimensonal simples $S_1,S_2,S_3,S_4 $. Restricting $V\downarrow_{D_2} $ to the subgroup $D_2 $ it decomposes as</p>
+<p>$V \downarrow_{D_2} \simeq S_1^{\oplus a_1} \oplus S_2^{\oplus a_2} \oplus S_3^{\oplus a_3} \oplus S_4^{\oplus a_4} $ with $a_1+a_2+a_3+a_4=n $</p>
+<p>Similarly, because $D_3=S_3 $ has two one-dimensional representations $T,S $ (the trivial and the sign representation) and one simple 2-dimensional representation $W $, restricting $V $ to this subgroup gives a decomposition</p>
+<p>$V \downarrow_{D_3} \simeq T^{b_1} \oplus S^{\oplus b_2} \oplus W^{\oplus b_3} $, this time with $b_1+b_2+2b_3=n $</p>
+<p>Restricting both decompositions further down to the common subgroup $C_2 $ one obtains a $C_2 $-isomorphism $V \downarrow_{D_2} \rightarrow^{\phi} V \downarrow_{D_3} $ which implies also that the above numbers must be chosen such that $a_1+a_3=b_1+b_3 $ and $a_2+a_4=b_2+b_3 $. We can summarize all this info about $V $ in a representation of the quiver</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quivertilde.gif" style="float:left;margin-right:10px;"> Here, the vertex spaces on the left are the iso-typical factors of $V \downarrow_{D_2} $ and those on the right those of $V \downarrow_{D_3} $ and the arrows give the block-components of the $C_2 $-isomorphism $\phi $. The nice things is that one can also reverse this process to get all $\tilde{\Gamma} $-representations from $\theta $-semistable representations of this quiver (having the additional condition that the square matrix made of the arrows is invertible) and isomorphisms of group-representation correspond to those of quiver-representations!</p>
+<p>This proves that for all n the varieties of n-dimensional representations $\mathbf{rep}_n~\tilde{\Gamma} $ are smooth (but have several components corresponding to the different dimension vectors $~(a_1,a_2,a_3,a_4;b_1,b_2,b_3) $ such that $\sum a_i = n = b_1+b_2+2b_3 $.</p>
+<p>The basic principle of _M-geometry_ is that a lot of the representation theory follows from the ‘clan’ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">this post</a>) determined by the simples of smallest dimensions. In the case of the extended modular group $\tilde{\Gamma} $ it follows that there are exactly 4 one-dimensional simples and exactly 4 2-dimensional simples, corresponding to the dimension vectors</p>
+<p>$\begin{cases} a=(0,0,0,1;0,1,0) \\\ b=(0,1,0,0;0,1,0) \\\ c=(1,0,0,0;1,0,0) \\\ d=(0,0,1,0;1,0,0) \end{cases} $ resp. $\begin{cases} e=(0,1,1,0;0,0,1) \\\ f=(1,0,0,1;0,0,1) \\\ g=(0,0,1,1;0,0,1) \\\ h=(1,1,0,0;0,0,1) \end{cases} $</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/onequivertilde.gif" style="float:left;margin-right:10px;"> If one calculates the ‘clan’ of these 8 simples one obtains the double quiver of the graph on the left. Note that a and b appear twice, so one should glue the left and right hand sides together as a Moebius-strip. That is, the clan determining the representation theory of the extended modular group is a Moebius strip made of two hexagons!</p>
+<p>However, one should not focuss too much on the hexagons (that is, the extended Dynkin diagram $\tilde{A_5} $) here. The two ‘backbones’ (e–f and g–h) have their vertices corresponding to 2-dimensional simples whereas the topand bottom vertices correspond to one-dimensional simples. Hence, the correct way to look at this clan is as two copies of the double quiver of the extended Dynkin diagram $\tilde{D_5} $ glued over their leaf vertices to form a Moebius strip. Remark that the components of the sotropic root of $\tilde{D_5} $ give the dimensions of the corresponding $\tilde{\Gamma} $ simples.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/doubleD5.gif" align="center/"></p>
+<p>The remarkable ubiquity of (extended) Dynkins never ceases to amaze!</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (3)</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/tori-crypto-diffie-hellman/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-3/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-209 post type-post status-publish format-standard hentry category-featured tag-braid-group tag-conway tag-dedekind tag-groups tag-modular tag-permutation-representation tag-quivers tag-representations entry">
+	</div><div class="post-23 post type-post status-publish format-standard hentry category-featured tag-groups tag-mathieu tag-modular entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/quivers-versus-quilts/">quivers versus quilts</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/">Generators of modular subgroups</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published January 2, 2008 by lieven	</p>
+		Published July 12, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver4.jpg" style="float:right;margin-left:10px;"> We have <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=115">associated</a> to a subgroup of the modular group $PSL_2(\mathbb{Z}) $ a <strong>quiver</strong> (that is, an oriented graph). For example, one verifies that the fundamental domain of the subgroup $\Gamma_0(2) $ (an index 3 subgroup) is depicted on the right by the region between the thick lines with the identification of edges as indicated. The associated quiver is then</p>
-<p>\[<br>
-\xymatrix{i \ar[rr]^a \ar[dd]^b &amp; &amp; 1 \ar@/^/[ld]^h \ar@/_/[ld]_i \\<br>
-&amp; \rho \ar@/^/[lu]^d \ar@/_/[lu]_e \ar[rd]^f &amp; \\<br>
-0 \ar[ru]^g &amp; &amp; i+1 \ar[uu]^c}<br>
-\]</p>
-<p>The corresponding “dessin d’enfant” are the green edges in the picture. But, the red dot on the left boundary is identied with the red dot on the lower circular boundary, so the dessin of the modular subgroup $\Gamma_0(2) $ is</p>
-<p>\[<br>
-\xymatrix{| \ar@{-}[r] &amp; \bullet \ar@{-}@/^8ex/[r] \ar@{-}@/_8ex/[r] &amp; -}<br>
-\]</p>
-<p>Here, the three red dots (all of them even points in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a>) give (after the identification) the two points indicated by a $\mid $ whereas the blue dot (an odd point in the tessellation) is depicted by a $\bullet $. There is another ‘quiver-like’ picture associated to this dessin, a <strong>quilt</strong> of the modular subgroup $\Gamma_0(2) $ as studied by <a href="http://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a> and <a href="http://www.math.sjsu.edu/~hsu/">Tim Hsu</a>.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quilt1.jpg" style="float:left;margin-right:10px;"> On the left, a quilt-diagram copied from Hsu’s book <a href="http://www.amazon.com/exec/obidos/ASIN/3540673970">Quilts : central extensions, braid actions, and finite groups</a>, exercise 3.3.9. This ‘quiver’ has also 5 vertices and 7 arrows as our quiver above, so is there a connection?</p>
-<p>A <strong>quilt</strong> is a gadget to study transitive permutation representations of the <strong>braid group</strong> $B_3 $ (rather than its quotient, the modular group $PSL_2(\mathbb{Z}) = B_3/\langle Z \rangle $ where $\langle Z \rangle $ is the cyclic center of $B_3 $. The $Z $-stabilizer subgroup of all elements in a transitive permutation representation of $B_3 $ is the same and hence of the form $\langle Z^M \rangle $ where M is called the <strong>modulus</strong> of the representation. The <strong>arrow-data</strong> of a quilt, that is the direction of certain edges and their labeling with numbers from $\mathbb{Z}/M \mathbb{Z} $ (which have to satisfy some requirements, the <strong>flow rules</strong>, but more about that another time) encode the Z-action on the permutation representation. The dimension of the representation is $M \times k $ where $k $ is the number of half-edges in the dessin. In the above example, the modulus is 5 and the dessin has 3 (half)edges, so it depicts a 15-dimensional permutation representation of $B_3 $.</p>
-<p>If we forget the Z-action (that is, the arrow information), we get a permutation representation of the modular group (that is a dessin). So, if we delete the labels and directions on the edges we get what Hsu calls a <strong>modular quilt</strong>, that is, a picture consisting of thick edges (the dessin) together with dotted edges which are called the <strong>seams</strong> of the modular quilt. The modular quilt is merely another way to depict a fundamental domain of the corresponding subgroup of the modular group. For the above example, we have the indicated correspondences between the fundamental domain of $\Gamma_0(2) $ in the upper half-plane (on the left) and as a modular quilt (on the right)</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quiver4.jpg">  <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quilt2.jpg"></p>
-<p>That is, we can also get our quiver (or its opposite quiver) from the modular quilt by fixing the orientation of one 2-cell. For example, if we fix the orientation of the 2-cell $\vec{fch} $ we get our quiver back from the modular quilt</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/quilt2.jpg" style="float:left;margin-right:10px;"><br>
-\[<br>
-\xymatrix{i \ar[rr]^a \ar[dd]^b &amp; &amp; 1 \ar@/^/[ld]^h \ar@/_/[ld]_i \\<br>
-&amp; \rho \ar@/^/[lu]^d \ar@/_/[lu]_e \ar[rd]^f &amp; \\<br>
-0 \ar[ru]^g &amp; &amp; i+1 \ar[uu]^c}<br>
-\]</p>
-<p></p>
-<p>This shows that the quiver (or its opposite) associated to a (conjugacy class of a) subgroup of $PSL_2(\mathbb{Z}) $ does not depend on the choice of embedding of the dessin (or associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">cuboid tree diagram</a>) in the upper half-plane. For, one can get the modular quilt from the dessin by adding one extra vertex for every connected component of the complement of the dessin (in the example, the two vertices corresponding to 0 and 1) and drawing a triangulation from them (the dotted lines or ‘seams’).</p>
+			<p>In older NeverEndingBooks-<a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS/299.pdf">posts</a> (and <a href="https://lievenlebruyn.github.io/neverendingbooks/NEBPDFS/302.pdf">here</a>) proofs were given that the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is the group free product $C_2 \ast C_3 $, so let’s just skim over details here. First one observes that $\Gamma $ is generated by (the images of) the invertible 2×2 matrices</p>
+<p>$U= \begin{bmatrix} 0 &amp; -1 \\\ 1 &amp; 0 \end{bmatrix} $ and $V= \begin{bmatrix} 0 &amp; 1 \\\ -1 &amp; 1 \end{bmatrix} $</p>
+<p>A way to see this is to consider X=U.V and Y=V.U and notice that multiplying with powers of X adds multiples of the second row to the first (multiply on the left) or multiples of the first column to the second (multiply on the right) and the other cases are handled by taking multiples with powers of Y. Use this together with the fact that matrices in $GL_2(\mathbb{Z}) $ have their rows and columns made of coprime numbers to get any such matrix by multiplication on the left or right by powers of X and Y into the form</p>
+<p>$\begin{bmatrix} \pm 1 &amp; 0 \\\ 0 &amp; \pm 1 \end{bmatrix} $ and because $U^2=V^3=\begin{bmatrix} -1 &amp; 0 \\\ 0 &amp; -1 \end{bmatrix} $</p>
+<p>we see that $\Gamma $ is an epimorphic image of $C_2 \ast C_3 $. To prove isomorphism one can use the elegant argument due to <a href="http://www.math.sjsu.edu/~alperin/">Roger Alperin</a> considering the action of the Moebius transformations $u(z) = -\frac{1}{z} $ and $v(z) = \frac{1}{1-z} $ (with $v^{-1}(z) = 1-\frac{1}{z} $) induced by the generators U and V on the sets $\mathcal{P} $ and $\mathcal{N} $ of all positive (resp. negative) irrational real numbers. Observe that</p>
+<p>$u(\mathcal{P}) \subset \mathcal{N} $ and $v^{\pm}(\mathcal{N}) \subset \mathcal{P} $</p>
+<p>Hence, if $w $ is a word in $u $ and $v^{\pm} $ of off length we either have $w(\mathcal{P}) \subset \mathcal{N} $ or $w(\mathcal{N}) \subset \mathcal{P} $ so $w $ can never be the identity. If the length is even we can conjugate $w $ such that it starts with $v^{\pm} $. If it starts with $v $ then $w(\mathcal{P}) \subset v(\mathcal{N}) $ is a subset of positive rationals less than 1 whereas if it starts with $v^{-1} $ then $w(\mathcal{P}) \subset v^{-1}(\mathcal{N}) $ is a subset of positive rationals greater than 1, so again it cannot be the identity. Done!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/Kurosh.gif" hspace="10" style="float:left;margin-right:10px;"> By a result of <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Kurosh.html">Aleksandr Kurosh</a> it follows that every modular subgroup is the group free product op copies of $C_2, C_3 $ or $C_{\infty} $ and we would like to determine the free generators explicitly for a cofinite subgroup starting from its associated <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey code</a> associated to a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">special polygon</a> corresponding to <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">the subgroup</a>.</p>
+<p>To every even interval [tex]\xymatrix{x_i = \frac{a_i}{b_i} \ar@{-}[r]_{\circ} &amp; x_{i+1}= \frac{a_{i+1}}{b_{i+1}}}[/tex] in the Farey code one associates the generator of a $C_2 $ component</p>
+<p>$A_i = \begin{bmatrix} a_{i+1}b_{i+1}+ a_ib_i &amp; -a_i^2-a_{i+1}^2 \\\ b_i^2+b_{i+1}^2 &amp; -a_{i+1}b_{i+1}-a_ib_i \end{bmatrix} $</p>
+<p>to every odd interval [tex]\xymatrix{x_i = \frac{a_i}{b_i} \ar@{-}[r]_{\bullet} &amp; x_{i+1} = \frac{a_{i+1}}{b_{i+1}}}[/tex] in the Farey code we associate the generator of a $C_3 $ component</p>
+<p>$B_i = \begin{bmatrix} a_{i+1}b_{i+1}+a_ib_{i+1}+a_ib_i &amp; -a_i^2-a_ia_{i+1}-a_{i+1}^2 \\\ b_i^2+b_ib_{i+1} + b_{i+1}^2 &amp; -a_{i+1}b_{i+1} – a_{i+1}b_i – a_i b_i \end{bmatrix} $</p>
+<p>and finally, to every pair of free intervals [tex]\xymatrix{x_k \ar@{-}[r]_{a} &amp; x_{k+1}} \ldots \xymatrix{x_l \ar@{-}[r]_{a} &amp; x_{l+1}}[/tex] we associate the generator of a $C_{\infty} $ component</p>
+<p>$C_{k,l} = \begin{bmatrix} a_l &amp; -a_{l+1} \\\ b_l &amp; – b_{l+1} \end{bmatrix} \begin{bmatrix} a_{k+1} &amp; a_k \\\ b_{k+1} &amp; b_k \end{bmatrix}^{-1} $</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> Kulkarni’s result states that these matrices are free generators of the cofiniite modular subgroup determined by the Farey code.  For example, for the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">M(12) special polygon</a> on the left (bounded by the thick black geodesics),  the Farey-code for this Mathieu polygon is</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p>Therefore, the structure of the subgroup must be $C_{\infty} \ast C_3 \ast C_3 \ast C_3 $ with the generator of the infinite factor being</p>
+<p>$\begin{bmatrix} -1 &amp; 1 \\\ -1 &amp; 0 \end{bmatrix} $ and those of the cyclic factors of order three</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fundi.gif" style="float:left;margin-right:10px;"><br>
+$\begin{bmatrix} 3 &amp; -1 \\\ 13 &amp; -4 \end{bmatrix}, \begin{bmatrix} 7 &amp; -3 \\\ 19 &amp; 8 \end{bmatrix} $ and $\begin{bmatrix} 4 &amp; -3 \\\ 7 &amp; -5 \end{bmatrix} $</p>
+<p>This approach also gives another proof of the fact that $\Gamma = C_2 \ast C_3 $ because the Farey code to the subgroup of index 1 is [tex]\xymatrix{\infty \ar@{-}[r]_{\circ} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \infty}[/tex] corresponding to the fundamental domain on the left. This finishes (for now) this thread on Kulkarni’s paper (or rather, part of it). On the <a href="https://lievenlebruyn.github.io/neverendingbooks/?page_id=4">Lost?</a> page I will try to list threads in a logical ordering when they materialize.</p>
+<p><strong>Reference</strong></p>
+<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1133</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/">Continue reading<span class="screen-reader-text">Generators of modular subgroups</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/quivers-versus-quilts/#comments">One Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/generators-of-modular-subgroups/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-157 post type-post status-publish format-standard hentry category-featured tag-puzzle tag-sudoku entry">
+	</div><div class="post-22 post type-post status-publish format-standard hentry category-featured tag-arxiv tag-geometry tag-hexagonal tag-m-geometry tag-modular tag-moonshine tag-representations tag-simples entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mini-sudokube/">mini-sudokube</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/">Hexagonal Moonshine (2)</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published December 29, 2007 by lieven	</p>
+		Published July 11, 2007 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube.jpg" style="float:left;margin-right:10px;"> Via <a href="http://kea-monad.blogspot.com/2007/12/dear-santa.html">the Arcadian functor</a> I learned of the existence of the <a href="http://en.wikipedia.org/wiki/Sudokube">Sudokube</a> (picture on the left).</p>
-<blockquote><p>Sudokube is a variation on a Rubik’s Cube in which each face resembles one-ninth of a Sudoku grid: the numbers from one to nine. This makes solving the cube slightly more difficult than a conventional Rubik’s Cube because each number must be in the right place and the centre cubies must also be in the correct orientation. </p></blockquote>
-<p>A much more interesting Sudoku-variation of the cube was invented two weeks ago by one of my freshmen-grouptheory students and was dubbed the <strong>mini-sudokube</strong> by him. Here’s the story.</p>
-<p>At the end of my grouptheory course I let the students write a paper to check whether they have research potential. This year the assignment was to read through the paper <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/minisudoku.pdf">mini-sudokus and groups</a> by Carlos Arcos, Gary Brookfield and Mike Krebs, and do something original with it.</p>
-<p>Mini-Sudoku is the baby $2 \times 2 $ version of Sudoku. Below a trivial problem and its solution</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/microsudoku1.jpg" width="500"></p>
-<p>Of course most of them took the safe road and explained in more detail a result of the paper. Two of them were more original. One used the mini-sudoku solutions to find solutions for 4×4 sudokus, but the most original contribution came from Ibrahim Belkadi who wanted to count all <strong>mini-sudokubes</strong>. A <strong>mini-sudokube</strong> is a cube with a mini-sudoku solution on all 6 of its sides <strong>BUT NUMBERS CARRY OVER CUBE-EDGES</strong>. That is, if we have as the mini-sudoku given by the central square below on the top-face of the cube, then on the 4 side-faces we have already one row filled in.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube2.jpg" width="500"></p>
-<p>The problem then is to find out how many compatible solutions there are. It is pretty easy to see that top- and bottom-faces determine all squares of the cube, but clearly not all choices are permitted. For example, with the above top-face fixed there are exactly 4 solutions. Let ${ a,b } = { 1,4 } $ and ${ c,d } = { 2,3 } $ then these four solutions are given below</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/sudokube3.jpg" width="500"></p>
-<p>Putting one of these solutions (or any other) on a $4 \times 4 $-Rubik cube would make a more interesting puzzle, I think. I’ve excused Ibrahim from having to take examination on condition that he writes down what he can prove on his mini-sudokubes by that time. Looking forward to it!</p>
+			<p>Delving into finite dimensional representations of the modular group $\Gamma = PSL_2(\mathbb{Z}) $ it is perhaps not too surprising to discover numerical connections with modular functions. Here, one such strange observation and a possible explanation.</p>
+<p>Using the _fact_ that the modular group $\Gamma = PSL_2(\mathbb{Z}) $ is the free group product $C_2 \ast C_3 $ it is fairly easy to see that the variety of all n-dimensional representations $\mathbf{rep}_n~\Gamma $ is smooth (though it contains several connected components). Some of these components will contain simple representations, some will not. Anyway, we are not interested in all n-dimensional representations but in the <strong>isomorphism classes</strong> of such representations. The best algebraic approximation to this problem is by studying the quotient varieties</p>
+<p>$\mathbf{iss}_n~\Gamma = \mathbf{rep}_n~\Gamma // GL(n) $</p>
+<p>under the action of $GL(n) $ by basechange. Geometric invariant theory tells us that the points of this quotient variety correspond to isoclasses of <strong>semi-simple</strong> n-dimensional representations (whence the notation $\mathbf{iss}_n $). Again, these quotient varieties split into several connected components, some of which will have an open subset of points corresponding to <strong>simple</strong> representations.</p>
+<p>It is a natural idea to compute the <strong>codimension</strong> of subvariety of proper semi-simples in the component of maximal dimension containing simple representations. _M-geometry_ allows you to reduce such calculation to quiver-problems. Anyway, if one does this for small values of n one obtains the following sequence of codimension-numbers (starting with $n=1 $</p>
+<p>0,1,1,1,1,3,1,3,3,3,3,5,3,5,5,5,5,7,5,7,…</p>
+<p>which doesnt seem too exciting before you feed it to <a href="http://www.research.att.com/~njas/sequences/">Sloan’s integer sequences encyclopedia</a> when one discovers that it is precisely sequence <a href="http://www.research.att.com/~njas/sequences/A063195">A063195</a> which gives the dimensions of weight 2n _cuspidal newforms_<br>
+ for $\Gamma_0(6) $…</p>
+<p>The optimistic “moonshine”-interpretation of this might be that these newforms can be viewed somehow as functions on the varieties of finite dimensional $\Gamma $-representations having the property that they pick out generic simple representations as their non-zeroes.</p>
+<p>Be that as it may (one never knows in these matters), here a more down-to-earth explanation. The sequence <a href="http://www.research.att.com/~njas/sequences/A063195">A063195</a> obviously has a 6-periodicity behaviour so it suffices to understand why the codimension-sequence should have a similar feature (modulo computing the first few terms of it and observing the coincidence with the first few terms of A063195).</p>
+<p>The modular group has exactly 6 one-dimensional representations and if one calculates their clan as in <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=15">hexagonal moonshine (1)</a> one obtains the hexagonal quiver</p>
+<p>[tex]\xymatrix{&amp; \vtx{S_1}  \ar@/^/[dl] \ar@/^/[dr] &amp; \\ \vtx{S_6}  \ar@/^/[ur] \ar@/^/[d] &amp; &amp; \vtx{S_2}  \ar@/^/[ul] \ar@/^/[d] \\  \vtx{S_5}  \ar@/^/[u] \ar@/^/[dr] &amp; &amp; \vtx{S_3}  \ar@/^/[u] \ar@/^/[dl] \\ &amp; \vtx{S_4}  \ar@/^/[ur] \ar@/^/[ul] &amp; }[/tex]</p>
+<p>M-geometry tells us that this clan contains enough information to determine the components of $\mathbf{rep}_n~\Gamma $ that contain simple representations. They correspond to dimension-vectors of this hexagonal quiver, say</p>
+<p>$~(a_1,a_2,a_3,a_4,a_5,a_6) $</p>
+<p>such that $a_i \leq a_{i-1}+a_{i+1} $. Moreover, the component is of maximal dimension if the components $a_i $ are evenly spread over the six vertices.<br>
+This then explains that the codimension sequence we are interested in must satisfy 6-periodicity.</p>
+<p><strong>Reference</strong></p>
+<p>This post corrects the erroneous statement made in <a href="http://www.arxiv.org/abs/math/0610587">math.AG/0610587</a> that the codimension sequence are the dimensions of weight 2n modular forms. The day the paper hit the arXiv I informed the author of the mistakes he made and told him how they could be corrected. Having waited 9 months I’ve given up hope that a revision/correction is imminent.</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/">Continue reading<span class="screen-reader-text">Hexagonal Moonshine (2)</span></a></div>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mini-sudokube/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hexagonal-moonshine-2/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-21 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-groups tag-hyperbolic tag-mathieu tag-modular entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes/">Farey codes</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 1, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/stern.gif" style="float:left;margin-right:10px;"> <a href="http://en.wikipedia.org/wiki/John_Farey,_Sr.">John Farey</a> (1766-1826) was a geologist of sorts. Eyles, quoted on the <a href="http://www-groups.dcs.st-and.ac.uk/~history/Biographies/Farey.html">math-biographies site</a> described his geological work as</p>
+<p>“As a geologist Farey is entitled to respect for the work which he carried out himself, although it has scarcely been noticed in the standard histories of geology.”</p>
+<p>That we still remember his name after 200 years is due to a short letter he wrote in 1816 to the editor of the Philosophical Magazine</p>
+<p>“On a curious Property of vulgar Fractions.<br>
+By Mr. J. Farey, Sen. To Mr. Tilloch</p>
+<p>Sir. – On examining lately, some very curious and elaborate Tables of “Complete decimal Quotients,” calculated by Henry Goodwyn, Esq. of Blackheath, of which he has printed a copious specimen, for private circulation among curious and practical calculators, preparatory to the printing of the whole of these useful Tables, if sufficient encouragement, either public or individual, should appear to warrant such a step: I was fortunate while so doing, to deduce from them the following general property; viz.</p>
+<p>If all the possible vulgar fractions of different values, whose greatest denominator (when in their lowest terms) does not exceed any given number, be arranged in the order of their values, or quotients; then if both the numerator and the denominator of any fraction therein, be added to the numerator and the denominator, respectively, of the fraction next but one to it (on either side), the sums will give the fraction next to it; although, perhaps, not in its lowest terms.</p>
+<p>For example, if 5 be the greatest denominator given; then are all the possible fractions, when arranged, 1/5, 1/4, 1/3, 2/5, 1/2, 3/5, 2/3, 3/4, and 4/5; taking 1/3, as the given fraction, we have (1+1)/(5+3) = 2/8 = 1/4 the next smaller fraction than 1/3; or (1+1)/(3+2) = 2/5, the next larger fraction to 1/3. Again, if 99 be the largest denominator, then, in a part of the arranged Table, we should have 15/52, 28/97, 13/45, 24/83, 11/38, &amp;c.; and if the third of these fractions be given, we have (15+13)/(52+45) = 28/97 the second: or (13+11)/(45+38) = 24/83 the fourth of them: and so in all the other cases.</p>
+<p>I am not acquainted, whether this curious property of vulgar fractions has been before pointed out?; or whether it may admit of any easy or general demonstration?; which are points on which I should be glad to learn the sentiments of some of your mathematical readers; and am</p>
+<p>Sir, Your obedient humble servant,<br>
+J. Farey. Howland-street.”</p>
+<p>So, if we interpolate “childish addition of fractions” $\frac{a}{b} \oplus \frac{c}{d} = \frac{a+c}{b+d} $ and start with the numbers $0 = \frac{0}{1} $ and $\infty = \frac{1}{0} $ we get the binary Farey-tree above. For a fixed natural number n, if we stop the interpolation whenever the denominator of the fraction would become larger than n and order the obtained fractions (smaller or equal to one) we get the <a href="http://www.cut-the-knot.org/blue/Farey.shtml">Farey sequence</a> F(n). For example, if n=3 we start with the sequence $ \frac{0}{1},\frac{1}{1} $. The next step we get $\frac{0}{1},\frac{1}{2},\frac{1}{1} $ and the next step gives</p>
+<p>$\frac{0}{1},\frac{1}{3},\frac{1}{2},\frac{2}{3},\frac{1}{1} $</p>
+<p>and as all the denomnators of childish addition on two consecutive fractions will be larger than 3, the above sequence is F(3). A remarkable feature of the series F(n) is that if $\frac{a}{b} $ and $\frac{c}{d} $ are consecutive terms in F(n), then</p>
+<p>$det \begin{bmatrix} a &amp; c \\\ b &amp; d \end{bmatrix} = -1 $</p>
+<p>and so these two fractions are the endpoints of an even geodesic in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">Dedekind tessellation</a>.</p>
+<p>A <strong>generalized Farey series</strong> is an ordered collection of fractions $\infty,x_0,x_1,\cdots,x_n,\infty $ such that $x_0 $ and $x_n $ are integers and some $x_i=0 $. Moreover, writing $x_i = \frac{a_i}{b_i} $ we have that</p>
+<p>$det \begin{bmatrix} a_i &amp; a_{i+1} \\\ b_i &amp; b_{i+1} \end{bmatrix} = -1 $</p>
+<p>A <strong>Farey code</strong> is a generalized Farey sequence consisting of all the vertices of a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=18">special polygon</a> that lie in $\mathbb{R} \cup \{ \infty \} $ together with side-pairing information. If two consecutive terms are such that the complete geodesic between $x_i $ and $x_{i+1} $ consists of two sides of the polygon which are paired we denote this fact by<br>
+[tex]\xymatrix{x_i \ar@{-}[r]_{\circ}  &amp; x_{i+1}}[/tex]. If they are the endpoints of two odd sides of the polygon which are paired we denote this by [tex]\xymatrix{x_i \ar@{-}[r]_{\bullet}  &amp; x_{i+1}}[/tex]. Finally, if they are the endpoints of a free side which is paired to another free side determined by $x_j $ and $x_{j+1} $ we denote this fact by marking both edges [tex]\xymatrix{x_i \ar@{-}[r]_{k}  &amp; x_{i+1}}[/tex] and [tex]\xymatrix{x_j \ar@{-}[r]_{k}  &amp; x_{j+1}}[/tex] with the same number.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/fareycode.gif" style="float:left;margin-right:10px;"> For example, for the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=20">M(12) special polygon</a> on the left (bounded by the thick black geodesics), the only vertices in $\mathbb{R} \cup \{ \infty \} $ are $\infty,0,\frac{1}{3},\frac{1}{2},1 $. The two vertical lines are free sides and are paired, whereas all other sides of the polygon are odd. Therefore the Farey-code for this Mathieu polygon is</p>
+<p>[tex]\xymatrix{\infty \ar@{-}[r]_{1} &amp; 0 \ar@{-}[r]_{\bullet} &amp; \frac{1}{3} \ar@{-}[r]_{\bullet} &amp; \frac{1}{2} \ar@{-}[r]_{\bullet} &amp; 1 \ar@{-}[r]_{1} &amp; \infty}[/tex]</p>
+<p>Conversely, to a Farey-code we can associate a special polygon by first taking the hyperbolic convex hull of all the terms in the sequence (the region bounded by the vertical lines and the bottom red circles in the picture on the left) and adding to it for each odd interval [tex]\xymatrix{x_i \ar@{-}[r]_{\bullet}  &amp; x_{i+1}}[/tex] the triangle just outside the convex hull consisting of two odd edges in the Dedekind tessellation (then we obtain the region bounded by the black geodesics). Again, the side-pairing of the obained special polygon can be obtained from that of the Farey-code.</p>
+<p>This correspondence gives a natural one-to-one correspondence <strong>special polygons  Farey-codes</strong> . _Later_ we will see how the Farey-code determines the group structure of the corresponding finite index subgroup of the modular group $\Gamma = PSL_2(\mathbb{Z}) $.</p>
+<p><strong>Reference</strong></p>
+<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math 113 (1991) 1053-1133</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes/">Continue reading<span class="screen-reader-text">Farey codes</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/farey-codes/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-20 post type-post status-publish format-standard hentry category-featured tag-dedekind tag-hyperbolic tag-mathieu tag-modular tag-permutation-representation entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons/">Hyperbolic Mathieu polygons</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 27, 2007 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m24hyperpolygon.gif" align="center/"></p>
+<p>Today we will link <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">modular quilts</a> (via their associated cuboid tree diagrams) to <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">special hyperbolic polygons</a>. The above drawing gives the hyperbolic polygon (the gray boundary) associated to the M(24) tree diagram (the black interior graph). In general, the correspondence goes as follows.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mathieutree.gif" style="float:left;margin-right:10px;"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/m12extendedgraph.gif" style="float:right;margin-left:10px;"> Recall that a cuboid tree diagram is a tree such that all internal vertices are 3-valent and have a specified ordering on the incident edges (given by walking counterclockwise around the vertex) and such that all leaf-vertices are tinted blue or red, the latter ones are paired via an involution (indicated by giving paired red vertices the same label). Introduce a new 2-valent vertex on all edges joining two internal vertices or a blue vertex to an internal vertex. So, the picture on the right corresponds to the tree diagram on the left. Equip this extended tree with a metric such that every edge has length equal to an f-edge in the <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">Dedekind tessellation</a>. Fix an edge having a red vertex and develop this isometrically onto the f-edge connecting $i $ to $\rho $ in the tessellation. Then, the extended tree develops uniquely along the f-edges of the tessellation and such that the circled black and blue vertices correspond to odd vertices, the circled red and added uncircled vertices correspond to even vertices in the tessellation. Starting from the above tree (and choosing the upper-left edge to start the embedding), we obtain the picture on the left (we have removed the added 2-valent vertices)</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly1.gif"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly2.gif"></p>
+
+<p>We will now associate a <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=19">special hyperbolic polygon</a> to this tree. At a red vertex take the even line going through the vertex. If under the involution the red vertex is send to itself, the even edges will be paired. Otherwise, the line is a free side and will be paired to the free side containing the red vertex corresponding under the involution. At a blue vertex, take the two odd edges making an angle of $\frac{\pi}{3} $ with the tree-edge containing the blue vertex. These odd edges will be paired. If we do this procedure for all blue and red vertices, we obtain a special polygon (see the picture on the right, the two vertical lines are paired).<br>
+Conversely, suppose we start with a special polygon such as the one on the left below</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly3.gif"> <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly4.gif"></p>
+
+<p>and consider all even and odd vertices on the boundary (which are tinted red, respectively blue) together with all odd vertices in the interior of the special polygon. These are indicated in the picture on the right above. If we connect these vertices with the geodesics in the polygon we get a cuboid tree diagram. This correspondence <strong>special polygons —&gt;&gt; tree diagrams</strong> is finite to one as we have made a choice in the starting red vertex and edge. If we would have taken the other edge containing a red vertex we would end up with the following special polygon</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/poly5.gif"></p>
+<p>It is no accident that these two special polygons consist of exactly 24 triangles of the Dedekind tessellation as they correspond to the index 12 subgroup of the modular group $\Gamma $ determining the 12-dimensional permutation representation of the Mathieu group $M_{12} $. Similarly, the top drawing has 48 hyperbolic triangles and corresponds to the 24-dimensional permutation representation of $M_{24} $. Another time we will make the connection with <a href="https://lievenlebruyn.github.io/neverendingbooks/?p=21">Farey series</a> which will allow us to give free generators of finite index subgroups.</p>
+<p><strong>Reference</strong></p>
+<p>Ravi S. Kulkarni, “An arithmetic-geometric method in the study of the subgroups of the modular group”, Amer. J. Math. 113 (1991) 1053-1133</p>
+<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons/">Continue reading<span class="screen-reader-text">Hyperbolic Mathieu polygons</span></a></div>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/hyperbolic-mathieu-polygons/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -279,7 +345,7 @@ M J Williamson, 10 August 1976</a>.</p>
 <span aria-current="page" class="page-numbers current">12</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/13/">13</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/49/">49</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/30/">30</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/featured/page/13/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -295,7 +361,7 @@ M J Williamson, 10 August 1976</a>.</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">157</span>
+        <span class="ssp-id" style="display:none">20</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
