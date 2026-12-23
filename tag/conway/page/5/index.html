@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,113 +147,194 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>Conway</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-8125 post type-post status-publish format-standard hentry category-books category-groups category-stories tag-conway tag-roberts tag-singmaster entry">
+	<div class="post-7755 post type-post status-publish format-standard hentry category-groups category-math category-noncommutative tag-conway tag-mionster tag-moonshine entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/rarer-books-singmasters-notes/">Rarer books: Singmaster’s notes</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-2/">the monstrous moonshine picture – 2</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 16, 2018 by lieven	</p>
+		Published January 19, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><a href="https://www.speedsolving.com/wiki/index.php/David_Singmaster">David Singmaster</a>‘s “Notes on Rubik’s magic cube” are a collectors item, but it is still possible to <a href="https://www.amazon.com/Notes-Rubiks-Magic-David-Singmaster/dp/0894900439">buy a copy</a>. I own a fifth edition (august 1980).</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/singmaster.jpg"></p>
-<p>These notes capture the Rubik craze of those years really well.</p>
-<p>Here’s a Conway story, from Siobhan Roberts’ excellent biography <a href="https://www.amazon.com/Genius-At-Play-Curious-Horton-ebook/dp/B00UX2UR44/r">Genius at Play</a>.</p>
-<p>The ICM in Helsinki in 1978 was Conway’s last shot to get the Fields medal, but this was the last thing on his mind. He just wanted a Rubik cube (then, iron-curtain times, only sold in Hungary), so he kept chasing Hungarians at the meeting, hoping to obtain one. Siobhan writes (p. 239):</p>
-<p>“The Fields Medals went to Pierre Deligne, Charles Fefferman, Grigory Margulis, and Daniel Quillen. The Rubik’s cube went to Conway.”</p>
-<p>After his Notes, David Singmaster produced a follow-up newsletter “The Cubic Circular”. Only 5 magazines were published, of which 3 were double issues, between the Autumn of 1981 and the summer of 1985.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/circular.png"></p>
-<p>These magazines were reproduced on <a href="https://www.jaapsch.net/puzzles/cubic.htm">this page</a>.</p>
+			<p>Time to wrap up my calculations on the <strong>moonshine picture</strong>, which is the subgraph of <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">Conway’s Big Picture</a> needed to describe all <a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups">171 moonshine groups</a>.</p>
+<p>No doubt I’ve made mistakes. All corrections are welcome. The starting point is the list of 171 moonshine groups which are in <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">the original Monstrous Moonshine paper</a>.</p>
+<p>The backbone is given by the $97$ number lattices, which are closed under taking divisors and were found by <a href="https://lievenlebruyn.github.io/neverendingbooks/chomp-and-the-moonshine-thread">looking at</a> all divisors of the numbers $N=n \times h$ for the 171 moonshine groups of the form $N+e,f,\dots$ or $(n|h)+e,f,\dots$.</p>
+<p>The Hasse-diagram of this poset (under division) is here (click on the image to get a larger version)</p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/DATA3/colouredthread.png"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/colouredthread.png" width="100%"></a></p>
+<p>There are seven types of coloured numbers, each corresponding to number-lattices which have the same local structure in the moonshine picture, as in <a href="https://lievenlebruyn.github.io/neverendingbooks/moonshines-green-anaconda">the previous post</a>.</p>
+<p>The white numbered lattices have no further edges in the picture.</p>
+<p>The yellow number lattices (2,10,14,18,22,26,32,34,40,68,80,88,90,112,126,144,180,208 = 2M) have local structure</p>
+<p>\[<br>
+\xymatrix{&amp; \color{yellow}{2M} \ar@{-}[r] &amp; M \frac{1}{2}} \]</p>
+<p>The green number lattices (3,15,21,39,57,93,96,120 = 3M) have local structure</p>
+<p>\[<br>
+\xymatrix{M \frac{1}{3} \ar@[red]@{-}[r] &amp; \color{green}{3M} \ar@[red]@{-}[r] &amp; M \frac{2}{3}} \]</p>
+<p>The blue number lattices (4,16,20,28,36,44,52,56,72,104 = 4M) have as local structure</p>
+<p>\[<br>
+\xymatrix{M \frac{1}{2} \ar@{-}[d] &amp; &amp; M \frac{1}{4} \ar@{-}[d] \\<br>
+2M \ar@{-}[r] &amp; \color{blue}{4M} \ar@{-}[r] &amp; 2M \frac{1}{2} \ar@{-}[d] \\<br>
+&amp; &amp; M \frac{3}{4}} \]</p>
+<p>where the leftmost part is redundant as they are already included in the yellow-bit.</p>
+<p>The purple number lattices (6,30,42,48,60 = 6M) have local structure</p>
+<p>\[<br>
+\xymatrix{M \frac{1}{3} \ar@[red]@{-}[d] &amp; 2M \frac{1}{3} &amp; M \frac{1}{6} \ar@[red]@{-}[d] &amp; \\<br>
+3M \ar@{-}[r] \ar@[red]@{-}[d] &amp; \color{purple}{6M} \ar@{-}[r] \ar@[red]@{-}[u] \ar@[red]@{-}[d] &amp; 3M \frac{1}{2} \ar@[red]@{-}[r] \ar@[red]@{-}[d] &amp; M \frac{5}{6} \\<br>
+M \frac{2}{3} &amp; 2M \frac{2}{3} &amp; M \frac{1}{2} &amp; } \]</p>
+<p>where again the lefmost part is redundant, and I forgot to add the central part in the previous post… (updated now).</p>
+<p>The unique brown number lattice 8 has local structure</p>
+<p>\[<br>
+\xymatrix{&amp; &amp; 1 \frac{1}{4} \ar@{-}[d] &amp; &amp; 1 \frac{1}{8} \ar@{-}[d] &amp; \\<br>
+&amp; 1 \frac{1}{2} \ar@{-}[d] &amp; 2 \frac{1}{2} \ar@{-}[r] \ar@{-}[d] &amp; 1 \frac{3}{4} &amp; 2 \frac{1}{4} \ar@{-}[r] &amp; 1 \frac{5}{8} \\<br>
+1 \ar@{-}[r] &amp; 2 \ar@{-}[r] &amp; 4 \ar@{-}[r] &amp; \color{brown}{8} \ar@{-}[r] &amp; 4 \frac{1}{2} \ar@{-}[d] \ar@{-}[u] &amp; \\<br>
+&amp; &amp; &amp; 1 \frac{7}{8} \ar@{-}[r] &amp; 2 \frac{3}{4} \ar@{-}[r] &amp; 1 \frac{3}{8}} \]</p>
+<p>The local structure in the two central red number lattices (not surprisingly 12 and 24) looks like the image in the previous post, but I have to add some ‘forgotten’ lattices.</p>
+<p>That’ll have to wait…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/rarer-books-singmasters-notes/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monstrous-moonshine-picture-2/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8012 post type-post status-publish format-standard hentry category-books category-personal tag-conway tag-neale tag-writing entry">
+	</div><div class="post-7671 post type-post status-publish format-standard hentry category-art category-groups tag-conway tag-coxeter tag-escher entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/taking-stock/">taking stock</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/coxeter-on-eschers-circle-limits/">Coxeter on Escher’s Circle Limits</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 4, 2018 by lieven	</p>
+		Published January 15, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The one thing harder than to start blogging after a long period of silence is to stop when you think you’re still in the flow.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/takingstock.jpg"></p>
-<p>(image credit <a href="https://putnam-consulting.com/philanthropy-411-blog/the-power-of-taking-stock-5-reasons-to-conduct-evaluations/">Putnam Consulting</a>)</p>
-<p>The Januari 1st post <a href="https://lievenlebruyn.github.io/neverendingbooks/a-matharty-2018">a math(arty) 2018</a> was an accident. I only wanted to share this picture, of a garage-door with an uncommon definition of prime numbers, i saw the night before.</p>
-<p>I had been working on a better understanding of Conway’s Big Picture so I had material for a few follow-up posts.</p>
-<p>It was never my intention to start blogging on a daily basis.</p>
-<p>I had other writing plans for 2018.</p>
-<p>For years I’m trying to write a math-book for a larger audience, or at least to give it an honest try.</p>
-<p>My pet peeve with such books is that most of them are either devoid of proper mathematical content, or focus too much on the personal lives of the mathematicians involved.</p>
-<p>An inspiring counter-example is <a href="https://global.oup.com/academic/product/closing-the-gap-9780198788287?cc=be&amp;lang=en&amp;">‘Closing the gap’</a> by Vicky Neal.</p>
-<p>From the excellent review by Colin Beveridge on the <a href="http://aperiodical.com/2018/02/review-closing-the-gap-by-vicky-neale/">Aperiodical Blog</a>:</p>
-<p>“Here’s a clever way to structure a maths book (I have taken copious notes): follow the development of a difficult idea or discovery chronologically, but intersperse the action with background that puts the discovery in context. That’s not a new structure – but it’s tricky to pull off: you have to keep the difficult idea from getting too difficult, and keep the background at a level where an interested reader can follow along and either say “yes, that’s plausible” or better “wait, let me get a pen!”. This is where Closing The Gap excels.”</p>
-<p>So it is possible to publish a math-book worth writing. Or at least, some people can pull it off.</p>
-<p>Problem was I needed to kick myself into writing mode. Feeling forced to post something daily wouldn’t hurt.</p>
-<p>Anyway, I was sure this would have to stop soon. I had plans to disappear for 10 days into the French mountains. Our place there suffers from frequent power- and cellphone-cuts, which can last for days.</p>
-<p>Thank you <a href="https://boutique.orange.fr/tablette-et-cle/coffret-pret-a-surfer-internet-prepaye-4G">Orange.fr</a> for upgrading your network to the remotest of places. At times, it felt like I was working from home.</p>
-<p>I kept on blogging.</p>
-<p>Even now, there’s material lying around.</p>
-<p>I’d love to understand the claim that non-commutative geometry may offer <a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine">some help</a> in explaining moonshine. There was an interesting question on an older post on nimber-arithmetic I feel I should be following up. I’ve given a <a href="https://thefunseminarsghent.wordpress.com/">couple of talks</a> recently on $\mathbb{F}_1$-material, parts of which may be postable. And so on.</p>
-<p>Problem is, I would stick to the same (rather dense) writing style.</p>
-<p>Perhaps it would make more sense to aim for a weekly (or even monthly) post over at <a href="https://medium.com/">Medium</a>.</p>
-<p>Medium offers no MathJax support forcing me to write differently about maths, and for a broader potential audience.</p>
-<p>I may continue to blog here (or not), stick to the current style (or try something differently). I have not the foggiest idea right now.</p>
-<p>If you have suggestions or advice, please leave a comment or email me.</p>
+			<p>Conway’s <a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere">orbifold notation</a> gives a uniform notation for all discrete groups of isometries of the sphere, the Euclidian plane as well as the hyperbolic plane.</p>
+<p>This includes the groups of symmetries of Escher’s Circle Limit drawings. Here’s <a href="https://en.wikipedia.org/wiki/Circle_Limit_III">Circle Limit III</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/EscherIII.png"></p>
+<p>And ‘Angels and Devils’ aka Circle Limit IV:</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/EscherIV.png"></p>
+<p>If one crawls along a mirror of this pattern until one hits another mirror and then turns right along this mirror and continues like this, you get a quadrilateral path with four corners $\frac{\pi}{3}$, whose center seems to be a $4$-fold gyration point. So, it appears to have symmetry $4 \ast 3$.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/EscherIV.png"><br>
+(image credit: <a href="http://cloud.crm2.uhp-nancy.fr/pdf/Manila/Hyde_2.pdf">MathCryst</a>)</p>
+<p>However, looking more closely, every fourth figure (either devil or angel) is facing away rather than towards us, so there’s no gyration point, and the group drops to $\ast 3333$.</p>
+<p><a href="https://en.wikipedia.org/wiki/Harold_Scott_MacDonald_Coxeter">Harold S. M. Coxeter</a> met Escher in Amsterdam at the ICM 1954.</p>
+<p>The interaction between the two led to Escher’s construction of the Circle Limits, see <a href="http://www.ams.org/samplings/feature-column/fcarc-circle-limit">How did Escher do it?</a></p>
+<p>Here’s an old lecture by Coxeter on the symmetry of the Circle Limits:</p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/JkhuMvFQWz4" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+</center>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/taking-stock/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/coxeter-on-eschers-circle-limits/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-7991 post type-post status-publish format-standard hentry category-groups tag-conway tag-monster tag-moonshine entry">
+	</div><div class="post-7649 post type-post status-publish format-standard hentry category-geometry category-groups category-noncommutative tag-bost tag-connes tag-conway tag-marcolli tag-plazas entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-dictates-her-picture/">the monster dictates her picture</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/">nc-geometry and moonshine?</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 3, 2018 by lieven	</p>
+		Published January 12, 2018 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>The <a href="https://lievenlebruyn.github.io/neverendingbooks/the-moonshine-picture-finally">monstrous moonshine picture</a> is a sub-graph of <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">Conway’s Big Picture</a> on 218 vertices. These vertices are the classes of lattices needed in the construction of the 171 moonshine groups. That is, moonshine gives us the shape of the picture.</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/monsterpicture.jpg"></p>
-<p>(image credit <a href="https://www.adventure-in-a-box.com/friendly-monster-watercolour-blow-art-with-straws/">Friendly Monsters</a>)</p>
-<p>But we can ask to reverse this process. Is the shape of the picture dictated by group-theoretic properties of the <a href="https://en.wikipedia.org/wiki/Monster_group">monster</a>?</p>
-<p>That is, can we reconstruct the 218 lattices and their edges starting from say the conjugacy classes of the monster and some simple rules?</p>
-<p>Look at the the <a href="https://www.gap-system.org/Manuals/doc/ref/chap73.html#X781FAA497E3B4D1A">power maps</a> for the monster. That is, the operation on conjugacy classes sending the class of $g$ to that of $g^k$ for all divisors $k$ of the order of $g$. Or, if you prefer, the $\lambda$-ring structure on the representation ring.</p>
-<p>Rejoice die-hard believers in <a href="https://en.wikipedia.org/wiki/Field_with_one_element">$\mathbb{F}_1$-theory</a>, rejoice!</p>
-<p>Here’s the game to play.</p>
-<p>Let $g$ be a monster element of order $n$ and take $d=gcd(n,24)$.</p>
-<p>(1) : If $d=8$ and a power map of $g$ gives class $8C$ add $(n|4)$ to your list.</p>
-<p>(2) : Otherwise, look at the smallest power of $g$ such that the class is one of $12J,8F,6F,4D, 3C,2B$ or $1A$ and add $(n|e)$ where $e$ is the order of that class, or, if $n &gt; 24$ and $e$ is even add $(n | \frac{e}{2})$.</p>
-<p>A few examples:</p>
-<p>For class 20E, $d=4$ and the power maps give classes 4D and 2B, so we add $(20|2)$.</p>
-<p>For class 32B, $d=8$ but the power map gives 8E so we resort to rule (2). Here the power maps give 8E, 4C and 2B. So, the best class is 4C but as $32 &gt; 24$ we add $(32|2)$.</p>
-<p>For class 93A, $d=3$ and the power map gives 3C and even though $93 &gt; 24$ we add $(93|3)$.</p>
-<p>This gives us a list of instances $(n|e)$ with $n$ the order of a monster element. For $N=n \times e$ look at all divisors $h$ of $24$ such that $h^2$ divides $N$ and add to your list of lattices those of the form $M \frac{g}{h}$ with $g$ strictly smaller than $h$ and $(g,h)=1$ and $M$ a divisor of $\frac{N}{h^2}$.</p>
-<p>This gives us a list of lattices $M \frac{g}{h}$, which is an $h$-th root of unity centered as $L=M \times h$ (see <a href="https://lievenlebruyn.github.io/neverendingbooks/the-moonshine-picture-finally">this post</a>). If we do this for all lattices in the list we can partition the $L$’s in families according to which roots of unity are centered at $L$.</p>
-<p>This gives us the moonshine picture. (modulo mistakes I made)</p>
-<p>The operations we have to do after we have our list of instances $(n|e)$ is pretty straightforward from the rules we used to determine the lattices needed to describe a moonshine group.</p>
-<p>Perhaps the oddest part in the construction are the rules (1) and (2) and the prescribed conjugacy classes used in them.</p>
-<p>One way to look at this is that the classes $8C$ and $12J$ (or $24J$) are special. The other classes are just the power-maps of $12J$.</p>
-<p>Another ‘rationale’ behind these classes may come from the notion of harmonics (see the original <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">Monstrous moonshine</a> paper page 312) of the identity element and the two classes of involutions, 2A (the Fischer involutions) and 2B (the Conway involutions).</p>
-<p>For 1A these are : 1A,3C</p>
-<p>For 2A these are : 2A,4B,8C</p>
-<p>For 2B these are : 2B,4D,6F,8F,12J,24J</p>
-<p>These are exactly the classes that we used in (1) and (2), if we add the power-classes of 8C.</p>
-<p>Perhaps I should take some time to write all this down more formally.</p>
+			<p>A well-known link between <a href="https://www.google.be/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwinqpa61NLYAhUKK1AKHdfyDoYQFggsMAA&amp;url=https%3A%2F%2Flievenlebruyn.github.io%2Fneverendingbooks%2Fconways-big-picture&amp;usg=AOvVaw1KUQS1klcoUcUa9xlKd7YP">Conway’s Big Picture</a> and non-commutative geometry is given by the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a>.</p>
+<p>This quantum statistical mechanical system encodes the arithmetic properties of cyclotomic extensions of $\mathbb{Q}$.</p>
+<p>The corresponding Bost-Connes algebra encodes the action by the power-maps on the roots of unity.</p>
+<p>It has generators $e_n$ and $e_n^*$ for every natural number $n$ and additional generators $e(\frac{g}{h})$ for every element in the additive group $\mathbb{Q}/\mathbb{Z}$ (which is of course isomorphic to the multiplicative group of roots of unity).</p>
+<p>The defining equations are<br>
+\[<br>
+\begin{cases}<br>
+e_n.e(\frac{g}{h}).e_n^* = \rho_n(e(\frac{g}{h})) \\<br>
+e_n^*.e(\frac{g}{h}) = \Psi^n(e(\frac{g}{h}).e_n^* \\<br>
+e(\frac{g}{h}).e_n = e_n.\Psi^n(e(\frac{g}{h})) \\<br>
+e_n.e_m=e_{nm} \\<br>
+e_n^*.e_m^* = e_{nm}^* \\<br>
+e_n.e_m^* = e_m^*.e_n~\quad~\text{if $(m,n)=1$}<br>
+\end{cases}<br>
+\]</p>
+<p>Here $\Psi^n$ are the power-maps, that is $\Psi^n(e(\frac{g}{h})) = e(\frac{ng}{h}~mod~1)$, and the maps $\rho_n$ are given by<br>
+\[<br>
+\rho_n(e(\frac{g}{h})) = \sum e(\frac{i}{j}) \]<br>
+where the sum is taken over all $\frac{i}{j} \in \mathbb{Q}/\mathbb{Z}$ such that $n.\frac{i}{j}=\frac{g}{h}$.</p>
+<p>Conway’s Big Picture has as its vertices the (equivalence classes of) lattices $M,\frac{g}{h}$ with $M \in \mathbb{Q}_+$ and $\frac{g}{h} \in \mathbb{Q}/\mathbb{Z}$.</p>
+<p>The Bost-Connes algebra acts on the vector-space with basis the vertices of the Big Picture. The action is given by:<br>
+\[<br>
+\begin{cases}<br>
+e_n \ast \frac{c}{d},\frac{g}{h} = \frac{nc}{d},\rho^m(\frac{g}{h})~\quad~\text{with $m=(n,d)$} \\<br>
+e_n^* \ast \frac{c}{d},\frac{g}{h} = (n,c) \times \frac{c}{nd},\Psi^{\frac{n}{m}}(\frac{g}{h})~\quad~\text{with $m=(n,c)$} \\<br>
+e(\frac{a}{b}) \ast \frac{c}{d},\frac{g}{h} = \frac{c}{d},\Psi^c(\frac{a}{b}) \frac{g}{h}<br>
+\end{cases}<br>
+\]</p>
+<p>This connection makes one wonder whether non-commutative geometry can shed a new light on monstrous moonshine?</p>
+<p>This question is taken up by <a href="http://scienti.colciencias.gov.co:8081/cvlac/visualizador/generarCurriculoCv.do?cod_rh=0001544588">Jorge Plazas</a> in his paper <a href="https://arxiv.org/abs/1303.5168">Non-commutative geometry of groups like $\Gamma_0(N)$</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/JorgePlazas.jpeg" width="100%"></p>
+<p>Plazas shows that the bigger Connes-Marcolli $GL_2$-system also acts on the Big Picture. An intriguing quote:</p>
+<p>“Our interest in the $GL_2$-system comes from the fact that its thermodynamic properties encode the arithmetic theory of modular functions to an extend which makes it possible for us to capture aspects of moonshine theory.”</p>
+<p>Looks like the right kind of paper to take along when I disappear next week for some time in the French mountains…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-dictates-her-picture/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/nc-geometry-and-moonshine/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7627 post type-post status-publish format-standard hentry category-geometry category-groups tag-conway tag-doyle tag-gilman tag-huson tag-mckay tag-sebbar tag-thurston entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/">Everything’s wrappable to a sphere</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 11, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>One of the better opening quotes of a paper:</p>
+<p><strong>“Even quite ungainly objects, like chairs and tables, will become almost spherical if you wrap them in enough newspaper.”</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/wrap.jpg"></p>
+<p>The paper in question is <a href="https://people.uwm.edu/ancel/files/2017/04/Conway.Orbifold-Notation-for-Surface-Groups.1990-2d6oy2f.pdf">The orbifold notation for surface groups</a> by John Conway.</p>
+<p>Here’s Conway talking leisurely about Thurston’s idea to capture the acting group via the topology of the orbifold space and his own <a href="https://en.wikipedia.org/wiki/Orbifold_notation">notation for such orbifolds</a>.</p>
+<p></p><center><br>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/8z6T-7ovA5Q?start=209" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe><br>
+</center>
+<p>Here’s another version of the paper, with illustrations: <a href="https://www.researchgate.net/publication/263488290_The_Orbifold_Notation_for_Two-Dimensional_Groups">The orbifold notation for two-dimensional groups</a>, by Conway and Daniel H. Huson.</p>
+<p>A very accessible account are these lecture notes:</p>
+<p><a href="https://www.math.dartmouth.edu//~doyle/docs/gi/gi.pdf">A field guide to the orbifolds</a>, notes from class on “Geometry and the Imagination” in Minneapolis, with John Conway, Peter Doyle, Jane Gilman and Bill Thurston, on June 17–28, 1991.</p>
+<p>And, here are notes by Thurston on <a href="http://library.msri.org/books/gt3m/PDF/1.pdf">The Geometry and Topology of Three-Manifolds</a>, including stuff about orbifolds.</p>
+<p>I came across these papers struggling my way through <a href="http://www.ams.org/journals/proc/2004-132-08/S0002-9939-04-07421-0/S0002-9939-04-07421-0.pdf">On the discrete groups of moonshine</a> by Conway, McKay and Sebbar.</p>
+<p>On the genus $0$ property of moonshine groups they have this to say:</p>
+<p>“As for groups of the form $(n|h)+e,f,\dots$, the genus can be determined from the fundamental regions using the <a href="https://en.wikipedia.org/wiki/Riemann%E2%80%93Hurwitz_formula">Riemann-Hurwitz formula</a>. Since most of the groups are not subgroups of the modular group, the calculations of the genus, <em>which cannot be produced here because of their length</em>, are carried out by finding the elliptic fixed points and the cone points in the orbifolds attached to the fundamental regions. The Euler characteristic of the orbifold determines the genus of the group. See [paper] for more details on orbifold techniques.”</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/everythings-wrappable-to-a-sphere/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7556 post type-post status-publish format-standard hentry category-groups category-math tag-arithmetic-groups tag-conway tag-ferenbaugh tag-mckay tag-monster tag-moonshine tag-norton tag-sebbar entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups/">the 171 moonshine groups</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 6, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Monstrous moonshine associates to every element of order $n$ of the monster group $\mathbb{M}$ an arithmetic group of the form<br>
+\[<br>
+(n|h)+e,f,\dots \]<br>
+where $h$ is a divisor of $24$ and of $n$ and where $e,f,\dots$ are divisors of $\frac{n}{h}$ coprime with its quotient.</p>
+<p>In <a href="https://lievenlebruyn.github.io/neverendingbooks/snakes-spines-threads-and-all-that">snakes, spines, and all that</a> we’ve constructed the arithmetic group<br>
+\[<br>
+\Gamma_0(n|h)+e,f,\dots \]<br>
+which normalizes $\Gamma_0(N)$ for $N=h.n$. If $h=1$ then this group is the moonshine group $(n|h)+e,f,\dots$, but for $h &gt; 1$ the moonshine group is a specific subgroup of index $h$ in $\Gamma_0(n|h)+e,f,\dots$.</p>
+<p>I’m sure one can describe this subgroup explicitly in each case by analysing the action of the finite group $(\Gamma_0(n|h)+e,f,\dots)/\Gamma_0(N)$ on the $(N|1)$-snake. Some examples were worked out by John Duncan in his paper <a href="https://arxiv.org/abs/0810.1465">Arithmetic groups and the affine E8 Dynkin diagram</a>.</p>
+<p>But at the moment I don’t understand the general construction given by Conway, McKay and Sebbar in <a href="http://www.ams.org/journals/proc/2004-132-08/S0002-9939-04-07421-0/S0002-9939-04-07421-0.pdf">On the discrete groups of moonshine</a>. I’m stuck at the last sentence of (2) in section 3. Nothing a copy of Charles Ferenbaugh Ph. D. thesis cannot fix.</p>
+<p>The correspondence between the conjugacy classes of the Monster and these arithmetic groups takes up 3 pages in Conway &amp; Norton’s <a href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.103.3704&amp;rep=rep1&amp;type=pdf">Monstrous Moonshine</a>. Here’s the beginning of it.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/moonshinegroups.png" width="100%"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-171-moonshine-groups/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -267,7 +348,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <span aria-current="page" class="page-numbers current">5</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/6/">6</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/26/">26</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/16/">16</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/conway/page/6/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -283,7 +364,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">7991</span>
+        <span class="ssp-id" style="display:none">7556</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

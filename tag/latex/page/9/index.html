@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,224 +147,351 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Tag: <span>LaTeX</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-12054 post type-post status-publish format-standard hentry category-stories tag-arxiv tag-blogging tag-gmd tag-google tag-latex tag-latexrender tag-riemann tag-teaching tag-tiger tag-wordpress entry">
+	<div class="post-302 post type-post status-publish format-standard hentry category-imath tag-differential tag-geometry tag-latex tag-mac tag-non-commutative tag-quivers tag-riemann entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-general/">NeverEndingBooks-general</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/pdfsync/">pdfsync</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published June 12, 2007 by lieven	</p>
+		Published April 13, 2005 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>Here a list of pdf-files of NeverEndingBooks-posts on general topics, in reverse chronological order.</p>
-<div class="more-link-wrapper"><a class="more-link" href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-general/">Continue reading<span class="screen-reader-text">NeverEndingBooks-general</span></a></div>
+			<p>I<br>
+expect to be writing a lot in the coming months. To start, after having<br>
+given the course once I noticed that I included a lot of new material<br>
+during the talks (mainly concerning the component coalgebra and some<br>
+extras on non-commutative differential forms and symplectic forms) so<br>
+I\’d better update the Granada notes<br>
+soon as they will also be the basis of the master course I\’ll start<br>
+next week. Besides, I have to revise the <a href="http://www.arxiv.org/abs/math.RA/0406618">Qurves and<br>
+Quivers</a>-paper and to start drafting the new bachelor courses for<br>
+next academic year (a course on representation theory of finite groups,<br>
+another on Riemann surfaces and an upgrade of the geometry-101 course).
+ </p>
+<p>So, I\’d better try to optimize my LaTeX-workflow and learn<br>
+something about the <a href="http://itexmac.sourceforge.net/pdfsync.html">pdfsync package</a>.<br>
+Here is what it is supposed to do :  </p>
+<blockquote>
+<p>pdfsync is<br>
+an acronym for synchronization between a pdf file and the TeX or so<br>
+source file used in the production process. As TeX system is not a<br>
+WYSIWYG editor, you cannot modify the output directly, instead, you must<br>
+edit a source file then run the production process. The pdfsync helps<br>
+you finding what part of the output corresponds to what line of the<br>
+source file, and conversely what line of the source file corresponds to<br>
+a location of a given page in the ouput. This feature is achieved with<br>
+the help of an auxiliary file: foo.pdfsync corresponding to a foo.pdf.
+</p>
+</blockquote>
+<p>All you have to do is to put the pdfsync.sty file<br>
+in the directory _~/Library/texmf/tex/latex/pdfsync.sty_ and to<br>
+include the pdfsync-package in the preamble of the LaTeX-document. Under<br>
+my default iTex-front-end <a href="http://www.uoregon.edu/~koch/texshop/texshop.html">TeXShop</a> it<br>
+works well to go from a spot in the PDF-file to the corresponding place<br>
+in the source-code, but in the other direction it only shows the<br>
+appropriate page rather than indicate the precise place with a red dot<br>
+as it does in the alternative front-end <a href="http://itexmac.sourceforge.net/">iTeXMac</a>.  </p>
+<p>A major<br>
+drawback for me is that pdfsync doesn\’t live in harmony with my<br>
+favorite package for drawing commutative diagrams <a href="http://ftp.ktug.or.kr/tex-archive/nonfree/macros/generic/diagrams/%0Ataylor/">diagrams.sty</a>. For example, the 75 pages of the current<br>
+version of the Granada notes become blown-up to 96 pages because each<br>
+commutative diagram explodes to nearly page size! So I will also have to<br>
+translate everything to <a href="http://www.cl.cam.ac.uk/TeXdoc/xypic/xyguide-html/">xymatrix</a>&amp;#<br>
+8230;</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/neverendingbooks-general/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/pdfsync/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-207 post type-post status-publish format-standard hentry category-imath tag-arxiv tag-connes tag-geometry tag-latex tag-latexrender tag-leopard tag-mac tag-noncommutative tag-wordpress entry">
+	</div><div class="post-199 post type-post status-publish format-standard hentry category-imath tag-latex entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/">mathML versus LaTeXRender</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/latex-style-files/">latex style files</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 21, 2007 by lieven	</p>
+		Published December 21, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<dl>
-<dt>No math</dt>
-<dt>today. If you’re interested in the latest on noncommutative geometry,</dt>
-<dt>head over to the NCG-blog where Alain Connes has a post on</dt>
-<dt><a href="http://noncommutativegeometry.blogspot.com/2007/03/time.html">Time</a>.</dt>
-<dt>Still, Alain’s post is a good illustration of what Ill be rambling about</dt>
-<dd>TeX and how to use it in a blog.</dd>
-</dl>
-<p>If you’re running a math-blog,<br>
-sooner or later you want to say something more than new-age speak like<br>
-‘points talking to each other’ and get to the essence of it. In short,<br>
-you want to talk math and it’s a regrettable fact that math doesnt go<br>
-well with ASCII. In everyday life we found a way around this : we all<br>
-use TeX to write papers and even email-wise (among mathematicians) we<br>
-write plain TeX-commands as this language is more common to us than<br>
-English. But, plain TeX and the blogosphere don’t mix well. If you’re<br>
-expecting only professional mathematicians to read what you write, you<br>
-might as well arXiv your thoughts. Im convinced the majority of people<br>
-coming here (for whatever reason) dont speak plain-TeX.  Fortunately,<br>
-there is technology to display TeX-symbols on a blog. Personally, I was<br>
-an early adapter to<br>
-<a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXRender</a> and even today a<br>
-fair share of page-views relates to the few<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/?s=latexrender">posts</a> I did on<br>
-how to get latexrender working on a mac. Some time ago I<br>
-<a href="https://lievenlebruyn.github.io/neverendingbooks/?p=204">switched</a> to mathML and now I’m<br>
-regretting I ever did…</p>
-<p>Mind you, I’m convinced that mathML is the<br>
-‘proper’ way to get TeX to the internet but there are at the moment some<br>
-serious drawbacks. For starters, it is highly user-unfriendly. You<br>
-simply cannot expect people to switch browsers (as well as installing<br>
-extra fonts) just because they come to your site (or you have to be a<br>
-pretty arrogant git). Speaking for myself, Im still having (against my<br>
-better judgment) Safari as my default browser, so when I come to a site<br>
-like the <a href="http://golem.ph.utexas.edu/category/">n-category cafe</a> I just<br>
-skim the plain-text in between and if (and only if) the topic interests<br>
-me tremendously I’ll allow myself to switch to Flock or Firefox to read<br>
-the post in detail. I’m convinced most of you have a similar<br>
-surfing-attitude.  MathML also has serious consequences on the<br>
-server-side. If you want to serve mathML you have to emit headers which<br>
-expect everything to follow to be purified XHTML. If I ever forget a<br>
-closing tag in a post, this is enough to break down NeverEndingBooks to<br>
-all Firefox-users. I’ve been writing HTML since the times when the best<br>
-browser around was something called <a href="http://en.wikipedia.org/wiki/Mosaic_(web_browser%5C%5C)">NCSA Mosaic</a> so Ive a<br>
-pretty lax attitude to end-tags (especially in IMG-tags) and Im just<br>
-getting too old to change these bad habbits now…  It seems I’m not the<br>
-only one. Many developers of WordPress-plugins write bad XHTML-code, so<br>
-the last couple of weeks I’ve been spending more time fixing up code<br>
-than writing posts. If you want to run a mathML-wordpress site you might<br>
-find the following hints helpfull.   If you get a ‘yellow screen of<br>
-death’ when viewing your site with Firefox, chances are that one of your<br>
-plugin-authors missed a closing tag in the HTML-rendering of his/her<br>
-plugin. As a rule of thumb : go for the IMG-tags first!   I’m sorry to<br>
-say, but <a href="http://www.sixthform.info/steve/wordpress/">Latexrender-Steve</a><br>
-is among the XHTML-offenders. (On a marginal note, LaTeXrender also has<br>
-its drawbacks : to mathematicians this may seem incredible but what<br>
-Latexrender does to get one expression displayed is to TeX an entire<br>
-file, get the image from the ps-file turn it into a gif and display it,<br>
-so one gets a GIF-folder of enrmous proportions. Hence, use Latexrender<br>
-only if you have your own server and dont have to care about memory<br>
-constraints. Another disadvantedge was that the GIFs were displayed with<br>
-a vertical offset, but this has been solved recently (use the ‘offset<br>
-beta’ files in the distribution)). Wrt. to that offset-beta version, use<br>
-this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/latex.php.txt">latex.php file</a> instead (I<br>
-changed the IMG-line).  Some plugins may not serve the correct headers<br>
-to display mathML. So, if you want to allow readers to have a<br>
-printer-friendly version of your mathML-post, get the <a href="http://www.lesterchan.net/wordpress/readme/wp-print.html">WP-print plugin</a> BUT<br>
-change to this <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/wp-print.php.txt">wp-print.php file</a> in order to<br>
-send the proper headers.  Sometimes there are just forgotten lines/tags<br>
-in the code, such as in the [future calendar plugin](http://anthologyoi.com/wordpress/plugins/future-posts-calendar-<br>
-plugin.html). So, please use <a href="https://lievenlebruyn.github.io/neverendingbooks/DATA/future_calendar.php.txt">this version</a><br>
-of the future.calendar.php file.   And so on, and so on. The joys of<br>
-trying to maintain a mathML-based blog… So, no surprise I’m seriously<br>
-considering to ditch mathML and change to normal headers soon. One of<br>
-the things I like about LaTeXRender is that it can be extended, meaning<br>
-that you can get your own definitions and packages loaded whereas with<br>
-mathML you’re bound to write iTeX, which Ill never manage.  But, again,<br>
-mathML will be the correct technology once all major browsers are mathML<br>
-capable and the font-problem is resolved. Does anyone know whether<br>
-Safari 3 (in Leopard, that is Mac OS 10.5 to the rest of you) will be<br>
-mathML-able?</p>
+			<p>I am<br>
+looking for a nice LaTeX-book style file. So far, I like the <a href="http://www.ctan.org/tex-archive/macros/latex/contrib/thesis/"><br>
+thesis package</a> which has a more European-feel than the AMS-book<br>
+package. But surely there are other excellent packages I haven&apos;t<br>
+tested yet. Please drop a comment (if possible with a link). Also, if<br>
+you know of extra features which should be included in our<br>
+&apos;house-style-file&apos; or know of CTAN-packages which may be handy,<br>
+tell me! Thanks!</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/mathml-versus-latexrender/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/latex-style-files/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-201 post type-post status-publish format-standard hentry category-stories tag-conway tag-games tag-geometry tag-latex tag-manin tag-marcolli tag-noncommutative entry">
+	</div><div class="post-211 post type-post status-publish format-standard hentry category-stories tag-games tag-geometry tag-latex tag-latexrender tag-mac tag-noncommutative tag-quivers entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-father-of-all-beamer-talks/">the father of all beamer talks</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/changes/">changes</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 2, 2007 by lieven	</p>
+		Published December 13, 2004 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p><strong>Who was the first mathematician to give a slide show talk?</strong>  I don’t have the<br>
-definite answer to this question, but would like to offer a strong<br>
-candidate :   <img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/MinkowskiH.jpg" style="float:left;margin-right:10px;">  <a href="http://www-gap.dcs.st-and.ac.uk/~history/Mathematicians/Minkowski.html">Hermann Minkowski</a> gave the talk “Zur Geometrie der Zahlen” (On the<br>
-geometry of numbers) before the third ICM in 1904 in Heidelberg and even<br>
-the title page of his paper in the proceedings indicates that he did<br>
-present his talk using slides (Mit Projektionsbildern auf einer<br>
-Doppeltafel)</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/minkowskiintro.jpg"></p>
-<p>Seven<br>
-of these eight slides would be hard to improve using LaTeX</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mink4.jpg">  What concerns<br>
-us today is the worst of all slides, the seventh, where Minkowski tries<br>
-to depict his famous questionmark function $?(x) $, sometimes also called<br>
-the _devil’s staircase_</p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/mink7.jpg"></p>
-<p>The devil’s<br>
-staircase is a fractal curve and can be viewed as a mirror (taking a<br>
-point on the horizontal axis to the point on the vertical axis through<br>
-the function value) having magical simplifying properties :  – it takes<br>
-rational numbers to _dyadic numbers_, that is those of the form<br>
-$n.2^{-m}$ with $n,m \in \mathbb{Z} $.   – it takes quadratic<br>
-_irrational_ numbers to rational numbers.    So, iterating this<br>
-mirror-procedure, the devil’s staircase is a device solving the main<br>
-problem of Greek Mathematics : which lengths can be constructed using<br>
-ruler and compass? These _constructible numbers_ are precisely those<br>
-real numbers which become after a finite number of devil-mirrors a<br>
-dyadic number.  The proofs of these facts are not very difficult but<br>
-they involve a piece of long-forgotten mathematical technology :<br>
-_continued fractions_. By repeted approximations using the<br>
-floor-function (the largest natural number less than or equal to the real<br>
-number), every positive real number can be written as</p>
-<p>$a = a_0 +<br>
-\frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + \frac{1}{\dots}}}} $</p>
-<p>with all $a_i $ natural numbers. So, let us just denote from now on this<br>
-continued fraction of a by the expression</p>
-<p>$a = \langle<br>
-a_0;a_1,a_2,a_3,\dots \rangle $</p>
-<p>Clearly, a is a rational number if<br>
-(and also if but this requires a small argument using the Euclidian<br>
-algorithm) the above description has a tail of zeroes at the end and<br>
-(slightly more difficult) $a$ is a real quadratic irrational number<br>
-(that is, an element of a quadratic extension field<br>
-$\mathbb{Q}\sqrt{n} $) if and only if the continued fraction-expression<br>
-has a periodic tail.  There is a lot more to say about<br>
-continued-fraction expressions and I’ll do that in another<br>
-‘virtual-course-post’ (those prepended with a (c): sign). For the<br>
-impatient let me just say that two real numbers will lie in the same<br>
-$GL_2(\mathbb{Z}) $-orbit (under the action via Moebius-transformations)<br>
-if and only if their continued fraction expressions have the same tails<br>
-eventually (which has applications in noncommutative geometry as in the<br>
-work of Manin and Marcolli but maybe I’ll come to this in the (c):<br>
-posts).</p>
-<p>Right, now we can define the mysterious devil-stair function<br>
-$?(x) $. If a is in the real interval $[0,1] $ and if $a \in<br>
-\mathbb{Q} $ then $a = \langle 0;a_1,a_2,\dots,a_n,0,0,\dots<br>
-\rangle $ and we define  $?(a) = 2 \sum_{k=1}^{n} (-1)^k<br>
-2^{-(a_1+a_2+\dots+a_k)} $  and if a is irrational with continued<br>
-fraction expression $a = \langle 0;a_1,a_2,a_3,\dots \rangle $, then</p>
-<p>$?(a) = 2 \sum_{k=1}^{\infty} (-1)^{k+1} 2^{-(a_1+a_2+\dots+a_k)} $</p>
-<p>A<br>
-perhaps easier description is that with the above continued-fraction<br>
-expression, the _binary_ expansion of $?(a) $ has the following form</p>
-<p>$?(a) = 0,0 \dots 01 \dots 1 0 \dots 0 1 \dots 1 0 \dots 0 1 \dots<br>
-1 0 \dots $</p>
-<p>where the first batch of zeroes after the comma has length<br>
-$a_1-1 $, the first batch of ones has length $a_2 $ the next batch of<br>
-zeroes length $a_3 $ and so on.</p>
-<p>It is a pleasant exercise to verify that<br>
-this function does indeed have the properties we claimed before.  A<br>
-recent incarnation of the question mark function is in Conway’s game of<br>
-_contorted fractions_. A typical position consists of a finite number of<br>
-boxed real numbers, for example the position might be</p>
-<p>$\boxed{\pi} + \boxed{\sqrt{2}} + \boxed{1728} +<br>
-\boxed{-\frac{1}{3}} $</p>
-<p>The Rules of the game are :  (1) Both<br>
-players L and R take turns modifying just one of the numbers such that<br>
-the denominator becomes strictly smaller (irrational numbers are<br>
-supposed to have $\infty$ as their ‘denominator’). And if the boxed<br>
-number is already an integer, then its absolute value must decrease.<br>
-(2) Left must always _decrease_ the value of the boxed number, Right<br>
-must always increase it.   (3) The first player unable to move looses<br>
-the game.    To decide who wins a particular game, one needs to compute<br>
-the value of a position $\boxed{x} $ according to the rules of<br>
-combinatorial game theory (see for example the marvelous series of four<br>
-books <a href="http://www.amazon.co.uk/Winning-Ways-Your-Mathematical-Plays/dp/1568811306/">Winning Ways for your Mathematical Plays</a>. It turns out that this CG-value is no other than $?(x)$<br>
-… And, Conway has a much improved depiction of the devil-staircase in<br>
-his book <a href="http://www.amazon.co.uk/Numbers-Games-John-H-Conway/dp/1568811276/">On Numbers And Games</a></p>
-<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/conwaydevil.jpg"></p>
+			<p>Tomorrow<br>
+I’ll give my last class of the semester (year?) so it is about time to<br>
+think about things to do (such as preparing the courses for the<br>
+“master program on noncommutative geometry”) and changes to make to<br>
+this weblog (now that it passed the 25000 mark it is time for something<br>
+different). In the sidebar I’ve added a little poll to let you guess<br>
+what changes 2005 will bring to this blog (if I find the time over<br>
+Christmas to implement it). In short, <strong>@matrix</strong> will<br>
+become the portal of a little company I’ll start up (seems<br>
+_the_ thing to do now). Here are some possible names/goals. Which<br>
+one will it be? Vote and find out after Christmas.</p>
+<p><strong>WebMathNess</strong> is a Web-service company helping lazy<br>
+mathematicians to set up their website and make it <a href="http://www.mayer.dial.pipex.com/tex.htm">LaTeXRender</a> savvy<br>
+(free restyling every 6 months).</p>
+<p><strong>iHomeEntertaining</strong> is a<br>
+Tech-company helping Mac-families to get most out of their valuable<br>
+computers focussing on Audio-Photo-Video streaming along their <a href="http://www.apple.com/airportextreme/">Airport-network</a>.</p>
+<p><strong>SnortGipfGames</strong> is a Game-company focussing on the<br>
+mathematical side of the <a href="http://www.gipf.com/">Gipf project<br>
+games</a> by distributing Snort-versions of them.</p>
+<p><strong>NeverendingBooks</strong> is a Publishing-company specializing<br>
+in neverending mathematical course- and book-projects offering their<br>
+hopeless authors print on demand and eprint services.</p>
+<p><strong>QuiverMerch</strong> is a Merchandising-company specializing in<br>
+quivers. For example, T-shirts with the tame quiver classification,<br>
+Calogero-Moser coffee mugs, Lego-boxes to construct local quivers<br>
+etc.</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-father-of-all-beamer-talks/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/changes/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-182 post type-post status-publish format-standard hentry category-stories tag-apple tag-azumaya tag-brauer tag-google tag-jacobian tag-latex tag-latexrender tag-procesi entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/jacobian-update/">Jacobian update</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published November 13, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/crossroads.jpg" alt="" style="float:left;margin-right:10px;"></p>
+<p>One way to increase the <a href="http://www.blogshares.com/blogs.php?blog=https://lievenlebruyn.github.io/neverendingbooks/">blogshare-value</a> of this site might be to<br>
+  give readers more of what they want. In fact, there is an excellent<br>
+  guide for those who really want to increase traffic on their site<br>
+  called <a href="http://www.searchengineworld.com/misc/guide.htm">26<br>
+  Steps to 15k a Day</a>. A somewhat sobering suggestion is rule S :
+  </p>
+<blockquote>
+<p>“Think about what people want. They<br>
+  aren&apos;t coming to your site to view “your content”,<br>
+  they are coming to your site looking for “their<br>
+  content”.”</p>
+</blockquote>
+<p>But how do we know what<br>
+  people want? Well, by paying attention to Google-referrals according<br>
+  to rule U :  </p>
+<blockquote>
+<p>“The search engines will<br>
+  tell you exactly what they want to be fed – listen closely, there is<br>
+  gold in referral logs, it&apos;s just a matter of panning for<br>
+  it.”  </p>
+</blockquote>
+<p>And what do these Google-referrals<br>
+  show over the last couple of days? Well, here are the top recent<br>
+  key-words given to Google to get here :  </p>
+<blockquote>
+<p>13 :<br>
+  carolyn dean jacobian conjecture <br>   11 : carolyn dean jacobian<br>
+  <br>   9 : brauer severi varieties <br>   7 : latexrender <br>
+  7 : brauer severi <br>   7 : spinor bundles <br>   7 : ingalls<br>
+  azumaya <br>   6 : [Unparseable or potentially dangerous latex<br>
+  formula Error 6 ] <br>   6 : jacobian conjecture carolyn dean  </p>
+</blockquote>
+<p>See a pattern? People love to hear right now about<br>
+  the solution of the Jacobian conjecture in the plane by Carolyn Dean.<br>
+  Fortunately, there are a couple of things more I can say about this<br>
+  and it may take a while before you know why there is a photo of Tracy<br>
+  Chapman next to this post…  </p>
+<p>First, it seems I only got<br>
+  part of the <a href="http://groups.google.com/groups?dq=&amp;hl=en&amp;lr=&amp;group=sci.math.research&amp;selm=d29cmre258j5%40legacy">Melvin Hochster<br>
+  email</a>. Here is the final part I was unaware of (thanks to <a href="http://www.math.columbia.edu/~woit/blog/">not even wrong</a>)
+  </p>
+<blockquote>
+<p>Earlier papers established the following: if<br>
+  there is <br>   a counterexample, the leading forms of $f$ and $g$<br>
+  may <br>   be assumed to have the form $(x^a y^b)^J$ and $(x^a<br>
+  y^b)^K$, <br>   where $a$ and $b$ are relatively prime and neither<br>
+  $J$ <br>   nor $K$ divides the other (Abhyankar, 1977). It is known<br>
+  that <br>   $a$ and $b$ cannot both be $1$ (Lang, 1991) and that one<br>
+  may <br>   assume that $C[f,g]$ does not contain a degree one<br>
+  polynomial <br>   in $x, y$ (Formanek, 1994).  </p>
+</blockquote>
+<p>Let $D_x$ and $D_y$ indicate partial differentiation with respect<br>
+  <br> to $x$ and $y$, respectively. A difficult result of Bass (1989)<br>
+  <br> asserts that if $D$ is a non-zero operator that is a polynomial<br>
+  <br> over $C$ in $x D_x$ and $y D_y$, $G$ is in $C[x,y]$ and $D(G)$<br>
+  <br> is in $C[f,g]$, then $G$ is in $C[f,g]$.  </p>
+<p>The proof<br>
+  proceeds by starting with $f$ and $g$ that give <br> a<br>
+  counterexample, and recursively constructing sequences of <br>
+  elements and derivations with remarkable, intricate and <br>
+  surprising relationships. Ultimately, a contradiction is <br>
+  obtained by studying a sequence of positive integers associated <br>
+  with the degrees of the elements constructed. One delicate <br>
+  argument shows that the sequence is bounded. Another delicate <br>
+  argument shows that it is not. Assuming the results described <br>
+  above, the proof, while complicated, is remarkably self-contained <br> and can be understood with minimal background in algebra.  </p>
+<ul>
+<li>Mel Hochster</li>
+</ul>
+<p>Speaking about the Jacobian<br>
+  conjecture-post at <a href="http://www.math.columbia.edu/~woit/blog/">not even wrong</a> and<br>
+  the discussion in the comments to it : there were a few instances I<br>
+  really wanted to join in but I&apos;ll do it here. To begin, I was a<br>
+  bit surprised of the implicit attack in the post  </p>
+<blockquote>
+<p>Dean hasn&apos;t published any papers in almost 15 years and is<br>
+  nominally a lecturer in mathematics education at Michigan.</p>
+</blockquote>
+<p>But this was immediately addressed and retracted in<br>
+  the comments :  </p>
+<blockquote>
+<p>Just curious. What exactly did<br>
+  you mean by “nominally a lecturer”? <br>   Posted by mm<br>
+  at November 10, 2004 10:54 PM  </p>
+</blockquote>
+<p>I don&apos;t know<br>
+  anything about Carolyn Dean personally, just that one place on the<br>
+  Michigan web-site refers to her as a “lecturer”, another<br>
+  as a “visiting lecturer”. As I&apos;m quite well aware from<br>
+  personal experience, these kinds of titles can refer to all sorts of<br>
+  different kinds of actual positions. So the title doesn&apos;t tell you<br>
+  much, which is what I was awkwardly expressing. <br> Posted by Peter<br>
+  at November 10, 2004 11:05 PM  </p>
+<p>Well, I know a few things<br>
+  about Carolyn Dean personally, the most relevant being that she is a<br>
+  very careful mathematician. I met her a while back (fall of 1985) at<br>
+  UCSD where she was finishing (or had finished) her Ph.D. If Lance<br>
+  Small&apos;s description of me would have been more reassuring, we<br>
+  might even have ended up sharing an apartment (quod non). Instead I<br>
+  ended up with <a href="http://venere.mat.uniroma1.it/people/procesi/">Claudio<br>
+  Procesi</a>… Anyway, it was a very enjoyable month with a group<br>
+  of young starting mathematicians and I fondly remember some<br>
+  dinner-parties we organized. The last news I heard about Carolyn was<br>
+  10 to 15 years ago in Oberwolfach when it was rumoured that she had<br>
+  solved the Jacobian conjecture in the plane… As far as I recall,<br>
+  the method sketched by Hochster in his email was also the one back<br>
+  then. Unfortunately, at the time she still didn&apos;t have all pieces<br>
+  in place and a gap was found (was it by Toby Stafford? or was it<br>
+  Hochster?, I forgot). Anyway, she promptly acknowledged that there was<br>
+  a gap. <br> At the time I was dubious about the approach (mostly<br>
+  because I was secretly trying to solve it myself) but today my gut<br>
+  feeling is that she really did solve it. In recent years there have<br>
+  been significant advances in polynomial automorphisms (in particular<br>
+  the tame-wild problem) and in the study of the Hilbert scheme of<br>
+  points in the plane (which I always thought might lead to a proof) so<br>
+  perhaps some of these recent results did give Carolyn clues to finish<br>
+  off her old approach? I haven&apos;t seen one letter of the proof so<br>
+  I&apos;m merely speculating here. Anyway, Hochster&apos;s assurance that<br>
+  the proof is correct is good enough for me right now. <br> Another<br>
+  discussion in the NotEvenWrong-comments was on the issue that several<br>
+  old problems were recently solved by people who devoted themselves for<br>
+  several years solely to that problem and didn&apos;t join the parade of<br>
+  dedicated follower of fashion-mathematicians.  </p>
+<blockquote>
+<p>It is remarkable that the last decade has seen great progress in<br>
+  math (Wiles proving Fermat&apos;s Last Theorem, Perelman proving the<br>
+  Poincare Conjecture, now Dean the Jacobian Conjecture), all achieved<br>
+  by people willing to spend 7 years or more focusing on a single<br>
+  problem. That&apos;s not the way academic research is generally<br>
+  structured, if you want grants, etc. you should be working on much<br>
+  shorter term projects. It&apos;s also remarkable that two out of three<br>
+  of these people didn&apos;t have a regular tenured position.  </p>
+</blockquote>
+<p>I think particle theory should learn from this. If<br>
+  some of the smarter people in the field would actually spend 7 years<br>
+  concentrating on one problem, the field might actually go somewhere<br>
+  instead of being dead in the water <br> Posted by Peter at November<br>
+  13, 2004 08:56 AM</p>
+<p>Here we come close to a major problem of<br>
+  today&apos;s mathematics. I have the feeling that far too few<br>
+  mathematicians dedicate themselves to problems in which they have a<br>
+  personal interest, independent of what the rest of the world might<br>
+  think about these problems. Far too many resort to doing trendy,<br>
+  technical mathematics merely because it is approved by so called<br>
+  &apos;better&apos; mathematicians. Mind you, I admit that I did fall in<br>
+  that trap myself several times but lately I feel quite relieved to be<br>
+  doing just the things I like to do no matter what the rest may think<br>
+  about it. Here is a little bit of advice to some colleagues : get<br>
+  yourself an <a href="http://www.apple.com/ipod/">iPod</a> and take<br>
+  some time to listen to songs like this one :  </p>
+<blockquote>
+<p>Don&apos;t be tempted by the shiny apple <br>   Don&apos;t you eat<br>
+  of a bitter fruit <br>   Hunger only for a taste of justice <br>
+  Hunger only for a world of truth <br>   &apos;Cause all that you have<br>
+  is your soul  </p>
+</blockquote>
+<p>from Tracy Chapman&apos;s <a href="http://www.lyricscafe.com/c/chapman_tracy/crossroads_10.htm">All<br>
+  that you have is your soul</a></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/jacobian-update/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-291 post type-post status-publish format-standard hentry category-imath tag-geometry tag-latex tag-non-commutative tag-wordpress entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/padlock-returns/">padlock returns</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published November 5, 2004 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA/padlock.jpg" alt="" style="float:left;margin-right:10px;"></p>
+<p>A couple of months ago I spend some time modifying the <a href="http://www.furbona.org/viewlevel.html">WordPress ViewLevel<br>
+plugin</a> slightly to include in this blog. At the time, the idea was<br>
+to restrict the readership of certain posts (such as info meant for<br>
+master-class students etc.). In the sidebar these posts are prepended by<br>
+a padlock sign (together with the appropriate view-level). In the main<br>
+window these posts do _not_ show up unless you are logged in and<br>
+have the fitting view-level. <br> I hope that this tool may also prove<br>
+useful to combat spam-comments. Ideally, a weblog should be configured<br>
+to accept any comments but if you have to remove a 100 or more link-spam<br>
+&apos;comments&apos; each morning to keep your blog poker-free you have to<br>
+play defensive. Unfortunately, <a href="http://wordpress.org/">WordPress</a> is not very good at it. Sure,<br>
+one can opt to put all comments on hold, awaiting moderation but (1)<br>
+this is unpleasant for genuine comments and (2) one still has to remove<br>
+all spam-comments manually from the moderation-queue. In the end, I had<br>
+to close all posts for comments to be spared from poker-online and<br>
+texas-online rubbish. <br> However, I appreciate comments and<br>
+suggestions especially at a time when this weblog is changing. So, if<br>
+you are working in either non-commutative algebra or non-commutative<br>
+geometry and want to give your suggestions, please get yourself a login.<br>
+I know, I know, it is a hassle with all those nonsense passwords but if<br>
+you are accessing this weblog from just one computer you only have to<br>
+remember it once (I forgot my own password but can still post<br>
+here…). I will then raise your ViewLevel from the default 0 value<br>
+to at least 1 so that you can read and comment the padlocked posts. If<br>
+you then want to make a comment on other posts, please use a nearby<br>
+padlocked post. <br> Today, I ask for suggestions for a good LaTeX<br>
+book-style. At the moment my favourite is the <a href="http://www.ctan.org/tex-archive/macros/latex/contrib/thesis/">CTAN<br>
+thesis-package</a> but surely there are better packages out there!</p>
+<p><strong>again</strong> : this idea came to nothing!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/padlock-returns/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -377,8 +504,7 @@ his book <a href="http://www.amazon.co.uk/Numbers-Games-John-H-Conway/dp/1568811
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/8/">8</a>
 <span aria-current="page" class="page-numbers current">9</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/10/">10</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/18/">18</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/11/">11</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/latex/page/10/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -394,7 +520,7 @@ his book <a href="http://www.amazon.co.uk/Numbers-Games-John-H-Conway/dp/1568811
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">201</span>
+        <span class="ssp-id" style="display:none">291</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
