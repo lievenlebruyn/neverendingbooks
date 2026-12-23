@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -350,6 +350,110 @@ which maps $\gamma(0)=0,~\gamma(1)=1$ and $\gamma(\infty)=\infty$ (so belongs to
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mystery-manin-marcolli-monoid/#comments">2 Comments</a></span>		</div>
 	</article>
+	</div><div class="post-8536 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-belyi tag-dessins tag-ellenberg tag-grothendieck tag-manin tag-marcolli tag-monodromy tag-wood entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/">Dessinflateurs</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published August 10, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>I’m trying to get into the latest Manin-Marcolli paper <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a> on how to create from <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessins d’enfant</a> a quantum system, generalising the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a> to the non-Abelian part of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
+<p>In doing so they want to extend the action of the multiplicative monoid $\mathbb{N}_{\times}$ by power maps on the roots of unity to the action of a larger monoid on all dessins d’enfants.</p>
+<p>Here they use an idea, originally due to Jordan Ellenberg, worked out by <a href="https://math.berkeley.edu/~mmwood/">Melanie Wood</a> in her paper <a href="https://arxiv.org/abs/math/0304489">Belyi-extending maps and the Galois action on dessins d’enfants</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://math.berkeley.edu/~mmwood/Pictures/Melanie_Wood.jpg"><br>
+</center>
+<p>To grasp this, it’s best to remember what dessins have to do with Belyi maps, which are maps defined over $\overline{\mathbb{Q}}$<br>
+\[<br>
+\pi : \Sigma \rightarrow \mathbb{P}^1 \]<br>
+from a Riemann surface $\Sigma$ to the complex projective line (aka the 2-sphere), ramified only in $0,1$ and $\infty$. The dessin determining $\pi$ is the 2-coloured graph on the surface $\Sigma$ with as black vertices the pre-images of $0$, white vertices the pre-images of $1$ and these vertices are joined by the lifts of the closed interval $[0,1]$, so the number of edges is equal to the degree $d$ of the map.</p>
+<p>Wood considers a very special subclass of these maps, which she calls Belyi-extender maps, of the form<br>
+\[<br>
+\gamma : \mathbb{P}^1 \rightarrow \mathbb{P}^1 \]<br>
+defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,1,\infty \}$ into $\{ 0,1,\infty \}$.</p>
+<p>The upshot being that post-compositions of Belyi’s with Belyi-extenders $\gamma \circ \pi$ are again Belyi maps, and if two Belyi’s $\pi$ and $\pi’$ lie in the same Galois orbit, then so must all $\gamma \circ \pi$ and $\gamma \circ \pi’$.</p>
+<p>The crucial Ellenberg-Wood idea is then to construct “new Galois invariants” of dessins by checking existing and easily computable Galois invariants on the dessins of the Belyi’s $\gamma \circ \pi$.</p>
+<p>For this we need to know how to draw the dessin of $\gamma \circ \pi$ on $\Sigma$ if we know the dessins of $\pi$ and of the Belyi-extender $\gamma$. Here’s the procedure</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DessinInf.jpg" width="70%"><br>
+</center>
+<p>Here, the middle dessin is that of the Belyi-extender $\gamma$ (which in this case is the power map $t \rightarrow t^4$) and the upper graph is the unmarked dessin of $\pi$.</p>
+<p>One has to replace each of the black-white edges in the dessin of $\pi$ by the dessin of the expander $\gamma$, but one must be very careful in respecting the orientations on the two dessins. In the upper picture just one edge is replaced and one has to do this for all edges in a compatible manner.</p>
+<p>Thus, a Belyi-expander $\gamma$ inflates the dessin $\pi$ with factor the degree of $\gamma$. For this reason i prefer to call them <strong>dessinflateurs</strong>, a contraction of dessin+inflator.</p>
+<p>In her paper, Melanie Wood says she can separate dessins for which all known Galois invariants were the same, such as these two dessins,</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/testdessins.jpg"><br>
+</center>
+<p>by inflating them with a suitable Belyi-extender and computing the monodromy group of the inflated dessin.</p>
+<p>This monodromy group is the permutation group generated by two elements, the first one gives the permutation on the edges given by walking counter-clockwise around all black vertices, the second by walking around all white vertices.</p>
+<p>For example, by labelling the edges of $\Delta$, its monodromy is generated by the permutations $(2,3,5,4)(1,6)(8,10,9)$ and $(1,3,2)(4,7,5,8)(9,10)$ and GAP tells us that the order of this group is $1814400$. For $\Omega$ the generating permutations are $(1,2)(3,6,4,7)(8,9,10)$ and $(1,2,4,3)(5,6)(7,9,8)$, giving an isomorphic group.</p>
+<p>Let’s inflate these dessins using the Belyi-extender $\gamma(t) = -\frac{27}{4}(t^3-t^2)$ with corresponding dessin</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging1.jpg" width="50%"><br>
+</center>
+<p>It took me a couple of attempts before I got the inflated dessins correct (as i knew from Wood that this simple extender would not separate the dessins). Inflated $\Omega$ on top:</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Dessinflateurs.jpg"><br>
+</center>
+<p>Both dessins give a monodromy group of order $35838544379904000000$.</p>
+<p>Now we’re ready to do serious work.</p>
+<p>Melanie Wood uses in her paper the extender $\zeta(t)=\frac{27 t^2(t-1)^2}{4(t^2-t+1)^3}$ with associated dessin</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging2.jpg" width="50%"><br>
+</center>
+<p>and says she can now separate the inflated dessins by the order of their monodromy groups. She gets for the inflated $\Delta$ the order $19752284160000$ and for inflated $\Omega$ the order $214066877211724763979841536000000000000$.</p>
+<p>It’s very easy to make mistakes in these computations, so probably I did something horribly wrong but I get for both $\Delta$ and $\Omega$ that the order of the monodromy group of the inflated dessin is $214066877211724763979841536000000000000$.</p>
+<p>I’d be very happy when someone would be able to spot the error!</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BerekeningDelta.jpg"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-7930 post type-post status-publish format-standard hentry category-geometry category-groups category-noncommutative category-number-theory tag-artin tag-bost tag-connes tag-kisin tag-langlands tag-marcolli entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-langlands-program-and-non-commutative-geometry/">The Langlands program and non-commutative geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 30, 2018 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>The Bulletin of the AMS just made this paper by Julia Mueller available online: <a href="http://www.ams.org/journals/bull/0000-000-00/S0273-0979-2018-01609-1/home.html">“On the genesis of Robert P. Langlands’ conjectures and his letter to Andre Weil”</a> (hat tip <a href="https://plus.google.com/+ChandanDalawat/posts/gVzANZb2Vcv">+ChandanDalawat</a> and <a href="https://plus.google.com/+DavidRoberts/posts/Q8PR5m3sd5L">+DavidRoberts</a> on Google+).</p>
+<p>It recounts the story of the early years of <a href="https://www.google.be/search?q=robert+langlands&amp;oq=robert+langlands">Langlands</a> and the first years of his mathematical career (1960-1966)leading up to his letter to <a href="https://www.google.be/search?q=Andre+Weil&amp;oq=Andre+Weil">Andre Weil</a> in which he outlines his conjectures, which would become known as the <a href="https://en.wikipedia.org/wiki/Langlands_program">Langlands program</a>.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/LanglandsWeil.jpg"></p>
+<p>Langlands letter to Weil is available <a href="https://publications.ias.edu/rpl/paper/43">from the IAS</a>.</p>
+<p>The Langlands program is a vast net of conjectures. For example, it conjectures that there is a correspondence between</p>
+<p>– $n$-dimensional representations of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$, and</p>
+<p>– specific data coming from an <a href="https://en.wikipedia.org/wiki/Adele_ring#Example:_the_rational_adele_ring_%7F'">adelic</a> quotient-space $GL_n(\mathbb{A}_{\mathbb{Q}})/GL_n(\mathbb{Q})$.</p>
+<p>For $n=1$ this is essentially <a href="https://en.wikipedia.org/wiki/Class_field_theory">class field theory</a> with the correspondence given by <a href="https://en.wikipedia.org/wiki/Artin_reciprocity_law">Artin’s reciprocity law</a>.</p>
+<p>Here we have on the one hand the characters of the abelianised absolute Galois group</p>
+<p>\[<br>
+Gal(\overline{\mathbb{Q}}/\mathbb{Q})^{ab} \simeq Gal(\mathbb{Q}(\pmb{\mu}_{\infty})/\mathbb{Q}) \simeq \widehat{\mathbb{Z}}^{\ast} \]</p>
+<p>and on the other hand the connected components of the idele class space</p>
+<p>\[<br>
+GL_1(\mathbb{A}_{\mathbb{Q}})/GL_1(\mathbb{Q}) = \mathbb{A}_{\mathbb{Q}}^{\ast} / \mathbb{Q}^{\ast} = \mathbb{R}_+^{\ast} \times \widehat{\mathbb{Z}}^{\ast} \]</p>
+<p>For $n=2$ it involves the study of Galois representations coming from elliptic curves. A gentle introduction to the general case is Mark Kisin’s paper <a href="http://www.ams.org/notices/200706/tx070600718p.pdf">What is … a Galois representation?</a>.</p>
+<p>One way to look at some of the quantum statistical systems studied via non-commutative geometry is that they try to understand the “bad” boundary of the Langlands space $GL_n(\mathbb{A}_{\mathbb{Q}})/GL_n(\mathbb{Q})$.</p>
+<p>Here, the Bost-Connes system corresponds to the $n=1$ case, the Connes-Marcolli system to the $n=2$ case.</p>
+<p>If $\mathbb{A}’_{\mathbb{Q}}$ is the subset of all adeles having almost all of its terms in $\widehat{\mathbb{Z}}_p^{\ast}$, then there is a well-defined map</p>
+<p>\[<br>
+\pi~:~\mathbb{A}’_{\mathbb{Q}}/\mathbb{Q}^{\ast} \rightarrow \mathbb{R}_+ \qquad (x_{\infty},x_2,x_2,\dots) \mapsto | x_{\infty} | \prod_p | x_p |_p \]</p>
+<p>The inverse image of $\pi$ over $\mathbb{R}_+^{\ast}$ are exactly the idele classes $\mathbb{A}_{\mathbb{Q}}^{\ast}/\mathbb{Q}^{\ast}$, so we can view them as the nice locus of the horrible complicated quotient of adele-classes $\mathbb{A}_{\mathbb{Q}}/\mathbb{Q}^*$. And we can view the adele-classes as a ‘closure’ of the idele classes.</p>
+<p>But, the fiber $\pi^{-1}(0)$ has horrible topological properties because $\mathbb{Q}^*$ acts ergodically on it due to the fact that $log(p)/log(q)$ is irrational for distinct primes $p$ and $q$.</p>
+<p>This is why it is better to view the adele-classes not as an ordinary space (one with bad topological properties), but rather as a ‘non-commutative’ space because it is controlled by a non-commutative algebra, the Bost-Connes algebra.</p>
+<p>For $n=2$ there’s a similar story with a ‘bad’ quotient $M_2(\mathbb{A}_{\mathbb{Q}})/GL_2(\mathbb{Q})$, being the closure of an ‘open’ nice piece which is the Langlands quotient space $GL_2(\mathbb{A}_{\mathbb{Q}})/GL_2(\mathbb{Q})$.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-langlands-program-and-non-commutative-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -358,7 +462,7 @@ which maps $\gamma(0)=0,~\gamma(1)=1$ and $\gamma(\infty)=\infty$ (so belongs to
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/marcolli/page/2/">2</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/marcolli/page/9/">9</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/marcolli/page/6/">6</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/marcolli/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -374,7 +478,7 @@ which maps $\gamma(0)=0,~\gamma(1)=1$ and $\gamma(\infty)=\infty$ (so belongs to
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8554</span>
+        <span class="ssp-id" style="display:none">7930</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

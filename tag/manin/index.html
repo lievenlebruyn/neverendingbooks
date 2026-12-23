@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -350,6 +350,124 @@ which maps $\gamma(0)=0,~\gamma(1)=1$ and $\gamma(\infty)=\infty$ (so belongs to
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-mystery-manin-marcolli-monoid/#comments">2 Comments</a></span>		</div>
 	</article>
+	</div><div class="post-8536 post type-post status-publish format-standard hentry category-geometry category-groups category-math category-number-theory tag-belyi tag-dessins tag-ellenberg tag-grothendieck tag-manin tag-marcolli tag-monodromy tag-wood entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/">Dessinflateurs</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published August 10, 2019 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>I’m trying to get into the latest Manin-Marcolli paper <a href="https://arxiv.org/abs/1907.13545">Quantum Statistical Mechanics of the Absolute Galois Group</a> on how to create from <a href="https://en.wikipedia.org/wiki/Dessin_d%27enfant">Grothendieck’s dessins d’enfant</a> a quantum system, generalising the <a href="https://en.wikipedia.org/wiki/Bost%E2%80%93Connes_system">Bost-Connes system</a> to the non-Abelian part of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q})$.</p>
+<p>In doing so they want to extend the action of the multiplicative monoid $\mathbb{N}_{\times}$ by power maps on the roots of unity to the action of a larger monoid on all dessins d’enfants.</p>
+<p>Here they use an idea, originally due to Jordan Ellenberg, worked out by <a href="https://math.berkeley.edu/~mmwood/">Melanie Wood</a> in her paper <a href="https://arxiv.org/abs/math/0304489">Belyi-extending maps and the Galois action on dessins d’enfants</a>.</p>
+<p></p><center><br>
+<img decoding="async" src="https://math.berkeley.edu/~mmwood/Pictures/Melanie_Wood.jpg"><br>
+</center>
+<p>To grasp this, it’s best to remember what dessins have to do with Belyi maps, which are maps defined over $\overline{\mathbb{Q}}$<br>
+\[<br>
+\pi : \Sigma \rightarrow \mathbb{P}^1 \]<br>
+from a Riemann surface $\Sigma$ to the complex projective line (aka the 2-sphere), ramified only in $0,1$ and $\infty$. The dessin determining $\pi$ is the 2-coloured graph on the surface $\Sigma$ with as black vertices the pre-images of $0$, white vertices the pre-images of $1$ and these vertices are joined by the lifts of the closed interval $[0,1]$, so the number of edges is equal to the degree $d$ of the map.</p>
+<p>Wood considers a very special subclass of these maps, which she calls Belyi-extender maps, of the form<br>
+\[<br>
+\gamma : \mathbb{P}^1 \rightarrow \mathbb{P}^1 \]<br>
+defined over $\mathbb{Q}$ with the additional property that $\gamma$ maps $\{ 0,1,\infty \}$ into $\{ 0,1,\infty \}$.</p>
+<p>The upshot being that post-compositions of Belyi’s with Belyi-extenders $\gamma \circ \pi$ are again Belyi maps, and if two Belyi’s $\pi$ and $\pi’$ lie in the same Galois orbit, then so must all $\gamma \circ \pi$ and $\gamma \circ \pi’$.</p>
+<p>The crucial Ellenberg-Wood idea is then to construct “new Galois invariants” of dessins by checking existing and easily computable Galois invariants on the dessins of the Belyi’s $\gamma \circ \pi$.</p>
+<p>For this we need to know how to draw the dessin of $\gamma \circ \pi$ on $\Sigma$ if we know the dessins of $\pi$ and of the Belyi-extender $\gamma$. Here’s the procedure</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/DessinInf.jpg" width="70%"><br>
+</center>
+<p>Here, the middle dessin is that of the Belyi-extender $\gamma$ (which in this case is the power map $t \rightarrow t^4$) and the upper graph is the unmarked dessin of $\pi$.</p>
+<p>One has to replace each of the black-white edges in the dessin of $\pi$ by the dessin of the expander $\gamma$, but one must be very careful in respecting the orientations on the two dessins. In the upper picture just one edge is replaced and one has to do this for all edges in a compatible manner.</p>
+<p>Thus, a Belyi-expander $\gamma$ inflates the dessin $\pi$ with factor the degree of $\gamma$. For this reason i prefer to call them <strong>dessinflateurs</strong>, a contraction of dessin+inflator.</p>
+<p>In her paper, Melanie Wood says she can separate dessins for which all known Galois invariants were the same, such as these two dessins,</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/testdessins.jpg"><br>
+</center>
+<p>by inflating them with a suitable Belyi-extender and computing the monodromy group of the inflated dessin.</p>
+<p>This monodromy group is the permutation group generated by two elements, the first one gives the permutation on the edges given by walking counter-clockwise around all black vertices, the second by walking around all white vertices.</p>
+<p>For example, by labelling the edges of $\Delta$, its monodromy is generated by the permutations $(2,3,5,4)(1,6)(8,10,9)$ and $(1,3,2)(4,7,5,8)(9,10)$ and GAP tells us that the order of this group is $1814400$. For $\Omega$ the generating permutations are $(1,2)(3,6,4,7)(8,9,10)$ and $(1,2,4,3)(5,6)(7,9,8)$, giving an isomorphic group.</p>
+<p>Let’s inflate these dessins using the Belyi-extender $\gamma(t) = -\frac{27}{4}(t^3-t^2)$ with corresponding dessin</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging1.jpg" width="50%"><br>
+</center>
+<p>It took me a couple of attempts before I got the inflated dessins correct (as i knew from Wood that this simple extender would not separate the dessins). Inflated $\Omega$ on top:</p>
+<p></p><center><br>
+<img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/Dessinflateurs.jpg"><br>
+</center>
+<p>Both dessins give a monodromy group of order $35838544379904000000$.</p>
+<p>Now we’re ready to do serious work.</p>
+<p>Melanie Wood uses in her paper the extender $\zeta(t)=\frac{27 t^2(t-1)^2}{4(t^2-t+1)^3}$ with associated dessin</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/desspoging2.jpg" width="50%"><br>
+</center>
+<p>and says she can now separate the inflated dessins by the order of their monodromy groups. She gets for the inflated $\Delta$ the order $19752284160000$ and for inflated $\Omega$ the order $214066877211724763979841536000000000000$.</p>
+<p>It’s very easy to make mistakes in these computations, so probably I did something horribly wrong but I get for both $\Delta$ and $\Omega$ that the order of the monodromy group of the inflated dessin is $214066877211724763979841536000000000000$.</p>
+<p>I’d be very happy when someone would be able to spot the error!</p>
+<p><img decoding="async" width="100%" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/BerekeningDelta.jpg"></p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/dessinflateurs/#comments">One Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6222 post type-post status-publish format-standard hentry category-absolute category-geometry tag-connes tag-f1 tag-manin entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/two-lecture-series-on-absolute-geometry/">Two lecture series on absolute geometry</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published January 18, 2015 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>Absolute geometry is the attempt to develop algebraic geometry over the elusive field with one element $\mathbb{F}_1$. The idea being that the set of all prime numbers is just too large for $\mathbf{Spec}(\mathbb{Z})$ to be a terminal object (as it is in the category of schemes).</p>
+<p>So, one wants to view $\mathbf{Spec}(\mathbb{Z})$ as a geometric object over something ‘deeper’, the “absolute point” $\mathbf{Spec}(\mathbb{F}_1)$.</p>
+<p>Starting with the paper by Bertrand Toen and Michel Vaquie, <a href="http://arxiv.org/abs/math/0509684" title="Toen-Vaquie, Under Spec(Z)" target="_blank" rel="noopener">Under $\mathbf{Spec}(\mathbb{Z})$</a>, topos theory entered this topic.</p>
+<p>First there was the <a href="http://arxiv.org/abs/0906.3146" target="_blank" rel="noopener">proposal by Jim Borger</a> to view $\lambda$-rings as $\mathbb{F}_1$-algebras. More recently, Alain Connes and Katia Consani introduced <a href="http://arxiv.org/abs/1405.4527" title="Connes-Consani, the arithmetic site" target="_blank" rel="noopener">the arithmetic site</a>.</p>
+<p>Now, there are lectures series on these two approaches, one by Yuri I. Manin, the other by Alain Connes.</p>
+<p>
+.
+</p>
+<p><strong>Yuri I. Manin in Ghent</strong></p>
+<p>On Tuesday, February 3rd, Yuri I. Manin will give the inaugural lectures of the new <a href="https://thefunseminarsghent.wordpress.com/">$\mathbb{F}_1$-seminars at Ghent University</a>, organised by <a href="http://cage.ugent.be/~kthas/" title="Koen Thas" target="_blank" rel="noopener">Koen Thas</a>.</p>
+<p>Coffee will be served from 13.00 till 14.00 at the Department of Mathematics, Ghent University, Krijgslaan 281, Building S22 and from 14.00 till 16.30 there will be lectures in the Emmy Noether lecture room, Building S25:</p>
+<p>14:00 – 14:25: Introduction (by K. Thas)<br>
+14:30 – 15:20: Lecture 1 (by Yu. I. Manin)<br>
+15:30 – 16:20: Lecture 2 (by Yu. I. Manin)</p>
+<p>Recent work of Manin related to $\mathbb{F}_1$ includes:</p>
+<p>– <a href="http://arxiv.org/abs/1407.4969" title="Manin, local zeta factors" target="_blank" rel="noopener">Local zeta factors and geometries under $\mathbf{Spec}(\mathbb{Z})$</a></p>
+<p>– <a href="http://arxiv.org/abs/1312.5160" title="Manin, Numbers as functions" target="_blank" rel="noopener">Numbers as functions</a></p>
+<p><strong>Alain Connes on the Arithmetic Site</strong></p>
+<p>Until the beginning of march, Alain Connes will lecture every thursday afternoon from 14.00 till 17.30, in Salle 5 – Marcelin Berthelot at he <a href="http://www.college-de-france.fr/site/college/" title="College de France" target="_blank" rel="noopener">College de France</a> on <a href="http://www.college-de-france.fr/site/alain-connes/course-2014-2015.htm" title="Connes lectures on the arithmetic site" target="_blank" rel="noopener">The Arithmetic Site</a> (hat tip <a href="http://www-lmpa.univ-littoral.fr/~stubbe/" title="Isar Stubbe" target="_blank" rel="noopener">Isar Stubbe</a>).</p>
+<p>Here’s a two minute excerpt, from a longer interview with Connes, on the arithmetic site, together with an attempt to provide subtitles:</p>
+<p><iframe width="640" height="360" src="//www.youtube.com/embed/rHkhez4OxPU?rel=0&amp;start=3036&amp;end=3148" frameborder="0" allowfullscreen></iframe></p>
+<p>——————————————————</p>
+<p>(50.36)</p>
+<p>And,in this example, we saw the wonderful notion of a <a href="http://en.wikipedia.org/wiki/Topos">topos</a>, developed by Grothendieck.</p>
+<p>It was sufficient for me to open SGA4, a book written at the beginning of the 60ties or the late fifties.</p>
+<p>It was sufficient for me to open SGA4 to see that all the things that I needed were there, say, how to construct a cohomology on this site, how to develop things, how to see that the category of sheaves of Abelian groups is an Abelian category, having sufficient injective objects, and so on … all those things were there.</p>
+<p>This is really remarkable, because what does it mean?</p>
+<p>It means that the average mathematician says: “topos = a generalised topological space and I will never need to use such things. Well, there is the etale cohomology and I can use it to make sense of simply connected spaces and, bon, there’s the chrystaline cohomology, which is already a bit more complicated, but I will never need it, so I can safely ignore it.”</p>
+<p>And (s)he puts the notion of a topos in a certain category of things which are generalisations of things, developed only to be generalisations…</p>
+<p><strong>But in fact, reality is completely different!</strong></p>
+<p>In our work with Katia Consani we saw not only that there is this epicyclic topos, but in fact, this epicyclic topos lies over a site, which we call <a href="http://arxiv.org/abs/1405.4527">the arithmetic site</a>, which itself is of a delirious simplicity.</p>
+<p>It relies only on the natural numbers, viewed multiplicatively.</p>
+<p>That is, one takes a small category consisting of just one object, having this monoid as its endomorphisms, and one considers the corresponding topos.</p>
+<p>This appears well … infantile, but nevertheless, this object conceils many wonderful things.</p>
+<p>And we would have never discovered those things, if we hadn’t had the general notion of what a topos is, of what a point of a topos is, in terms of flat functors, etc. etc.</p>
+<p>(52.27)</p>
+<p>——————————————————-</p>
+<p>I will try to report here on Manin’s lectures in Ghent. If someone is able to attend Connes’ lectures in Paris, I’d love to receive updates!</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/two-lecture-series-on-absolute-geometry/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -358,7 +476,7 @@ which maps $\gamma(0)=0,~\gamma(1)=1$ and $\gamma(\infty)=\infty$ (so belongs to
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/2/">2</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/8/">8</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/5/">5</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/manin/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -374,7 +492,7 @@ which maps $\gamma(0)=0,~\gamma(1)=1$ and $\gamma(\infty)=\infty$ (so belongs to
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8554</span>
+        <span class="ssp-id" style="display:none">6222</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
