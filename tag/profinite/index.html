@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -259,6 +259,99 @@ $\pi^{alg}_1(M) \simeq \widehat{\pi_1(M)} $ (recall that the cofinite completion
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/mazurs-dictionary/#respond">Leave a Comment</a></span>		</div>
 	</article>
+	</div><div class="post-458 post type-post status-publish format-standard hentry category-absolute category-geometry category-noncommutative tag-connes tag-galois tag-geometry tag-grothendieck tag-modular tag-noncommutative tag-profinite tag-representations tag-riemann entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-1/">noncommutative F_un geometry (1)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 13, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>It is perhaps surprising that Alain Connes and Katia Consani, two icons of noncommutative geometry, restrict themselves to define <strong>commutative</strong> algebraic geometry over $\mathbb{F}_1 $, the field with one element.</p>
+<p>My guess of why they stop there is as good as anyone’s. Perhaps they felt that there is already enough noncommutativity in Soule’s gadget-approach (the algebra $\mathcal{A}_X $ as in <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/gadgets-a-la-soule.html">this post</a> may very well be noncommutative). Perhaps they were only interested in the Bost-Connes system which can be entirely encoded in their commutative $\mathbb{F}_1 $-geometry. Perhaps they felt unsure as to what the noncommutative scheme of an affine noncommutative algebra might be. Perhaps …</p>
+<p>Remains the fact that their approach screams for a noncommutative extension. Their basic object is a covariant functor</p>
+<p>$N~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
+<p>from finite abelian groups to sets, together with additional data to the effect that there is a unique minimal integral scheme associated to $N $. In a series of posts on the Connes-Consani paper (starting <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-1.html">here</a>) I took some care of getting rid of all scheme-lingo and rephrasing everything entirely into algebras. But then, this set-up can be extended verbatim to noncommuative $\mathbb{F}_1 $-geometry, which should start from a covariant functor</p>
+<p>$N~:~\mathbf{groups} \rightarrow \mathbf{sets} $</p>
+<p>from all finite groups to sets. Let’s recall quickly what the additional info should be making this functor a noncommutative (affine) F_un scheme :</p>
+<p>There should be a finitely generated $\mathbb{C} $-algebra $R $ together with a natural transformation (the ‘evaluation’)</p>
+<p>$e~:~N \rightarrow \mathbf{maxi}(R) \qquad N(G) \mapsto Hom_{\mathbb{C}-alg}(R, \mathbb{C} G) $</p>
+<p>(both $R $ and the group-algebra $\mathbb{C} G $ may be noncommutative). The pair $(N, \mathbf{maxi}(R)) $ is then called a gadget and there is an obvious notion of ‘morphism’ between gadgets.</p>
+<p>The crucial extra ingredient is an affine $\mathbb{Z} $-algebra (possibly noncommutative) $S $<br>
+such that $N $ is a subfunctor of $\mathbf{mini}(S)~:~G \mapsto Hom_{\mathbb{Z}-alg}(S,\mathbb{Z} G) $ together with the following universal property :</p>
+<p>any affine $\mathbb{Z} $-algebra $T $ having a gadget-morphism $~(N,\mathbf{maxi}(R)) \rightarrow (\mathbf{mini}(T),\mathbf{maxi}(T \otimes_{\mathbb{Z}} \mathbb{C})) $ comes from a $\mathbb{Z} $-algebra morphism $T \rightarrow S $. (If this sounds too cryptic for you, please read the series on C-C mentioned before).</p>
+<p>So, there is no problem in defining noncommutative affine F_un-schemes. However, as with any generalization, this only makes sense provided (a) we get something new and (b) we have interesting examples, not covered by the restricted theory.</p>
+<p>At first sight we do not get something new as in the only example we did in the C-C-series (the forgetful functor) it is easy to prove (using the same proof as given in <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-3.html">this post</a>) that the forgetful-functor $\mathbf{groups} \rightarrow \mathbf{sets} $ still has as its integral form the integral torus $\mathbb{Z}[x,x^{-1}] $. However, both theories quickly diverge beyond this example.</p>
+<p>For example, consider the functor</p>
+<p>$\mathbf{groups} \rightarrow \mathbf{sets} \qquad G \mapsto G \times G $</p>
+<p>Then, if we restrict to abelian finite groups $\mathbf{abelian} $ it is easy to see (again by a similar argument) that the two-dimensional integer torus $\mathbb{Z}[x,y,x^{-1},y^{-1}] $ is the correct integral form. However, this algebra cannot be the correct form for the functor on the category of all finite groups as any $\mathbb{Z} $-algebra map $\phi~:~\mathbb{Z}[x,y,x^{-1},y^{-1}] \rightarrow \mathbb{Z} G $ determines (and is determined by) a pair of <strong>commuting</strong> units in $\mathbb{Z} G $, so the above functor can not be a subfunctor if we allow non-Abelian groups.</p>
+<p>But then, perhaps there isn’t a minimal integral $\mathbb{Z} $-form for this functor? Well, yes there is. Take the <strong>free group</strong> in two letters (that is, all words in noncommuting $x,y,x^{-1} $ and $y^{-1} $ satisfying only the trivial cancellation laws between a letter and its inverse), then the corresponding integral group-algebra $\mathbb{Z} \mathcal{F}_2 $ does the trick.</p>
+<p>Again, the proof-strategy is the same. Given a gadget-morphism we have an algebra map $f~:~T \mapsto \mathbb{C} \mathcal{F}_2 $ and we have to show, using the universal property that the image of $T $ is contained in the integral group-algebra $\mathbb{Z} \mathcal{F}_2 $. Take a generator<br>
+$z $ of $T $ then the degree of the image $f(z) $ is bounded say by $d $ and we can always find a subgroup $H \subset \mathcal{F}_2 $ such that $\mathcal{F}_2/H $ is a fnite group and the quotient map $\mathbb{C} \mathcal{F}_2 \rightarrow \mathbb{C} \mathcal{F}_2/H $ is injective on the subspace spanned by all words of degree strictly less than $d+1 $. Then, the usual diagram-chase finishes the proof.</p>
+<p>What makes this work is that the free group $\mathcal{F}_2 $ has ‘enough’ subgroups of finite index, a property it shares with many interesting discrete groups. Whence the blurb-message :</p>
+<p><strong>if the integers $\mathbb{Z} $ see a discrete group $\Gamma $, then the field $\mathbb{F}_1 $ sees its profinite completion $\hat{\Gamma} = \underset{\leftarrow}{lim}~\Gamma/ H $</strong></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/grothendieckserre.jpg" style="float:left;margin-right:10px;"> So, yes, we get something new by extending the Connes-Consani approach to the noncommutative world, but do we have interesting examples? As “interesting” is a subjective qualification, we’d better invoke the authority-argument.</p>
+<p><a href="http://en.wikipedia.org/wiki/Alexander_Grothendieck">Alexander Grothendieck</a> (sitting on the right, manifestly <strong>not</strong> disputing a vacant chair with Jean-Pierre Serre, drinking on the left (a marvelous picture taken by F. Hirzebruch in 1958)) was pushing the idea that profinite completions of arithmetical groups were useful in the study of the absolute Galois group $Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $, via his theory of <a href="http://en.wikipedia.org/wiki/Dessin_d'enfant">dessins d’enfants</a> (children;s drawings).</p>
+<p>In a previous life, I’ve written a <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-best-rejected-proposal-ever.html">series of posts</a> on dessins d’enfants, so I’ll restrict here to the basics. A smooth projective $\overline{\mathbb{Q}} $-curve $X $ has a Belyi-map $X \rightarrow \mathbb{P}^1_{\overline{\mathbb{Q}}} $ ramified only in three points ${ 0,1,\infty } $. The “drawing” corresponding to $X $ is a bipartite graph, drawn on the Riemann surface $X_{\mathbb{C}} $ obtained by lifting the unit interval $[0,1] $ to $X $. As the absolute Galois group acts on all such curves (and hence on their corresponding drawings), the action of it on these dessins d’enfants may give us a way into the multiple mysteries of the absolute Galois group.</p>
+<p>In his <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseFr.pdf">“Esquisse d’un programme”</a> (<a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/EsquisseEng.pdf">Sketch of a program</a> if you prefer to read it in English) he writes :</p>
+<p>“C’est ainsi que mon attention s’est portée vers ce que j’ai appelé depuis la <strong>“géométrie algêbrique anabélienne”</strong>, dont le point de départ est justement une étude (pour le moment limitée à la caractéristique zéro) de l’action de groupe de Galois “absolus” (notamment les groupes $Gal(\overline{K}/K) $, ou $K $ est une extension de type fini du corps premier) sur des groupes fondamentaux géométriques (profinis) de variétés algébriques (définies sur $K $), et plus particulièrement (rompant avec une tradition bien enracinée) des groupes fondamentaux qui sont trés éloignés des groupes abéliens (et que pour cette raison je nomme “anabéliens”). Parmi ces groupes, et trés proche du groupe $\hat{\pi}_{0,3} $, il y a le compactifié profini du groupe modulaire $SL_2(\mathbb{Z}) $, dont le quotient par le centre $\pm 1 $ contient le précédent comme sous-groupe de congruence mod 2, et peut s’interpréter d’ailleurs comme groupe “cartographique” orienté, savoir celui qui classifie les cartes orientées triangulées (i.e. celles dont les faces des triangles ou des monogones).”</p>
+<p>and a bit further, he writes :</p>
+<p>“L’élément de structure de $SL_2(\mathbb{Z}) $ qui me fascine avant tout, est bien sur l’action extérieure du groupe de Galois $Gal(\overline{\mathbb{Q}}/\mathbb{Q}) $ sur le compactifié profini. Par le théorème de Bielyi, prenant les compactifiés profinis de sous-groupes d’indice fini de $SL_2(\mathbb{Z}) $, et l’action extérieure induite (quitte à passer également à un sous-groupe overt de $Gal(\overline{\mathbb{Q}},\mathbb{Q}) $),  on trouve essentiellement les groupes fondamentaux de toutes les courbes algébriques définis sur des corps de nombres $K $, et l’action extérieure de $Gal(\overline{K}/K) $ dessus.”</p>
+<p>So, is there a noncommutative affine variety over $\mathbb{F}_1 $ of which the unique minimal integral model is the integral group algebra of the modular group $\mathbb{Z} \Gamma $ (with $\Gamma = PSL_2(\mathbb{Z}) $? Yes, here it is</p>
+<p>$N_{\Gamma}~:~\mathbf{groups} \rightarrow \mathbf{sets} \qquad G \mapsto G_2 \times G_3 $</p>
+<p>where $G_n $ is the set of all elements of order $n $ in $G $. The reason behind this is that the modular group is the free group product $C_2 \ast C_3 $.</p>
+<p>Fine, you may say, but all this is just algebra. Where is the noncommutative complex variety or the noncommutative integral scheme in all this? Well, we can introduce them too but as this post is already 1300 words long, I’ll better leave this for <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/noncommutative-f_un-geometry-2.html">another time</a>. In case you cannot stop thinking about it, here’s the short answer.</p>
+<p>The complex noncommutative variety has as its ‘points’ all finite dimensional simple complex representations of the modular group, and the ‘points’ of the noncommutative $\mathbb{F}_1 $-scheme are exactly the (modular) dessins d’enfants…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/noncommutative-f_un-geometry-1/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-456 post type-post status-publish format-standard hentry category-featured tag-connes tag-geometry tag-grothendieck tag-noncommutative tag-profinite entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/">Connes-Consani for undergraduates (3)</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 10, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>A quick recap of <a href="https://lievenlebruyn.github.io/neverendingbooks/fun/index.php/connes-consani-for-undergraduates-2.html">last time</a>. We are trying to make sense of affine varieties over the elusive field with one element $\mathbb{F}_1 $, which by Grothendieck’s scheme-philosophy should determine a functor</p>
+<p>$\mathbf{nano}(N)~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto N(A) $</p>
+<p>from finite Abelian groups to sets, typically giving pretty small sets $N(A) $. Using the F_un mantra that $\mathbb{Z} $ should be an algebra over $\mathbb{F}_1 $ any $\mathbb{F}_1 $-variety determines an integral scheme by extension of scalars, as well as a complex variety (by extending further to $\mathbb{C} $). We have already connected the complex variety with the original functor into a <strong>gadget</strong> that is a couple $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $ where $R $ is the coordinate ring of a complex affine variety $X_R $ having the property that every element of $N(A) $ can be realized as a $\mathbb{C} A $-point of $X_R $. Ringtheoretically this simply means that to every element $x \in N(A) $ there is an algebra map $N_x~:~R \rightarrow \mathbb{C} A $.</p>
+<p>Today we will determine which gadgets determine an integral scheme, and do so uniquely, and call them the sought for affine schemes over $\mathbb{F}_1 $.</p>
+<p>Let’s begin with our example : $\mathbf{nano}(N) = \underline{\mathbb{G}}_m $ being the forgetful functor, that is $N(A)=A $ for every finite Abelian group, then the complex algebra $R= \mathbb{C}[x,x^{-1}] $ partners up to form a gadget because to every element $a \in N(A)=A $ there is a natural algebra map $N_a~:~\mathbb{C}[x,x^{-1}] \rightarrow \mathbb{C} A $ defined by sending $x \mapsto e_a $. Clearly, there is an obvious integral form of this complex algebra, namely $\mathbb{Z}[x,x^{-1}] $ but we have already seen that this algebra represents the mini-functor</p>
+<p>$\mathbf{min}(\mathbb{Z}[x,x^{-1}])~:~\mathbf{abelian} \rightarrow \mathbf{sets} \qquad A \mapsto (\mathbb{Z} A)^* $</p>
+<p>and that the group of units $(\mathbb{Z} A)^* $ of the integral group ring $\mathbb{Z} A $ usually is a lot bigger than $N(A)=A $. So, perhaps there is another less obvious $\mathbb{Z} $-algebra $S $ doing a much better job at approximating $N $? That is, if we can formulate this more precisely…</p>
+<p>In general, every $\mathbb{Z} $-algebra $S $ defines a gadget $\mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $ with the obvious (that is, extension of scalars) evaluation map</p>
+<p>$\mathbf{mini}(S)(A) = Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \rightarrow Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A) = \mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})(A) $</p>
+<p>Right, so how might one express the fact that the integral affine scheme $X_T $ with integral algebra $T $ is the ‘best’ integral approximation of a gadget $~(\mathbf{nano}(N),\mathbf{maxi}(R)) $. Well, to begin its representing functor should at least contain the information given by $N $, that is, $\mathbf{nano}(N) $ is a <strong>sub-functor</strong> of $\mathbf{mini}(T) $ (meaning that for every finite Abelian group $A $ we have a natural inclusion $N(A) \subset Hom_{\mathbb{Z}-alg}(T, \mathbb{Z} A) $). As to the “best”-part, we must express that all other candidates factor through $T $. That is, suppose we have an integral algebra $S $ and a morphism of gadgets (as defined last time)</p>
+<p>$f~:~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) = (\mathbf{mini}(S),\mathbf{maxi}(S \otimes_{\mathbb{Z}} \mathbb{C})) $</p>
+<p>then there ought to be $\mathbb{Z} $-algebra morphism $T \rightarrow S $ such that the above map $f $ factors through an induced gadget-map $\mathbf{gadget}(T) \rightarrow \mathbf{gadget}(S) $.</p>
+<p>Fine, but is this definition good enough in our trivial example? In other words, is the “obvious” integral ring $\mathbb{Z}[x,x^{-1}] $ the best integral choice for approximating the forgetful functor $N=\underline{\mathbb{G}}_m $? Well, take any finitely generated integral algebra $S $, then saying that there is a morphism of gadgets from $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) $ to $\mathbf{gadget}(S) $ means that there is a $\mathbb{C} $-algebra map $\psi~:~S \otimes_{\mathbb{Z}} \mathbb{C} \rightarrow \mathbb{C}[x,x^{-1}] $ such that for every finite Abelian group $A $ we have a commuting diagram</p>
+<p>$\xymatrix{A \ar[rr] \ar[d]_e &amp; &amp; Hom_{\mathbb{Z}-alg}(S, \mathbb{Z} A) \ar[d] \\<br>
+Hom_{\mathbb{C}-alg}(\mathbb{C}[x,x^{-1}],\mathbb{C} A) \ar[rr]^{- \circ \psi} &amp; &amp; Hom_{\mathbb{C}-alg}(S \otimes_{\mathbb{Z}} \mathbb{C}, \mathbb{C} A)} $</p>
+<p>Here, $e $ is the natural evaluation map defined before sending a group-element $a \in A $ to the algebra map defined by $x \mapsto e_a $ and the vertical map on the right-hand side is extensions by scalars. From this data we must be able to show that the image of the algebra map</p>
+<p>$\xymatrix{S \ar[r]^{i} &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}]} $</p>
+<p>is contained in the integral subalgebra $\mathbb{Z}[x,x^{-1}] $. So, take any generator $z $ of $S $ then its image $\psi(z) \in \mathbb{C}[x,x^{-1}] $ is a Laurent polynomial of degree say $d $ (that is, $\psi(z) = c_{-d} x^{-d} + \ldots c_{-1} x^{-1} + c_0 + c_1 x + \ldots + c_d x^d $ with all coefficients a priori in $\mathbb{C} $ and we need to talk them into $\mathbb{Z} $).</p>
+<p>Now comes the basic <strong>trick</strong> : take a cyclic group $A=C_N $ of order $N &gt; d $, then the above commuting diagram applied to the generator of $C_N $ (the evaluation of which is the natural projection map $\pi~:~\mathbb{C}[x.x^{-1}] \rightarrow \mathbb{C}[x,x^{-1}]/(x^N-1) = \mathbb{C} C_N $) gives us the commuting diagram</p>
+<p>$\xymatrix{S \ar[r] \ar[d] &amp; S \otimes_{\mathbb{Z}} \mathbb{C} \ar[r]^{\psi} &amp; \mathbb{C}[x,x^{-1}] \ar[d]^{\pi} \\<br>
+\mathbb{Z} C_n = \frac{\mathbb{Z}[x,x^{-1}]}{(x^N-1)} \ar[rr]^j &amp; &amp; \frac{\mathbb{C}[x,x^{-1}]}{(x^N-1)}} $</p>
+<p>where the horizontal map $j $ is the natural inclusion map. Tracing $z \in S $ along the diagram we see that indeed all coefficients of $\psi(z) $ have to be integers! Applying the same argument to the other generators of $S $ (possibly for varying values of N) we see that , indeed, $\psi(S) \subset \mathbb{Z}[x,x^{-1}] $ and hence that $\mathbb{Z}[x,x^{-1}] $ is the best integral approximation for $\underline{\mathbb{G}}_m $.</p>
+<p>That is, we have our first example of an affine variety over the field with one element $\mathbb{F}_1 $ :  $~(\underline{\mathbb{G}}_m,\mathbf{maxi}(\mathbb{C}[x,x^{-1}]) \rightarrow \mathbf{gadget}(\mathbb{Z}[x,x^{-1}]) $.</p>
+<p>What makes this example work is that the infinite group $\mathbb{Z} $ (of which the complex group-algebra is the algebra $\mathbb{C}[x,x^{-1}] $) has enough finite Abelian group-quotients. In other words, $\mathbb{F}_1 $ doesn’t see $\mathbb{Z} $ but rather its profinite completion $\hat{\mathbb{Z}} = \underset{\leftarrow} \mathbb{Z}/N\mathbb{Z} $… (to be continued when we’ll consider noncommutative $\mathbb{F}_1 $-schemes)</p>
+<p>In general, an affine $\mathbb{F}_1 $-scheme is a gadget with morphism of gadgets<br>
+$~(\mathbf{nano}(N),\mathbf{maxi}(R)) \rightarrow \mathbf{gadget}(S) $ provided that the integral algebra $S $ is the best integral approximation in the sense made explicit before. This rounds up our first attempt to understand the Connes-Consani approach to define geometry over $\mathbb{F}_1 $ apart from one important omission : we have only considered functors to $\mathbf{sets} $, whereas it is crucial in the Connes-Consani paper to consider more generally functors to <strong>graded</strong> sets. In the final part of this series we’ll explain what that’s all about.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/connes-consani-for-undergraduates-3/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -266,8 +359,7 @@ $\pi^{alg}_1(M) \simeq \widehat{\pi_1(M)} $ (recall that the cofinite completion
 		<h2 class="screen-reader-text">Posts pagination</h2>
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/2/">2</a>
-<span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/4/">4</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/3/">3</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/profinite/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -283,7 +375,7 @@ $\pi^{alg}_1(M) \simeq \widehat{\pi_1(M)} $ (recall that the cofinite completion
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">468</span>
+        <span class="ssp-id" style="display:none">456</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">

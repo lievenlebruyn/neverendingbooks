@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -301,6 +301,129 @@ Which brings us to our next question : who discovered the Golay code?</p>
 	<i class="fas fa-comment" title="comment icon"></i>
 	<a href="https://lievenlebruyn.github.io/neverendingbooks/so-who-did-discover-the-leech-lattice/#respond">Leave a Comment</a></span>		</p></div>
 	</article>
+	</div><div class="post-1541 post type-post status-publish format-standard hentry category-groups tag-arxiv tag-brauer tag-conway tag-modular tag-monster tag-moonshine tag-permutation-representation tag-representations tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation/">the monster graph and McKay’s observation</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published April 22, 2009 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>While the verdict on a neolithic Scottish icosahedron is <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-scottish-solids-hoax.html">still open</a>, let us <a href="https://lievenlebruyn.github.io/neverendingbooks/index.php/the-buckyball-symmetries.html">recall</a> Kostant’s group-theoretic construction of the icosahedron from its rotation-symmetry group $A_5 $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/KostantIcosahedronSmall.jpg" style="float:right;margin-left:10px;" hspace="10">The alternating group $A_5 $ has two conjugacy classes of order 5 elements, both consisting of exactly 12 elements. Fix one of these conjugacy classes, say $C $ and construct a graph with vertices the 12 elements of $C $ and an edge between two $u,v \in C $ if and only if the group-product $u.v \in C $ still belongs to the same conjugacy class.</p>
+<p>Observe that this relation is symmetric as from $u.v = w \in C $ it follows that $v.u=u^{-1}.u.v.u = u^{-1}.w.u \in C $. The graph obtained is the icosahedron, depicted on the right with vertices written as words in two adjacent elements u and v from $C $, as indicated.</p>
+<p>Kostant writes : “Normally it is not a common practice in group theory to consider whether or not the product of two elements in a conjugacy class is again an element in that conjugacy class. However such a consideration here turns out to be quite productive.”</p>
+<p>Still, similar constructions have been used in other groups as well, in particular in the study of the largest sporadic group, the <a href="http://en.wikipedia.org/wiki/Monster_group">monster group</a> $\mathbb{M} $.</p>
+<p>There is one important catch. Whereas it is quite trivial to multiply two permutations and verify whether the result is among 12 given ones, for most of us mortals it is impossible to do actual calculations in the monster. So, we’d better have an alternative way to get at the icosahedral graph using only $A_5 $-data that is also available for the monster group, such as its <a href="http://en.wikipedia.org/wiki/Character_table">character table</a>.</p>
+<p>Let $G $ be any finite group and consider three of its conjugacy classes $C(i),C(j) $ and $C(k) $. For any element $w \in C(k) $ we can compute from the character table of $G $ the number of different products $u.v = w $ such that $u \in C(i) $ and $v \in C(j) $. This number is given by the formula</p>
+<p>$\frac{|G|}{|C_G(g_i)||C_G(g_j)|} \sum_{\chi} \frac{\chi(g_i) \chi(g_j) \overline{\chi(g_k)}}{\chi(1)} $</p>
+<p>where the sum is taken over all irreducible characters $\chi $ and where $g_i \in C(i),g_j \in C(j) $ and $g_k \in C(k) $. Note also that $|C_G(g)| $ is the number of $G $-elements commuting with $g $ and that this number is the order of $G $ divided by the number of elements in the conjugacy class of $g $.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/chartableA5.jpg" style="float:left;margin-right:10px;" hspace="10">The character table of $A_5 $ is given on the left : the five columns correspond to the different conjugacy classes of elements of order resp. 1,2,3,5 and 5 and the rows are the character functions of the 5 irreducible representations of dimensions 1,3,3,4 and 5.</p>
+<p>Let us fix the 4th conjugacy class, that is 5a, as our class $C $. By the general formula, for a fixed $w \in C $ the number of different products $u.v=w $ with $u,v \in C $ is equal to</p>
+<p>$\frac{60}{25}(\frac{1}{1} + \frac{(\frac{1+\sqrt{5}}{2})^3}{3} + \frac{(\frac{1-\sqrt{5}}{2})^3}{3} – \frac{1}{4} + \frac{0}{5}) = \frac{60}{25}(1 + \frac{4}{3} – \frac{1}{4}) = 5 $</p>
+<p>Because for each $x \in C $ also its inverse $x^{-1} \in C $, this can be rephrased by saying that there are exactly 5 different products $w^{-1}.u \in C $, or equivalently, that the valency of every vertex $w^{-1} \in C $ in the graph is exactly 5.</p>
+<p>That is, our graph has 12 vertices, each with exactly 5 neighbors, and with a bit of extra work one can show it to be the icosahedral graph.</p>
+<p>For the monster group, the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/M/">Atlas</a> tells us that it has exactly 194 irreducible representations (and hence also 194 conjugacy classes). Of these conjugacy classes, the involutions (that is the elements of order 2) are of particular importance.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/BFischer.jpg" style="float:right;margin-left:10px;" hspace="10">There are exactly 2 conjugacy classes of involutions, usually denoted 2A and 2B. Involutions in class 2A are called “Fischer-involutions”, after <a href="http://en.wikipedia.org/wiki/Bernd_Fischer">Bernd Fischer</a>, because their centralizer subgroup is an extension of Fischer’s <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/B/">baby Monster sporadic group</a>.</p>
+<p>Likewise, involutions in class 2B are usually called “Conway-involutions” because their centralizer subgroup is an extension of the <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/spor/Co1/">largest Conway sporadic group</a>.</p>
+<p>Let us define the <strong>monster graph</strong> to be the graph having as its vertices the Fischer-involutions and with an edge between two of them $u,v \in 2A $ if and only if their product $u.v $ is again a Fischer-involution.</p>
+<p>Because the centralizer subgroup is $2.\mathbb{B} $, the number of vertices is equal to $97239461142009186000 = 2^4 * 3^7 * 5^3 * 7^4 * 11 * 13^2 * 29 * 41 * 59 * 71 $.</p>
+<p>From the general result recalled before we have that the valency in all vertices is equal and to determine it we have to use the character table of the monster and the formula. Fortunately <a href="http://www-gap.mcs.st-and.ac.uk/Manuals/doc/htm/ref/chapters.htm">GAP</a> provides the function <a href="http://www-gap.mcs.st-and.ac.uk/Manuals/doc/htm/ref/CHAP069.htm">ClassMultiplicationCoefficient</a> to do this without making errors.</p>
+<p><code><br>
+gap&gt; table:=CharacterTable("M");<br>
+CharacterTable( "M" ) <br>
+gap&gt; ClassMultiplicationCoefficient(table,2,2,2); <br>
+27143910000 <br>
+</code></p>
+<p>Perhaps noticeable is the fact that the prime decomposition of the valency $27143910000 = 2^4 * 3^4 * 5^4 * 23 * 31 * 47 $ is symmetric in the three smallest and three largest prime factors of the baby monster order.</p>
+<p>Robert Griess proved that one can recover the monster group $\mathbb{M} $ from the monster graph as its automorphism group!</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/JohnMcKay.jpg" style="float:left;margin-right:10px;" hspace="10">As in the case of the icosahedral graph, the number of vertices and their common valency does not determine the monster graph uniquely. To gain more insight, we would like to know more about the sizes of minimal circuits in the graph, the number of such minimal circuits going through a fixed vertex, and so on.</p>
+<p>Such an investigation quickly leads to a careful analysis which other elements can be obtained from products $u.v $ of two Fischer involutions $u,v \in 2A $. We are in for a major surprise, first observed by <a href="http://cjournal.concordia.ca/journalarchives/2006-07/apr_19/009196.shtml">John McKay</a>:</p>
+<p>Printing out the number of products of two Fischer-involutions giving an element in the i-th conjugacy class of the monster,<br>
+where i runs over all 194 possible classes, we get the following string of numbers :</p>
+<p><code><br>
+97239461142009186000, 27143910000, 196560, 920808, 0, 3, 1104, 4, 0, 0, 5, 0,<br>
+6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,<br>
+0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,<br>
+0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,<br>
+0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,<br>
+0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,<br>
+0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,<br>
+0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0<br>
+</code></p>
+<p>That is, the elements of only 9 conjugacy classes can be written as products of two Fischer-involutions! These classes are :</p>
+<ul>
+<li>1A = { 1 } written in 97239461142009186000 different ways (after all involutions have order two)  </li>
+<li>2A, each element of which can be written in exactly 27143910000 different ways (the valency)  </li>
+<li>2B, each element of which can be written in exactly 196560 different ways. Observe that this is the kissing number of the <a href="http://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a> leading to a <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/permrep/2Co1G1-p196560B0">permutation representation</a> of $2.Co_1 $.  </li>
+<li>3A, each element of which can be written in exactly 920808 ways. Note that this number gives a <a href="http://brauer.maths.qmul.ac.uk/Atlas/v3/permrep/Mmax3G0-p920808B0">permutation representation</a> of the maximal monster subgroup $3.Fi_{24}’ $.  </li>
+<li>3C, each element of which can be written in exactly 3 ways.  </li>
+<li>4A, each element of which can be written in exactly 1104 ways.  </li>
+<li>4B, each element of which can be written in exactly 4 ways.  </li>
+<li>5A, each element of which can be written in exactly 5 ways.  </li>
+<li>6A, each element of which can be written in exactly 6 ways.  </li>
+</ul>
+<p>Let us forget about the actual numbers for the moment and concentrate on the orders of these 9 conjugacy classes : 1,2,2,3,3,4,4,5,6. These are precisely the components of the fundamental root of the <a href="http://www-math.mit.edu/~lesha/dynkin-diagrams.html">extended Dynkin diagram</a> $\tilde{E_8} $!</p>
+<p>This is the content of <strong>John McKay’s E(8)-observation</strong> : there should be a precise relation between the nodes of the extended Dynkin diagram and these 9 conjugacy classes in such a way that the order of the class corresponds to the component of the fundamental root. More precisely, one conjectures the following correspondence</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA2/e8monster.jpg"><br>
+</center>
+<p>This is similar to the classical <a href="http://math.ucr.edu/home/baez/ADE.html">McKay correspondence</a> between finite subgroups of $SU(2) $ and extended Dynkin diagrams (the binary icosahedral group corresponding to extended E(8)). In that correspondence, the nodes of the Dynkin diagram correspond to irreducible representations of the group and the edges are determined by the decompositions of tensor-products with the fundamental 2-dimensional representation.</p>
+<p>Here, however, the nodes have to correspond to conjugacy classes (rather than representations) and we have to look for another procedure to arrive at the required edges! An exciting proposal has been put forward recently by <a href="http://www.math.harvard.edu/~jfd/">John Duncan</a> in his paper <a href="http://arxiv.org/abs/0810.1465">Arithmetic groups and the affine E8 Dynkin diagram</a>.</p>
+<p>It will take us a couple of posts to get there, but for now, let’s give the gist of it : <a href="http://en.wikipedia.org/wiki/Monstrous_moonshine">monstrous moonshine</a> gives a correspondence between conjugacy classes of the monster and certain arithmetic subgroups of $PSL_2(\mathbb{R}) $ commensurable with the modular group $\Gamma = PSL_2(\mathbb{Z}) $. The edges of the extended Dynkin E(8) diagram are then given by the configuration of the arithmetic groups corresponding to the indicated 9 conjugacy classes!  (to be continued…)</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-monster-graph-and-mckays-observation/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-453 post type-post status-publish format-standard hentry category-stories tag-geometry tag-groups tag-monster tag-symmetry entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/ceci-nest-pas-un-corps/">ceci n’est pas un corps</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published October 1, 2008 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>To Gavin Wraiht a <a href="http://www.wra1th.plus.com/gcw/rants/math/MathPhant.html">mathematical phantom</a> is a “nonexistent entity which ought to be there but apparently is not; but nevertheless obtrudes its effects so convincingly that one is forced to concede a broader notion of existence”. Mathematics’ history is filled with phantoms getting the kiss of life.</p>
+<p>Nobody will deny the ancient Greek were pretty good at maths, but still they were extremely unsure about the status of zero as a number. They asked themselves, “How can nothing be something?”, and,  paradoxes such as of <a href="http://en.wikipedia.org/wiki/Zeno_of_Elea#Zeno.27s_paradoxes">Zeno’s</a> depend in large part on that uncertain interpretation of zero. It lasted until the 9th century before Indian scholars were comfortable enough to treat 0 just as any other number.</p>
+<p>Italian gamblers/equation-solvers of the early 16th century were baffled by the fact that the number of solutions to quartic equations could vary, seemingly arbitrary, from zero to four until <a href="http://en.wikipedia.org/wiki/Gerolamo_Cardano">Cardano</a> invented ‘imaginary numbers’ and showed that there were invariably four solutions provided one allows these imaginary or ‘phantom’ numbers.</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/quaternionplaque.jpg" style="float:left;margin-right:10px;"> Similar paradigm shifts occurred in mathematics much more recently, for example the discovery of the <a href="http://en.wikipedia.org/wiki/Quaternion">quaternions</a> by <a href="http://en.wikipedia.org/wiki/William_Rowan_Hamilton">William Hamilton</a>. This object had all the telltale signs of a field-extension of the complex numbers, apart from the fact that the multiplication of two of its numbers a.b did not necessarely give you the same result as multiplying the other way around b.a.</p>
+<p>Hamilton was so shaken by this discovery (which he made while walking along the Royal canal in Dublin with his wife on october 16th 1843) that he  carved the equations using his penknife into the side of the nearby Broom Bridge (which Hamilton called Brougham Bridge), for fear he would forget it. Today, no trace of the carving remains, though a stone plaque does commemorate the discovery.<br>
+It reads :</p>
+<blockquote><p>Here as he walked by<br>
+on the 16th of October 1843<br>
+Sir William Rowan Hamilton<br>
+in a flash of genius discovered<br>
+the fundamental formula for<br>
+quaternion multiplication<br>
+$i^2 = j^2 = k^2 = i j k = −1 $<br>
+&amp; cut it on a stone of this bridge</p></blockquote>
+<p>The fact that this seems to be the <a href="http://www.everything2.com/index.pl?node_id=718162">least visited tourist attraction in Dublin</a> tells a lot about the standing of mathematics in society. Fortunately, some of us go to extreme lengths making a <a href="http://math.ucr.edu/home/baez/octonions/node24.html">pilgrimage</a> to Hamilton’s bridge…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/magrittepipe.jpg" style="float:right;margin-left:10px;"> In short, the discovery of mathematical objects such as 0, the square root of -1, quaternions or <a href="http://en.wikipedia.org/wiki/Octonion">octonions</a>, often allow us to make great progress in mathematics at the price of having to bend the existing rules slightly.</p>
+<p>But, to suggest seriously that an unobserved object should exist when even the most basic arguments rule against its existence is a different matter entirely.</p>
+<p>Probably, you have to be brought up in the surrealistic tradition of artists such as <a href="http://en.wikipedia.org/wiki/Ren%C3%A9_Magritte">Renee Magritte</a>, a guy who added below a drawing of a pipe a sentence saying “This is not a pipe” (Ceci n’est pas une pipe).</p>
+<p>In short, you have to be Belgian…</p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/Tits.jpg" style="float:left;margin-right:10px;"> <a href="http://en.wikipedia.org/wiki/Jacques_Tits">Jacques Tits</a> is a Belgian (today he is also a citizen of a far less surrealistic country : France). He is the ‘man from Uccle’ (in Mark Ronan’s bestselling <a href="http://www.maa.org/reviews/SymmetryMonster.html">Symmetry and the Monster</a>), the guy making finite size replicas of infinite <a href="http://en.wikipedia.org/wiki/Lie_group">Lie groups</a>. But also the guy who didn’t want to stop there.</p>
+<p>He managed to replace the field of complex numbers $\mathbb{C} $ by a finite field $\mathbb{F}_q $, consisting of precisely $q=p^n $ a prime-power elements, but wondered what this group might become if $q $ were to go down to size $1 $, even though everyone knew that there couldn’t be a field $\mathbb{F}_1 $ having just one element as $0 \not= 1 $ and these two numbers have to be in any fields DNA.</p>
+<p>Tits convinced himself that this elusive field had to exists because his limit-groups had all the characteristics of a finite group co-existing with a Lie group, its companion the <a href="http://en.wikipedia.org/wiki/Weyl_group">Weyl group</a>. Moreover, he was dead sure that the finite geometry associated to his versions of Lie groups would also survive the limit process and give an  entirely new combinatorial geometry, featuring objects called ‘buildings’ containing ‘appartments’ glued along ‘walls’ and more terms a real-estate agent might use, but surely not a mathematician…</p>
+<p>At the time he was a researcher with the Belgian national science foundation and, having served that agency twenty years myself, I know he had to tread carefully not to infuriate the more traditional committee-members that have to decide on your grant-application every other year. So, when he put his thoughts in writing</p>
+<p></p><center><br>
+<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/fun/DATA/TitsK1.jpg"><br>
+</center>
+<p>he added a footnote saying : “$K_1 $ isn’t generally considered a field”. I’m certain he was doing a Magritte :</p>
+<p>$\mathbb{F}_1 $ (as we call today his elusive field $~K_1~ $)</p>
+<p>ceci n’est pas un corps</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/ceci-nest-pas-un-corps/#respond">Leave a Comment</a></span>		</div>
+	</article>
 	</div></div>
 
 
@@ -309,7 +432,7 @@ Which brings us to our next question : who discovered the Golay code?</p>
 		<div class="nav-links"><span aria-current="page" class="page-numbers current">1</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/symmetry/page/2/">2</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/symmetry/page/11/">11</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/symmetry/page/7/">7</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/tag/symmetry/page/2/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -325,7 +448,7 @@ Which brings us to our next question : who discovered the Golay code?</p>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">3717</span>
+        <span class="ssp-id" style="display:none">453</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
