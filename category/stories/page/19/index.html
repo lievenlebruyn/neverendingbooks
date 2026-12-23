@@ -92,7 +92,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <meta name="generator" content="WordPress 7.2">
 		<meta name="ssp-render-context" content="static">
         <meta name="ssp-config-path" content="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/simply-static/configs/">
-        <meta name="ssp-config-version" content="1798021809">
+        <meta name="ssp-config-version" content="1798026488">
         <meta name="ssp-origin-url" content="https://lievenlebruyn.github.io/neverendingbooks/">
 
 						</head>
@@ -110,7 +110,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 				</button>
 				<div id="menu-primary-container" class="menu-primary-container">
 					<div id="menu-primary" class="menu-container menu-primary" role="navigation">
-	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/">Home</a></li><li class="page_item page-item-12110"><a href="https://lievenlebruyn.github.io/neverendingbooks/thanks-you/">Thanks You</a></li></ul></div></div>
+	<div class="menu-unset"><ul><li class="page_item page-item-12273"><a href="https://lievenlebruyn.github.io/neverendingbooks/about/">About</a></li></ul></div></div>
 										
 <div class="search-form-container">
 	<button id="search-icon" class="search-icon" aria-label="search" aria-pressed="false">
@@ -147,123 +147,192 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 		Category: <span>stories</span>	</h1>
 	</div>
 <div id="loop-container" class="loop-container">
-	<div class="post-9129 post type-post status-publish format-standard hentry category-games category-geometry category-stories tag-boole tag-heyting tag-logic tag-reyes tag-smullyan tag-subway tag-wally entry">
+	<div class="post-6101 post type-post status-publish format-standard hentry category-geometry category-stories category-imath tag-grothendieck tag-lasserre tag-malgoire tag-mormoiron entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways/">The strange logic of subways</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis/">Grothendieck’s gribouillis</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published March 5, 2021 by lieven	</p>
+		Published January 3, 2015 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<blockquote><p>“A subway is just a hole in the ground, and that hole is a maze.”</p>
-<p>“The map is the last vestige of the old system. If you can’t read the map, you can’t use the subway.”</p>
-<p>Eddie Jabbour in <a href="https://www.nytimes.com/2007/04/22/nyregion/thecity/22map.html?ex=1334894400&amp;en=9dca907b8de19651&amp;ei=5124&amp;partner=permalink&amp;exprod=permalink">Can he get there from here? (NYT)</a>
-</p></blockquote>
-<p>Sometimes, lines between adjacent stations can be uni-directional (as in the Paris Metro map below in the right upper corner, 7bis). So, it is best to view a subway map as a <strong>directed</strong> graph, with vertices the different stations, and directed arrows when there’s a service connecting two adjacent stations.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/met5.jpg" width="100%"><br>
-</center>
-<p>Aha! But, directed graphs form a presheaf <a href="https://en.wikipedia.org/wiki/Topos">topos</a>. So, each and every every subway in the world comes with its own logic, its own bi-<a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting</a> algebra!</p>
-<p>Come again…?</p>
-<p>Let’s say <a href="https://en.wikipedia.org/wiki/Where%27s_Wally%3F">Wally</a> (or Waldo, or <a href="https://fr.wikipedia.org/wiki/O%C3%B9_est_Charlie_%3F">Charlie</a>) is somewhere in the Paris metro, and we want to find him. One can make statements like:</p>
-<p>$P$ = “Wally is on line 3bis from Gambetta to Porte des Lilas.”, or</p>
-<p>$Q$ = “Wally is traveling along line 11.”</p>
-<p>Each sentence pinpoints Wally’s location to some directed <strong>subgraph</strong> of the full Paris metro digraph, let’s call this subgraph the <strong>‘scope’</strong> of the sentence.</p>
-<p>We can connect such sentences with logical connectives $\vee$ or $\wedge$ and the scope will then be the union or intersection of the respective scopes.</p>
-<p>The scope of $P \vee Q$ is the directed subgraph of line 11 (in both directions) together with the directed subgraph of line 3bis from Gambetta to Porte des Lilas.</p>
-<p>The scope of $P \wedge Q$ is just the vertex corresponding to <a href="https://en.wikipedia.org/wiki/Porte_des_Lilas_(Paris_M%C3%A9tro)">Porte des Lilas</a>.</p>
-<p>The scope of the negation $\neg R$ of a sentence $R$ is the subgraph complement of the scope of $R$, so it is the full metro graph minus all vertices and directed edges in $R$-scope, together with all directed edges starting or ending in one of the deleted vertices.</p>
-<p>For example, the scope of $\neg P$ does not contain directed edges along 3bis in the reverse direction, nor the edges connecting Gambetta to Pere Lachaise, and so on.</p>
-<p>In the Paris metro logic the <a href="https://en.wikipedia.org/wiki/Double_negation#:~:text=In%20propositional%20logic%2C%20double%20negation,sign%20%E2%89%A1%20expresses%20logical%20equivalence">law of double negation</a> does not hold.</p>
-<p></p><center><br>
-<img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/met5.jpg" width="100%"><br>
-</center>
-<p>$\neg \neg P \not= P$ as both statements have different scopes. For example, the reverse direction of line 3bis is part of the scope of $\neg \neg P$, but not of $P$.</p>
-<p>So, although the scope of $P \wedge \neg P$ is empty, that of $P \vee \neg P$ is <strong>not</strong> the full digraph.</p>
-<p>The logical operations $\vee$, $\wedge$ and $\neg$ do not turn the partially ordered set of all directed subgraphs of the Paris metro into  a <a href="https://en.wikipedia.org/wiki/Boolean_algebra">Boolean algebra</a> structure, but rather a <a href="https://en.wikipedia.org/wiki/Heyting_algebra">Heyting algebra</a>.</p>
-<p>Perhaps we were too drastic in removing all “problematic edges” from the scope of $\neg R$ (those with a source or target station belonging to the scope of $R$)?</p>
-<p>We might have kept all problematic edges, and added the missing source and/or target stations to get the scope of another negation of $R$: $\sim R$.</p>
-<p>Whereas the scope of $\neg \neg R$ always contains that of $R$, the scope of $\sim \sim R$ is contained in $R$’s scope.</p>
-<p>The scope of $R \vee \sim R$ will indeed be the whole graph, but now $R \wedge \sim R$ does no longer have to be empty. For example, $P \wedge \sim P$ has as its scope all stations on line 3bis.</p>
-<p>In general $R \wedge \sim R$ will be called the ‘boundary’ $\partial(R)$ of $R$. It consists of all stations within $R$’s scope that are connected to the outside of $R$’s scope.</p>
-<p>The logical operations $\vee$, $\wedge$, $\neg$ and $\sim$ make the partially ordered set of all directed subgraphs of the Paris metro into a <a href="https://ncatlab.org/nlab/show/co-Heyting+algebra">bi-Heyting algebra</a>.</p>
-<p>There’s plenty more to say about all of this (and I may come back to it later). For the impatient, there’s the paper by Reyes and Zolfaghari: <a href="https://www.jstor.org/stable/30227088?seq=1#metadata_info_tab_contents">Bi-Heyting Algebras, Toposes and Modalities</a>.</p>
-<p>Right now, I’m more into exploring whether this setting can be used to revive an old project of mine: <a href="https://lievenlebruyn.github.io/neverendingbooks/heyting-smullyanesque-problems">Heyting Smullyanesque problems</a> (btw. the algebra in that post is <strong>not</strong> Heyting, oops!).</p>
+			<p>A math-story well worth following in 2015.</p>
+<p>What will happen to Grothendieck’s unpublished notes, or as he preferred, his “gribouillis” (scribbles)?</p>
+<p>Here’s the little I know about this:</p>
+<p><strong>1. The Mormoiron scribbles </strong></p>
+<p>During the 80ties Grothendieck lived in ‘Les Aumettes’ in <a href="https://lievenlebruyn.github.io/neverendingbooks/g-spots-mormoiron">Mormoiron</a></p>
+<p><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/DATA3/mormoiron.gif"></p>
+<p>In 1991, just before he moved to the Pyrenees he burned almost all of his personal notes in the garden. He phoned Jean Malgoire:</p>
+<p>“Si tu ne viens pas chercher mon bordel mathématique, il va brûler avec le reste.”</p>
+<p>Malgoire sped to Mormoiron and rescued 5 boxes containing about 20.000 pages. The next 20 years he kept them in his office, not exactly knowing what to do with them.</p>
+<p>On january 3rd 2010, Grothendieck wrote his <a href="http://sbseminar.wordpress.com/2010/02/09/grothendiecks-letter/">(in)famous letter</a> forbidding others to share or publish any of his writings. (Picture via the SecretBloggingSeminar)</p>
+<p><img decoding="async" src="http://sbseminar.files.wordpress.com/2010/02/grothendiecks-declaration-original.png?w=460&amp;h=641"></p>
+<p>Malgoire feared that Grothendieck would soon ask him to destroy the Mormoiron-gribouillis and decided to donate them to the University of Montpellier.</p>
+<p>They are kept somewhere in their archives, the exact location known only to Jean Malgoire, Luc Gomel (who is in charge of the patrimonium of the University of Montpellier) and the person who put the boxes away.</p>
+<p>After Grothendieck’s death on november 13th, <a href="http://france3-regions.francetvinfo.fr/languedoc-roussillon/2014/11/14/le-tresor-mathematique-de-grothendieck-dort-dans-les-archives-de-l-universite-de-montpellier-592434.html">FranceTV3</a> did broadcast a short news-item.</p>
+<p>If Grothendieck’s children agree, the University of Montpellier intends to make an inventory of the 5 boxes and will make them available, at least to researchers.</p>
+<p><strong>2. The Lasserre scribbles</strong></p>
+<p>The final 23 years of his life, Grothendieck lived in the small village of Lasserre in the French Pyrenees.</p>
+<p>Here he could be glimpsed blurrily through the window as he wrote for hours during the night.(Picture via the GrohendieckCircle)</p>
+<p><img decoding="async" src="http://www.math.jussieu.fr/~leila/grothendieckcircle/Images/window.png"></p>
+<p><a href="http://webusers.imj-prg.fr/~leila.schneps/">Leila Schneps</a> and her husband <a href="http://webusers.imj-prg.fr/~pierre.lochak/">Pierre Lochak</a> did visit the house and met with Grothendieck’s family the week after his death.</p>
+<p>Before she went, she was optimistic about the outcome as she emailed:</p>
+<p>“I have already started modifying the Grothendieck circle website and it will of course eventually return completely.  Plus many things will be added, as we will now have access to Grothendieck’s correspondence and many other papers.”</p>
+<p>Her latest comment, from december 16th, left on the <a href="http://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/comments.php">Grothendieck-circle bulletin board</a>, is more pessimistic:</p>
+<p>“Il a ecrit a Lasserre sans cesse pendant plus de 20 ans. Je n’ai pu que jeter un rapide coup d’oeil sur tout ce qu’il a laisse. Il y a de tout: des maths, des reflexions sur lui-meme, et des reflexions sur la nature humaine et sur l’univers. Rien n’est disponible pour le moment. Ces manuscrits finiront dans une bibliotheque et seront peut-etre un jour consultables.”</p>
+<p>The good news is that there appears to be some mathematics among the Lassere-gribouillis. The sad news being that none of this is available at the moment, and perhaps never will.</p>
+<p><strong>So, what happened? Here’s my best guess:</strong></p>
+<p>Grothendieck’s children were pretty upset a private letter from one of them turned up in the French press, a couple of years ago.</p>
+<p>Perhaps, they first want to make sure family related material is recovered, before they’ll consider donating the rest (hopefully to the University of Montpellier to be reunited with Grothendieck’s Mormoiron-notes).</p>
+<p>This may take some time.</p>
+<p><strong>Further reading (in French):</strong></p>
+<p><a href="http://www.le-tigre.net/Grothendieck-mon-tresor-national.html">Grothendieck, mon tresor (nationale)</a></p>
+<p><a href="http://blogs.afp.com/makingof/?post/alexandre-grothendieck-un-genie-mysterieux#.VKgDd4rF_by">Un génie mystérieux, un secret bien gardé</a></p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-strange-logic-of-subways/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-gribouillis/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8902 post type-post status-publish format-standard hentry category-books category-stories category-imath tag-carls tag-hank-green entry">
+	</div><div class="post-5853 post type-post status-publish format-standard hentry category-featured category-stories tag-bourbaki-2 tag-grothendieck tag-roubaud entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-the-carls/">Lockdown reading : the Carls</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/on-categories-go-and-the-book-in/">On categories, go and the book $\in$</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 28, 2021 by lieven	</p>
+		Published July 24, 2014 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>In this series I’ll mention some books I found entertaining, stimulating or comforting during these Corona times. Read them at your own risk.</p>
-<p><a href="https://en.wikipedia.org/wiki/An_Absolutely_Remarkable_Thing">An Absolutely Remarkable Thing</a> (AART for the fans) by <a href="https://en.wikipedia.org/wiki/Hank_Green">Hank Green</a> came out in 2018, and recently I reread it when its sequel <a href="https://en.wikipedia.org/wiki/A_Beautifully_Foolish_Endeavor">A Beautifully Foolish Endeavor</a> appeared last summer.</p>
-<p></p><center><img decoding="async" src="https://upload.wikimedia.org/wikipedia/en/d/d0/The_cover_of_%22An_Absolutely_Remarkable_Thing%22_by_Hank_Green.png" width="40%"><br>
-</center>
-<blockquote><p>“Protagonist April May discovers a large robot sculpture in Midtown Manhattan. She and her friend Andy Skampt decide to film it and post the video online, which goes viral and makes April an overnight celebrity. All over the world identical structures—known as “Carls”—have appeared in major cities at exactly the same time.” (Wikipedia)</p></blockquote>
-<p>Here’s an artist’s impression of said video, followed by the ‘Queen sequence’ (one of many puzzles in the book). On an audio fragment a faint trace of Queen’s “Don’t Stop Me Now” is heard, and April discovers the code “IAMU” after fixing a series of typos in the <a href="https://en.wikipedia.org/wiki/Don%27t_Stop_Me_Now">Wikipedia article</a> about that song.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/DDQkcSAM9rQ" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
-<p>Three reasons why you might want to read this book now:</p>
-<ol>
-<li>It’s about the dangers and pitfalls of <strong>social media</strong> and <a href="https://www.bbc.com/news/entertainment-arts-45653469">online fame</a>. (Something Hank Green is familiar with as he runs with his brother the YouTube channel <a href="https://en.wikipedia.org/wiki/Vlogbrothers">Vlogbrothers</a>.)</li>
-<li>It’s about a <strong>global pandemic</strong>. (Not caused by a virus, but by a contagious dream, containing 4096 ‘sequences’=puzzles, each resulting in an HEX-sequence to be combined into a vector-image.)</li>
-<li>It’s about the consequences of <strong>hate speech</strong>. (It’s hard not to draw parallels between ‘Peter Petrawicki’ and a former president, and between the actions of the ‘Defenders’ and the events of January 6th.) </li>
-</ol>
-<p>AART doesn’t end well for April May, and it was hard to image Hank Green ever writing a sequel without doing a <a href="https://www.mentalfloss.com/article/79815/bad-dreams-when-bobby-ewing-returned-dallas">Bobby Ewing shower scene</a> (showing my age here). And yes, the book ends with a two word text message from April: “Knock Knock”.</p>
-<p></p><center><br>
-<img decoding="async" src="https://upload.wikimedia.org/wikipedia/en/d/db/A_Beautifully_Foolish_Endeavour_%28Hank_Green%29.png" width="40%"><br>
-</center>
-<p>The sequel ‘A Beautifully Foolish Endeavour’ is perhaps even more enjoyable than AART. The Dream is now replaced by a Magic Book, and the storytelling (at first) no longer done by April herself but by her four evangelists (Maya, Andy, Miranda and Robin), Green’s very own <a href="http://peterchrisp.blogspot.com/2014/02/mamalujo-1924.html">Mamalujo</a> so to speak.</p>
+			<p><iframe width="640" height="390" src="//www.youtube.com/embed/klW4bjM-H-s" frameborder="0" allowfullscreen></iframe></p>
+<p>A nice interview with Jacques Roubaud (the guy responsible for Bourbaki’s death announcement) in the courtyard of the ENS. He talks about go, categories, the composition of his book <a href="http://www.amazon.fr/E-Jacques-Roubaud/dp/2070325245/">$\in$</a> and, of course, Grothendieck and Bourbaki.</p>
+<p>Clearly there are pop-math books like dedicated to $\pi$ or $e$, but I don’t know just one novel having as its title a single mathematical symbol : <a href="http://www.amazon.fr/E-Jacques-Roubaud/dp/2070325245/">$\in$</a> by Jacques Roubaud, which appeared in 1967.</p>
+<p>The book consists of 361 small texts, 180 for the white stones and 181 for the black stones in a game of go, between Masami Shinohara (8th dan) and Mitsuo Takei (2nd Kyu). Here’s the game:</p>
+<p><img decoding="async" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/RoubaudE1.jpg"></p>
+<p>In the interview, Roubaud tells that go became quite popular in the mid sixties among French mathematicians, or at least those in the circle of Chevalley, who discovered the game in Japan and became a go-envangelist on his return to Paris.</p>
+<p>In the preface to $\in$, the reader is invited to read it in a variety of possible ways. Either by paying attention to certain groupings of stones on the board, the corresponding texts sharing a common theme. Or, by reading them in order of how the go-game evolved (the numbering of white and black stones is not the same as the texts appearing in the book, fortunately there’s a conversion table on pages 153-155).</p>
+<p>Or you can read them by paragraph, and each paragraph has as its title a mathematical symbol. We have $\in$, $\supset$, $\Box$, Hilbert’s $\tau$ and an imagined symbol ‘Symbole de la réflexion’, which are two mirrored and overlapping $\in$’s. For more information, thereader should consult the “Dictionnaire de la langue mathématique” by Lachatre and … Grothendieck.</p>
+<p>According to the ‘bibliographie’ below it is number 17 in the ‘Publications of the L.I.T’.</p>
+<p><img decoding="async" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/RoubaudE2.jpg"></p>
+<p>Other ‘odd’ books in the list are: Bourbaki’s book on set theory, the thesis of <a href="http://images.math.cnrs.fr/Esquisse-d-un-portrait-de-Jean.html">Jean Benabou</a> (who is responsible for Roubaud’s conversion from solving the exercises in Bourbaki to doing work in category theory. Roubaud also claims in the interview that category theory inspired him in the composition of the book $\in$) and there’s also Guillaume d’Ockham’s ‘Summa logicae’…</p>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/lockdown-reading-the-carls/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/on-categories-go-and-the-book-in/#respond">Leave a Comment</a></span>		</div>
 	</article>
-	</div><div class="post-8817 post type-post status-publish format-standard hentry category-groups category-math category-stories tag-borcherds tag-leech tag-leech-lattice tag-witt entry">
+	</div><div class="post-6030 post type-post status-publish format-standard hentry category-books category-stories tag-grothendieck tag-oulipo tag-roubaud entry">
 		<article>
 		<div class="post-header">
 						<h2 class="post-title">
-				<a href="https://lievenlebruyn.github.io/neverendingbooks/richard-borcherds-on-witt-and-the-leech-lattice/">Richard Borcherds on Witt and the Leech lattice</a>
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/oulipos-use-of-the-tohoku-paper/">Oulipo’s use of the Tohoku paper</a>
 			</h2>
 			
 <div class="post-meta">
 	<p>
-		Published February 10, 2021 by lieven	</p>
+		Published July 17, 2014 by lieven	</p>
 </div>		</div>
 				<div class="post-content">
-			<p>A rare benefit of the Covid-situation is that <a href="https://en.wikipedia.org/wiki/Richard_Borcherds">Richard Borcherds</a> decided to set up a <a href="https://www.youtube.com/channel/UCIyDqfi_cbkp-RU20aBF-MQ">YouTube channel</a> with recordings of his online lectures.</p>
-<p>Plenty of gems to be discovered there, including a talk on <a href="https://www.youtube.com/watch?v=5Mg25JK31wE&amp;t=1948s">Monstrous Moonshine</a>, and a talk he gave for the <a href="https://en.wikipedia.org/wiki/The_Archimedeans">Archimedeans</a> about the <a href="https://www.youtube.com/watch?v=D908X1JAowY">Sporadic Groups</a>.</p>
-<p>As part of his History of Science-course he addressed the question whether <a href="https://en.wikipedia.org/wiki/Ernst_Witt">Witt</a> discovered the <a href="https://en.wikipedia.org/wiki/Leech_lattice">Leech lattice</a>.</p>
-<p>A while ago I’ve blogged about that very same question here:</p>
-<ul>
-<li><a href="https://lievenlebruyn.github.io/neverendingbooks/who-discovered-the-leech-lattice">Who discovered the Leech lattice?</a></li>
-<li><a href="https://lievenlebruyn.github.io/neverendingbooks/so-who-did-discover-the-leech-lattice">So, who discovered the Leech lattice?</a></li>
-<li><a href="https://lievenlebruyn.github.io/neverendingbooks/erna-bannow-octonions-and-the-leech">Erna Bannow, octonions and the Leech</a></li>
-</ul>
-<p>The summary of these posts being that I thought it was rather unlikely for Witt to have discovered the Leech lattice.</p>
-<p>However, using the same sources, Borcherds rates a more than 90% probability for Witt to have indeed discovered the Leech lattice in 1940.</p>
-<p>His evidence for this is:</p>
-<ul>
-<li>Witt said he discovered it.</li>
-<li>His construction (in his 1972 colloquium talk) is unlike any other construction of the Leech lattice.</li>
-<li>Witt was <strong>the</strong> expert on <a href="https://en.wikipedia.org/wiki/Steiner_system#:~:text=In%20combinatorial%20mathematics%2C%20a%20Steiner,1%20and%20t%20%E2%89%A5%202.">Steiner systems</a>, and the system S(5,8,24) is crucial in Leech’s construction of his lattice.</li>
-</ul>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/xI2miIBS5-s" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></p>
+			<p>Many identify the ‘Tohoku Mathematical Journal’ with just one paper published in it, affectionately called <a href="http://ncatlab.org/nlab/show/Tohoku">the Tohoku paper</a>: “Sur quelques points d’algèbre homologique” by Alexander Grothendieck.</p>
+<p>In this paper, Grothendieck reshaped homological algebra for Abelian categories, extending the setting of Cartan-Eilenberg (their book and the paper both appeared in 1957). While working on the Tohoku paper in Kansas, Grothendieck did not have access to the manuscript of the 1956 book of Cartan-Eilenberg, about which he heard from his correspondence with Serre.</p>
+<p>Concerning the title, an interesting suggestion was made by Mathieu Bélanger in his thesis <a href="https://papyrus.bib.umontreal.ca/xmlui/handle/1866/4759">“Grothendieck et les topos: rupture et continuité dans les modes d’analyse du concept d’espace topologique”</a>, (footnote 18 on page 164):</p>
+<p>“There is a striking resemblance between the title of the Grothendieck’s article “Sur quelques points d’algèbre homologique”, and that of <a href="http://en.wikipedia.org/wiki/Maurice_Ren%C3%A9_Fr%C3%A9chet">Fréchet</a>‘s thesis “Sur quelques points d’analyse fonctionelle”. Why? Grothendieck remains silent about it. Perhaps he saw a methodological similarity between the introduction, by Fréchet, of abstract spaces in order to develop the foundations of functional calculus and that of the Abelian categories he needed to clarify the homological theory. Compared with categories of sets, groups, topological spaces, etc. that were used until then, Abelian categories are in effect abstract categories.”</p>
+<p>But, what does this have to do with the literary group <a href="http://oulipo.net/">OuLiPo</a> (ouvroir de littérature potentielle, ‘workshop of potential literature’)?</p>
+<p><a href="http://en.wikipedia.org/wiki/Oulipo">Oulipo</a> was founded in 1960 by <a href="http://en.wikipedia.org/wiki/Raymond_Queneau">Raymond Queneau</a> and <a href="http://en.wikipedia.org/wiki/Fran%C3%A7ois_Le_Lionnais">François Le Lionnais</a>. Other notable members have included novelists Georges Perec and Italo Calvino, poets Oskar Pastior, Jean Lescure and poet/mathematician Jacques Roubaud.</p>
+<p>Several members of Oulipo were either active mathematicians or at least had an interest in mathematics. Sometimes, Oulipo is said to be the literary answer to Bourbaki. The group explored new ways to create literature, often with methods coming from mathematics or programming.</p>
+<p>One such method is described in “Chimères” by Le Lionnais:</p>
+<p>One takes a source text A. One ’empties’ it, that is, one deletes all nouns, adjectives and verbs, but marks where they were in the text. In this way we have ‘prepared’ the text.</p>
+<p>Next we take three target texts and make lists of words from them, K the list of nouns of the first, L the list of adjectives of the second and M the list of verbs of the third. Finally, we fill the empty spaces in the source text by words from the target lists, in the order that they appeared in the target texts.</p>
+<p>In the example Le Lionnais gives, the liste M is the list of all verbs appearing in the Tohoku paper.</p>
+<p></p><center><br>
+<img decoding="async" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/OulipoLists.jpg"></center>
 			<span class="post-comments">
 	<i class="fas fa-comment" title="comment icon"></i>
-	<a href="https://lievenlebruyn.github.io/neverendingbooks/richard-borcherds-on-witt-and-the-leech-lattice/#respond">Leave a Comment</a></span>		</div>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/oulipos-use-of-the-tohoku-paper/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6277 post type-post status-publish format-standard hentry category-geometry category-stories tag-bourbaki-2 tag-cartier tag-catan tag-chevalley tag-grothendieck tag-mclarty tag-roubaud entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-cafe/">Grothendieck’s Café</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published July 1, 2014 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>“A story says that in a Paris café around 1955 Grothendieck asked his friends “what is a scheme?”. At the time only an undefined idea of “schéma” was current in Paris, meaning more or less whatever would improve on Weil’s foundations.” (McLarty in <a href="http://www.cwru.edu/artsci/phil/RisingSea.pdf">The Rising Sea</a>)</p>
+<p>Finding that particular café in Paris, presumably in the 5th arrondissement, seemed like looking for a needle in a haystack.</p>
+<p>Until now.</p>
+<p>In trying to solve the next riddle in <a href="http://noncommutative.org/announcement-bourbakis-death/">Bourbaki’s death announcement</a>:</p>
+<p><span style="text-decoration: underline;">A reception will be held at the Bar ‘The Direct Products’, at the crossroads of the Projective Resolutions (formerly Koszul square)</span></p>
+<p>I’ve been reading <a href="http://www.amazon.com/Mathematics-Jacques-Roubaud/dp/B00FY5U416">Mathematics, a novel</a> by Jacques Roubaud (the guy responsible for the announcement) on Parisian math-life in the 50ties and 60ties.</p>
+<p>It turns out that the poor Bourbakistas had very little choice if they wanted to have a beer (or coffee) after attending a seminar at the IHP.</p>
+<p>On page 114, Roubaud writes:</p>
+<p>“Père Plantin presided over his bar, which presided over the Lhomond/Ulm street corner. It is an obvious choice. rue Pierre-et-Marie-Curie had no bars; rue d’Ulm had no bars in eyeshot either. If we emerged, as we did, on this side of the Institut Henri Poincaré (for doing so on the other side would have meant fraternizing with the Spanish and Geography students in the cafés on rue Saint-Jacques, which was out of the question), we had no choice. <strong>Café Plantin had a hegemony</strong>.”</p>
+<p>It is unclear to me whether <strong>Plantin</strong> was once actually the name of the café, or that it’s just Roubaud’s code-word for it. At other places in the book, e.g. on pages 82 and 113, he consistently writes “Plantin”, between quotes.</p>
+<p>Today, the café on the crossroads of rue d’Ulm (where the Ecole Normal Superieure is located) and de rue Lhomond is the <a href="http://interlude-cafe.xooit.com/index.php">Interlude Café</a></p>
+<p> <img decoding="async" width="100%" src="http://matrix.cmi.ua.ac.be/DATA3/PlantinInterlude.jpg" alt=""></p>
+<p>and here’s what Roubaud has to say about it, or rather about the situation in 1997, when the French version of his book was published:</p>
+<p>“<span style="text-decoration: underline;">the thing</span> that would currently be found at the very same corner of rues Lhomond/Ulm would not be what I am here terming “Plantin”.”</p>
+<p>So, we can only hope that the <span style="text-decoration: underline;">Café ‘Aux Produits Directs’</span> was a lot cosier, way back then.</p>
+<p>But let us return to Grothendieck’s “What is a scheme?” story.</p>
+<p>Now that we have a fair idea of location, what about a possible date? Here’s a suggestion: this happened on monday december 12th, 1955, and, one of the friends present must have been Cartier.</p>
+<p>Here’s why.</p>
+<p>The very first time the word “schéma” was uttered, in Paris, at an official seminar talk, was during the <a href="http://www.numdam.org/numdam-bin/browse?id=SHC_1955-1956__8_">Cartan seminar of 1955/56</a> on algebraic geometry.</p>
+<p>The lecturer was Claude Chevalley, and the date was december 12th 1955.</p>
+<p></p><center><br>
+<img decoding="async" width="100%" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/ChevalleySchemes.jpg"></center>
+<p>I’m fairly certain Grothendieck and Cartier attended and that Cartier was either briefed before or understood the stuff at once (btw. he gave <a href="http://archive.numdam.org/ARCHIVE/SCC/SCC_1956-1958__1_/SCC_1956-1958__1__A2_0/SCC_1956-1958__1__A2_0.pdf">another talk on schemes</a>, a year later at the Chevalley seminar).</p>
+<p>A couple of days later, on december 15th, Grothendieck sends a letter to his pal Serre (who must have been out of Paris for otherwise they’d phone each other) ending with:</p>
+<p></p><center><br>
+<img decoding="async" width="100%" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/GrothSerre1.jpg"><br>
+</center>
+<p>Note the phrase: <strong>I am exploiting him most profitably</strong>. Yes, by asking him daft questions over a pint at <strong>Café “Plantin”</strong>…</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/grothendiecks-cafe/#respond">Leave a Comment</a></span>		</div>
+	</article>
+	</div><div class="post-6033 post type-post status-publish format-standard hentry category-geometry category-stories tag-chevalley tag-grothendieck tag-serre entry">
+		<article>
+		<div class="post-header">
+						<h2 class="post-title">
+				<a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthday-of-grothendieck-topologies/">the birthday of Grothendieck topologies</a>
+			</h2>
+			
+<div class="post-meta">
+	<p>
+		Published June 23, 2014 by lieven	</p>
+</div>		</div>
+				<div class="post-content">
+			<p>This is the story of the day the notion of ‘neighbourhood’ changed forever (at least in the geometric sense).</p>
+<p>For ages a neighbourhood of a point was understood to be an open set of the topology containing that point. But on that day, it was demonstrated that the topology of choice of algebraic geometry, the <a href="http://en.wikipedia.org/wiki/Zariski_topology">Zariski topology</a>, needed a drastic upgrade.</p>
+<p>This ultimately led to the totally new notion of <a href="http://en.wikipedia.org/wiki/Grothendieck_topology">Grothendieck topologies</a>, which aren’t topological spaces at all.</p>
+<p>Formally, the definition of Grothendieck topologies was cooked up in the fall of 1961 when Grothendieck visited <a href="http://en.wikipedia.org/wiki/Oscar_Zariski">Zariski</a>, <a href="http://en.wikipedia.org/wiki/Michael_Artin">Mike Artin</a> and <a href="http://en.wikipedia.org/wiki/David_Mumford">David Mumford</a> in Harvard.</p>
+<p>The following spring, Mike Artin ran a seminar resulting in his lecture notes on, yes, <a href="http://www.math.nagoya-u.ac.jp/~larsh/teaching/S2013_AG/grothendiecktopologies.pdf">Grothendieck topologies</a>.</p>
+<p>But, paradigm shifts like this need a spark, ‘une bougie d’allumage’, and that moment of insight happened quite a few years earlier.</p>
+<p>It was a sunny spring monday afternoon at the <a href="http://en.wikipedia.org/wiki/%C3%89cole_Normale_Sup%C3%A9rieure">Ecole Normal Superieure</a>. <a href="http://en.wikipedia.org/wiki/Jean-Pierre_Serre">Jean-Pierre Serre</a> was giving the first lecture in the 1958 <a href="http://www.numdam.org/numdam-bin/browse?id=SCC_1958__3_">Seminaire Claude Chevalley</a> which that year had Chow rings as its topic.</p>
+<p>That day, april 21st 1958, Serre was lecturing on <a href="http://archive.numdam.org/ARCHIVE/SCC/SCC_1958__3_/SCC_1958__3__A1_0/SCC_1958__3__A1_0.pdf">algebraic fibre bundles</a>:</p>
+<p><img decoding="async" alt="" src="http://matrix.cmi.ua.ac.be/DATA3/SerreFibres.jpg"></p>
+<p>He had run into a problem.</p>
+<p>If a Lie group $G$ acts freely on a manifold $M$, then the set of $G$-orbits $M/G$ is again a manifold and the quotient map $\pi : M \rightarrow M/G$ is a principal $G$-fibre bundle meaning that for sufficiently small open sets $U$ of $M/G$ we have diffeomorphisms</p>
+<p>$\pi^{-1}(U) \simeq U \times G$</p>
+<p>that is, locally (but not globally) $M$ is just a product manifold of $G$ with another manifold and the $G$-orbits are all of the form $\{ u \} \times G$.</p>
+<p>The corresponding situation in algebraic geometry would be this: a nice, say reductive, algebraic group $G$ acting freely on a nice, say smooth, algebraic variety $X$. In this case one can form again an orbit space $X/G$ which is again a (smooth) algebraic variety but the natural quotient map $\pi : X \rightarrow X/G$ rarely has this local product property…</p>
+<p>The reason being that the Zariski topology on $X/G$ is way too coarse, it doesn’t have enough open sets to enforce this local product property.</p>
+<p>(For algebraists: let $A$ be an Azumaya algebra of rank $n^2$ over $\mathbb{C}[X]$, then the representation variety $\mathbf{rep}_n(A)$ is a principal $\mathbf{PGL}_n$-bundle over $X$ but is only local trivial in the Zariski topology when $A$ is a trivial Azumaya algebra, that is, $End_{\mathbb{C}[X]}(P)$ for a rank $n$ projective module $P$ over $\mathbb{C}[X]$.)</p>
+<p>But, Serre had come up with a solution.</p>
+<p>He was going to study fibre bundles which were locally ‘isotrivial’, meaning that they had the required local product property but only after extending them over an unamified cover $Y \rightarrow X$ (what we now call, an etale cover) and he was able to clasify such fibre bundles by a laborious way (which we now call the first etale cohomology group).</p>
+<p>The story goes that Grothendieck, sitting in the public, immediately saw that these etale extensions were the correct generalization of the usual (Zariski) localizations and that he could develop a cohomology theory out of them in all dimensions.</p>
+<p>According to <a href="http://www.math.jussieu.fr/~leila/grothendieckcircle/mclarty1.pdf">Colin McLarty</a> Serre was ‘absolutely unconvinced’, since he felt he had ‘brutally forced’ the bundles to yield the $H^1$’s.</p>
+<p>We will never known what Serre actually wrote on the blackboard on april 21st 1958.</p>
+<p>The above scanned image tells it is an expanded version of the original talk, written up several months later after the ICM-talk by Grothendieck in Edinburgh.</p>
+<p>By that time, Grothendieck had shown Serre that his method indeed gives cohomology in all dimensions,and convinced him that this etale cohomology was likely to be the “true cohomology needed to prove the Weil conjectures”.</p>
+			<span class="post-comments">
+	<i class="fas fa-comment" title="comment icon"></i>
+	<a href="https://lievenlebruyn.github.io/neverendingbooks/the-birthday-of-grothendieck-topologies/#respond">Leave a Comment</a></span>		</div>
 	</article>
 	</div></div>
 
@@ -277,7 +346,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <span aria-current="page" class="page-numbers current">19</span>
 <a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/stories/page/20/">20</a>
 <span class="page-numbers dots">…</span>
-<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/stories/page/87/">87</a>
+<a class="page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/stories/page/52/">52</a>
 <a class="next page-numbers" href="https://lievenlebruyn.github.io/neverendingbooks/category/stories/page/20/">Next</a></div>
 	</nav></section><!-- .main -->
 
@@ -293,7 +362,7 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/founder/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
-        <span class="ssp-id" style="display:none">8817</span>
+        <span class="ssp-id" style="display:none">6033</span>
         <script id="mathjax-js" src="//cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js?ver=7.2"></script>
 <script id="ssp-fuse-js" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/plugins/simply-static-pro/assets/fuse.js?ver=2.8.5.3"></script>
 <script id="ssp-search-js-extra">
