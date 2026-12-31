@@ -9,16 +9,16 @@
 
 <channel>
 	<title>wordpress &#8211; neverendingbooks</title>
-	<atom:link href="https://lievenlebruyn.github.io/neverendingbooks/tag/wordpress/feed/" rel="self" type="application/rss+xml" />
+	<atom:link href="https://lievenlebruyn.github.io/neverendingbooks/tag/wordpress/feed/index.xml" rel="self" type="application/rss+xml" />
 	<link>https://lievenlebruyn.github.io/neverendingbooks/</link>
 	<description></description>
-	<lastBuildDate>Sat, 31 Aug 2024 11:52:29 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 11:53:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
 	<sy:updateFrequency>
 	1	</sy:updateFrequency>
-	<generator>https://wordpress.org/?v=6.6.1</generator>
+	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
 		<title>Loading a second brain</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/loading-a-second-brain/</link>
@@ -130,13 +130,13 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 <p>The days I meddled with wordpress core php-files are long gone, and a quick Google search didn&#8217;t come up with anything helpful.</p>
 <p>In despair, there&#8217;s always the database to consider.</p>
 <p>Here&#8217;s a screenshot of this blog&#8217;s database in <a href="">phpMyAdmin</a>:</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg" alt="" width="1000" height="389" class="alignnone size-full wp-image-7293" srcset="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg 1000w, https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2-300x117.jpg 300w, https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2-768x299.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /></a></p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg"><img fetchpriority="high" decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments2.jpg" alt="" width="1000" height="389" class="alignnone size-full wp-image-7293" /></a></p>
 <p>No surprise you cannot comment here, there isn&#8217;t even a <strong>wp_comments</strong> table in the database! (though surprisingly, there&#8217;s a table wp_commentmeta&#8230;)</p>
 <p>Two weeks ago I moved this blog to a new iMac. Perhaps the database got corrupted in the process, or the quick export option of phpMyAdmin doesn&#8217;t include comments (unlikely), or whatever.</p>
 <p>Here&#8217;s what I did to get things working again. It may solve your problem if you don&#8217;t have a backup of another wordpress-blog with a functional wp_comments table.</p>
 <p>1. Set up a new WordPress blog in the <a href="https://codex.wordpress.org/Installing_WordPress">usual way</a>, including a new database, let&#8217;s call it &#8216;newblog&#8217;.</p>
 <p>2. In phpMyAdmin drop all tables in newblog except for wp_comments.</p>
-<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg" alt="" width="1000" height="525" class="alignnone size-full wp-image-7296" srcset="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg 1000w, https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1-300x158.jpg 300w, https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1-768x403.jpg 768w" sizes="(max-width: 1000px) 100vw, 1000px" /></a></p>
+<p><a href="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg"><img decoding="async" src="https://lievenlebruyn.github.io/neverendingbooks/wp-content/uploads/2017/10/comments1.jpg" alt="" width="1000" height="525" class="alignnone size-full wp-image-7296" /></a></p>
 <p>3. Export your blog&#8217;s database, say &#8216;oldblog&#8217;, via the &#8216;quick export&#8217; option in phpMyAdmin to get a file oldblog.sql.</p>
 <p>4. If this file is small you can use phpMyAdmin to import it into newblog. If not you need to do it with this terminal-command</p>
 <p><strong>mysql -h localhost -u root &#8211; p newblog < oldblog.sql</strong></p>
@@ -212,6 +212,7 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 		<item>
 		<title>changes (ahead)</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/changes-ahead/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/changes-ahead/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Wed, 19 Jan 2011 13:43:43 +0000</pubDate>
@@ -235,12 +236,15 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 <p><strong>guest-posts</strong> : If you&#8217;d like to be a guest-blogger here at irregular times, please contact me. The first guest-post will be on noncommutative topology and the interpretation of quantum physics, and will appear soon. So, stay tuned&#8230;</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/changes-ahead/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>NeB : 7 years and now an iPad App</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/neb-7-years-and-now-an-ipad-app/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/neb-7-years-and-now-an-ipad-app/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Fri, 31 Dec 2010 17:05:32 +0000</pubDate>
@@ -273,12 +277,15 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 <p>I wish you all a lot of mathematical (and other) fun in 2011 :: lieven.</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/neb-7-years-and-now-an-ipad-app/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>WikiLeaks’ collateral damage : web-anarchy?</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/wikileaks-collateral-damage-web-anarchy/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/wikileaks-collateral-damage-web-anarchy/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Mon, 13 Dec 2010 18:44:06 +0000</pubDate>
@@ -302,12 +309,15 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 <p>If NeB goes off-line for a while, you know why&#8230;</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/wikileaks-collateral-damage-web-anarchy/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>Link problems : Markdown versus latex2wp.py</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/link-problems-markdown-versus-latex2wp-py/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/link-problems-markdown-versus-latex2wp-py/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Tue, 07 Dec 2010 08:22:00 +0000</pubDate>
@@ -327,12 +337,15 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 <p>UPDATE : I have downloaded the <a href="http://wordpress.org/extend/plugins/markdown-quicktags/">Markdown quicktags</a> plugin. It replaces the standard HTML-editor of WordPress with a Markdown-editor. There is an option &#8220;Render&#8221; which transforms Markdown to HTML and then updating the post will save the HTML-version. This looks like a relative quick way to get my old post-links back. So far, I&#8217;ve rescued the posts of the last year, more later. Hopefully, this causes no overload in your RSS-aggregator&#8230;</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/link-problems-markdown-versus-latex2wp-py/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>NeB not among 50 best math blogs</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/neb-not-among-50-best-math-blogs/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/neb-not-among-50-best-math-blogs/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Tue, 01 Jun 2010 09:09:54 +0000</pubDate>
@@ -363,12 +376,15 @@ A network has no “correct” orientation and thus no bottom and no top. Each i
 <p>Until then, my online activity will be limited to  <a href="http://www.twitter.com/lievenlb">tweets</a>.</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/neb-not-among-50-best-math-blogs/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>Return to LaTeX</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/return-to-latex/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/return-to-latex/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Fri, 12 Feb 2010 20:20:29 +0000</pubDate>
@@ -407,12 +423,15 @@ wplpost -x https://lievenlebruyn.github.io/neverendingbooks/xmlrpc.php ReturnToL
 (if your blog is on WordPress.com it even suffices to give its name, rather than this work-around for stand-alone wordpress blogs). The script asks for my username and password and will convert the tex-file and post it automatic.</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/return-to-latex/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>Snow leopard + wordpress + latex problem</title>
 		<link>https://lievenlebruyn.github.io/neverendingbooks/snow-leopard-wordpress-latex-problem/</link>
+					<comments>https://lievenlebruyn.github.io/neverendingbooks/snow-leopard-wordpress-latex-problem/#respond</comments>
 		
 		<dc:creator><![CDATA[lieven]]></dc:creator>
 		<pubDate>Thu, 01 Oct 2009 17:09:05 +0000</pubDate>
@@ -433,6 +452,8 @@ wplpost -x https://lievenlebruyn.github.io/neverendingbooks/xmlrpc.php ReturnToL
 <p>Anyone experiencing a similar problem, or knowing a trick to resolve it? Takk.</p>
 ]]></content:encoded>
 					
+					<wfw:commentRss>https://lievenlebruyn.github.io/neverendingbooks/snow-leopard-wordpress-latex-problem/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
 		
 		
 			</item>
